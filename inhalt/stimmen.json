@@ -1,7 +1,8 @@
 {
   "varianten": [
-    { "id": "standard", "name": "Stimme 1" },
-    { "id": "cml4937", "name": "Stimme 2", "ersetzt": "pocket:cml2114", "durch": "pocket:cml4937" },
-    { "id": "cml1406", "name": "Stimme 3", "ersetzt": "pocket:cml2114", "durch": "pocket:cml1406" }
+    {
+      "id": "standard",
+      "name": "Standard"
+    }
   ]
 }
