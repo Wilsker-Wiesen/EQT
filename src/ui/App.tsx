@@ -1,0 +1,186 @@
+/** Rahmen der App: Lernstand wählen, Übersicht, Aufgabe starten. */
+import { useEffect, useMemo, useState } from 'react'
+import { alleAufgaben, einheiten, einheitName, FORMAT_NAMEN, MIT_ENTWUERFEN, stimmen } from '../daten/laden'
+import { NIVEAUS, type Aufgabe, type Niveau } from '../daten/schema'
+import type { Gesamt } from '../logik/auswertung'
+import { bisNiveau, freischaltHinweis, sichtbareAufgaben, sortiereNachBuch } from '../logik/freischaltung'
+import { lade, merkeErgebnis, speichere, type Einstellungen, type Ergebnisse, type Modus } from '../logik/lernstand'
+import { MODUS_NAMEN, Spieler } from './Spieler'
+
+const KLASSE = (lj: number) => `Klasse ${lj + 6}`
+
+function EinstellungenAnsicht({ start, speichern, abbrechen }: {
+  start: Einstellungen | null
+  speichern: (e: Einstellungen) => void
+  abbrechen?: () => void
+}) {
+  const [lj, setLj] = useState(start?.lernjahr ?? 1)
+  const liste = einheiten[String(lj) as keyof typeof einheiten] ?? []
+  const [einheit, setEinheit] = useState(start?.einheit ?? liste[0]?.id)
+  const [niveau, setNiveau] = useState<Niveau | null>(start?.niveauMax ?? null)
+  const [stimme, setStimme] = useState(start?.stimme ?? 'standard')
+  const gueltig = liste.some((e) => e.id === einheit) ? einheit : liste[0]?.id
+
+  return (
+    <main className="einstellungen">
+      <h1>{start ? 'Einstellungen' : 'Bienvenue dans EQT !'}</h1>
+      {!start && <p>Hörverstehen Französisch. Sag uns zuerst, wo du im Buch stehst.</p>}
+      <fieldset>
+        <legend>Lernjahr</legend>
+        <div className="optionen reihe">
+          {[1, 2, 3, 4].map((n) => (
+            <button key={n} type="button" aria-pressed={lj === n} className={lj === n ? 'wahl gewaehlt' : 'wahl'}
+              onClick={() => setLj(n)}>
+              {n}. Lernjahr<small>{KLASSE(n)}</small>
+            </button>
+          ))}
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Wo stehst du gerade?</legend>
+        <div className="optionen raster">
+          {liste.map((e) => (
+            <button key={e.id} type="button" aria-pressed={gueltig === e.id}
+              className={gueltig === e.id ? 'wahl gewaehlt' : 'wahl'} onClick={() => setEinheit(e.id)}>
+              {e.name}
+            </button>
+          ))}
+        </div>
+        <p className="hinweis">Frei sind alle Aufgaben bis hierhin und alle aus früheren Lernjahren.</p>
+      </fieldset>
+      <fieldset>
+        <legend>Schwierigkeit</legend>
+        <div className="optionen reihe">
+          <button type="button" className={niveau === null ? 'wahl gewaehlt' : 'wahl'} onClick={() => setNiveau(null)}>alle</button>
+          {NIVEAUS.map((n) => (
+            <button key={n} type="button" className={niveau === n ? 'wahl gewaehlt' : 'wahl'} onClick={() => setNiveau(n)}>bis {n}</button>
+          ))}
+        </div>
+      </fieldset>
+      {stimmen.varianten.length > 1 && (
+        <fieldset>
+          <legend>Männerstimme</legend>
+          <div className="optionen reihe">
+            {stimmen.varianten.map((s) => (
+              <button key={s.id} type="button" className={stimme === s.id ? 'wahl gewaehlt' : 'wahl'} onClick={() => setStimme(s.id)}>
+                {s.name}
+              </button>
+            ))}
+          </div>
+        </fieldset>
+      )}
+      <div className="aktionen">
+        <button type="button" className="primaer"
+          onClick={() => speichern({ lernjahr: lj, einheit: gueltig, niveauMax: niveau, stimme })}>
+          {start ? 'Speichern' : 'Los geht’s'}
+        </button>
+        {abbrechen && <button type="button" onClick={abbrechen}>Abbrechen</button>}
+      </div>
+      <footer className="nachweis">
+        Alle Hörtexte sind selbst geschrieben. Voix : Piper / SIWIS (CC BY 4.0) · Kyutai Pocket TTS (CC BY 4.0) ·
+        CML-TTS (CC BY 4.0). Kein Konto, keine Datenerhebung: Dein Lernstand bleibt auf diesem Gerät.
+      </footer>
+    </main>
+  )
+}
+
+function Uebersicht({ e, ergebnisse, oeffne, einstellen }: {
+  e: Einstellungen
+  ergebnisse: Ergebnisse
+  oeffne: (a: Aufgabe, m: Modus) => void
+  einstellen: () => void
+}) {
+  const liste = useMemo(() => {
+    let l = sichtbareAufgaben(alleAufgaben, { mitEntwuerfen: MIT_ENTWUERFEN })
+    if (e.niveauMax) l = bisNiveau(l, e.niveauMax)
+    return sortiereNachBuch(l, einheiten)
+  }, [e.niveauMax])
+  const gruppen = new Map<string, Aufgabe[]>()
+  for (const a of liste) {
+    const k = `${a.lernjahr}|${a.einheit}`
+    gruppen.set(k, [...(gruppen.get(k) ?? []), a])
+  }
+
+  return (
+    <main className="uebersicht">
+      <header className="leiste">
+        <span className="logo">EQT</span>
+        <button type="button" className="stand" onClick={einstellen}>
+          {e.lernjahr}. Lernjahr · {einheitName(e.lernjahr, e.einheit)}{e.niveauMax && ` · bis ${e.niveauMax}`} ⚙︎
+        </button>
+      </header>
+      {liste.length === 0 && <p className="leer">Für diese Auswahl gibt es noch keine Aufgaben.</p>}
+      {[...gruppen.entries()].map(([k, as]) => {
+        const [lj, ein] = k.split('|')
+        return (
+          <section key={k} className="gruppe">
+            <h2>{lj}. Lernjahr · {einheitName(Number(lj), ein)}</h2>
+            <ul>
+              {as.map((a) => {
+                const sperre = freischaltHinweis(a, e, einheiten)
+                const erg = ergebnisse[a.id]
+                return (
+                  <li key={a.id} className={`karte ${sperre ? 'gesperrt' : ''}`}>
+                    <div className="karte-text">
+                      <b>{a.titel}</b>
+                      <span className="meta">
+                        {FORMAT_NAMEN[a.format]} · {a.niveau}
+                        {a.status === 'entwurf' && ' · Entwurf'}
+                        {erg && ` · beste: ${erg.beste}/${erg.max}`}
+                      </span>
+                    </div>
+                    {sperre ? (
+                      <span className="schloss">🔒 {sperre}</span>
+                    ) : (
+                      <div className="karte-knoepfe">
+                        <button type="button" onClick={() => oeffne(a, 'ueben')}>{MODUS_NAMEN.ueben}</button>
+                        <button type="button" className="defi" onClick={() => oeffne(a, 'defi')} title="zweimal hören, wie in der Klassenarbeit">
+                          {MODUS_NAMEN.defi}
+                        </button>
+                      </div>
+                    )}
+                  </li>
+                )
+              })}
+            </ul>
+          </section>
+        )
+      })}
+      <p className="hinweis legende"><b>Üben:</b> so oft hören, wie du willst. <b>Défi:</b> zweimal hören, wie in der Klassenarbeit.</p>
+    </main>
+  )
+}
+
+export function App() {
+  const [geladen, setGeladen] = useState(false)
+  const [e, setE] = useState<Einstellungen | null>(null)
+  const [ergebnisse, setErgebnisse] = useState<Ergebnisse>({})
+  const [ansicht, setAnsicht] = useState<'liste' | 'einstellungen'>('liste')
+  const [aktiv, setAktiv] = useState<{ a: Aufgabe; m: Modus } | null>(null)
+
+  useEffect(() => {
+    void Promise.all([lade<Einstellungen>('einstellungen'), lade<Ergebnisse>('ergebnisse')]).then(([es, er]) => {
+      setE(es ?? null)
+      setErgebnisse(er ?? {})
+      setGeladen(true)
+    })
+  }, [])
+
+  if (!geladen) return null
+  if (!e || ansicht === 'einstellungen')
+    return (
+      <EinstellungenAnsicht start={e} abbrechen={e ? () => setAnsicht('liste') : undefined}
+        speichern={(neu) => { setE(neu); void speichere('einstellungen', neu); setAnsicht('liste') }} />
+    )
+  if (aktiv)
+    return (
+      <Spieler key={aktiv.a.id + aktiv.m} aufgabe={aktiv.a} modus={aktiv.m} variante={e.stimme}
+        zurueck={() => setAktiv(null)}
+        fertig={(g: Gesamt, m: Modus) => {
+          const neu = merkeErgebnis(ergebnisse, aktiv.a.id, { beste: g.punkte, max: g.max, datum: new Date().toISOString(), modus: m })
+          setErgebnisse(neu)
+          void speichere('ergebnisse', neu)
+        }} />
+    )
+  return <Uebersicht e={e} ergebnisse={ergebnisse} oeffne={(a, m) => setAktiv({ a, m })} einstellen={() => setAnsicht('einstellungen')} />
+}

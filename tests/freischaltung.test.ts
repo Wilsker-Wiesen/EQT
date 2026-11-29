@@ -33,3 +33,11 @@ describe('Sichtbarkeit und Niveau', () => {
   it('Selbstwahl bis A2', () => expect(bisNiveau(liste, 'A2').map((x) => x.id)).toEqual(['a', 'b']))
   it('Buchreihenfolge', () => expect(sortiereNachBuch(liste, einheiten).map((x) => x.id)).toEqual(['c', 'b', 'a']))
 })
+
+import { merkeErgebnis } from '../src/logik/lernstand'
+describe('merkeErgebnis', () => {
+  const e = (beste: number, max = 4) => ({ beste, max, datum: '2026-11-29', modus: 'ueben' as const })
+  it('erstes Ergebnis', () => expect(merkeErgebnis({}, 'a', e(2)).a.beste).toBe(2))
+  it('besseres ersetzt', () => expect(merkeErgebnis({ a: e(2) }, 'a', e(3)).a.beste).toBe(3))
+  it('schlechteres bleibt draußen', () => expect(merkeErgebnis({ a: e(3) }, 'a', e(1)).a.beste).toBe(3))
+})

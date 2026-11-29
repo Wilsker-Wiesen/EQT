@@ -30,3 +30,6 @@ _Briefkasten/
 # Piper: Umgebung, Stimmmodelle, Hörproben
 .stimmen/
 hoerproben/
+
+# lokale Werkzeugeinstellungen
+.claude/

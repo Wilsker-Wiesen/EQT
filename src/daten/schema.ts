@@ -155,6 +155,8 @@ const basis = {
   ablauf: ablauf.default({}),
   transkript: z.array(transkriptZeile).default([]),
   qualitaet: qualitaet.default({}),
+  /** weitere Stimmvarianten (inhalt/stimmen.json): Zeitmarken je Transkriptzeile; Audio unter <pfad>--<id>.mp3 */
+  varianten: z.record(id, z.object({ zeiten: z.array(z.tuple([z.number(), z.number()])) })).default({}),
 }
 
 const aufgabeOhnePruefung = z.discriminatedUnion('format', [
@@ -237,6 +239,11 @@ export const aufgabeSchema = aufgabeOhnePruefung.superRefine((a, ctx) => {
       fehler(['transkript', i], 'von muss kleiner als bis sein')
   })
 
+  for (const [vid, v] of Object.entries(a.varianten)) {
+    if (v.zeiten.length !== a.transkript.length)
+      fehler(['varianten', vid], `Variante ${vid}: ${v.zeiten.length} Zeitmarken für ${a.transkript.length} Zeilen`)
+  }
+
   if (a.audioquelle === 'eigen') {
     if (a.transkript.length === 0) fehler(['transkript'], 'eigene Aufgaben brauchen ein Transkript')
     if (a.status !== 'gesperrt' && new Set(a.transkript.map((z) => z.sprecher)).size < 2)
@@ -261,3 +268,17 @@ export const einheitenSchema = z
     }
   })
 export type Einheiten = z.infer<typeof einheitenSchema>
+
+/** Stimmvarianten der App (inhalt/stimmen.json). */
+export const stimmenSchema = z.object({
+  varianten: z
+    .array(z.object({ id, name: text, ersetzt: text.optional(), durch: text.optional() }))
+    .min(1)
+    .refine((v) => v[0].id === 'standard', 'erste Variante muss «standard» sein'),
+})
+export type Stimmen = z.infer<typeof stimmenSchema>
+
+/** Audiopfad einer Variante. */
+export function variantenPfad(pfad: string, variante: string): string {
+  return variante === 'standard' ? pfad : pfad.replace(/\.mp3$/, `--${variante}.mp3`)
+}

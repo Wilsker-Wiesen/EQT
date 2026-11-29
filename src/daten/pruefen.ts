@@ -2,7 +2,7 @@
  * Prüfung einzelner Aufgabendateien über das Schema hinaus.
  * Reine Funktionen; Dateizugriff liegt beim Aufrufer (tools/pruefe-aufgaben.ts).
  */
-import { aufgabeSchema, type Aufgabe, type Einheiten } from './schema'
+import { aufgabeSchema, variantenPfad, type Aufgabe, type Einheiten } from './schema'
 
 /** sesam ist das Klassenarbeitsmaterial des Kollegiums und darf nie in EQT stehen. */
 export const SESAM_MUSTER = /sesam|ECE5000|624019|624029|624039|624061|624062/i
@@ -59,10 +59,13 @@ export function pruefeAufgabe(roh: unknown, opt: PruefOptionen): PruefErgebnis {
     fehler.push('Klett-Aufgabe: gehört nie ins Repository, nur in ein lokales Paket')
 
   if (a.status !== 'gesperrt') {
-    for (const datei of a.audio) {
-      if (!opt.audioVorhanden(datei.pfad)) {
-        if (a.status === 'freigegeben') fehler.push(`Audio fehlt: ${datei.pfad}`)
-        else hinweise.push(`Audio noch nicht erzeugt: ${datei.pfad}`)
+    for (const vid of ['standard', ...Object.keys(a.varianten)]) {
+      for (const datei of a.audio) {
+        const pfad = variantenPfad(datei.pfad, vid)
+        if (!opt.audioVorhanden(pfad)) {
+          if (a.status === 'freigegeben') fehler.push(`Audio fehlt: ${pfad}`)
+          else hinweise.push(`Audio noch nicht erzeugt: ${pfad}`)
+        }
       }
     }
   }

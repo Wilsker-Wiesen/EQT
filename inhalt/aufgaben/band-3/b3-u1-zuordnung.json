@@ -150,5 +150,47 @@
       "TTS spricht «6214» und «105» eventuell nicht natürlich"
     ],
     "notiz": "Kein imparfait (erst Unité 2) und kein futur simple (erst Unité 4)."
+  },
+  "varianten": {
+    "cml4937": {
+      "zeiten": [
+        [
+          0.6,
+          10.53
+        ],
+        [
+          0.6,
+          7.68
+        ],
+        [
+          0.6,
+          7.98
+        ],
+        [
+          0.6,
+          9.44
+        ]
+      ]
+    },
+    "cml1406": {
+      "zeiten": [
+        [
+          0.6,
+          10.89
+        ],
+        [
+          0.6,
+          7.36
+        ],
+        [
+          0.6,
+          8.16
+        ],
+        [
+          0.6,
+          8.4
+        ]
+      ]
+    }
   }
 }

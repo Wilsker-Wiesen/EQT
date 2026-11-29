@@ -1,0 +1,175 @@
+/** Darstellung eines Items in allen sieben Formaten, mit optionaler Rückmeldung nach dem Prüfen. */
+import type { Aufgabe, Item } from '../daten/schema'
+import type { Antwort, ItemErgebnis } from '../logik/auswertung'
+
+interface Props {
+  aufgabe: Aufgabe
+  item: Item
+  nr: number
+  antwort: Antwort
+  setze: (a: Antwort) => void
+  ergebnis?: ItemErgebnis
+  gesperrt?: boolean
+}
+
+const URTEIL_TEXT = { richtig: 'Richtig', fast: 'Fast richtig', falsch: 'Leider falsch', leer: 'Keine Antwort' }
+
+function Luecke({ satz, fuellung }: { satz: string; fuellung: React.ReactNode }) {
+  const [vor, nach] = satz.split('___')
+  return (
+    <p className="satz">
+      {vor}
+      <span className="luecke">{fuellung}</span>
+      {nach}
+    </p>
+  )
+}
+
+export function ItemAnsicht({ aufgabe, item, nr, antwort, setze, ergebnis, gesperrt }: Props) {
+  const fertig = !!ergebnis
+  const aus = gesperrt || fertig
+  const klasse = (richtig: boolean, gewaehlt: boolean) =>
+    ['wahl', gewaehlt && 'gewaehlt', fertig && richtig && 'loesung', fertig && gewaehlt && !richtig && 'irrtum']
+      .filter(Boolean)
+      .join(' ')
+
+  let inhalt: React.ReactNode = null
+  let loesungText: string | null = null
+
+  switch (aufgabe.format) {
+    case 'qcm':
+    case 'qcm_multi': {
+      const it = item as Extract<Item, { optionen: string[]; frage: string }>
+      const l = Array.isArray(it.loesung) ? it.loesung : [it.loesung]
+      const gew = Array.isArray(antwort) ? antwort : typeof antwort === 'number' ? [antwort] : []
+      const multi = aufgabe.format === 'qcm_multi'
+      inhalt = (
+        <>
+          <p className="frage">{it.frage}</p>
+          {multi && <p className="hinweis">Mehrere Antworten möglich</p>}
+          <div className="optionen" role={multi ? 'group' : 'radiogroup'}>
+            {it.optionen.map((o, k) => (
+              <button
+                key={k}
+                type="button"
+                disabled={aus}
+                aria-pressed={gew.includes(k)}
+                className={klasse(l.includes(k), gew.includes(k))}
+                onClick={() =>
+                  setze(multi ? (gew.includes(k) ? gew.filter((x) => x !== k) : [...gew, k].sort()) : k)
+                }
+              >
+                <span className="marke">{multi ? (gew.includes(k) ? '☑' : '☐') : String.fromCharCode(65 + k)}</span>
+                {o}
+              </button>
+            ))}
+          </div>
+        </>
+      )
+      break
+    }
+    case 'vrai_faux': {
+      const it = item as Extract<Item, { aussage: string }>
+      const wahl = ['vrai', 'faux', ...(aufgabe.mit_on_ne_sait_pas ? ['on_ne_sait_pas'] : [])]
+      inhalt = (
+        <>
+          <p className="frage">{it.aussage}</p>
+          <div className="optionen reihe" role="radiogroup">
+            {wahl.map((w) => (
+              <button key={w} type="button" disabled={aus} aria-pressed={antwort === w}
+                className={klasse(it.loesung === w, antwort === w)} onClick={() => setze(w)}>
+                {w === 'on_ne_sait_pas' ? 'on ne sait pas' : w}
+              </button>
+            ))}
+          </div>
+        </>
+      )
+      break
+    }
+    case 'zuordnung': {
+      const it = item as Extract<Item, { loesung: string; frage: string }>
+      inhalt = (
+        <>
+          <p className="frage">{it.frage}</p>
+          <div className="optionen">
+            {aufgabe.ziele.map((z) => (
+              <button key={z.id} type="button" disabled={aus} aria-pressed={antwort === z.id}
+                className={klasse(it.loesung === z.id, antwort === z.id)} onClick={() => setze(z.id)}>
+                {z.text}
+              </button>
+            ))}
+          </div>
+        </>
+      )
+      break
+    }
+    case 'luecke_auswahl': {
+      const it = item as Extract<Item, { satz: string; optionen: string[] }>
+      const gew = typeof antwort === 'number' ? it.optionen[antwort] : null
+      inhalt = (
+        <>
+          <Luecke satz={it.satz} fuellung={gew ?? '…'} />
+          <div className="optionen reihe">
+            {it.optionen.map((o, k) => (
+              <button key={k} type="button" disabled={aus} aria-pressed={antwort === k}
+                className={klasse(it.loesung === k, antwort === k)} onClick={() => setze(k)}>
+                {o}
+              </button>
+            ))}
+          </div>
+        </>
+      )
+      break
+    }
+    case 'luecke_eingabe': {
+      const it = item as Extract<Item, { satz: string; loesungen: string[] }>
+      loesungText = it.loesungen[0]
+      inhalt = (
+        <Luecke
+          satz={it.satz}
+          fuellung={
+            <input
+              aria-label={`Lücke ${nr}`}
+              value={typeof antwort === 'string' ? antwort : ''}
+              disabled={aus}
+              autoCapitalize="off" autoCorrect="off" spellCheck={false}
+              onChange={(e) => setze(e.target.value)}
+            />
+          }
+        />
+      )
+      break
+    }
+    case 'stichwort': {
+      const it = item as Extract<Item, { frage: string; loesungen: string[] }>
+      loesungText = it.loesungen[0]
+      inhalt = (
+        <>
+          <p className="frage">{it.frage}</p>
+          <input
+            className="stichwort"
+            aria-label={it.frage}
+            value={typeof antwort === 'string' ? antwort : ''}
+            disabled={aus}
+            autoCapitalize="off" autoCorrect="off" spellCheck={false}
+            onChange={(e) => setze(e.target.value)}
+          />
+        </>
+      )
+      break
+    }
+  }
+
+  return (
+    <div className={`item ${ergebnis ? 'u-' + ergebnis.urteil : ''}`}>
+      <div className="item-kopf">
+        <span className="nr">{nr}</span>
+        {ergebnis && <span className={`urteil ${ergebnis.urteil}`}>{URTEIL_TEXT[ergebnis.urteil]}</span>}
+      </div>
+      {inhalt}
+      {ergebnis && ergebnis.urteil !== 'richtig' && loesungText && (
+        <p className="richtige">Lösung: <b>{loesungText}</b></p>
+      )}
+    </div>
+  )
+}

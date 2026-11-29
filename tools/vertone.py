@@ -2,6 +2,10 @@
 
     .venv/bin/python tools/vertone.py inhalt/aufgaben/band-3/b3-u1-qcm.json [...]
     .venv/bin/python tools/vertone.py inhalt/aufgaben          # alle eigenen Aufgaben
+    .venv/bin/python tools/vertone.py inhalt/aufgaben --nur cml4937,cml1406   # nur bestimmte Stimmvarianten
+
+- Stimmvarianten aus inhalt/stimmen.json: «standard» plus Varianten, die eine Stimme ersetzen;
+  Audio unter <pfad>--<id>.mp3, Zeitmarken in `varianten.<id>.zeiten`.
 
 - Stimme je Sprecher in `sprecher[].stimme`:
   «fr_FR-siwis-medium» (Piper) oder «pocket:charles» (Kyutai Pocket TTS, Katalogstimme).
@@ -191,36 +195,38 @@ def resample(x: np.ndarray, von: int, nach: int) -> np.ndarray:
     return np.interp(t, np.arange(len(x)) / von, x).astype(np.int16)
 
 
-def vertone(datei: Path) -> None:
-    a = json.loads(datei.read_text(encoding="utf-8"))
-    if a.get("audioquelle") != "eigen" or a.get("status") == "gesperrt":
-        print(f"– übersprungen: {datei.name}")
-        return
-    stimmen = {s["id"]: s.get("stimme") for s in a.get("sprecher", [])}
+def variantenpfad(pfad: str, vid: str) -> str:
+    return pfad if vid == "standard" else pfad[: -len(".mp3")] + f"--{vid}.mp3"
+
+
+def baue_tracks(a: dict, stimmen: dict, vid: str, name: str) -> list[list[float]]:
+    """Vertont alle Tracks mit der gegebenen Stimmzuordnung; gibt [von, bis] je Transkriptzeile zurück."""
     sr = 22050
+    zeiten: list[list[float]] = [[0.0, 0.0] for _ in a["transkript"]]
     for nr, track in enumerate(a["audio"]):
         teile: list[np.ndarray] = [np.zeros(int(sr * VORLAUF_S), np.int16)]
         t = VORLAUF_S
         vorher = None
-        for zeile in a["transkript"]:
+        for i, zeile in enumerate(a["transkript"]):
             if zeile.get("audio", 0) != nr:
                 continue
             spec = stimmen.get(zeile["sprecher"])
             if not spec:
-                sys.exit(f"{datei.name}: Sprecher {zeile['sprecher']} hat keine stimme")
+                sys.exit(f"{name}: Sprecher {zeile['sprecher']} hat keine stimme")
             if vorher is not None:
                 p = PAUSE_GLEICH_S if vorher == zeile["sprecher"] else PAUSE_WECHSEL_S
                 teile.append(np.zeros(int(sr * p), np.int16))
                 t += p
             r, x = sprich(spec, zeile["text"])
             x = angleichen(resample(x, r, sr), sr)
-            zeile["von"] = round(t, 2)
+            von = round(t, 2)
             t += len(x) / sr
-            zeile["bis"] = round(t, 2)
+            zeiten[i] = [von, round(t, 2)]
             teile.append(x)
             vorher = zeile["sprecher"]
         teile.append(np.zeros(int(sr * NACHLAUF_S), np.int16))
-        ziel = PUBLIC / track["pfad"]
+        pfad = variantenpfad(track["pfad"], vid)
+        ziel = PUBLIC / pfad
         ziel.parent.mkdir(parents=True, exist_ok=True)
         with tempfile.NamedTemporaryFile(suffix=".wav") as tmp:
             with wave.open(tmp.name, "wb") as w:
@@ -232,7 +238,40 @@ def vertone(datei: Path) -> None:
                 ["ffmpeg", "-loglevel", "error", "-y", "-i", tmp.name, "-ac", "1", "-b:a", "64k", str(ziel)],
                 check=True,
             )
-        print(f"✓ {track['pfad']}  {t + NACHLAUF_S:.1f} s")
+        print(f"✓ {pfad}  {t + NACHLAUF_S:.1f} s")
+    return zeiten
+
+
+def lade_varianten() -> list[dict]:
+    p = WURZEL / "inhalt" / "stimmen.json"
+    return json.loads(p.read_text(encoding="utf-8"))["varianten"] if p.exists() else [{"id": "standard"}]
+
+
+def vertone(datei: Path, nur: set[str] | None = None) -> None:
+    a = json.loads(datei.read_text(encoding="utf-8"))
+    if a.get("audioquelle") != "eigen" or a.get("status") == "gesperrt":
+        print(f"– übersprungen: {datei.name}")
+        return
+    stimmen = {s["id"]: s.get("stimme") for s in a.get("sprecher", [])}
+    varianten = {}
+    for v in lade_varianten():
+        if nur and v["id"] not in nur:
+            continue
+        if v["id"] == "standard":
+            zeiten = baue_tracks(a, stimmen, "standard", datei.name)
+            for zeile, (von, bis) in zip(a["transkript"], zeiten):
+                zeile["von"], zeile["bis"] = von, bis
+            continue
+        if v["ersetzt"] not in stimmen.values():
+            continue  # Aufgabe nutzt die ersetzte Stimme nicht
+        ersetzt = {k: (v["durch"] if s == v["ersetzt"] else s) for k, s in stimmen.items()}
+        varianten[v["id"]] = {"zeiten": baue_tracks(a, ersetzt, v["id"], datei.name)}
+
+    if varianten or not nur:
+        alt = a.get("varianten", {})
+        alt.update(varianten)
+        if alt:
+            a["varianten"] = alt
 
     for item in a["items"]:
         if item.get("zeilen"):
@@ -243,10 +282,16 @@ def vertone(datei: Path) -> None:
 
 
 def main() -> None:
-    ziele = [Path(p) for p in sys.argv[1:]] or [WURZEL / "inhalt" / "aufgaben"]
+    args = sys.argv[1:]
+    nur = None
+    if "--nur" in args:
+        i = args.index("--nur")
+        nur = set(args[i + 1].split(","))
+        del args[i : i + 2]
+    ziele = [Path(p) for p in args] or [WURZEL / "inhalt" / "aufgaben"]
     for z in ziele:
         for datei in sorted(z.rglob("*.json")) if z.is_dir() else [z]:
-            vertone(datei)
+            vertone(datei, nur)
 
 
 if __name__ == "__main__":
