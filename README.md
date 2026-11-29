@@ -14,6 +14,9 @@ Status: `entwurf` (nur Vorschau) → `freigegeben` (in der App) · `gesperrt` (n
 ```bash
 npm run pruefen   # lehnt fehlerhafte Aufgabendateien ab (Exit 1)
 npm test
+./tools/veroeffentlichen.sh   # Schülerversion auf GitHub Pages
 ```
+
+Schülerversion: https://wilsker-wiesen.github.io/EQT/
 
 Klett-Material gehört nie in dieses Repository. Es kann nur lokal als Paket importiert werden.
