@@ -17,6 +17,7 @@ describe('pruefeAufgabe', () => {
   it('id ≠ Dateiname', () => expect(pruefeAufgabe(basisAufgabe(), opt({ dateiname: 'anders.json' })).fehler.join()).toMatch(/Dateinamen/))
   it('Lernjahr passt nicht zum Ordner', () => expect(pruefeAufgabe(basisAufgabe(), opt({ ordner: 'band-2' })).fehler.join()).toMatch(/band-2/))
   it('unbekannte Einheit', () => expect(pruefeAufgabe(basisAufgabe({ einheit: 'u9' }), opt()).fehler.join()).toMatch(/u9/))
+  it('Niveau außerhalb des Lernjahrs', () => expect(pruefeAufgabe(basisAufgabe({ niveau: 'A1' }), opt()).fehler.join()).toMatch(/A1 passt nicht zu Lernjahr 3/))
   it('sesam im Dateinamen', () => expect(pruefeAufgabe(basisAufgabe(), opt({ dateiname: 'sesam-1.json' })).fehler.join()).toMatch(/sesam/))
   it('sesam-Nummer im Inhalt', () => expect(pruefeAufgabe(basisAufgabe({ titel: 'aus 624029' }), opt()).fehler.join()).toMatch(/sesam/))
   it('Klett im Repository abgelehnt', () =>

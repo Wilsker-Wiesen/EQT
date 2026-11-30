@@ -19,8 +19,26 @@ export type Format = (typeof FORMATE)[number]
 export type AufgabenFormat = Format | 'gemischt'
 
 /** Leichteste zuerst; die Reihenfolge wird für den Niveaufilter genutzt. */
-export const NIVEAUS = ['A1', 'A1+', 'A2', 'A2+', 'B1'] as const
+export const NIVEAUS = ['A1', 'A1+', 'A2', 'A2+', 'B1', 'B1+'] as const
 export type Niveau = (typeof NIVEAUS)[number]
+
+/** Schwierigkeitsstufen, die Lernende innerhalb ihres Lernjahrs wählen. */
+export const STUFEN = ['facile', 'moyen', 'difficile'] as const
+export type Stufe = (typeof STUFEN)[number]
+
+/** Welches Niveau eine Stufe im jeweiligen Lernjahr bedeutet. Andere Niveaus gibt es in dem Jahr nicht. */
+export const NIVEAU_JE_LERNJAHR: Record<number, Record<Stufe, Niveau>> = {
+  1: { facile: 'A1', moyen: 'A1+', difficile: 'A2' },
+  2: { facile: 'A1+', moyen: 'A2', difficile: 'A2+' },
+  3: { facile: 'A2', moyen: 'A2+', difficile: 'B1' },
+  4: { facile: 'A2+', moyen: 'B1', difficile: 'B1+' },
+}
+
+/** Stufe einer Aufgabe in ihrem Lernjahr, undefined wenn das Niveau dort nicht vorgesehen ist. */
+export function stufeVon(a: { lernjahr: number; niveau: Niveau }): Stufe | undefined {
+  const band = NIVEAU_JE_LERNJAHR[a.lernjahr]
+  return band && STUFEN.find((s) => band[s] === a.niveau)
+}
 
 export const STATUS = ['entwurf', 'freigegeben', 'gesperrt'] as const
 export type Status = (typeof STATUS)[number]

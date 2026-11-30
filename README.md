@@ -27,3 +27,24 @@ npm test
 Schülerversion: https://wilsker-wiesen.github.io/EQT/
 
 Klett-Material gehört nie in dieses Repository. Es kann nur lokal als Paket importiert werden.
+
+## Lernjahr und Schwierigkeit
+
+Beim ersten Start muss man das Lernjahr anklicken. Die App zeigt dann nur Aufgaben aus diesem Lernjahr.
+Darin wählt man `facile`, `moyen` oder `difficile`; darunter steht klein das GER-Niveau.
+
+| Lernjahr | facile | moyen | difficile |
+|---|---|---|---|
+| 1 | A1 | A1+ | A2 |
+| 2 | A1+ | A2 | A2+ |
+| 3 | A2 | A2+ | B1 |
+| 4 | A2+ | B1 | B1+ |
+
+`difficile` zeigt alle Aufgaben des Jahres, `moyen` die leichten und mittleren, `facile` nur die leichten.
+Das Prüfskript lehnt Aufgaben ab, deren Niveau nicht zu ihrem Lernjahr passt (z. B. A1 in Lernjahr 3).
+
+## Lesen vor dem Hören
+
+- **Üben:** Zuerst stehen nur die Fragen da. Erst mit „Fertig gelesen – hören“ erscheint der Player.
+- **Défi:** Lesezeit wie in der Klassenarbeit, mindestens 10 s je Frage (höchstens 5 Minuten).
+  Mit „Fertig gelesen – hören“ kann man sie abkürzen.

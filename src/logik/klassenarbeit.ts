@@ -27,6 +27,8 @@ export type KaEreignis =
   | { typ: 'zeit'; ms: number }
   /** der laufende Track ist zu Ende gespielt */
   | { typ: 'trackEnde' }
+  /** Lernende sind mit dem Lesen fertig und wollen sofort hören */
+  | { typ: 'lesenFertig' }
   /** Versuche, die im Klassenarbeitsmodus nichts bewirken */
   | { typ: 'anhalten' }
   | { typ: 'spulen'; sekunden: number }
@@ -52,6 +54,7 @@ export function kaSchritt(z: KaZustand, ev: KaEreignis, e: KaEinstellungen): KaZ
       return e.lesezeit_s > 0 ? { phase: 'lesezeit', restMs: e.lesezeit_s * 1000 } : durchgangBeginnen(1)
 
     case 'lesezeit':
+      if (ev.typ === 'lesenFertig') return durchgangBeginnen(1)
       if (ev.typ !== 'zeit') return z
       return z.restMs - ev.ms > 0 ? { ...z, restMs: z.restMs - ev.ms } : durchgangBeginnen(1)
 
@@ -82,4 +85,13 @@ export function audioGesperrt(z: KaZustand): boolean {
 /** Antworten sind ab der Lesezeit möglich und bleiben es nach dem Hören. */
 export function antwortenErlaubt(z: KaZustand): boolean {
   return z.phase !== 'bereit'
+}
+
+/**
+ * Lesezeit vor dem ersten Hören: mindestens 10 s je Frage, damit bei langen Aufgaben
+ * Zeit bleibt, Fragen und Bilder anzuschauen. Höchstens 5 Minuten.
+ */
+export function lesezeitSekunden(lesezeit_s: number, anzahlFragen: number): number {
+  if (lesezeit_s <= 0) return 0
+  return Math.min(300, Math.max(lesezeit_s, anzahlFragen * 10))
 }

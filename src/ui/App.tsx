@@ -1,32 +1,38 @@
 /** Rahmen der App: Lernstand wählen, Übersicht, Aufgabe starten. */
 import { useEffect, useMemo, useState } from 'react'
 import { alleAufgaben, bildNachweise, einheiten, einheitName, FORMAT_NAMEN, MIT_ENTWUERFEN, stimmen } from '../daten/laden'
-import { NIVEAUS, type Aufgabe, type Niveau } from '../daten/schema'
+import { NIVEAU_JE_LERNJAHR, STUFEN, stufeVon, type Aufgabe, type Stufe } from '../daten/schema'
 import type { Gesamt } from '../logik/auswertung'
-import { bisNiveau, freischaltHinweis, sichtbareAufgaben, sortiereNachBuch } from '../logik/freischaltung'
+import { freischaltHinweis, fuerLernjahr, sichtbareAufgaben, sortiereNachBuch } from '../logik/freischaltung'
 import { lade, merkeErgebnis, speichere, type Einstellungen, type Ergebnisse, type Modus } from '../logik/lernstand'
 import { MODUS_NAMEN, Spieler } from './Spieler'
 
 const KLASSE = (lj: number) => `Klasse ${lj + 6}`
+const STUFEN_HINWEIS: Record<Stufe, string> = {
+  facile: 'Nur leichte Aufgaben',
+  moyen: 'Leichte und mittlere Aufgaben',
+  difficile: 'Alle Aufgaben',
+}
 
 function EinstellungenAnsicht({ start, speichern, abbrechen }: {
   start: Einstellungen | null
   speichern: (e: Einstellungen) => void
   abbrechen?: () => void
 }) {
-  const [lj, setLj] = useState(start?.lernjahr ?? 1)
-  const liste = einheiten[String(lj) as keyof typeof einheiten] ?? []
+  // Beim ersten Start ist nichts vorausgewählt: Das Lernjahr muss man selbst anklicken.
+  const [lj, setLj] = useState<number | null>(start?.lernjahr ?? null)
+  const liste = lj ? (einheiten[String(lj) as keyof typeof einheiten] ?? []) : []
   const [einheit, setEinheit] = useState(start?.einheit ?? liste[0]?.id)
-  const [niveau, setNiveau] = useState<Niveau | null>(start?.niveauMax ?? null)
+  const [stufe, setStufe] = useState<Stufe>(start?.stufe ?? 'difficile')
   const [stimme, setStimme] = useState(start?.stimme ?? 'standard')
   const gueltig = liste.some((e) => e.id === einheit) ? einheit : liste[0]?.id
 
   return (
     <main className="einstellungen">
       <h1>{start ? 'Einstellungen' : 'Bienvenue dans EQT !'}</h1>
-      {!start && <p>Hörverstehen Französisch. Sag uns zuerst, wo du im Buch stehst.</p>}
+      {!start && <p>Hörverstehen Französisch. Sag uns zuerst, in welchem Lernjahr du bist und wo du im Buch stehst.</p>}
       <fieldset>
-        <legend>Lernjahr</legend>
+        <legend>In welchem Lernjahr bist du?</legend>
         <div className="optionen reihe">
           {[1, 2, 3, 4].map((n) => (
             <button key={n} type="button" aria-pressed={lj === n} className={lj === n ? 'wahl gewaehlt' : 'wahl'}
@@ -36,6 +42,7 @@ function EinstellungenAnsicht({ start, speichern, abbrechen }: {
           ))}
         </div>
       </fieldset>
+      {lj && <>
       <fieldset>
         <legend>Wo stehst du gerade?</legend>
         <div className="optionen raster">
@@ -46,17 +53,20 @@ function EinstellungenAnsicht({ start, speichern, abbrechen }: {
             </button>
           ))}
         </div>
-        <p className="hinweis">Frei sind alle Aufgaben bis hierhin und alle aus früheren Lernjahren.</p>
+        <p className="hinweis">Frei sind alle Aufgaben bis hierhin.</p>
       </fieldset>
       <fieldset>
-        <legend>Schwierigkeit</legend>
+        <legend>Wie schwer?</legend>
         <div className="optionen reihe">
-          <button type="button" className={niveau === null ? 'wahl gewaehlt' : 'wahl'} onClick={() => setNiveau(null)}>alle</button>
-          {NIVEAUS.map((n) => (
-            <button key={n} type="button" className={niveau === n ? 'wahl gewaehlt' : 'wahl'} onClick={() => setNiveau(n)}>bis {n}</button>
+          {STUFEN.map((s) => (
+            <button key={s} type="button" aria-pressed={stufe === s} className={stufe === s ? 'wahl gewaehlt' : 'wahl'} onClick={() => setStufe(s)}>
+              {s}<small>{NIVEAU_JE_LERNJAHR[lj][s]}</small>
+            </button>
           ))}
         </div>
+        <p className="hinweis">{STUFEN_HINWEIS[stufe]} aus dem {lj}. Lernjahr</p>
       </fieldset>
+      </>}
       {stimmen.varianten.length > 1 && (
         <fieldset>
           <legend>Männerstimme</legend>
@@ -70,8 +80,8 @@ function EinstellungenAnsicht({ start, speichern, abbrechen }: {
         </fieldset>
       )}
       <div className="aktionen">
-        <button type="button" className="primaer"
-          onClick={() => speichern({ lernjahr: lj, einheit: gueltig, niveauMax: niveau, stimme })}>
+        <button type="button" className="primaer" disabled={!lj || !gueltig}
+          onClick={() => lj && gueltig && speichern({ lernjahr: lj, einheit: gueltig, stufe, stimme })}>
           {start ? 'Speichern' : 'Los geht’s'}
         </button>
         {abbrechen && <button type="button" onClick={abbrechen}>Abbrechen</button>}
@@ -103,10 +113,9 @@ function Uebersicht({ e, ergebnisse, oeffne, einstellen }: {
   einstellen: () => void
 }) {
   const liste = useMemo(() => {
-    let l = sichtbareAufgaben(alleAufgaben, { mitEntwuerfen: MIT_ENTWUERFEN })
-    if (e.niveauMax) l = bisNiveau(l, e.niveauMax)
-    return sortiereNachBuch(l, einheiten)
-  }, [e.niveauMax])
+    const l = sichtbareAufgaben(alleAufgaben, { mitEntwuerfen: MIT_ENTWUERFEN })
+    return sortiereNachBuch(fuerLernjahr(l, e.lernjahr, e.stufe ?? 'difficile'), einheiten)
+  }, [e.lernjahr, e.stufe])
   const gruppen = new Map<string, Aufgabe[]>()
   for (const a of liste) {
     const k = `${a.lernjahr}|${a.einheit}`
@@ -118,7 +127,7 @@ function Uebersicht({ e, ergebnisse, oeffne, einstellen }: {
       <header className="leiste">
         <span className="logo">EQT</span>
         <button type="button" className="stand" onClick={einstellen}>
-          {e.lernjahr}. Lernjahr · {einheitName(e.lernjahr, e.einheit)}{e.niveauMax && ` · bis ${e.niveauMax}`} ⚙︎
+          {e.lernjahr}. Lernjahr · {einheitName(e.lernjahr, e.einheit)}{` · ${e.stufe ?? 'difficile'}`} ⚙︎
         </button>
       </header>
       {liste.length === 0 && <p className="leer">Für diese Auswahl gibt es noch keine Aufgaben.</p>}
@@ -136,7 +145,7 @@ function Uebersicht({ e, ergebnisse, oeffne, einstellen }: {
                     <div className="karte-text">
                       <b>{a.titel}</b>
                       <span className="meta">
-                        {FORMAT_NAMEN[a.format]} · {a.niveau}
+                        {FORMAT_NAMEN[a.format]} · {stufeVon(a)} <small className="ger">{a.niveau}</small>
                         {a.status === 'entwurf' && ' · Entwurf'}
                         {erg && ` · beste: ${erg.beste}/${erg.max}`}
                       </span>

@@ -67,3 +67,13 @@ describe('Klassenarbeit: genau zwei Durchgänge', () => {
     expect(lauf([{ typ: 'start' }, zeit(60), ende, ende, ende], e).phase).toBe('fertig')
   })
 })
+
+import { lesezeitSekunden } from '../src/logik/klassenarbeit'
+describe('Lesezeit', () => {
+  it('vorzeitig fertig gelesen → sofort 1. Hören', () =>
+    expect(lauf([{ typ: 'start' }, zeit(5), { typ: 'lesenFertig' }])).toEqual({ phase: 'hoeren', durchgang: 1, track: 0 }))
+  it('lesenFertig wirkt nur in der Lesezeit', () => expect(lauf([{ typ: 'lesenFertig' }])).toEqual(KA_START))
+  it('kurze Aufgabe: eingestellte Zeit', () => expect(lesezeitSekunden(60, 5)).toBe(60))
+  it('lange Aufgabe: 10 s je Frage', () => expect(lesezeitSekunden(60, 12)).toBe(120))
+  it('ausgeschaltet bleibt aus', () => expect(lesezeitSekunden(0, 12)).toBe(0))
+})

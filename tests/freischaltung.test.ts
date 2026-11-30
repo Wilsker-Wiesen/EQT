@@ -41,3 +41,24 @@ describe('merkeErgebnis', () => {
   it('besseres ersetzt', () => expect(merkeErgebnis({ a: e(2) }, 'a', e(3)).a.beste).toBe(3))
   it('schlechteres bleibt draußen', () => expect(merkeErgebnis({ a: e(3) }, 'a', e(1)).a.beste).toBe(3))
 })
+
+import { fuerLernjahr } from '../src/logik/freischaltung'
+import { stufeVon } from '../src/daten/schema'
+describe('Lernjahr und Stufe', () => {
+  const l = [
+    { id: 'x', lernjahr: 3, niveau: 'A2' as const },
+    { id: 'y', lernjahr: 3, niveau: 'A2+' as const },
+    { id: 'z', lernjahr: 3, niveau: 'B1' as const },
+    { id: 'w', lernjahr: 3, niveau: 'A1' as const },
+    { id: 'v', lernjahr: 2, niveau: 'A2' as const },
+  ]
+  const ids = (s: 'facile' | 'moyen' | 'difficile') => fuerLernjahr(l, 3, s).map((x) => x.id)
+  it('facile: nur leichte', () => expect(ids('facile')).toEqual(['x']))
+  it('moyen: leichte und mittlere', () => expect(ids('moyen')).toEqual(['x', 'y']))
+  it('difficile: alle des Lernjahrs, kein A1, kein anderes Jahr', () => expect(ids('difficile')).toEqual(['x', 'y', 'z']))
+  it('Stufe hängt vom Lernjahr ab', () => {
+    expect(stufeVon({ lernjahr: 2, niveau: 'A2' })).toBe('moyen')
+    expect(stufeVon({ lernjahr: 3, niveau: 'A2' })).toBe('facile')
+    expect(stufeVon({ lernjahr: 3, niveau: 'A1' })).toBeUndefined()
+  })
+})

@@ -1,9 +1,9 @@
 /** Durchführung einer Aufgabe: Modus «Üben» und Modus «Défi» (zweimal hören wie in der Klassenarbeit). */
 import { useEffect, useMemo, useReducer, useState } from 'react'
 import { audioUrl } from '../daten/laden'
-import { variantenPfad, type Aufgabe } from '../daten/schema'
+import { bilderVon, variantenPfad, type Aufgabe } from '../daten/schema'
 import { bewerteAufgabe, stelleFuer, type Antwort, type Gesamt } from '../logik/auswertung'
-import { audioDarfLaufen, audioGesperrt, KA_START, kaSchritt, type KaZustand } from '../logik/klassenarbeit'
+import { audioDarfLaufen, audioGesperrt, KA_START, kaSchritt, lesezeitSekunden, type KaZustand } from '../logik/klassenarbeit'
 import type { Modus } from '../logik/lernstand'
 import { ItemAnsicht } from './ItemAnsicht'
 import { useAudio, type Audio } from './useAudio'
@@ -162,7 +162,10 @@ export function Spieler({ aufgabe, modus, variante, fertig, zurueck }: Props) {
   const [runde, setRunde] = useState<string[]>(() => aufgabe.items.map((i) => i.id))
   const setze = (id: string, a: Antwort) => setAntworten((x) => ({ ...x, [id]: a }))
 
-  const einst = { ...aufgabe.ablauf, anzahlTracks: aufgabe.audio.length }
+  const lesezeit = lesezeitSekunden(aufgabe.ablauf.lesezeit_s, aufgabe.items.length)
+  const einst = { ...aufgabe.ablauf, lesezeit_s: lesezeit, anzahlTracks: aufgabe.audio.length }
+  // Üben: erst Fragen und Bilder lesen, dann hören
+  const [gelesen, setGelesen] = useState(false)
   const [ka, ka_] = useReducer((z: KaZustand, ev: Parameters<typeof kaSchritt>[1]) => kaSchritt(z, ev, einst), KA_START)
 
   // Défi: Zeit läuft in Lesezeit und Pause; Audio startet zu Beginn jedes Durchgangs bzw. Tracks
@@ -224,7 +227,14 @@ export function Spieler({ aufgabe, modus, variante, fertig, zurueck }: Props) {
       <main>
         {kopf}
         {einleitung}
-        <Steuerung audio={audio} aufgabe={aufgabe} />
+        {gelesen ? (
+          <Steuerung audio={audio} aufgabe={aufgabe} />
+        ) : (
+          <section className="lesen">
+            <p><b>Lis d’abord les questions.</b> Lies zuerst alle Fragen{bilderVon(aufgabe).length > 0 && ' und schau dir die Bilder an'}. Dann weißt du, worauf du achten musst.</p>
+            <button type="button" className="primaer" onClick={() => { setGelesen(true); audio.spiele(0, 0) }}>▶ Fertig gelesen – hören</button>
+          </section>
+        )}
         {ergebnisKopf}
         <Items key={runde.join()} aufgabe={aufgabe} ids={runde} antworten={antworten} setze={setze} gesamt={gesamt}
           zusatz={gesamt ? (id) => <StelleKnopf aufgabe={aufgabe} id={id} audio={audio} variante={v} /> : undefined} />
@@ -251,7 +261,7 @@ export function Spieler({ aufgabe, modus, variante, fertig, zurueck }: Props) {
       {einleitung}
       {ka.phase === 'bereit' ? (
         <section className="defi-start">
-          <p>Du hast <b>{aufgabe.ablauf.lesezeit_s} s</b> Zeit, die Aufgaben zu lesen. Dann hörst du den Text
+          <p>Du hast <b>{lesezeit} s</b> Zeit, die Fragen zu lesen{bilderVon(aufgabe).length > 0 && ' und die Bilder anzuschauen'}. Dann hörst du den Text
             <b> {aufgabe.ablauf.durchgaenge}-mal</b>{aufgabe.ablauf.pause_s > 0 && <> mit {aufgabe.ablauf.pause_s} s Pause</>}.
             Anhalten und Zurückspulen gehen nicht – wie in der Klassenarbeit.</p>
           <button type="button" className="primaer" onClick={() => ka_({ typ: 'start' })}>Los geht’s</button>
@@ -259,6 +269,9 @@ export function Spieler({ aufgabe, modus, variante, fertig, zurueck }: Props) {
       ) : (
         <div className={`defi-status ${ka.phase}`} role="status" aria-live="polite">
           {audioDarfLaufen(ka) && <span className="welle" aria-hidden>●</span>} {status}
+          {ka.phase === 'lesezeit' && (
+            <button type="button" className="mini-knopf" onClick={() => ka_({ typ: 'lesenFertig' })}>Fertig gelesen – hören</button>
+          )}
         </div>
       )}
       {ergebnisKopf}

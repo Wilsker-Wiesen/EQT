@@ -2,7 +2,7 @@
  * Freischaltung nach Lernstand: frei ist alles bis einschließlich der eingestellten Einheit
  * und alles aus früheren Lernjahren. Späteres bleibt sichtbar, aber gesperrt («ab Unité …»).
  */
-import { NIVEAUS, type Aufgabe, type Einheiten, type Niveau } from '../daten/schema'
+import { NIVEAUS, STUFEN, stufeVon, type Aufgabe, type Einheiten, type Niveau, type Stufe } from '../daten/schema'
 
 export interface Lernstand {
   lernjahr: number
@@ -58,7 +58,19 @@ export function niveauRang(n: Niveau): number {
   return NIVEAUS.indexOf(n)
 }
 
-/** Selbstwahl der Lernenden: nur Aufgaben bis zu einem Höchstniveau. */
+/**
+ * Auswahl der Lernenden: nur das eingestellte Lernjahr und dort nur Aufgaben bis zur gewählten Stufe
+ * (facile: nur leichte, moyen: leichte und mittlere, difficile: alle).
+ */
+export function fuerLernjahr<T extends Pick<Aufgabe, 'lernjahr' | 'niveau'>>(aufgaben: T[], lernjahr: number, stufe: Stufe): T[] {
+  return aufgaben.filter((a) => {
+    if (a.lernjahr !== lernjahr) return false
+    const s = stufeVon(a)
+    return s !== undefined && STUFEN.indexOf(s) <= STUFEN.indexOf(stufe)
+  })
+}
+
+/** Nur Aufgaben bis zu einem Höchstniveau. */
 export function bisNiveau<T extends Pick<Aufgabe, 'niveau'>>(aufgaben: T[], hoechstens: Niveau): T[] {
   return aufgaben.filter((a) => niveauRang(a.niveau) <= niveauRang(hoechstens))
 }

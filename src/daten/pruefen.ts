@@ -2,7 +2,7 @@
  * Prüfung einzelner Aufgabendateien über das Schema hinaus.
  * Reine Funktionen; Dateizugriff liegt beim Aufrufer (tools/pruefe-aufgaben.ts).
  */
-import { aufgabeSchema, bilderVon, variantenPfad, type Aufgabe, type BildNachweise, type Einheiten } from './schema'
+import { aufgabeSchema, bilderVon, NIVEAU_JE_LERNJAHR, stufeVon, variantenPfad, type Aufgabe, type BildNachweise, type Einheiten } from './schema'
 
 /** sesam ist das Klassenarbeitsmaterial des Kollegiums und darf nie in EQT stehen. */
 export const SESAM_MUSTER = /sesam|ECE5000|624019|624029|624039|624061|624062/i
@@ -54,6 +54,10 @@ export function pruefeAufgabe(roh: unknown, opt: PruefOptionen): PruefErgebnis {
     else if (Number(m[1]) !== a.lernjahr) fehler.push(`lernjahr ${a.lernjahr} liegt im Ordner ${opt.ordner}`)
   }
 
+  if (!stufeVon(a)) {
+    const band = NIVEAU_JE_LERNJAHR[a.lernjahr]
+    fehler.push(`Niveau ${a.niveau} passt nicht zu Lernjahr ${a.lernjahr}` + (band ? ` (erlaubt: ${Object.values(band).join(', ')})` : ''))
+  }
   const liste = opt.einheiten[String(a.lernjahr) as keyof Einheiten]
   if (!liste) fehler.push(`für Lernjahr ${a.lernjahr} sind keine Einheiten definiert`)
   else if (!liste.some((e) => e.id === a.einheit))

@@ -1,13 +1,13 @@
 /**
  * Lernstand nur lokal auf dem Gerät (IndexedDB, Ersatz: Arbeitsspeicher). Kein Konto, kein Server.
  */
-import type { Niveau } from '../daten/schema'
+import type { Stufe } from '../daten/schema'
 
 export interface Einstellungen {
   lernjahr: number
   einheit: string
-  /** Selbstwahl: nur Aufgaben bis zu diesem Niveau zeigen; null = alle */
-  niveauMax: Niveau | null
+  /** Schwierigkeit innerhalb des Lernjahrs; fehlt bei alten Einstellungen (dann difficile = alle) */
+  stufe?: Stufe
   /** Stimmvariante aus inhalt/stimmen.json */
   stimme: string
 }

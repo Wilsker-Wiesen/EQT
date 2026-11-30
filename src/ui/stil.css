@@ -166,3 +166,10 @@ input.stichwort { width: 100%; max-width: 420px; }
 .welle { color: var(--defi); animation: puls 1s infinite alternate; }
 @keyframes puls { from { opacity: .3 } to { opacity: 1 } }
 @media (prefers-reduced-motion: reduce) { .welle { animation: none; } }
+
+/* Lesen vor dem Hören */
+.lesen { background: var(--flaeche); border: 1.5px solid var(--akzent); border-radius: var(--radius); padding: 14px; margin-top: 12px; }
+.lesen p { margin: 0 0 10px; }
+.defi-status { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.mini-knopf { margin-left: auto; min-height: 36px; padding: 4px 12px; font-size: .9rem; font-weight: 500; }
+.ger { color: var(--leise); font-size: .75rem; }
