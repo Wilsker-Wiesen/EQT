@@ -48,3 +48,9 @@ Das Prüfskript lehnt Aufgaben ab, deren Niveau nicht zu ihrem Lernjahr passt (z
 - **Üben:** Zuerst stehen nur die Fragen da. Erst mit „Fertig gelesen – hören“ erscheint der Player.
 - **Défi:** Lesezeit wie in der Klassenarbeit, mindestens 10 s je Frage (höchstens 5 Minuten).
   Mit „Fertig gelesen – hören“ kann man sie abkürzen.
+
+## Unités, Plateaus und Modules
+
+Eingestellt werden nur Unités. Plateaus und Modules zählen zur vorangehenden Unité
+(Band 3: Plateau 1 → Unité 2, Plateau 2 und Modules → Unité 5). Sie werden mit ihr freigeschaltet
+und in der Übersicht unter ihr aufgeführt; die Karte nennt dann z. B. „Plateau 1“.

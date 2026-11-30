@@ -62,3 +62,20 @@ describe('Lernjahr und Stufe', () => {
     expect(stufeVon({ lernjahr: 3, niveau: 'A1' })).toBeUndefined()
   })
 })
+
+import { hauptEinheit, unites } from '../src/logik/freischaltung'
+describe('Plateaus und Modules zählen zur vorangehenden Unité', () => {
+  it('Plateau 1 gehört zu Unité 2', () => expect(hauptEinheit(einheiten, 3, 'p1')).toBe('u2'))
+  it('Module gehören zu Unité 5', () => {
+    expect(hauptEinheit(einheiten, 3, 'm1')).toBe('u5')
+    expect(hauptEinheit(einheiten, 3, 'm2')).toBe('u5')
+  })
+  it('Plateau 1 frei ab Unité 2', () => expect(istFreigeschaltet(a(3, 'p1'), { lernjahr: 3, einheit: 'u2' }, einheiten)).toBe(true))
+  it('Module frei ab Unité 5, vorher gesperrt', () => {
+    expect(istFreigeschaltet(a(3, 'm2'), { lernjahr: 3, einheit: 'u5' }, einheiten)).toBe(true)
+    expect(istFreigeschaltet(a(3, 'm1'), { lernjahr: 3, einheit: 'u4' }, einheiten)).toBe(false)
+  })
+  it('Hinweis nennt die Unité', () => expect(freischaltHinweis(a(3, 'p2'), stand, einheiten)).toBe('ab Unité 5'))
+  it('Auswahl nur Unités', () => expect(unites(einheiten, 3).map((e) => e.id)).toEqual(['u1', 'u2', 'u3', 'u4', 'u5']))
+  it('alter Stand «Plateau» wird zur Unité', () => expect(istFreigeschaltet(a(3, 'u2'), { lernjahr: 3, einheit: 'p1' }, einheiten)).toBe(true))
+})

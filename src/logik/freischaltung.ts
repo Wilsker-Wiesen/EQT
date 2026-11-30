@@ -17,6 +17,26 @@ function position(einheiten: Einheiten, lernjahr: number, einheit: string): numb
   return einheitenListe(einheiten, lernjahr).findIndex((e) => e.id === einheit)
 }
 
+/** Unités (u1, u2 …) sind die Stufen, die man einstellt; Plateaus und Modules hängen an ihnen. */
+export const istUnite = (id: string) => /^u\d/.test(id)
+
+/**
+ * Plateaus und Modules zählen zur vorangehenden Unité (Plateau 1 nach Unité 2 → Unité 2).
+ * Unbekannte ids kommen unverändert zurück.
+ */
+export function hauptEinheit(einheiten: Einheiten, lernjahr: number, einheit: string): string {
+  const liste = einheitenListe(einheiten, lernjahr)
+  const k = position(einheiten, lernjahr, einheit)
+  if (k < 0) return einheit
+  for (let i = k; i >= 0; i--) if (istUnite(liste[i].id)) return liste[i].id
+  return einheit
+}
+
+/** Nur die Unités eines Lernjahrs, zur Auswahl in den Einstellungen. */
+export function unites(einheiten: Einheiten, lernjahr: number) {
+  return einheitenListe(einheiten, lernjahr).filter((e) => istUnite(e.id))
+}
+
 export function istFreigeschaltet(
   aufgabe: Pick<Aufgabe, 'lernjahr' | 'einheit'>,
   stand: Lernstand,
@@ -24,8 +44,8 @@ export function istFreigeschaltet(
 ): boolean {
   if (aufgabe.lernjahr < stand.lernjahr) return true
   if (aufgabe.lernjahr > stand.lernjahr) return false
-  const a = position(einheiten, aufgabe.lernjahr, aufgabe.einheit)
-  const s = position(einheiten, stand.lernjahr, stand.einheit)
+  const a = position(einheiten, aufgabe.lernjahr, hauptEinheit(einheiten, aufgabe.lernjahr, aufgabe.einheit))
+  const s = position(einheiten, stand.lernjahr, hauptEinheit(einheiten, stand.lernjahr, stand.einheit))
   // Unbekannte Einheiten nie freischalten; das Prüfskript lässt sie gar nicht erst durch.
   if (a < 0 || s < 0) return false
   return a <= s
@@ -38,8 +58,8 @@ export function freischaltHinweis(
   einheiten: Einheiten,
 ): string | null {
   if (istFreigeschaltet(aufgabe, stand, einheiten)) return null
-  const name =
-    einheitenListe(einheiten, aufgabe.lernjahr).find((e) => e.id === aufgabe.einheit)?.name ?? aufgabe.einheit
+  const haupt = hauptEinheit(einheiten, aufgabe.lernjahr, aufgabe.einheit)
+  const name = einheitenListe(einheiten, aufgabe.lernjahr).find((e) => e.id === haupt)?.name ?? haupt
   return aufgabe.lernjahr === stand.lernjahr ? `ab ${name}` : `ab Lernjahr ${aufgabe.lernjahr}, ${name}`
 }
 

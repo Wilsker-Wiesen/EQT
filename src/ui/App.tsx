@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { alleAufgaben, bildNachweise, einheiten, einheitName, FORMAT_NAMEN, MIT_ENTWUERFEN, stimmen } from '../daten/laden'
 import { NIVEAU_JE_LERNJAHR, STUFEN, stufeVon, type Aufgabe, type Stufe } from '../daten/schema'
 import type { Gesamt } from '../logik/auswertung'
-import { freischaltHinweis, fuerLernjahr, sichtbareAufgaben, sortiereNachBuch } from '../logik/freischaltung'
+import { freischaltHinweis, fuerLernjahr, hauptEinheit, istUnite, unites, sichtbareAufgaben, sortiereNachBuch } from '../logik/freischaltung'
 import { lade, merkeErgebnis, speichere, type Einstellungen, type Ergebnisse, type Modus } from '../logik/lernstand'
 import { MODUS_NAMEN, Spieler } from './Spieler'
 
@@ -21,8 +21,9 @@ function EinstellungenAnsicht({ start, speichern, abbrechen }: {
 }) {
   // Beim ersten Start ist nichts vorausgewählt: Das Lernjahr muss man selbst anklicken.
   const [lj, setLj] = useState<number | null>(start?.lernjahr ?? null)
-  const liste = lj ? (einheiten[String(lj) as keyof typeof einheiten] ?? []) : []
-  const [einheit, setEinheit] = useState(start?.einheit ?? liste[0]?.id)
+  // Zur Auswahl nur Unités; Plateaus und Modules zählen zur vorangehenden Unité.
+  const liste = lj ? unites(einheiten, lj) : []
+  const [einheit, setEinheit] = useState(start ? hauptEinheit(einheiten, start.lernjahr, start.einheit) : undefined)
   const [stufe, setStufe] = useState<Stufe>(start?.stufe ?? 'difficile')
   const [stimme, setStimme] = useState(start?.stimme ?? 'standard')
   const gueltig = liste.some((e) => e.id === einheit) ? einheit : liste[0]?.id
@@ -53,7 +54,7 @@ function EinstellungenAnsicht({ start, speichern, abbrechen }: {
             </button>
           ))}
         </div>
-        <p className="hinweis">Frei sind alle Aufgaben bis hierhin.</p>
+        <p className="hinweis">Frei sind alle Aufgaben bis hierhin. Plateaus und Modules gehören zur Unité davor.</p>
       </fieldset>
       <fieldset>
         <legend>Wie schwer?</legend>
@@ -118,7 +119,7 @@ function Uebersicht({ e, ergebnisse, oeffne, einstellen }: {
   }, [e.lernjahr, e.stufe])
   const gruppen = new Map<string, Aufgabe[]>()
   for (const a of liste) {
-    const k = `${a.lernjahr}|${a.einheit}`
+    const k = `${a.lernjahr}|${hauptEinheit(einheiten, a.lernjahr, a.einheit)}`
     gruppen.set(k, [...(gruppen.get(k) ?? []), a])
   }
 
@@ -127,7 +128,7 @@ function Uebersicht({ e, ergebnisse, oeffne, einstellen }: {
       <header className="leiste">
         <span className="logo">EQT</span>
         <button type="button" className="stand" onClick={einstellen}>
-          {e.lernjahr}. Lernjahr · {einheitName(e.lernjahr, e.einheit)}{` · ${e.stufe ?? 'difficile'}`} ⚙︎
+          {e.lernjahr}. Lernjahr · {einheitName(e.lernjahr, hauptEinheit(einheiten, e.lernjahr, e.einheit))}{` · ${e.stufe ?? 'difficile'}`} ⚙︎
         </button>
       </header>
       {liste.length === 0 && <p className="leer">Für diese Auswahl gibt es noch keine Aufgaben.</p>}
@@ -145,6 +146,7 @@ function Uebersicht({ e, ergebnisse, oeffne, einstellen }: {
                     <div className="karte-text">
                       <b>{a.titel}</b>
                       <span className="meta">
+                        {!istUnite(a.einheit) && `${einheitName(a.lernjahr, a.einheit)} · `}
                         {FORMAT_NAMEN[a.format]} · {stufeVon(a)} <small className="ger">{a.niveau}</small>
                         {a.status === 'entwurf' && ' · Entwurf'}
                         {erg && ` · beste: ${erg.beste}/${erg.max}`}
