@@ -15,6 +15,9 @@ export const FORMATE = [
 ] as const
 export type Format = (typeof FORMATE)[number]
 
+/** Aufgabenformate: die sieben Fragetypen plus «gemischt» (jede Frage hat ihren eigenen `typ`). */
+export type AufgabenFormat = Format | 'gemischt'
+
 /** Leichteste zuerst; die Reihenfolge wird für den Niveaufilter genutzt. */
 export const NIVEAUS = ['A1', 'A1+', 'A2', 'A2+', 'B1'] as const
 export type Niveau = (typeof NIVEAUS)[number]
@@ -37,7 +40,14 @@ const itemBasis = {
   stelle: stelle.optional(),
   /** Transkriptzeilen (Indizes) mit der Information; daraus setzt tools/vertone.py `stelle` */
   zeilen: z.array(z.number().int().nonnegative()).min(1).optional(),
+  /** Zwischenüberschrift vor dieser Frage, z. B. «Document 1 : À la gare» */
+  abschnitt: text.optional(),
 }
+
+/** Bild in public/bilder/ (Nachweis in inhalt/bilder.json). */
+export const bildPfad = z.string().regex(/^bilder\/[a-z0-9][a-z0-9_\-/]*\.(webp|jpg|png|svg)$/, 'Bildpfad: bilder/…, klein, .webp/.jpg/.png/.svg')
+/** Je Option ein Bild (gleiche Reihenfolge wie `optionen`); der Optionstext bleibt Beschriftung und Alternativtext. */
+const bilder = z.array(bildPfad).optional()
 
 const optionen = z.array(text).min(3).max(4)
 
@@ -45,6 +55,7 @@ export const qcmItem = z.object({
   ...itemBasis,
   frage: text,
   optionen,
+  bilder,
   /** Index der richtigen Option (0-basiert) */
   loesung: z.number().int().nonnegative(),
 })
@@ -53,6 +64,7 @@ export const qcmMultiItem = z.object({
   ...itemBasis,
   frage: text,
   optionen: z.array(text).min(3).max(6),
+  bilder,
   /** Indizes aller richtigen Optionen */
   loesung: z.array(z.number().int().nonnegative()).min(1),
 })
@@ -78,6 +90,7 @@ export const lueckeAuswahlItem = z.object({
   ...itemBasis,
   satz: lueckenSatz,
   optionen,
+  bilder,
   loesung: z.number().int().nonnegative(),
 })
 
@@ -159,6 +172,19 @@ const basis = {
   varianten: z.record(id, z.object({ zeiten: z.array(z.tuple([z.number(), z.number()])) })).default({}),
 }
 
+const ziel = z.object({ id, text, bild: bildPfad.optional() })
+
+/** Fragen einer gemischten Aufgabe: Fragetyp je Frage in `typ`. */
+const gemischtesItem = z.discriminatedUnion('typ', [
+  qcmItem.extend({ typ: z.literal('qcm') }),
+  qcmMultiItem.extend({ typ: z.literal('qcm_multi') }),
+  vraiFauxItem.extend({ typ: z.literal('vrai_faux') }),
+  zuordnungItem.extend({ typ: z.literal('zuordnung') }),
+  lueckeAuswahlItem.extend({ typ: z.literal('luecke_auswahl') }),
+  lueckeEingabeItem.extend({ typ: z.literal('luecke_eingabe') }),
+  stichwortItem.extend({ typ: z.literal('stichwort') }),
+])
+
 const aufgabeOhnePruefung = z.discriminatedUnion('format', [
   z.object({ ...basis, format: z.literal('qcm'), items: z.array(qcmItem).min(1) }),
   z.object({ ...basis, format: z.literal('qcm_multi'), items: z.array(qcmMultiItem).min(1) }),
@@ -173,12 +199,21 @@ const aufgabeOhnePruefung = z.discriminatedUnion('format', [
     ...basis,
     format: z.literal('zuordnung'),
     /** Bilder/Titel/Personen; es darf eines übrig bleiben */
-    ziele: z.array(z.object({ id, text, bild: z.string().optional() })).min(2),
+    ziele: z.array(ziel).min(2),
     items: z.array(zuordnungItem).min(1),
   }),
   z.object({ ...basis, format: z.literal('luecke_auswahl'), items: z.array(lueckeAuswahlItem).min(1) }),
   z.object({ ...basis, format: z.literal('luecke_eingabe'), items: z.array(lueckeEingabeItem).min(1) }),
   z.object({ ...basis, format: z.literal('stichwort'), items: z.array(stichwortItem).min(1) }),
+  z.object({
+    ...basis,
+    /** lange Aufgabe wie in Klassenarbeitsvorlagen: mehrere Fragetypen, meist zwei Dokumente */
+    format: z.literal('gemischt'),
+    mit_on_ne_sait_pas: z.boolean().default(false),
+    /** für Fragen vom typ «zuordnung» */
+    ziele: z.array(ziel).min(2).optional(),
+    items: z.array(gemischtesItem).min(1),
+  }),
 ])
 
 /** Querbezüge, die ein reines Typschema nicht ausdrücken kann. */
@@ -209,27 +244,32 @@ export const aufgabeSchema = aufgabeOhnePruefung.superRefine((a, ctx) => {
     }
   })
 
-  if (a.format === 'qcm_multi') {
-    a.items.forEach((item, i) => {
-      if (item.loesung.length >= item.optionen.length)
-        fehler(['items', i, 'loesung'], 'mindestens eine Option muss falsch sein')
-    })
-  }
+  a.items.forEach((item, i) => {
+    if ('bilder' in item && item.bilder && item.bilder.length !== item.optionen.length)
+      fehler(['items', i, 'bilder'], `${item.bilder.length} Bilder für ${item.optionen.length} Optionen`)
+  })
 
-  if (a.format === 'vrai_faux' && !a.mit_on_ne_sait_pas) {
-    a.items.forEach((item, i) => {
-      if (item.loesung === 'on_ne_sait_pas')
-        fehler(['items', i, 'loesung'], '«on_ne_sait_pas» nur mit mit_on_ne_sait_pas: true')
-    })
+  const zielListe = 'ziele' in a ? a.ziele : undefined
+  if (zielListe) {
+    if (new Set(zielListe.map((z) => z.id)).size !== zielListe.length) fehler(['ziele'], 'doppelte Ziel-id')
   }
+  const zielIds = new Set((zielListe ?? []).map((z) => z.id))
+  const onNeSaitPas = 'mit_on_ne_sait_pas' in a && a.mit_on_ne_sait_pas
 
-  if (a.format === 'zuordnung') {
-    const ziele = new Set(a.ziele.map((z) => z.id))
-    if (ziele.size !== a.ziele.length) fehler(['ziele'], 'doppelte Ziel-id')
-    a.items.forEach((item, i) => {
-      if (!ziele.has(item.loesung)) fehler(['items', i, 'loesung'], `Ziel «${item.loesung}» gibt es nicht`)
-    })
-  }
+  a.items.forEach((item, i) => {
+    const typ = itemTyp(a, item)
+    if (typ === 'qcm_multi') {
+      const it = item as { loesung: number[]; optionen: string[] }
+      if (it.loesung.length >= it.optionen.length) fehler(['items', i, 'loesung'], 'mindestens eine Option muss falsch sein')
+    }
+    if (typ === 'vrai_faux' && !onNeSaitPas && (item as { loesung: string }).loesung === 'on_ne_sait_pas')
+      fehler(['items', i, 'loesung'], '«on_ne_sait_pas» nur mit mit_on_ne_sait_pas: true')
+    if (typ === 'zuordnung') {
+      const l = (item as { loesung: string }).loesung
+      if (!zielListe) fehler(['ziele'], 'Fragen vom Typ «zuordnung» brauchen ziele')
+      else if (!zielIds.has(l)) fehler(['items', i, 'loesung'], `Ziel «${l}» gibt es nicht`)
+    }
+  })
 
   const sprecherIds = new Set(a.sprecher.map((s) => s.id))
   a.transkript.forEach((z, i) => {
@@ -253,6 +293,26 @@ export const aufgabeSchema = aufgabeOhnePruefung.superRefine((a, ctx) => {
 
 export type Aufgabe = z.infer<typeof aufgabeSchema>
 export type Item = Aufgabe['items'][number]
+
+/** Fragetyp eines Items: bei «gemischt» aus dem Item, sonst das Format der Aufgabe. */
+export function itemTyp(a: { format: AufgabenFormat }, item: object): Format {
+  return a.format === 'gemischt' ? (item as { typ: Format }).typ : a.format
+}
+
+/** Alle Bildpfade einer Aufgabe (Optionen und Ziele). */
+export function bilderVon(a: Aufgabe): string[] {
+  const l: string[] = []
+  for (const it of a.items) if ('bilder' in it && it.bilder) l.push(...it.bilder)
+  if ('ziele' in a && a.ziele) for (const z of a.ziele) if (z.bild) l.push(z.bild)
+  return [...new Set(l)]
+}
+
+/** Nachweis der Bilder (inhalt/bilder.json): Pfad → Quelle, Urheber, Lizenz. */
+export const bildNachweisSchema = z.record(
+  bildPfad,
+  z.object({ quelle: z.string().url(), urheber: text, lizenz: text, titel: text.optional() }),
+)
+export type BildNachweise = z.infer<typeof bildNachweisSchema>
 
 /** Reihenfolge der Einheiten je Lernjahr, wie im Buch. */
 export const einheitenSchema = z

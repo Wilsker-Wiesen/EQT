@@ -128,6 +128,14 @@ input.stichwort { width: 100%; max-width: 420px; }
 .wahl { text-align: left; display: flex; gap: 10px; align-items: center; }
 .reihe .wahl { flex: 1 1 auto; justify-content: center; text-align: center; display: block; }
 .marke { font-weight: 700; color: var(--leise); min-width: 1.2em; }
+.optionen.bilder { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+.optionen.bilder .wahl { flex-direction: column; align-items: stretch; text-align: center; padding: 8px; position: relative; }
+.optionen.bilder .marke { position: absolute; top: 6px; left: 8px; background: var(--flaeche); border-radius: 6px; padding: 0 4px; }
+.bildoption { display: flex; flex-direction: column; gap: 6px; align-items: center; }
+.bildoption img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; background: var(--linie); }
+.abschnitt { margin: 22px 0 8px; font-size: 1.05rem; }
+.bildnachweis summary { cursor: pointer; }
+.bildnachweis li { margin: 4px 0; }
 .wahl.gewaehlt { border-color: var(--akzent); background: var(--gewaehlt); }
 .wahl.loesung { border-color: var(--gut); background: var(--gut-grund); }
 .wahl.irrtum { border-color: var(--schlecht); background: var(--schlecht-grund); }

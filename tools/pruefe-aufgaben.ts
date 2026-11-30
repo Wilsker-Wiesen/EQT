@@ -9,7 +9,7 @@
  */
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs'
 import { join, resolve } from 'node:path'
-import { einheitenSchema, type Aufgabe } from '../src/daten/schema'
+import { bildNachweisSchema, einheitenSchema, type Aufgabe } from '../src/daten/schema'
 import { pruefeAufgabe, pruefeSammlung, SESAM_MUSTER } from '../src/daten/pruefen'
 
 const args = process.argv.slice(2)
@@ -22,6 +22,9 @@ const einheitenPfad = existsSync(join(wurzel, 'einheiten.json'))
   ? join(wurzel, 'einheiten.json')
   : resolve('inhalt/einheiten.json')
 const einheiten = einheitenSchema.parse(JSON.parse(readFileSync(einheitenPfad, 'utf8')))
+
+const bilderPfad = existsSync(join(wurzel, 'bilder.json')) ? join(wurzel, 'bilder.json') : resolve('inhalt/bilder.json')
+const bildNachweise = existsSync(bilderPfad) ? bildNachweisSchema.parse(JSON.parse(readFileSync(bilderPfad, 'utf8'))) : {}
 
 const aufgabenDir = join(wurzel, 'aufgaben')
 let fehlerGesamt = 0
@@ -54,6 +57,8 @@ for (const ordner of existsSync(aufgabenDir) ? readdirSync(aufgabenDir).sort() :
       einheiten,
       klettErlaubt,
       audioVorhanden: (p) => existsSync(join(audioWurzel, p)),
+      bildVorhanden: (p) => existsSync(resolve('public', p)),
+      bildNachweise,
     })
     if (erg.fehler.length) {
       console.error(`✗ ${ordner}/${datei}\n    ${erg.fehler.join('\n    ')}`)

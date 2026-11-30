@@ -9,6 +9,13 @@ Eine Datei pro Höraufgabe: `inhalt/aufgaben/band-N/<id>.json`, Schema in `src/d
 Die Reihenfolge der Einheiten je Lernjahr steht in `inhalt/einheiten.json`.
 Neue Aufgabe = neue Datei, keine Codeänderung.
 
+Formate: `qcm`, `qcm_multi`, `vrai_faux`, `zuordnung`, `luecke_auswahl`, `luecke_eingabe`, `stichwort` und
+`gemischt` (lange Aufgabe: jede Frage mit eigenem `typ`, Zwischenüberschriften über `abschnitt`).
+
+Bilder: `public/bilder/…` (klein, .webp/.jpg/.png/.svg), als `bilder` je Option oder `bild` je Ziel.
+Jedes Bild braucht einen Nachweis in `inhalt/bilder.json` (Quelle, Urheber, Lizenz); sonst lehnt `npm run pruefen` ab.
+Nur freie Lizenzen, nie Bilder aus Verlagsmaterial.
+
 Status: `entwurf` (nur Vorschau) → `freigegeben` (in der App) · `gesperrt` (nie sichtbar, mit `sperrgrund`).
 
 ```bash

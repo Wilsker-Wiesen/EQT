@@ -1,6 +1,6 @@
 /** Rahmen der App: Lernstand wählen, Übersicht, Aufgabe starten. */
 import { useEffect, useMemo, useState } from 'react'
-import { alleAufgaben, einheiten, einheitName, FORMAT_NAMEN, MIT_ENTWUERFEN, stimmen } from '../daten/laden'
+import { alleAufgaben, bildNachweise, einheiten, einheitName, FORMAT_NAMEN, MIT_ENTWUERFEN, stimmen } from '../daten/laden'
 import { NIVEAUS, type Aufgabe, type Niveau } from '../daten/schema'
 import type { Gesamt } from '../logik/auswertung'
 import { bisNiveau, freischaltHinweis, sichtbareAufgaben, sortiereNachBuch } from '../logik/freischaltung'
@@ -79,6 +79,18 @@ function EinstellungenAnsicht({ start, speichern, abbrechen }: {
       <footer className="nachweis">
         Alle Hörtexte sind selbst geschrieben. Voix : Piper / SIWIS (CC BY 4.0) · Kyutai Pocket TTS (CC BY 4.0) ·
         CML-TTS (CC BY 4.0). Kein Konto, keine Datenerhebung: Dein Lernstand bleibt auf diesem Gerät.
+        {Object.keys(bildNachweise).length > 0 && (
+          <details className="bildnachweis">
+            <summary>Bildnachweise</summary>
+            <ul>
+              {Object.entries(bildNachweise).map(([pfad, b]) => (
+                <li key={pfad}>
+                  {b.titel ?? pfad.split('/').pop()}: <a href={b.quelle} target="_blank" rel="noreferrer">{b.urheber}</a>, {b.lizenz}
+                </li>
+              ))}
+            </ul>
+          </details>
+        )}
       </footer>
     </main>
   )

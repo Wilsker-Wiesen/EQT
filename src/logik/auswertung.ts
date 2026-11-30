@@ -4,7 +4,7 @@
  * Ergebnis je Item: «richtig» (volle Punkte), «fast» (Akzent- oder Tippfehler, 0 Punkte,
  * aber als fast richtig markiert) oder «falsch». Halbe Punkte gibt es nicht.
  */
-import type { Aufgabe, Item } from '../daten/schema'
+import { itemTyp, type Aufgabe, type Item } from '../daten/schema'
 
 export type Antwort = number | number[] | string | null
 
@@ -117,7 +117,7 @@ export function bewerteItem(aufgabe: Aufgabe, item: Item, antwort: Antwort): Ite
   const erg = (urteil: Urteil): ItemErgebnis => ({ urteil, punkte: urteil === 'richtig' ? max : 0, max })
   if (antwort === null || antwort === '' || (Array.isArray(antwort) && antwort.length === 0)) return erg('leer')
 
-  switch (aufgabe.format) {
+  switch (itemTyp(aufgabe, item)) {
     case 'qcm':
     case 'luecke_auswahl':
       return erg(antwort === (item as { loesung: number }).loesung ? 'richtig' : 'falsch')

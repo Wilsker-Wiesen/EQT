@@ -3,12 +3,14 @@
  */
 import einheitenRoh from '../../inhalt/einheiten.json'
 import stimmenRoh from '../../inhalt/stimmen.json'
-import { aufgabeSchema, einheitenSchema, stimmenSchema, type Aufgabe } from './schema'
+import bilderRoh from '../../inhalt/bilder.json'
+import { aufgabeSchema, bildNachweisSchema, einheitenSchema, stimmenSchema, type Aufgabe } from './schema'
 
 const dateien = import.meta.glob('../../inhalt/aufgaben/**/*.json', { eager: true, import: 'default' })
 
 export const einheiten = einheitenSchema.parse(einheitenRoh)
 export const stimmen = stimmenSchema.parse(stimmenRoh)
+export const bildNachweise = bildNachweisSchema.parse(bilderRoh)
 
 export const alleAufgaben: Aufgabe[] = Object.entries(dateien).flatMap(([pfad, roh]) => {
   const r = aufgabeSchema.safeParse(roh)
@@ -39,4 +41,5 @@ export const FORMAT_NAMEN: Record<Aufgabe['format'], string> = {
   luecke_auswahl: 'Lücke wählen',
   luecke_eingabe: 'Lücke schreiben',
   stichwort: 'Notieren',
+  gemischt: 'Lange Aufgabe',
 }

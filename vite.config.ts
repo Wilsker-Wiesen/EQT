@@ -19,8 +19,8 @@ export default defineConfig({
         icons: [{ src: 'icon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any maskable' }],
       },
       workbox: {
-        // App und alle Audios offline verfügbar
-        globPatterns: ['**/*.{js,css,html,svg,mp3}'],
+        // App, alle Audios und Bilder offline verfügbar
+        globPatterns: ['**/*.{js,css,html,svg,mp3,webp,jpg,png}'],
         maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
       },
     }),

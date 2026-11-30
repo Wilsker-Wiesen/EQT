@@ -1,5 +1,6 @@
 /** Darstellung eines Items in allen sieben Formaten, mit optionaler Rückmeldung nach dem Prüfen. */
-import type { Aufgabe, Item } from '../daten/schema'
+import { itemTyp, type Aufgabe, type Item } from '../daten/schema'
+import { audioUrl } from '../daten/laden'
 import type { Antwort, ItemErgebnis } from '../logik/auswertung'
 
 interface Props {
@@ -10,6 +11,8 @@ interface Props {
   setze: (a: Antwort) => void
   ergebnis?: ItemErgebnis
   gesperrt?: boolean
+  /** Zwischenüberschrift über der Frage (vom Aufrufer bestimmt) */
+  abschnitt?: string
 }
 
 const URTEIL_TEXT = { richtig: 'Richtig', fast: 'Fast richtig', falsch: 'Leider falsch', leer: 'Keine Antwort' }
@@ -25,7 +28,18 @@ function Luecke({ satz, fuellung }: { satz: string; fuellung: React.ReactNode })
   )
 }
 
-export function ItemAnsicht({ aufgabe, item, nr, antwort, setze, ergebnis, gesperrt }: Props) {
+/** Option mit Bild (Text als Beschriftung und Alternativtext) oder nur Text. */
+function OptionInhalt({ text, bild }: { text: string; bild?: string }) {
+  if (!bild) return <>{text}</>
+  return (
+    <span className="bildoption">
+      <img src={audioUrl(bild)} alt={text} loading="lazy" />
+      <span>{text}</span>
+    </span>
+  )
+}
+
+export function ItemAnsicht({ aufgabe, item, nr, antwort, setze, ergebnis, gesperrt, abschnitt }: Props) {
   const fertig = !!ergebnis
   const aus = gesperrt || fertig
   const klasse = (richtig: boolean, gewaehlt: boolean) =>
@@ -36,18 +50,19 @@ export function ItemAnsicht({ aufgabe, item, nr, antwort, setze, ergebnis, gespe
   let inhalt: React.ReactNode = null
   let loesungText: string | null = null
 
-  switch (aufgabe.format) {
+  const typ = itemTyp(aufgabe, item)
+  switch (typ) {
     case 'qcm':
     case 'qcm_multi': {
-      const it = item as Extract<Item, { optionen: string[]; frage: string }>
+      const it = item as Extract<Item, { optionen: string[]; frage: string }> & { bilder?: string[] }
       const l = Array.isArray(it.loesung) ? it.loesung : [it.loesung]
       const gew = Array.isArray(antwort) ? antwort : typeof antwort === 'number' ? [antwort] : []
-      const multi = aufgabe.format === 'qcm_multi'
+      const multi = typ === 'qcm_multi'
       inhalt = (
         <>
           <p className="frage">{it.frage}</p>
           {multi && <p className="hinweis">Mehrere Antworten möglich</p>}
-          <div className="optionen" role={multi ? 'group' : 'radiogroup'}>
+          <div className={it.bilder ? 'optionen bilder' : 'optionen'} role={multi ? 'group' : 'radiogroup'}>
             {it.optionen.map((o, k) => (
               <button
                 key={k}
@@ -60,7 +75,7 @@ export function ItemAnsicht({ aufgabe, item, nr, antwort, setze, ergebnis, gespe
                 }
               >
                 <span className="marke">{multi ? (gew.includes(k) ? '☑' : '☐') : String.fromCharCode(65 + k)}</span>
-                {o}
+                <OptionInhalt text={o} bild={it.bilder?.[k]} />
               </button>
             ))}
           </div>
@@ -70,7 +85,8 @@ export function ItemAnsicht({ aufgabe, item, nr, antwort, setze, ergebnis, gespe
     }
     case 'vrai_faux': {
       const it = item as Extract<Item, { aussage: string }>
-      const wahl = ['vrai', 'faux', ...(aufgabe.mit_on_ne_sait_pas ? ['on_ne_sait_pas'] : [])]
+      const ons = 'mit_on_ne_sait_pas' in aufgabe && aufgabe.mit_on_ne_sait_pas
+      const wahl = ['vrai', 'faux', ...(ons ? ['on_ne_sait_pas'] : [])]
       inhalt = (
         <>
           <p className="frage">{it.aussage}</p>
@@ -88,14 +104,15 @@ export function ItemAnsicht({ aufgabe, item, nr, antwort, setze, ergebnis, gespe
     }
     case 'zuordnung': {
       const it = item as Extract<Item, { loesung: string; frage: string }>
+      const ziele = ('ziele' in aufgabe && aufgabe.ziele) || []
       inhalt = (
         <>
           <p className="frage">{it.frage}</p>
-          <div className="optionen">
-            {aufgabe.ziele.map((z) => (
+          <div className={ziele.some((z) => z.bild) ? 'optionen bilder' : 'optionen'}>
+            {ziele.map((z) => (
               <button key={z.id} type="button" disabled={aus} aria-pressed={antwort === z.id}
                 className={klasse(it.loesung === z.id, antwort === z.id)} onClick={() => setze(z.id)}>
-                {z.text}
+                <OptionInhalt text={z.text} bild={z.bild} />
               </button>
             ))}
           </div>
@@ -104,16 +121,16 @@ export function ItemAnsicht({ aufgabe, item, nr, antwort, setze, ergebnis, gespe
       break
     }
     case 'luecke_auswahl': {
-      const it = item as Extract<Item, { satz: string; optionen: string[] }>
+      const it = item as Extract<Item, { satz: string; optionen: string[] }> & { bilder?: string[] }
       const gew = typeof antwort === 'number' ? it.optionen[antwort] : null
       inhalt = (
         <>
           <Luecke satz={it.satz} fuellung={gew ?? '…'} />
-          <div className="optionen reihe">
+          <div className={it.bilder ? 'optionen bilder' : 'optionen reihe'}>
             {it.optionen.map((o, k) => (
               <button key={k} type="button" disabled={aus} aria-pressed={antwort === k}
                 className={klasse(it.loesung === k, antwort === k)} onClick={() => setze(k)}>
-                {o}
+                <OptionInhalt text={o} bild={it.bilder?.[k]} />
               </button>
             ))}
           </div>
@@ -161,6 +178,8 @@ export function ItemAnsicht({ aufgabe, item, nr, antwort, setze, ergebnis, gespe
   }
 
   return (
+    <>
+    {abschnitt && <h3 className="abschnitt">{abschnitt}</h3>}
     <div className={`item ${ergebnis ? 'u-' + ergebnis.urteil : ''}`}>
       <div className="item-kopf">
         <span className="nr">{nr}</span>
@@ -171,5 +190,6 @@ export function ItemAnsicht({ aufgabe, item, nr, antwort, setze, ergebnis, gespe
         <p className="richtige">Lösung: <b>{loesungText}</b></p>
       )}
     </div>
+    </>
   )
 }

@@ -2,7 +2,7 @@
  * Prüfung einzelner Aufgabendateien über das Schema hinaus.
  * Reine Funktionen; Dateizugriff liegt beim Aufrufer (tools/pruefe-aufgaben.ts).
  */
-import { aufgabeSchema, variantenPfad, type Aufgabe, type Einheiten } from './schema'
+import { aufgabeSchema, bilderVon, variantenPfad, type Aufgabe, type BildNachweise, type Einheiten } from './schema'
 
 /** sesam ist das Klassenarbeitsmaterial des Kollegiums und darf nie in EQT stehen. */
 export const SESAM_MUSTER = /sesam|ECE5000|624019|624029|624039|624061|624062/i
@@ -16,6 +16,10 @@ export interface PruefOptionen {
   klettErlaubt: boolean
   /** meldet, ob eine Audiodatei vorhanden ist */
   audioVorhanden: (pfad: string) => boolean
+  /** meldet, ob eine Bilddatei vorhanden ist (Standard: wie audioVorhanden) */
+  bildVorhanden?: (pfad: string) => boolean
+  /** inhalt/bilder.json: jedes verwendete Bild braucht Quelle, Urheber und Lizenz */
+  bildNachweise?: BildNachweise
 }
 
 export interface PruefErgebnis {
@@ -67,6 +71,15 @@ export function pruefeAufgabe(roh: unknown, opt: PruefOptionen): PruefErgebnis {
           else hinweise.push(`Audio noch nicht erzeugt: ${pfad}`)
         }
       }
+    }
+  }
+
+  const bildDa = opt.bildVorhanden ?? opt.audioVorhanden
+  for (const b of bilderVon(a)) {
+    if (!opt.bildNachweise?.[b]) fehler.push(`Bild ohne Nachweis in inhalt/bilder.json: ${b}`)
+    if (!bildDa(b)) {
+      if (a.status === 'freigegeben') fehler.push(`Bild fehlt: ${b}`)
+      else hinweise.push(`Bild noch nicht vorhanden: ${b}`)
     }
   }
 

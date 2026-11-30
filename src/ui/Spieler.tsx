@@ -43,18 +43,30 @@ function Items({ aufgabe, ids, antworten, setze, gesamt, gesperrt, zusatz }: Ite
   const [pos, setPos] = useState(0)
   const items = aufgabe.items.filter((i) => ids.includes(i.id))
   const nr = (id: string) => aufgabe.items.findIndex((i) => i.id === id) + 1
-  const zeige = (i: (typeof items)[number]) => (
+  // Abschnitt einer Frage: die letzte Zwischenüberschrift bis zu ihr (z. B. «Document 2 : …»)
+  const abschnittVon = (id: string) => {
+    let a: string | undefined
+    for (const i of aufgabe.items.slice(0, nr(id))) a = i.abschnitt ?? a
+    return a
+  }
+  const zeige = (i: (typeof items)[number], k: number, alle: typeof items) => {
+    const a = abschnittVon(i.id)
+    // untereinander nur beim Wechsel zeigen, beim Blättern immer
+    const zeigeAbschnitt = alle.length === 1 || k === 0 || abschnittVon(alle[k - 1].id) !== a
+    return (
     <div key={i.id}>
       <ItemAnsicht aufgabe={aufgabe} item={i} nr={nr(i.id)} antwort={antworten[i.id] ?? null}
-        setze={(a) => setze(i.id, a)} ergebnis={gesamt?.je[i.id]} gesperrt={gesperrt} />
+        setze={(a) => setze(i.id, a)} ergebnis={gesamt?.je[i.id]} gesperrt={gesperrt}
+        abschnitt={zeigeAbschnitt ? a : undefined} />
       {zusatz?.(i.id)}
     </div>
-  )
+    )
+  }
   if (breit || items.length === 1) return <div className="items">{items.map(zeige)}</div>
   const p = Math.min(pos, items.length - 1)
   return (
     <div className="items einzeln">
-      {zeige(items[p])}
+      {zeige(items[p], 0, [items[p]])}
       <nav className="blaettern">
         <button type="button" disabled={p === 0} onClick={() => setPos(p - 1)}>‹ zurück</button>
         <span>{p + 1} / {items.length}</span>

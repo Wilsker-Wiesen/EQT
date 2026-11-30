@@ -21,13 +21,28 @@ def audio(pfad: str) -> str:
     return f"<audio controls preload=none src='data:audio/mpeg;base64,{base64.b64encode(p.read_bytes()).decode()}'></audio>"
 
 
+def bild(pfad: str) -> str:
+    p = WURZEL / "public" / pfad
+    if not p.exists():
+        return f"<i>Bild fehlt: {E(pfad)}</i>"
+    typ = {"svg": "svg+xml", "jpg": "jpeg"}.get(p.suffix[1:], p.suffix[1:])
+    return f"<img src='data:image/{typ};base64,{base64.b64encode(p.read_bytes()).decode()}' alt=''>"
+
+
+def typ_von(a: dict, it: dict) -> str:
+    return it["typ"] if a["format"] == "gemischt" else a["format"]
+
+
 def loesung_html(a: dict, it: dict) -> str:
     if "optionen" in it:
         l = it["loesung"] if isinstance(it["loesung"], list) else [it["loesung"]]
-        return " / ".join(f"<span class=r>{E(o)}</span>" if k in l else E(o) for k, o in enumerate(it["optionen"]))
-    if a["format"] == "vrai_faux":
+        bilder = it.get("bilder") or [None] * len(it["optionen"])
+        return " / ".join(
+            (bild(b) if b else "") + (f"<span class=r>{E(o)}</span>" if k in l else E(o))
+            for k, (o, b) in enumerate(zip(it["optionen"], bilder)))
+    if typ_von(a, it) == "vrai_faux":
         return f"<span class=r>{it['loesung']}</span>"
-    if a["format"] == "zuordnung":
+    if typ_von(a, it) == "zuordnung":
         return "<span class=r>" + E({z["id"]: z["text"] for z in a["ziele"]}[it["loesung"]]) + "</span>"
     return "<span class=r>" + E(" | ".join(it["loesungen"])) + "</span>"
 
@@ -38,7 +53,7 @@ def seite(ordner: Path) -> str:
         "<title>EQT Vorlage</title><style>body{font-family:system-ui;max-width:760px;margin:auto;padding:16px;"
         "line-height:1.45}section{border-top:2px solid #ccc;margin-top:28px;padding-top:8px}"
         ".m{background:#fff7d6;padding:8px;border-radius:6px}.r{color:#0a6b2d;font-weight:600}"
-        "audio{width:100%}td{vertical-align:top;padding:2px 6px}.st{float:right;font-size:.85em;color:#666}</style>",
+        "img{width:120px;vertical-align:middle;margin:4px;border-radius:6px}h3{margin:18px 0 4px}audio{width:100%}td{vertical-align:top;padding:2px 6px}.st{float:right;font-size:.85em;color:#666}</style>",
         f"<h1>Vorlage zur Freigabe: {E(ordner.name)}</h1>",
     ]
     for p in sorted(ordner.glob("*.json")):
@@ -59,11 +74,14 @@ def seite(ordner: Path) -> str:
             f"<tr><td>{i}</td><td><b>{E(sp.get(z['sprecher'], z['sprecher']))}</b></td><td>{E(z['text'])}</td></tr>"
             for i, z in enumerate(a.get("transkript", []))) + "</table><ol>")
         for it in a["items"]:
+            if it.get("abschnitt"):
+                out.append(f"</ol><h3>{E(it['abschnitt'])}</h3><ol start={a['items'].index(it) + 1}>")
             frage = it.get("frage") or it.get("satz") or it.get("aussage")
-            out.append(f"<li>{E(frage)}<br>{loesung_html(a, it)}</li>")
+            art = f" <small>[{E(it['typ'])}]</small>" if a["format"] == "gemischt" else ""
+            out.append(f"<li>{E(frage)}{art}<br>{loesung_html(a, it)}</li>")
         out.append("</ol>")
-        if a["format"] == "zuordnung":
-            out.append("<p>Ziele: " + E(", ".join(z["text"] for z in a["ziele"])) + "</p>")
+        if a.get("ziele"):
+            out.append("<p>Ziele: " + ", ".join((bild(z["bild"]) if z.get("bild") else "") + E(z["text"]) for z in a["ziele"]) + "</p>")
         out.append("</section>")
     return "\n".join(out)
 
