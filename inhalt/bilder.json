@@ -1,1 +1,134 @@
-{}
+{
+  "bilder/twemoji/ville.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f3d9.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Ville"
+  },
+  "bilder/twemoji/plage.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f3d6.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Plage"
+  },
+  "bilder/twemoji/pont.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f309.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Pont"
+  },
+  "bilder/twemoji/foot.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/26bd.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Ballon de foot"
+  },
+  "bilder/twemoji/cinema.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f3ac.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Cinéma"
+  },
+  "bilder/twemoji/veste.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f9e5.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Veste"
+  },
+  "bilder/twemoji/parapluie.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/2602.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Parapluie"
+  },
+  "bilder/twemoji/maillot.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1fa71.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Maillot de bain"
+  },
+  "bilder/twemoji/chaussures.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f45f.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Chaussures"
+  },
+  "bilder/twemoji/casquette.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f9e2.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Casquette"
+  },
+  "bilder/twemoji/gants.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f9e4.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Gants"
+  },
+  "bilder/twemoji/chocolat.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f36b.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Chocolat"
+  },
+  "bilder/twemoji/livre.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f4d6.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Livre"
+  },
+  "bilder/twemoji/fleurs.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f490.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Fleurs"
+  },
+  "bilder/twemoji/plante.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1fab4.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Plante"
+  },
+  "bilder/twemoji/salade.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f957.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Salade"
+  },
+  "bilder/twemoji/batterie.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f50b.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Batterie"
+  },
+  "bilder/twemoji/papier.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f4dd.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Papier et crayon"
+  },
+  "bilder/twemoji/ensemble.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f46b.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Deux personnes"
+  },
+  "bilder/twemoji/huit-heures.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f557.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Horloge"
+  },
+  "bilder/twemoji/bretzel.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f968.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Bretzel"
+  },
+  "bilder/twemoji/anniversaire.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f382.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Gâteau"
+  }
+}

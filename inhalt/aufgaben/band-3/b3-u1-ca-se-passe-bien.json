@@ -1,0 +1,484 @@
+{
+  "id": "b3-u1-ca-se-passe-bien",
+  "lernjahr": 3,
+  "einheit": "u1",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Ça se passe bien ?",
+  "situation": "Jonas est à Montpellier depuis dix jours. On lui pose beaucoup de questions.",
+  "consigne": "Écoute les deux documents et réponds aux questions.",
+  "audio": [
+    {
+      "pfad": "audio/band-3/b3-u1-ca-se-passe-bien-1.mp3",
+      "titel": "Document 1 : Sur Radio Lycée"
+    },
+    {
+      "pfad": "audio/band-3/b3-u1-ca-se-passe-bien-2.mp3",
+      "titel": "Document 2 : Un coup de fil"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "ines",
+      "name": "Inès",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "roussel",
+      "name": "Madame Roussel",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "jonas",
+      "name": "Jonas",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Bonjour à tous et bienvenue sur Radio Lycée ! Aujourd’hui, j’ai un invité spécial : Jonas, mon correspondant allemand. Il est à Montpellier depuis dix jours. Salut Jonas !",
+      "von": 0.6,
+      "bis": 10.89
+    },
+    {
+      "audio": 0,
+      "sprecher": "jonas",
+      "text": "Salut Inès, salut tout le monde !",
+      "von": 11.34,
+      "bis": 14.5
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Alors Jonas, ça se passe bien ?",
+      "von": 14.95,
+      "bis": 17.21
+    },
+    {
+      "audio": 0,
+      "sprecher": "jonas",
+      "text": "Oui, très bien ! Ta famille est super sympa. Et la ville est magnifique. J’adore le centre-ville avec ses petites rues. Et la mer, bien sûr ! Chez moi, elle est très loin.",
+      "von": 17.66,
+      "bis": 28.58
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Qu’est-ce qui t’a surpris en France ?",
+      "von": 29.03,
+      "bis": 30.9
+    },
+    {
+      "audio": 0,
+      "sprecher": "jonas",
+      "text": "D’abord, la bise ! Le premier soir, je voulais serrer la main à ta mère, et elle m’a fait la bise. J’étais un peu gêné. Maintenant, ça va. Mais je ne sais toujours pas : c’est deux bises ou trois ?",
+      "von": 31.35,
+      "bis": 43.15
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Ici, à Montpellier, c’est trois ! Mais à Paris, c’est deux.",
+      "von": 43.6,
+      "bis": 47.27
+    },
+    {
+      "audio": 0,
+      "sprecher": "jonas",
+      "text": "C’est compliqué ! Et au lycée, vous dites seulement « madame » ou « monsieur » aux profs, sans le nom. Chez nous, on dit « Frau Schmidt » ou « Herr Becker ».",
+      "von": 47.72,
+      "bis": 56.24
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Et ton français ? Tu fais des progrès ?",
+      "von": 56.69,
+      "bis": 59.03
+    },
+    {
+      "audio": 0,
+      "sprecher": "jonas",
+      "text": "Je crois que oui. Je comprends beaucoup mieux qu’au début. Mais quand tes copains parlent vite, je suis perdu. Et ils utilisent des mots que je ne connais pas, comme « trop stylé ».",
+      "von": 59.48,
+      "bis": 69.12
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Dernière question : qu’est-ce que tu veux encore faire avant de rentrer ?",
+      "von": 69.57,
+      "bis": 72.96
+    },
+    {
+      "audio": 0,
+      "sprecher": "jonas",
+      "text": "Je veux voir un match de rugby ! En Allemagne, ce sport n’est pas très connu. Ici, tout le monde en parle.",
+      "von": 73.41,
+      "bis": 80.01
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Merci, Jonas ! C’était Radio Lycée. À demain !",
+      "von": 80.46,
+      "bis": 84.14
+    },
+    {
+      "audio": 1,
+      "sprecher": "jonas",
+      "text": "Allô ?",
+      "von": 0.6,
+      "bis": 2.08
+    },
+    {
+      "audio": 1,
+      "sprecher": "roussel",
+      "text": "Bonjour Jonas, c’est madame Roussel. Tu as deux minutes ?",
+      "von": 2.53,
+      "bis": 6.21
+    },
+    {
+      "audio": 1,
+      "sprecher": "jonas",
+      "text": "Oui, bien sûr, madame.",
+      "von": 6.66,
+      "bis": 8.94
+    },
+    {
+      "audio": 1,
+      "sprecher": "roussel",
+      "text": "Madame Garnier m’a appelée ce matin. Elle m’a dit que samedi soir, tu es rentré très tard. Qu’est-ce qui s’est passé ?",
+      "von": 9.39,
+      "bis": 15.62
+    },
+    {
+      "audio": 1,
+      "sprecher": "jonas",
+      "text": "Oui, je suis désolé. Samedi, j’étais au cinéma avec Inès et ses copains. Après le film, Inès est rentrée avec une copine, et moi, je voulais prendre le tram. Mais je me suis trompé de direction ! Et quand j’ai compris, il n’y avait plus de tram.",
+      "von": 16.07,
+      "bis": 31.63
+    },
+    {
+      "audio": 1,
+      "sprecher": "roussel",
+      "text": "Et tu n’as pas appelé la famille ?",
+      "von": 32.08,
+      "bis": 33.83
+    },
+    {
+      "audio": 1,
+      "sprecher": "jonas",
+      "text": "Je voulais, mais mon portable n’avait plus de batterie. Alors j’ai marché pendant presque une heure. Je suis rentré à onze heures et demie. Madame Garnier était très inquiète.",
+      "von": 34.28,
+      "bis": 43.76
+    },
+    {
+      "audio": 1,
+      "sprecher": "roussel",
+      "text": "Je comprends. Bon, tout s’est bien terminé. Mais à partir de maintenant, il y a trois règles. Un : ton portable est toujours chargé quand tu sors. Deux : tu as toujours l’adresse et le numéro de la famille sur un papier. Trois : tu ne rentres jamais seul le soir. D’accord ?",
+      "von": 44.21,
+      "bis": 60.95
+    },
+    {
+      "audio": 1,
+      "sprecher": "jonas",
+      "text": "D’accord, madame. C’est promis.",
+      "von": 61.4,
+      "bis": 63.92
+    },
+    {
+      "audio": 1,
+      "sprecher": "roussel",
+      "text": "Très bien. Et à part ça, tout va bien ?",
+      "von": 64.37,
+      "bis": 67.18
+    },
+    {
+      "audio": 1,
+      "sprecher": "jonas",
+      "text": "Oui, ça va beaucoup mieux. Au début, j’avais un peu le mal du pays. Mais maintenant, je ne veux plus rentrer en Allemagne !",
+      "von": 67.63,
+      "bis": 74.39
+    },
+    {
+      "audio": 1,
+      "sprecher": "roussel",
+      "text": "Ça, c’est bon signe ! Alors, autre chose : vendredi soir, on fait une fête d’adieu au lycée avec toutes les familles. Chaque élève allemand apporte une spécialité de chez lui. Tu as une idée ?",
+      "von": 74.84,
+      "bis": 86.15
+    },
+    {
+      "audio": 1,
+      "sprecher": "jonas",
+      "text": "Euh… Je peux faire des bretzels. Ma grand-mère m’a montré la recette.",
+      "von": 86.6,
+      "bis": 92.08
+    },
+    {
+      "audio": 1,
+      "sprecher": "roussel",
+      "text": "Parfait ! Bon, je te laisse. Bonne journée, Jonas !",
+      "von": 92.53,
+      "bis": 96.68
+    },
+    {
+      "audio": 1,
+      "sprecher": "jonas",
+      "text": "Merci, madame. Au revoir !",
+      "von": 97.13,
+      "bis": 100.45
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : Sur Radio Lycée",
+      "frage": "Jonas est à Montpellier depuis …",
+      "optionen": [
+        "trois jours.",
+        "une semaine.",
+        "dix jours.",
+        "un mois."
+      ],
+      "loesung": 2,
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        10.89
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "qcm_multi",
+      "frage": "Qu’est-ce que Jonas aime à Montpellier ? Coche les bonnes images.",
+      "optionen": [
+        "le centre-ville",
+        "la mer",
+        "le stade de foot",
+        "le cinéma"
+      ],
+      "bilder": [
+        "bilder/twemoji/ville.svg",
+        "bilder/twemoji/plage.svg",
+        "bilder/twemoji/foot.svg",
+        "bilder/twemoji/cinema.svg"
+      ],
+      "loesung": [
+        0,
+        1
+      ],
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        17.66,
+        28.58
+      ]
+    },
+    {
+      "id": "i3",
+      "typ": "vrai_faux",
+      "aussage": "Le premier soir, Jonas a serré la main à la mère d’Inès.",
+      "loesung": "faux",
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        31.35,
+        43.15
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "qcm",
+      "frage": "À Montpellier, on fait combien de bises ?",
+      "optionen": [
+        "une",
+        "deux",
+        "trois",
+        "quatre"
+      ],
+      "loesung": 2,
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        43.6,
+        47.27
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "luecke_eingabe",
+      "satz": "Au lycée, on dit « ___ » à une professeure, sans le nom.",
+      "loesungen": [
+        "madame"
+      ],
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        47.72,
+        56.24
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "vrai_faux",
+      "aussage": "Jonas comprend tout quand les copains d’Inès parlent vite.",
+      "loesung": "faux",
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        59.48,
+        69.12
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "stichwort",
+      "frage": "Quel sport est-ce que Jonas veut voir ?",
+      "loesungen": [
+        "le rugby",
+        "rugby",
+        "un match de rugby",
+        "match de rugby"
+      ],
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        73.41,
+        80.01
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "qcm",
+      "abschnitt": "Document 2 : Un coup de fil",
+      "frage": "Pourquoi est-ce que madame Roussel appelle Jonas ?",
+      "optionen": [
+        "Il est malade.",
+        "Il est rentré très tard samedi soir.",
+        "Il a oublié son journal de bord.",
+        "Il a perdu son portable."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        16
+      ],
+      "stelle": [
+        9.39,
+        15.62
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "qcm_multi",
+      "frage": "Pourquoi est-ce que Jonas est rentré tard ? Coche les bonnes réponses.",
+      "optionen": [
+        "Il s’est trompé de direction.",
+        "Il n’y avait plus de tram.",
+        "Son portable n’avait plus de batterie.",
+        "Le film a fini à minuit.",
+        "Il a perdu ses clés."
+      ],
+      "loesung": [
+        0,
+        1,
+        2
+      ],
+      "zeilen": [
+        17,
+        19
+      ],
+      "stelle": [
+        16.07,
+        43.76
+      ]
+    },
+    {
+      "id": "i10",
+      "typ": "luecke_eingabe",
+      "satz": "Jonas est rentré à ___ heures et demie.",
+      "loesungen": [
+        "onze",
+        "11",
+        "vingt-trois",
+        "23"
+      ],
+      "zeilen": [
+        19
+      ],
+      "stelle": [
+        34.28,
+        43.76
+      ]
+    },
+    {
+      "id": "i11",
+      "typ": "qcm_multi",
+      "frage": "Quelles sont les trois règles de madame Roussel ? Coche les bonnes images.",
+      "optionen": [
+        "Le portable est toujours chargé.",
+        "L’adresse et le numéro sont sur un papier.",
+        "Jonas ne rentre jamais seul le soir.",
+        "Jonas ne va plus au cinéma.",
+        "Jonas rentre avant huit heures."
+      ],
+      "bilder": [
+        "bilder/twemoji/batterie.svg",
+        "bilder/twemoji/papier.svg",
+        "bilder/twemoji/ensemble.svg",
+        "bilder/twemoji/cinema.svg",
+        "bilder/twemoji/huit-heures.svg"
+      ],
+      "loesung": [
+        0,
+        1,
+        2
+      ],
+      "zeilen": [
+        20
+      ],
+      "stelle": [
+        44.21,
+        60.95
+      ]
+    },
+    {
+      "id": "i12",
+      "typ": "qcm",
+      "frage": "Qu’est-ce que Jonas va apporter à la fête d’adieu ?",
+      "optionen": [
+        "des bretzels",
+        "un gâteau",
+        "du chocolat",
+        "une salade"
+      ],
+      "bilder": [
+        "bilder/twemoji/bretzel.svg",
+        "bilder/twemoji/anniversaire.svg",
+        "bilder/twemoji/chocolat.svg",
+        "bilder/twemoji/salade.svg"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        25
+      ],
+      "stelle": [
+        86.6,
+        92.08
+      ]
+    }
+  ]
+}

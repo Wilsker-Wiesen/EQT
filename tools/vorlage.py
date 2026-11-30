@@ -1,6 +1,6 @@
 """Erzeugt eine Vorlageseite zur Freigabe: Audio (eingebettet), Transkript, Items, Lösungen, Qualitätsnotizen.
 
-    python3 tools/vorlage.py inhalt/aufgaben/band-3 hoerproben/vorlage-b3.html
+    python3 tools/vorlage.py inhalt/aufgaben/band-3 hoerproben/vorlage-b3.html [--nur-entwuerfe]
 
 Die Seite liegt außerhalb des Repositorys (hoerproben/ ist ignoriert) und funktioniert offline, auch per AirDrop.
 """
@@ -58,6 +58,8 @@ def seite(ordner: Path) -> str:
     ]
     for p in sorted(ordner.glob("*.json")):
         a = json.loads(p.read_text(encoding="utf-8"))
+        if "--nur-entwuerfe" in sys.argv and a.get("status") != "entwurf":
+            continue
         q = a.get("qualitaet", {})
         sp = {s["id"]: s["name"] for s in a.get("sprecher", [])}
         out.append(f"<section><span class=st>{E(a['status'])} · {E(a['id'])}</span>")
