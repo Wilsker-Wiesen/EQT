@@ -3,11 +3,11 @@
   "lernjahr": 3,
   "einheit": "u2",
   "niveau": "A2+",
-  "status": "freigegeben",
+  "status": "entwurf",
   "audioquelle": "eigen",
   "format": "gemischt",
   "titel": "Mon livre préféré",
-  "situation": "Léa présente son livre préféré dans le podcast du lycée. Après, elle en parle avec Malo.",
+  "situation": "Léa présente son livre préféré dans le podcast du lycée. Après, elle parle du livre avec Malo.",
   "consigne": "Écoute les deux documents et réponds aux questions.",
   "audio": [
     {
@@ -37,49 +37,49 @@
       "sprecher": "lea",
       "text": "Bonjour et bienvenue dans « Page après page », le podcast des lecteurs du lycée ! Je m’appelle Léa, et aujourd’hui, je vous présente mon livre préféré : « Les Lettres de l’île ».",
       "von": 0.6,
-      "bis": 10.19
+      "bis": 10.38
     },
     {
       "audio": 0,
       "sprecher": "lea",
-      "text": "Le héros s’appelle Elias. Il a quatorze ans et il habite à Lyon. Ses parents se disputent tout le temps. Alors cet été, ils l’envoient chez sa grand-mère, sur une petite île en Bretagne. Là-bas, il n’y a pas de voitures, et presque pas de réseau. Elias est furieux !",
-      "von": 10.49,
-      "bis": 25.39
+      "text": "Le héros s’appelle Elias. Il a quatorze ans et il habite à Lyon. Ses parents ont beaucoup de problèmes. Alors cet été, ils l’envoient chez sa grand-mère, sur une petite île en Bretagne. Là-bas, il n’y a pas de voitures, et presque pas de réseau. Elias est furieux !",
+      "von": 10.68,
+      "bis": 25.57
     },
     {
       "audio": 0,
       "sprecher": "lea",
-      "text": "Un jour, dans le grenier de la maison, il trouve une vieille boîte avec des lettres. Elles sont très vieilles : elles ont plus de soixante ans.",
-      "von": 25.69,
-      "bis": 32.49
+      "text": "Un jour, dans une vieille chambre de la maison, il trouve des lettres. Elles sont très vieilles : elles ont plus de soixante ans.",
+      "von": 25.87,
+      "bis": 32.31
     },
     {
       "audio": 0,
       "sprecher": "lea",
       "text": "Les lettres parlent de deux amis, un garçon et une fille, qui ne pouvaient pas se voir. Elias veut savoir qui ils étaient. Avec Maëlle, une fille de l’île, il commence une enquête.",
-      "von": 32.79,
-      "bis": 42.91
+      "von": 32.61,
+      "bis": 42.54
     },
     {
       "audio": 0,
       "sprecher": "lea",
       "text": "Je ne vous raconte pas la fin, bien sûr ! Mais je peux vous dire une chose : à la fin de l’été, Elias ne veut plus rentrer à Lyon.",
-      "von": 43.21,
-      "bis": 49.84
+      "von": 42.84,
+      "bis": 49.45
     },
     {
       "audio": 0,
       "sprecher": "lea",
-      "text": "Pourquoi est-ce que j’adore ce livre ? D’abord, parce que l’histoire est pleine de suspense : je l’ai lu en deux jours ! Ensuite, parce que l’amitié entre Elias et Maëlle est très belle. Ils se disputent souvent, mais ils sont toujours là l’un pour l’autre.",
-      "von": 50.14,
-      "bis": 64.22
+      "text": "Pourquoi est-ce que j’adore ce livre ? D’abord, parce que je voulais toujours savoir la suite : je l’ai lu en deux jours ! Ensuite, parce que l’amitié entre Elias et Maëlle est très belle. Ils ne sont pas toujours d’accord, mais ils sont toujours là l’un pour l’autre.",
+      "von": 49.75,
+      "bis": 63.21
     },
     {
       "audio": 0,
       "sprecher": "lea",
-      "text": "Le livre fait deux cents pages, il n’est pas trop difficile, et vous pouvez l’emprunter au CDI. Ma note : cinq étoiles sur cinq !",
-      "von": 64.52,
-      "bis": 71.91
+      "text": "Le livre fait deux cents pages, il n’est pas trop difficile, et vous pouvez le trouver au CDI. Ma note : cinq sur cinq !",
+      "von": 63.51,
+      "bis": 70.38
     },
     {
       "audio": 1,
@@ -93,77 +93,77 @@
       "sprecher": "lea",
       "text": "Et alors ? Tu as aimé ?",
       "von": 4.77,
-      "bis": 6.57
+      "bis": 6.59
     },
     {
       "audio": 1,
       "sprecher": "malo",
-      "text": "Franchement ? Pas trop. Le début est très lent. Pendant cinquante pages, il ne se passe rien !",
-      "von": 7.02,
-      "bis": 12.9
+      "text": "Bof… pas trop. Le début est très lent. Pendant cinquante pages, il ne se passe rien !",
+      "von": 7.04,
+      "bis": 12.84
     },
     {
       "audio": 1,
       "sprecher": "lea",
       "text": "Mais c’est normal ! Au début, on doit découvrir l’île et les personnages.",
-      "von": 13.35,
-      "bis": 17.94
+      "von": 13.29,
+      "bis": 17.91
     },
     {
       "audio": 1,
       "sprecher": "malo",
       "text": "Peut-être. Mais il y a trop de descriptions : la mer, le vent, les maisons… Moi, je préfère quand il y a de l’action.",
-      "von": 18.39,
-      "bis": 26.27
+      "von": 18.36,
+      "bis": 26.24
     },
     {
       "audio": 1,
       "sprecher": "lea",
       "text": "Et les personnages ? Tu n’as pas aimé Maëlle ?",
-      "von": 26.72,
-      "bis": 29.41
+      "von": 26.69,
+      "bis": 29.39
     },
     {
       "audio": 1,
       "sprecher": "malo",
-      "text": "Si, Maëlle est géniale. Elle est drôle et courageuse. Mais Elias m’énerve. Il se plaint tout le temps !",
-      "von": 29.86,
-      "bis": 37.9
+      "text": "Si, Maëlle est géniale. Elle est drôle et courageuse. Mais Elias, je ne l’aime pas. Il n’est jamais content !",
+      "von": 29.84,
+      "bis": 38.44
     },
     {
       "audio": 1,
       "sprecher": "lea",
       "text": "Il est un peu comme toi le lundi matin !",
-      "von": 38.35,
-      "bis": 40.4
+      "von": 38.89,
+      "bis": 40.98
     },
     {
       "audio": 1,
       "sprecher": "malo",
-      "text": "Très drôle… Bon, la fin est vraiment bien, c’est vrai. Je ne l’ai pas vue venir. Je donne trois étoiles sur cinq.",
-      "von": 40.85,
-      "bis": 48.49
+      "text": "Très drôle… Bon, la fin est vraiment bien, c’est vrai. Je ne l’ai pas vue venir. Je donne trois sur cinq.",
+      "von": 41.43,
+      "bis": 48.67
     },
     {
       "audio": 1,
       "sprecher": "lea",
-      "text": "Trois ? Seulement ? Et toi, qu’est-ce que tu nous conseilles, alors ?",
-      "von": 48.94,
-      "bis": 53.37
+      "text": "Trois ? Seulement ? Et toi, qu’est-ce que tu nous proposes, alors ?",
+      "von": 49.12,
+      "bis": 53.27
     },
     {
       "audio": 1,
       "sprecher": "malo",
-      "text": "Une BD : « Le Dernier Match ». C’est l’histoire d’une équipe de foot de filles qui veut participer à un grand tournoi. Il y a de l’action, de l’humour, et les dessins sont superbes.",
-      "von": 53.82,
-      "bis": 64.74
+      "text": "Une BD : « Le Dernier Match ». C’est l’histoire d’une équipe de foot de filles qui veut gagner une grande compétition. Il y a de l’action, de l’humour, et les dessins sont très beaux.",
+      "von": 53.72,
+      "bis": 64.48
     },
     {
       "audio": 1,
       "sprecher": "lea",
       "text": "Une histoire de foot ? Bon… je vais essayer. Mais si je n’aime pas, je te le dis !",
-      "von": 65.19,
-      "bis": 69.97
+      "von": 64.93,
+      "bis": 69.73
     }
   ],
   "items": [
@@ -189,8 +189,8 @@
         1
       ],
       "stelle": [
-        10.49,
-        25.39
+        10.68,
+        25.57
       ]
     },
     {
@@ -198,8 +198,8 @@
       "typ": "qcm",
       "frage": "Pourquoi est-ce qu’Elias passe l’été chez sa grand-mère ?",
       "optionen": [
-        "Ses parents se disputent tout le temps.",
-        "Ses parents travaillent à l’étranger.",
+        "Ses parents ont beaucoup de problèmes.",
+        "Ses parents travaillent dans un autre pays.",
         "Il est malade.",
         "Il a de mauvaises notes."
       ],
@@ -208,18 +208,18 @@
         1
       ],
       "stelle": [
-        10.49,
-        25.39
+        10.68,
+        25.57
       ]
     },
     {
       "id": "i3",
       "typ": "qcm",
-      "frage": "Qu’est-ce qu’Elias trouve dans le grenier ?",
+      "frage": "Qu’est-ce qu’Elias trouve dans la maison ?",
       "optionen": [
         "des lettres",
         "une clé",
-        "une carte au trésor",
+        "une vieille carte",
         "un chien"
       ],
       "bilder": [
@@ -233,8 +233,8 @@
         2
       ],
       "stelle": [
-        25.69,
-        32.49
+        25.87,
+        32.31
       ]
     },
     {
@@ -250,8 +250,8 @@
         3
       ],
       "stelle": [
-        32.79,
-        42.91
+        32.61,
+        42.54
       ]
     },
     {
@@ -263,8 +263,8 @@
         4
       ],
       "stelle": [
-        43.21,
-        49.84
+        42.84,
+        49.45
       ]
     },
     {
@@ -279,14 +279,14 @@
         5
       ],
       "stelle": [
-        50.14,
-        64.22
+        49.75,
+        63.21
       ]
     },
     {
       "id": "i7",
       "typ": "qcm",
-      "frage": "Où est-ce qu’on peut emprunter le livre ?",
+      "frage": "Où est-ce qu’on peut trouver le livre ?",
       "optionen": [
         "au CDI",
         "à la librairie",
@@ -297,8 +297,8 @@
         6
       ],
       "stelle": [
-        64.52,
-        71.91
+        63.51,
+        70.38
       ]
     },
     {
@@ -309,8 +309,8 @@
       "optionen": [
         "Le début est trop lent.",
         "Il y a trop de descriptions.",
-        "Elias se plaint tout le temps.",
-        "Maëlle est méchante.",
+        "Elias n’est jamais content.",
+        "Maëlle n’est pas sympa.",
         "La fin est nulle."
       ],
       "loesung": [
@@ -324,8 +324,8 @@
         13
       ],
       "stelle": [
-        7.02,
-        37.9
+        7.04,
+        38.44
       ]
     },
     {
@@ -337,33 +337,33 @@
         13
       ],
       "stelle": [
-        29.86,
-        37.9
+        29.84,
+        38.44
       ]
     },
     {
       "id": "i10",
       "typ": "qcm",
-      "frage": "Combien d’étoiles est-ce que Malo donne au livre ?",
+      "frage": "Quelle note est-ce que Malo donne au livre ?",
       "optionen": [
-        "une",
-        "deux",
-        "trois",
-        "cinq"
+        "un sur cinq",
+        "deux sur cinq",
+        "trois sur cinq",
+        "cinq sur cinq"
       ],
       "loesung": 2,
       "zeilen": [
         15
       ],
       "stelle": [
-        40.85,
-        48.49
+        41.43,
+        48.67
       ]
     },
     {
       "id": "i11",
       "typ": "qcm",
-      "frage": "Qu’est-ce que Malo conseille ?",
+      "frage": "Qu’est-ce que Malo propose ?",
       "optionen": [
         "une BD",
         "un roman policier",
@@ -381,8 +381,8 @@
         17
       ],
       "stelle": [
-        53.82,
-        64.74
+        53.72,
+        64.48
       ]
     },
     {
@@ -397,8 +397,8 @@
         17
       ],
       "stelle": [
-        53.82,
-        64.74
+        53.72,
+        64.48
       ]
     }
   ]

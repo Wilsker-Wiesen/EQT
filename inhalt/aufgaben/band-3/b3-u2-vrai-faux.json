@@ -3,7 +3,7 @@
   "lernjahr": 3,
   "einheit": "u2",
   "niveau": "A2",
-  "status": "freigegeben",
+  "status": "entwurf",
   "audioquelle": "eigen",
   "format": "vrai_faux",
   "titel": "Une nouvelle vie",
@@ -40,77 +40,77 @@
       "sprecher": "lea",
       "text": "Depuis septembre. Avant, j’habitais à Paris, avec mes parents.",
       "von": 4.21,
-      "bis": 8.22
+      "bis": 8.25
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Et Paris, ça ne te manque pas ?",
-      "von": 8.67,
-      "bis": 11.03
+      "von": 8.7,
+      "bis": 11.06
     },
     {
       "audio": 0,
       "sprecher": "lea",
       "text": "Si, un peu. À Paris, je sortais beaucoup. Le samedi, j’allais au cinéma avec mes copines, ou on se promenait au bord de la Seine. Ici, il y a seulement un petit cinéma !",
-      "von": 11.48,
-      "bis": 22.03
+      "von": 11.51,
+      "bis": 22.05
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Et ton collège, il était comment ?",
-      "von": 22.48,
-      "bis": 24.84
+      "von": 22.5,
+      "bis": 24.86
     },
     {
       "audio": 0,
       "sprecher": "lea",
-      "text": "Il était énorme : il y avait mille élèves. Tous les matins, je prenais le métro, et il était toujours plein. Maintenant, je vais au lycée à vélo. C’est beaucoup plus agréable !",
-      "von": 25.29,
-      "bis": 35.2
+      "text": "Il était très grand : il y avait mille élèves. Tous les matins, je prenais le métro, et il était toujours plein. Maintenant, je vais au lycée à vélo. C’est beaucoup plus agréable !",
+      "von": 25.31,
+      "bis": 35.3
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Et tes amis de Paris ?",
-      "von": 35.65,
-      "bis": 37.53
+      "von": 35.75,
+      "bis": 37.63
     },
     {
       "audio": 0,
       "sprecher": "lea",
       "text": "Ma meilleure amie, Sarah, m’appelle presque tous les soirs. Et pendant les vacances de Noël, elle vient chez moi. Je suis trop contente !",
-      "von": 37.98,
-      "bis": 45.39
+      "von": 38.08,
+      "bis": 45.57
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Pourquoi est-ce que vous avez déménagé ?",
-      "von": 45.84,
-      "bis": 48.36
+      "von": 46.02,
+      "bis": 48.54
     },
     {
       "audio": 0,
       "sprecher": "lea",
       "text": "Ma mère a trouvé un nouveau travail à l’hôpital. Et mon père voulait quitter Paris depuis longtemps. Il dit toujours qu’il préfère la mer au métro !",
-      "von": 48.81,
-      "bis": 55.89
+      "von": 48.99,
+      "bis": 56.09
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Il a raison ! Et toi, qu’est-ce que tu préfères ?",
-      "von": 56.34,
-      "bis": 60.22
+      "von": 56.54,
+      "bis": 60.42
     },
     {
       "audio": 0,
       "sprecher": "lea",
-      "text": "Franchement ? Au début, je détestais ma nouvelle vie. Mais maintenant, j’ai des amis ici, comme toi. Alors ça va !",
-      "von": 60.67,
-      "bis": 67.7
+      "text": "Au début, je détestais ma nouvelle vie. Mais maintenant, j’ai des amis ici, comme toi. Alors ça va !",
+      "von": 60.87,
+      "bis": 67.06
     }
   ],
   "items": [
@@ -123,7 +123,7 @@
       ],
       "stelle": [
         4.21,
-        8.22
+        8.25
       ]
     },
     {
@@ -134,8 +134,8 @@
         3
       ],
       "stelle": [
-        11.48,
-        22.03
+        11.51,
+        22.05
       ]
     },
     {
@@ -146,8 +146,8 @@
         5
       ],
       "stelle": [
-        25.29,
-        35.2
+        25.31,
+        35.3
       ]
     },
     {
@@ -158,8 +158,8 @@
         7
       ],
       "stelle": [
-        37.98,
-        45.39
+        38.08,
+        45.57
       ]
     },
     {
@@ -175,8 +175,8 @@
         9
       ],
       "stelle": [
-        48.81,
-        55.89
+        48.99,
+        56.09
       ]
     },
     {
@@ -187,8 +187,8 @@
         11
       ],
       "stelle": [
-        60.67,
-        67.7
+        60.87,
+        67.06
       ]
     }
   ]

@@ -3,7 +3,7 @@
   "lernjahr": 3,
   "einheit": "u1",
   "niveau": "A2+",
-  "status": "freigegeben",
+  "status": "entwurf",
   "audioquelle": "eigen",
   "format": "gemischt",
   "titel": "Avant le départ",
@@ -16,7 +16,7 @@
     },
     {
       "pfad": "audio/band-3/b3-u1-avant-le-depart-2.mp3",
-      "titel": "Document 2 : Qu’est-ce que je mets dans ma valise ?"
+      "titel": "Document 2 : Qu’est-ce que je prends pour le voyage ?"
     }
   ],
   "sprecher": [
@@ -40,156 +40,156 @@
     {
       "audio": 0,
       "sprecher": "roussel",
-      "text": "Bonjour tout le monde ! Vous m’entendez bien ? … Parfait. Je m’appelle Claire Roussel. Je suis professeure d’allemand à Montpellier, et c’est moi qui organise l’échange avec votre classe. Dans trois semaines, vous êtes chez nous ! Alors aujourd’hui, je vous présente le programme.",
+      "text": "Bonjour tout le monde ! Vous m’entendez bien ? … Parfait. Je m’appelle Claire Roussel. Je suis professeure d’allemand à Montpellier, et j’organise l’échange avec votre classe. Dans trois semaines, vous êtes chez nous ! Alors aujourd’hui, je vous présente le programme.",
       "von": 0.6,
-      "bis": 15.37
+      "bis": 14.94
     },
     {
       "audio": 0,
       "sprecher": "roussel",
-      "text": "Vous arrivez le samedi à la gare Saint-Roch, vers dix-huit heures. Vos correspondants et leurs familles vous attendent sur le quai. Le dimanche, vous restez en famille. C’est important pour faire connaissance.",
-      "von": 15.67,
-      "bis": 26.52
+      "text": "Vous arrivez le samedi à la gare Saint-Roch, vers dix-huit heures. Vos correspondants et leurs familles vous attendent à la gare. Le dimanche, vous restez en famille. C’est important pour bien connaître votre nouvelle famille.",
+      "von": 15.24,
+      "bis": 27.2
     },
     {
       "audio": 0,
       "sprecher": "roussel",
       "text": "Le lundi matin, rendez-vous à huit heures devant le lycée. Le matin, vous allez en cours avec vos correspondants. L’après-midi, on fait des activités ensemble : une visite du centre-ville, une journée à la mer et, le jeudi, une excursion au pont du Gard.",
-      "von": 26.82,
-      "bis": 41.3
+      "von": 27.5,
+      "bis": 42.01
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "Excusez-moi, madame, j’ai une question. Est-ce qu’on doit aussi faire des devoirs en France ?",
-      "von": 41.75,
-      "bis": 46.83
+      "von": 42.46,
+      "bis": 47.54
     },
     {
       "audio": 0,
       "sprecher": "roussel",
-      "text": "Non, Jonas, pas de devoirs ! Mais vous allez écrire un petit journal de bord en français. Tous les soirs, vous notez trois choses que vous avez vues ou apprises. À la fin du séjour, on fait une petite exposition.",
-      "von": 47.28,
-      "bis": 59.51
+      "text": "Non, Jonas, pas de devoirs ! Mais vous allez écrire un petit journal de bord en français. Tous les soirs, vous notez trois choses que vous avez vues ou faites. À la fin du séjour, on fait une petite exposition.",
+      "von": 47.99,
+      "bis": 60.03
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "Et le soir, on peut sortir avec nos correspondants ?",
-      "von": 59.96,
-      "bis": 63.36
+      "von": 60.48,
+      "bis": 63.88
     },
     {
       "audio": 0,
       "sprecher": "roussel",
       "text": "Oui, mais seulement avec l’accord de la famille. Et attention : vous rentrez à vingt-deux heures au plus tard. Ah, encore une chose : les portables sont interdits pendant les cours. Vous les laissez dans votre sac.",
-      "von": 63.81,
-      "bis": 74.66
+      "von": 64.33,
+      "bis": 75.51
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "D’accord. Et si on a un problème avec la famille ?",
-      "von": 75.11,
-      "bis": 78.75
+      "von": 75.96,
+      "bis": 79.6
     },
     {
       "audio": 0,
       "sprecher": "roussel",
       "text": "Alors vous venez me voir, ou vous appelez votre professeur, monsieur Becker. Vous allez recevoir une fiche avec nos deux numéros. Bon, c’est tout pour aujourd’hui. À bientôt à Montpellier !",
-      "von": 79.2,
-      "bis": 88.81
+      "von": 80.05,
+      "bis": 89.7
     },
     {
       "audio": 1,
       "sprecher": "ines",
       "text": "Salut Jonas ! Ça va ? Tu as l’air stressé.",
       "von": 0.6,
-      "bis": 3.87
+      "bis": 3.83
     },
     {
       "audio": 1,
       "sprecher": "jonas",
-      "text": "Salut Inès ! Oui, un peu. Je fais déjà ma valise, et je ne sais pas quoi prendre. Il fait quel temps à Montpellier en novembre ?",
-      "von": 4.32,
-      "bis": 12.36
+      "text": "Salut Inès ! Oui, un peu. Je prépare déjà mes affaires pour le voyage, et je ne sais pas quoi prendre. Il fait quel temps à Montpellier en novembre ?",
+      "von": 4.28,
+      "bis": 13.36
     },
     {
       "audio": 1,
       "sprecher": "ines",
       "text": "Dans la journée, il fait souvent beau, quinze ou seize degrés. Mais le soir, il fait frais. Et parfois, il pleut très fort, pendant une heure ou deux.",
-      "von": 12.81,
-      "bis": 20.93
+      "von": 13.81,
+      "bis": 21.96
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "Alors je prends un parapluie ?",
-      "von": 21.38,
-      "bis": 23.42
+      "von": 22.41,
+      "bis": 24.45
     },
     {
       "audio": 1,
       "sprecher": "ines",
-      "text": "Non, avec le vent, un parapluie ne sert à rien ! Prends plutôt une veste avec une capuche.",
-      "von": 23.87,
-      "bis": 29.27
+      "text": "Non, avec le vent, un parapluie, c’est nul ! Prends plutôt une veste de pluie.",
+      "von": 24.9,
+      "bis": 29.67
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "Et mon maillot de bain ? Madame Roussel a parlé d’une journée à la mer.",
-      "von": 29.72,
-      "bis": 34.48
+      "von": 30.12,
+      "bis": 34.88
     },
     {
       "audio": 1,
       "sprecher": "ines",
-      "text": "Oui, mais on va à la plage pour se promener, pas pour se baigner. En novembre, l’eau est beaucoup trop froide ! Par contre, pour l’excursion au pont du Gard, prends de bonnes chaussures, on marche beaucoup. Et une casquette : là-bas, le soleil tape encore fort.",
-      "von": 34.93,
-      "bis": 50.16
+      "text": "Oui, mais on va à la plage pour se promener, pas pour nager. En novembre, l’eau est beaucoup trop froide ! Par contre, pour l’excursion au pont du Gard, prends de bonnes chaussures, on marche beaucoup. Et une casquette : là-bas, il y a encore beaucoup de soleil.",
+      "von": 35.33,
+      "bis": 50.68
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "D’accord. Ah, et ma mère veut savoir ce que tes parents aiment. Elle veut leur offrir un petit cadeau.",
-      "von": 50.61,
-      "bis": 57.45
+      "von": 51.13,
+      "bis": 57.97
     },
     {
       "audio": 1,
       "sprecher": "ines",
       "text": "Oh, c’est gentil ! Mon père adore le chocolat. Ma mère, elle aime les livres de cuisine. Mais vraiment, ce n’est pas obligatoire.",
-      "von": 57.9,
-      "bis": 65.8
+      "von": 58.42,
+      "bis": 66.15
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "Je crois que ma mère va acheter du bon chocolat de chez nous. Et chez toi, je dors où ?",
-      "von": 66.25,
-      "bis": 71.17
+      "von": 66.6,
+      "bis": 71.52
     },
     {
       "audio": 1,
       "sprecher": "ines",
       "text": "Dans la chambre de mon petit frère, Hugo. Lui, il dort dans le salon pendant deux semaines. Il est super content, parce que dans le salon, il y a la télé !",
-      "von": 71.62,
-      "bis": 80.21
+      "von": 71.97,
+      "bis": 80.52
     },
     {
       "audio": 1,
       "sprecher": "jonas",
-      "text": "Pauvre Hugo ! Bon, merci, Inès. À bientôt !",
-      "von": 80.66,
-      "bis": 85.58
+      "text": "Super pour Hugo ! Bon, merci, Inès. À bientôt !",
+      "von": 80.97,
+      "bis": 86.13
     },
     {
       "audio": 1,
       "sprecher": "ines",
       "text": "À bientôt, et bon voyage !",
-      "von": 86.03,
-      "bis": 88.21
+      "von": 86.58,
+      "bis": 88.86
     }
   ],
   "items": [
@@ -210,7 +210,7 @@
       ],
       "stelle": [
         0.6,
-        15.37
+        14.94
       ]
     },
     {
@@ -228,8 +228,8 @@
         1
       ],
       "stelle": [
-        15.67,
-        26.52
+        15.24,
+        27.2
       ]
     },
     {
@@ -259,8 +259,8 @@
         2
       ],
       "stelle": [
-        26.82,
-        41.3
+        27.5,
+        42.01
       ]
     },
     {
@@ -272,8 +272,8 @@
         4
       ],
       "stelle": [
-        47.28,
-        59.51
+        47.99,
+        60.03
       ]
     },
     {
@@ -288,8 +288,8 @@
         4
       ],
       "stelle": [
-        47.28,
-        59.51
+        47.99,
+        60.03
       ]
     },
     {
@@ -307,8 +307,8 @@
         6
       ],
       "stelle": [
-        63.81,
-        74.66
+        64.33,
+        75.51
       ]
     },
     {
@@ -320,14 +320,14 @@
         6
       ],
       "stelle": [
-        63.81,
-        74.66
+        64.33,
+        75.51
       ]
     },
     {
       "id": "i8",
       "typ": "qcm",
-      "abschnitt": "Document 2 : Qu’est-ce que je mets dans ma valise ?",
+      "abschnitt": "Document 2 : Qu’est-ce que je prends pour le voyage ?",
       "frage": "En novembre, à Montpellier, le soir, il fait …",
       "optionen": [
         "chaud.",
@@ -340,16 +340,16 @@
         11
       ],
       "stelle": [
-        12.81,
-        20.93
+        13.81,
+        21.96
       ]
     },
     {
       "id": "i9",
       "typ": "qcm_multi",
-      "frage": "Qu’est-ce que Jonas doit mettre dans sa valise ? Coche les bonnes images.",
+      "frage": "Qu’est-ce que Jonas doit prendre pour le voyage ? Coche les bonnes images.",
       "optionen": [
-        "une veste avec une capuche",
+        "une veste de pluie",
         "un parapluie",
         "un maillot de bain",
         "de bonnes chaussures",
@@ -374,27 +374,27 @@
         15
       ],
       "stelle": [
-        23.87,
-        50.16
+        24.9,
+        50.68
       ]
     },
     {
       "id": "i10",
       "typ": "vrai_faux",
-      "aussage": "À la plage, Inès veut se baigner avec Jonas.",
+      "aussage": "À la plage, Inès veut nager avec Jonas.",
       "loesung": "faux",
       "zeilen": [
         15
       ],
       "stelle": [
-        34.93,
-        50.16
+        35.33,
+        50.68
       ]
     },
     {
       "id": "i11",
       "typ": "qcm",
-      "frage": "Quel cadeau est-ce que la mère de Jonas va probablement acheter ?",
+      "frage": "Quel cadeau est-ce que la mère de Jonas va acheter ?",
       "optionen": [
         "du chocolat",
         "un livre de cuisine",
@@ -413,8 +413,8 @@
         18
       ],
       "stelle": [
-        57.9,
-        71.17
+        58.42,
+        71.52
       ]
     },
     {
@@ -431,8 +431,8 @@
         19
       ],
       "stelle": [
-        71.62,
-        80.21
+        71.97,
+        80.52
       ]
     }
   ]

@@ -3,7 +3,7 @@
   "lernjahr": 3,
   "einheit": "u2",
   "niveau": "A2",
-  "status": "freigegeben",
+  "status": "entwurf",
   "audioquelle": "eigen",
   "format": "qcm",
   "titel": "Trop de bruit !",
@@ -32,63 +32,63 @@
       "sprecher": "mere",
       "text": "Théo ! Arrête deux minutes, s’il te plaît ! On ne s’entend plus dans cet appartement !",
       "von": 0.6,
-      "bis": 5.49
+      "bis": 5.57
     },
     {
       "audio": 0,
       "sprecher": "theo",
       "text": "Mais maman, je dois répéter ! Le concert du lycée, c’est dans deux semaines.",
-      "von": 5.94,
-      "bis": 11.02
+      "von": 6.02,
+      "bis": 11.1
     },
     {
       "audio": 0,
       "sprecher": "mere",
-      "text": "Je sais. Mais il est neuf heures et demie du soir ! Madame Martin, la voisine du dessous, est venue sonner. Son bébé ne dort pas à cause de ta batterie.",
-      "von": 11.47,
-      "bis": 19.97
+      "text": "Je sais. Mais il est neuf heures et demie du soir ! Madame Martin, notre voisine, est venue sonner. Son bébé ne dort pas à cause de ta batterie.",
+      "von": 11.55,
+      "bis": 19.5
     },
     {
       "audio": 0,
       "sprecher": "theo",
       "text": "Oh non… Je n’ai pas pensé au bébé.",
-      "von": 20.42,
-      "bis": 23.9
+      "von": 19.95,
+      "bis": 23.43
     },
     {
       "audio": 0,
       "sprecher": "mere",
       "text": "Écoute, j’ai une idée. Tu joues seulement l’après-midi, entre quatre heures et sept heures. Et le soir, tu fais tes devoirs.",
-      "von": 24.35,
-      "bis": 30.95
+      "von": 23.88,
+      "bis": 30.4
     },
     {
       "audio": 0,
       "sprecher": "theo",
       "text": "D’accord. Mais ce n’est pas assez pour répéter !",
-      "von": 31.4,
-      "bis": 35.36
+      "von": 30.85,
+      "bis": 34.81
     },
     {
       "audio": 0,
       "sprecher": "mere",
       "text": "Alors demande à ton prof de musique. Le mercredi, la salle de musique du lycée est libre. Tu peux peut-être répéter là-bas avec ton groupe.",
-      "von": 35.81,
-      "bis": 43.24
+      "von": 35.26,
+      "bis": 42.72
     },
     {
       "audio": 0,
       "sprecher": "theo",
-      "text": "C’est une bonne idée ! Je lui écris tout de suite. Et… je peux aller m’excuser chez madame Martin ?",
-      "von": 43.69,
-      "bis": 50.69
+      "text": "C’est une bonne idée ! Je lui écris tout de suite. Et… je peux aller dire pardon à madame Martin ?",
+      "von": 43.17,
+      "bis": 50.17
     },
     {
       "audio": 0,
       "sprecher": "mere",
       "text": "Oui, c’est gentil. Mais demain matin. Là, le bébé dort enfin !",
-      "von": 51.14,
-      "bis": 55.73
+      "von": 50.62,
+      "bis": 55.18
     }
   ],
   "items": [
@@ -107,7 +107,7 @@
       ],
       "stelle": [
         0.6,
-        19.97
+        19.5
       ]
     },
     {
@@ -123,8 +123,8 @@
         1
       ],
       "stelle": [
-        5.94,
-        11.02
+        6.02,
+        11.1
       ]
     },
     {
@@ -133,15 +133,15 @@
       "optionen": [
         "le prof de musique",
         "la grand-mère de Théo",
-        "la voisine du dessous"
+        "la voisine"
       ],
       "loesung": 2,
       "zeilen": [
         2
       ],
       "stelle": [
-        11.47,
-        19.97
+        11.55,
+        19.5
       ]
     },
     {
@@ -157,8 +157,8 @@
         4
       ],
       "stelle": [
-        24.35,
-        30.95
+        23.88,
+        30.4
       ]
     },
     {
@@ -174,15 +174,15 @@
         6
       ],
       "stelle": [
-        35.81,
-        43.24
+        35.26,
+        42.72
       ]
     },
     {
       "id": "q6",
       "frage": "Qu’est-ce que Théo va faire demain matin ?",
       "optionen": [
-        "s’excuser chez la voisine",
+        "dire pardon à la voisine",
         "acheter un casque",
         "parler au directeur"
       ],
@@ -192,8 +192,8 @@
         8
       ],
       "stelle": [
-        43.69,
-        55.73
+        43.17,
+        55.18
       ]
     }
   ]

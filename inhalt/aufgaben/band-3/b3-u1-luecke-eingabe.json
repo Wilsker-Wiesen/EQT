@@ -3,7 +3,7 @@
   "lernjahr": 3,
   "einheit": "u1",
   "niveau": "A2",
-  "status": "freigegeben",
+  "status": "entwurf",
   "audioquelle": "eigen",
   "format": "luecke_eingabe",
   "titel": "À table !",
@@ -32,63 +32,63 @@
       "sprecher": "garnier",
       "text": "Jonas, tu veux encore un peu de salade ?",
       "von": 0.6,
-      "bis": 3.43
+      "bis": 3.27
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "Non merci, madame, ça va. Mais je veux bien encore du pain, s’il vous plaît.",
-      "von": 3.88,
-      "bis": 8.48
+      "von": 3.72,
+      "bis": 8.32
     },
     {
       "audio": 0,
       "sprecher": "garnier",
       "text": "Voilà. Après, il y a du fromage. Tu aimes le fromage ?",
-      "von": 8.93,
-      "bis": 12.96
+      "von": 8.77,
+      "bis": 12.82
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "Oui, beaucoup ! Surtout le camembert.",
-      "von": 13.41,
-      "bis": 16.33
+      "von": 13.27,
+      "bis": 16.19
     },
     {
       "audio": 0,
       "sprecher": "garnier",
       "text": "Et le poulet, c’est bon ?",
-      "von": 16.78,
-      "bis": 18.38
+      "von": 16.64,
+      "bis": 18.31
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "C’est délicieux ! Chez moi, le dimanche, on mange souvent des pâtes. Mon père adore faire la cuisine.",
-      "von": 18.83,
-      "bis": 25.11
+      "von": 18.76,
+      "bis": 25.04
     },
     {
       "audio": 0,
       "sprecher": "garnier",
       "text": "Et pour le dessert, j’ai fait une tarte aux pommes.",
-      "von": 25.56,
-      "bis": 28.27
+      "von": 25.49,
+      "bis": 28.3
     },
     {
       "audio": 0,
       "sprecher": "jonas",
-      "text": "Hmm, super ! Est-ce que je peux vous aider ? Je peux mettre la table, ou faire la vaisselle après.",
-      "von": 28.72,
-      "bis": 35.24
+      "text": "Hmm, super ! Est-ce que je peux vous aider ? Je peux mettre la table, ou vous aider dans la cuisine après.",
+      "von": 28.75,
+      "bis": 36.15
     },
     {
       "audio": 0,
       "sprecher": "garnier",
       "text": "C’est gentil, Jonas. Tu peux apporter les verres, s’il te plaît ?",
-      "von": 35.69,
-      "bis": 39.65
+      "von": 36.6,
+      "bis": 40.55
     }
   ],
   "items": [
@@ -104,12 +104,12 @@
       ],
       "stelle": [
         0.6,
-        8.48
+        8.32
       ]
     },
     {
       "id": "e2",
-      "satz": "Il reprend du ___.",
+      "satz": "Il veut encore du ___.",
       "loesungen": [
         "pain"
       ],
@@ -117,8 +117,8 @@
         1
       ],
       "stelle": [
-        3.88,
-        8.48
+        3.72,
+        8.32
       ]
     },
     {
@@ -131,8 +131,8 @@
         2
       ],
       "stelle": [
-        8.93,
-        12.96
+        8.77,
+        12.82
       ]
     },
     {
@@ -145,8 +145,8 @@
         5
       ],
       "stelle": [
-        18.83,
-        25.11
+        18.76,
+        25.04
       ]
     },
     {
@@ -159,8 +159,8 @@
         6
       ],
       "stelle": [
-        25.56,
-        28.27
+        25.49,
+        28.3
       ]
     },
     {
@@ -173,8 +173,8 @@
         8
       ],
       "stelle": [
-        35.69,
-        39.65
+        36.6,
+        40.55
       ]
     }
   ],

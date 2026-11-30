@@ -3,7 +3,7 @@
   "lernjahr": 3,
   "einheit": "u1",
   "niveau": "A2+",
-  "status": "freigegeben",
+  "status": "entwurf",
   "audioquelle": "eigen",
   "format": "zuordnung",
   "titel": "Quatre annonces",
@@ -65,23 +65,23 @@
     {
       "audio": 0,
       "sprecher": "f",
-      "text": "Mesdames et messieurs, le TGV numéro 6214 à destination de Paris va partir avec quinze minutes de retard. Départ voie B. Merci de votre compréhension.",
+      "text": "Mesdames et messieurs, le train pour Paris de dix-huit heures douze va partir avec quinze minutes de retard. Nous sommes désolés.",
       "von": 0.6,
-      "bis": 10.91
+      "bis": 7.42
     },
     {
       "audio": 1,
       "sprecher": "m",
-      "text": "Prochain arrêt : Place de la Comédie. Pour la ligne deux, changez ici. Attention à la fermeture des portes.",
+      "text": "Prochain arrêt : Place de la Comédie. Pour la ligne deux, changez ici. Attention, les portes vont fermer.",
       "von": 0.6,
-      "bis": 7.76
+      "bis": 7.84
     },
     {
       "audio": 2,
       "sprecher": "f",
-      "text": "Votre attention, s’il vous plaît. Les passagers du vol pour Francfort sont priés de se présenter à la porte douze. Embarquement immédiat.",
+      "text": "Votre attention, s’il vous plaît. Les passagers de l’avion pour Francfort doivent aller tout de suite à la porte douze. L’avion part dans vingt minutes.",
       "von": 0.6,
-      "bis": 8.15
+      "bis": 8.08
     },
     {
       "audio": 3,
@@ -101,7 +101,7 @@
       ],
       "stelle": [
         0.6,
-        10.91
+        7.42
       ]
     },
     {
@@ -113,7 +113,7 @@
       ],
       "stelle": [
         0.6,
-        7.76
+        7.84
       ]
     },
     {
@@ -125,7 +125,7 @@
       ],
       "stelle": [
         0.6,
-        8.15
+        8.08
       ]
     },
     {

@@ -3,7 +3,7 @@
   "lernjahr": 3,
   "einheit": "u2",
   "niveau": "A2+",
-  "status": "freigegeben",
+  "status": "entwurf",
   "audioquelle": "eigen",
   "format": "zuordnung",
   "titel": "C’est quoi, un vrai ami ?",
@@ -77,21 +77,21 @@
       "sprecher": "clara",
       "text": "Pour moi, un vrai ami, c’est quelqu’un à qui je peux tout dire. L’année dernière, j’ai raconté un secret à une copine, et le lendemain, toute la classe le savait. Depuis, je fais très attention. Ma meilleure amie, elle, ne répète jamais rien.",
       "von": 0.6,
-      "bis": 14.53
+      "bis": 14.38
     },
     {
       "audio": 1,
       "sprecher": "yanis",
-      "text": "Moi, je n’aime pas les gens qui disent toujours oui. Mon meilleur pote, Sami, me dit franchement quand je fais une bêtise. Une fois, il m’a dit que ma nouvelle coupe de cheveux était horrible. J’étais vexé, mais il avait raison !",
+      "text": "Moi, je n’aime pas les gens qui disent toujours oui. Mon meilleur pote, Sami, me dit toujours la vérité, même quand ce n’est pas sympa. Une fois, il m’a dit que ma nouvelle coupe de cheveux était horrible. J’ai été un peu triste, mais il a eu raison !",
       "von": 0.6,
-      "bis": 12.24
+      "bis": 15.2
     },
     {
       "audio": 2,
       "sprecher": "zoe",
-      "text": "Un vrai ami, c’est quelqu’un qui est là quand ça ne va pas. Quand mes parents se sont séparés, j’étais très triste. Ma copine Lina venait chez moi tous les jours après les cours. On ne parlait pas beaucoup, mais elle était là.",
+      "text": "Un vrai ami, c’est quelqu’un qui est là quand ça ne va pas. Quand mes parents ont divorcé, j’ai été très triste. Ma copine Lina venait chez moi tous les jours après les cours. On ne parlait pas beaucoup, mais elle était là.",
       "von": 0.6,
-      "bis": 11.9
+      "bis": 11.76
     },
     {
       "audio": 3,
@@ -111,7 +111,7 @@
       ],
       "stelle": [
         0.6,
-        14.53
+        14.38
       ]
     },
     {
@@ -123,7 +123,7 @@
       ],
       "stelle": [
         0.6,
-        12.24
+        15.2
       ]
     },
     {
@@ -135,7 +135,7 @@
       ],
       "stelle": [
         0.6,
-        11.9
+        11.76
       ]
     },
     {

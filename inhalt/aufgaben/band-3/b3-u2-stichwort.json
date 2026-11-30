@@ -3,7 +3,7 @@
   "lernjahr": 3,
   "einheit": "u2",
   "niveau": "A2+",
-  "status": "freigegeben",
+  "status": "entwurf",
   "audioquelle": "eigen",
   "format": "stichwort",
   "titel": "Un message vocal",
@@ -39,13 +39,13 @@
       "sprecher": "lea",
       "text": "Salut Malo, c’est Léa ! Tu ne réponds pas, alors je te laisse un message. C’est super important, et c’est secret !",
       "von": 6.45,
-      "bis": 13.6
+      "bis": 13.74
     },
     {
       "audio": 0,
       "sprecher": "lea",
       "text": "Samedi prochain, c’est l’anniversaire d’Emma. Elle a seize ans, et on lui prépare une fête surprise.",
-      "von": 13.9,
+      "von": 14.04,
       "bis": 19.61
     },
     {
@@ -53,35 +53,35 @@
       "sprecher": "lea",
       "text": "La fête commence à sept heures et demie, chez mon oncle. Il a un grand jardin. L’adresse, c’est quatorze, rue des Mouettes. Je répète : quatorze, rue des Mouettes.",
       "von": 19.91,
-      "bis": 29.16
+      "bis": 29.39
     },
     {
       "audio": 0,
       "sprecher": "lea",
       "text": "Tout le monde apporte quelque chose à manger. Toi, tu peux faire une salade de pâtes ? Ta salade de pâtes, c’est toujours la meilleure !",
-      "von": 29.46,
-      "bis": 36.84
+      "von": 29.69,
+      "bis": 37.04
     },
     {
       "audio": 0,
       "sprecher": "lea",
       "text": "Pour le cadeau, on veut offrir un appareil photo à Emma. Chacun donne huit euros. Tu peux me donner l’argent lundi, au lycée.",
-      "von": 37.14,
-      "bis": 44.15
+      "von": 37.34,
+      "bis": 44.4
     },
     {
       "audio": 0,
       "sprecher": "lea",
       "text": "Et surtout, attention : Emma ne doit rien savoir ! Tu ne dis rien, même si elle pose des questions, d’accord ?",
-      "von": 44.45,
-      "bis": 51.23
+      "von": 44.7,
+      "bis": 51.27
     },
     {
       "audio": 0,
       "sprecher": "lea",
-      "text": "Rappelle-moi ce soir, avant dix heures. Bisous, à plus !",
-      "von": 51.53,
-      "bis": 55.28
+      "text": "Appelle-moi ce soir, avant dix heures. Bisous, à plus !",
+      "von": 51.57,
+      "bis": 55.1
     }
   ],
   "items": [
@@ -97,7 +97,7 @@
         2
       ],
       "stelle": [
-        13.9,
+        14.04,
         19.61
       ]
     },
@@ -115,7 +115,7 @@
       ],
       "stelle": [
         19.91,
-        29.16
+        29.39
       ]
     },
     {
@@ -132,7 +132,7 @@
       ],
       "stelle": [
         19.91,
-        29.16
+        29.39
       ]
     },
     {
@@ -147,8 +147,8 @@
         4
       ],
       "stelle": [
-        29.46,
-        36.84
+        29.69,
+        37.04
       ]
     },
     {
@@ -163,13 +163,13 @@
         5
       ],
       "stelle": [
-        37.14,
-        44.15
+        37.34,
+        44.4
       ]
     },
     {
       "id": "s6",
-      "frage": "Avant quelle heure est-ce que Malo doit rappeler Léa ?",
+      "frage": "Avant quelle heure est-ce que Malo doit appeler Léa ?",
       "art": "uhrzeit",
       "loesungen": [
         "22 h",
@@ -180,8 +180,8 @@
         7
       ],
       "stelle": [
-        51.53,
-        55.28
+        51.57,
+        55.1
       ]
     }
   ]

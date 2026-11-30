@@ -3,7 +3,7 @@
   "lernjahr": 3,
   "einheit": "u1",
   "niveau": "A2+",
-  "status": "freigegeben",
+  "status": "entwurf",
   "audioquelle": "eigen",
   "format": "stichwort",
   "titel": "Perdu en ville",
@@ -39,63 +39,63 @@
       "sprecher": "ines",
       "text": "Quoi ? Tu es où, là ?",
       "von": 6.37,
-      "bis": 8.32
+      "bis": 8.22
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "Je ne sais pas… Il y a une grande place avec une fontaine et un cinéma.",
-      "von": 8.77,
-      "bis": 13.37
+      "von": 8.67,
+      "bis": 13.27
     },
     {
       "audio": 0,
       "sprecher": "ines",
       "text": "Ah, c’est sûrement la place de la Comédie. Ne bouge pas ! Ton portable a encore de la batterie ?",
-      "von": 13.82,
-      "bis": 19.34
+      "von": 13.72,
+      "bis": 19.25
     },
     {
       "audio": 0,
       "sprecher": "jonas",
-      "text": "Oui, mais seulement douze pour cent. Je n’ai pas mon chargeur.",
-      "von": 19.79,
-      "bis": 24.31
+      "text": "Oui, mais seulement douze pour cent.",
+      "von": 19.7,
+      "bis": 22.3
     },
     {
       "audio": 0,
       "sprecher": "ines",
       "text": "D’accord, alors on fait vite. Je finis le basket à cinq heures et quart. Je prends le tram, la ligne un, et j’arrive vers six heures moins le quart.",
-      "von": 24.76,
-      "bis": 32.77
+      "von": 22.75,
+      "bis": 30.58
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "Six heures moins le quart… OK. Je t’attends devant le cinéma ?",
-      "von": 33.22,
-      "bis": 38.78
+      "von": 31.03,
+      "bis": 36.59
     },
     {
       "audio": 0,
       "sprecher": "ines",
       "text": "Non, plutôt devant l’office de tourisme, c’est juste à côté.",
-      "von": 39.23,
-      "bis": 42.73
+      "von": 37.04,
+      "bis": 40.57
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "Bon, d’accord. Et mon groupe ?",
-      "von": 43.18,
-      "bis": 46.58
+      "von": 41.02,
+      "bis": 44.42
     },
     {
       "audio": 0,
       "sprecher": "ines",
-      "text": "J’écris un message à ton prof. Et toi, achète-toi une glace, ça va te calmer !",
-      "von": 47.03,
-      "bis": 51.85
+      "text": "J’écris un message à ton prof. Et toi, achète-toi une glace, ça va aller mieux !",
+      "von": 44.87,
+      "bis": 49.68
     }
   ],
   "items": [
@@ -112,8 +112,8 @@
         3
       ],
       "stelle": [
-        13.82,
-        19.34
+        13.72,
+        19.25
       ]
     },
     {
@@ -129,8 +129,8 @@
         4
       ],
       "stelle": [
-        19.79,
-        24.31
+        19.7,
+        22.3
       ]
     },
     {
@@ -148,8 +148,8 @@
         5
       ],
       "stelle": [
-        24.76,
-        32.77
+        22.75,
+        30.58
       ]
     },
     {
@@ -166,8 +166,8 @@
         5
       ],
       "stelle": [
-        24.76,
-        32.77
+        22.75,
+        30.58
       ]
     },
     {
@@ -185,8 +185,8 @@
         5
       ],
       "stelle": [
-        24.76,
-        32.77
+        22.75,
+        30.58
       ]
     },
     {
@@ -202,8 +202,8 @@
         7
       ],
       "stelle": [
-        39.23,
-        42.73
+        37.04,
+        40.57
       ]
     }
   ],
