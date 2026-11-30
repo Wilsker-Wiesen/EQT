@@ -1,0 +1,195 @@
+{
+  "id": "b3-u2-vrai-faux",
+  "lernjahr": 3,
+  "einheit": "u2",
+  "niveau": "A2",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "vrai_faux",
+  "titel": "Une nouvelle vie",
+  "situation": "Léa est nouvelle au lycée. Malo, un camarade de classe, lui pose des questions sur sa vie d’avant.",
+  "consigne": "Écoute le dialogue. Vrai, faux ou on ne sait pas ?",
+  "audio": [
+    {
+      "pfad": "audio/band-3/b3-u2-vrai-faux.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "lea",
+      "name": "Léa",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "malo",
+      "name": "Malo",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "mit_on_ne_sait_pas": true,
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "malo",
+      "text": "Alors, Léa, tu habites ici depuis quand ?",
+      "von": 0.6,
+      "bis": 3.76
+    },
+    {
+      "audio": 0,
+      "sprecher": "lea",
+      "text": "Depuis septembre. Avant, j’habitais à Paris, avec mes parents.",
+      "von": 4.21,
+      "bis": 8.22
+    },
+    {
+      "audio": 0,
+      "sprecher": "malo",
+      "text": "Et Paris, ça ne te manque pas ?",
+      "von": 8.67,
+      "bis": 11.03
+    },
+    {
+      "audio": 0,
+      "sprecher": "lea",
+      "text": "Si, un peu. À Paris, je sortais beaucoup. Le samedi, j’allais au cinéma avec mes copines, ou on se promenait au bord de la Seine. Ici, il y a seulement un petit cinéma !",
+      "von": 11.48,
+      "bis": 22.03
+    },
+    {
+      "audio": 0,
+      "sprecher": "malo",
+      "text": "Et ton collège, il était comment ?",
+      "von": 22.48,
+      "bis": 24.84
+    },
+    {
+      "audio": 0,
+      "sprecher": "lea",
+      "text": "Il était énorme : il y avait mille élèves. Tous les matins, je prenais le métro, et il était toujours plein. Maintenant, je vais au lycée à vélo. C’est beaucoup plus agréable !",
+      "von": 25.29,
+      "bis": 35.2
+    },
+    {
+      "audio": 0,
+      "sprecher": "malo",
+      "text": "Et tes amis de Paris ?",
+      "von": 35.65,
+      "bis": 37.53
+    },
+    {
+      "audio": 0,
+      "sprecher": "lea",
+      "text": "Ma meilleure amie, Sarah, m’appelle presque tous les soirs. Et pendant les vacances de Noël, elle vient chez moi. Je suis trop contente !",
+      "von": 37.98,
+      "bis": 45.39
+    },
+    {
+      "audio": 0,
+      "sprecher": "malo",
+      "text": "Pourquoi est-ce que vous avez déménagé ?",
+      "von": 45.84,
+      "bis": 48.36
+    },
+    {
+      "audio": 0,
+      "sprecher": "lea",
+      "text": "Ma mère a trouvé un nouveau travail à l’hôpital. Et mon père voulait quitter Paris depuis longtemps. Il dit toujours qu’il préfère la mer au métro !",
+      "von": 48.81,
+      "bis": 55.89
+    },
+    {
+      "audio": 0,
+      "sprecher": "malo",
+      "text": "Il a raison ! Et toi, qu’est-ce que tu préfères ?",
+      "von": 56.34,
+      "bis": 60.22
+    },
+    {
+      "audio": 0,
+      "sprecher": "lea",
+      "text": "Franchement ? Au début, je détestais ma nouvelle vie. Mais maintenant, j’ai des amis ici, comme toi. Alors ça va !",
+      "von": 60.67,
+      "bis": 67.7
+    }
+  ],
+  "items": [
+    {
+      "id": "v1",
+      "aussage": "Léa habite ici depuis septembre.",
+      "loesung": "vrai",
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        4.21,
+        8.22
+      ]
+    },
+    {
+      "id": "v2",
+      "aussage": "À Paris, Léa allait souvent au cinéma le samedi.",
+      "loesung": "vrai",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        11.48,
+        22.03
+      ]
+    },
+    {
+      "id": "v3",
+      "aussage": "À Paris, Léa allait au collège à vélo.",
+      "loesung": "faux",
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        25.29,
+        35.2
+      ]
+    },
+    {
+      "id": "v4",
+      "aussage": "Sarah vient chez Léa pendant les vacances d’été.",
+      "loesung": "faux",
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        37.98,
+        45.39
+      ]
+    },
+    {
+      "id": "v5",
+      "aussage": "Léa a un petit frère.",
+      "loesung": "on_ne_sait_pas"
+    },
+    {
+      "id": "v6",
+      "aussage": "Le père de Léa a trouvé un travail à l’hôpital.",
+      "loesung": "faux",
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        48.81,
+        55.89
+      ]
+    },
+    {
+      "id": "v7",
+      "aussage": "Aujourd’hui, Léa est plutôt contente de sa nouvelle vie.",
+      "loesung": "vrai",
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        60.67,
+        67.7
+      ]
+    }
+  ]
+}

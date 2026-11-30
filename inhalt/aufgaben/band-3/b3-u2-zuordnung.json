@@ -1,0 +1,154 @@
+{
+  "id": "b3-u2-zuordnung",
+  "lernjahr": 3,
+  "einheit": "u2",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "zuordnung",
+  "titel": "C’est quoi, un vrai ami ?",
+  "situation": "Pour le journal du lycée, quatre jeunes répondent à la question : « C’est quoi, un vrai ami ? »",
+  "consigne": "Écoute. Qu’est-ce qui est le plus important pour chaque personne ? Attention : il y a une phrase de trop.",
+  "audio": [
+    {
+      "pfad": "audio/band-3/b3-u2-zuordnung-1.mp3",
+      "titel": "Clara"
+    },
+    {
+      "pfad": "audio/band-3/b3-u2-zuordnung-2.mp3",
+      "titel": "Yanis"
+    },
+    {
+      "pfad": "audio/band-3/b3-u2-zuordnung-3.mp3",
+      "titel": "Zoé"
+    },
+    {
+      "pfad": "audio/band-3/b3-u2-zuordnung-4.mp3",
+      "titel": "Lucas"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "clara",
+      "name": "Clara",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "yanis",
+      "name": "Yanis",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "zoe",
+      "name": "Zoé",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "ziele": [
+    {
+      "id": "secret",
+      "text": "Un vrai ami garde mes secrets."
+    },
+    {
+      "id": "verite",
+      "text": "Un vrai ami me dit la vérité."
+    },
+    {
+      "id": "voisin",
+      "text": "Un vrai ami habite près de chez moi."
+    },
+    {
+      "id": "difficile",
+      "text": "Un vrai ami est là dans les moments difficiles."
+    },
+    {
+      "id": "passion",
+      "text": "Un vrai ami partage mes passions."
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "Pour moi, un vrai ami, c’est quelqu’un à qui je peux tout dire. L’année dernière, j’ai raconté un secret à une copine, et le lendemain, toute la classe le savait. Depuis, je fais très attention. Ma meilleure amie, elle, ne répète jamais rien.",
+      "von": 0.6,
+      "bis": 14.53
+    },
+    {
+      "audio": 1,
+      "sprecher": "yanis",
+      "text": "Moi, je n’aime pas les gens qui disent toujours oui. Mon meilleur pote, Sami, me dit franchement quand je fais une bêtise. Une fois, il m’a dit que ma nouvelle coupe de cheveux était horrible. J’étais vexé, mais il avait raison !",
+      "von": 0.6,
+      "bis": 12.24
+    },
+    {
+      "audio": 2,
+      "sprecher": "zoe",
+      "text": "Un vrai ami, c’est quelqu’un qui est là quand ça ne va pas. Quand mes parents se sont séparés, j’étais très triste. Ma copine Lina venait chez moi tous les jours après les cours. On ne parlait pas beaucoup, mais elle était là.",
+      "von": 0.6,
+      "bis": 11.9
+    },
+    {
+      "audio": 3,
+      "sprecher": "lucas",
+      "text": "Pour moi, c’est important d’aimer les mêmes choses. Avec Hugo, on fait du skate ensemble depuis l’âge de huit ans. On regarde les mêmes vidéos, on va aux mêmes compétitions. Le skate, c’est notre vie !",
+      "von": 0.6,
+      "bis": 12.24
+    }
+  ],
+  "items": [
+    {
+      "id": "a1",
+      "frage": "Clara",
+      "loesung": "secret",
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        14.53
+      ]
+    },
+    {
+      "id": "a2",
+      "frage": "Yanis",
+      "loesung": "verite",
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        0.6,
+        12.24
+      ]
+    },
+    {
+      "id": "a3",
+      "frage": "Zoé",
+      "loesung": "difficile",
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        0.6,
+        11.9
+      ]
+    },
+    {
+      "id": "a4",
+      "frage": "Lucas",
+      "loesung": "passion",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        0.6,
+        12.24
+      ]
+    }
+  ]
+}

@@ -1,0 +1,397 @@
+{
+  "id": "b3-u2-rien-ne-va-plus",
+  "lernjahr": 3,
+  "einheit": "u2",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Rien ne va plus",
+  "situation": "Léa et Malo sont les meilleurs amis du monde. Mais aujourd’hui, rien ne va plus.",
+  "consigne": "Écoute les deux documents et réponds aux questions.",
+  "audio": [
+    {
+      "pfad": "audio/band-3/b3-u2-rien-ne-va-plus-1.mp3",
+      "titel": "Document 1 : Dans la cour du lycée"
+    },
+    {
+      "pfad": "audio/band-3/b3-u2-rien-ne-va-plus-2.mp3",
+      "titel": "Document 2 : Un appel le soir"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "lea",
+      "name": "Léa",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "malo",
+      "name": "Malo",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "lea",
+      "text": "Malo ! Attends ! Il faut qu’on parle.",
+      "von": 0.6,
+      "bis": 3.42
+    },
+    {
+      "audio": 0,
+      "sprecher": "malo",
+      "text": "Salut, Léa. Qu’est-ce qu’il y a ? Tu as l’air énervée.",
+      "von": 3.87,
+      "bis": 8.55
+    },
+    {
+      "audio": 0,
+      "sprecher": "lea",
+      "text": "Énervée ? Je suis furieuse ! Ce matin, Hugo m’a demandé si c’est vrai que je veux quitter l’équipe de basket. Comment est-ce qu’il sait ça ?",
+      "von": 9.0,
+      "bis": 16.76
+    },
+    {
+      "audio": 0,
+      "sprecher": "malo",
+      "text": "Euh… je ne sais pas…",
+      "von": 17.21,
+      "bis": 19.97
+    },
+    {
+      "audio": 0,
+      "sprecher": "lea",
+      "text": "Malo ! Je t’ai raconté ça samedi. Seulement à toi ! Et je t’ai dit : c’est un secret.",
+      "von": 20.42,
+      "bis": 26.06
+    },
+    {
+      "audio": 0,
+      "sprecher": "malo",
+      "text": "Bon, d’accord. J’en ai parlé à Hugo. Mais juste à lui ! Il est dans l’équipe, et je pensais qu’il pouvait t’aider.",
+      "von": 26.51,
+      "bis": 34.39
+    },
+    {
+      "audio": 0,
+      "sprecher": "lea",
+      "text": "M’aider ? Maintenant, toute l’équipe le sait ! Et l’entraîneuse aussi. Elle veut me voir demain, après l’entraînement. Moi, je voulais d’abord en parler à mes parents.",
+      "von": 34.84,
+      "bis": 44.03
+    },
+    {
+      "audio": 0,
+      "sprecher": "malo",
+      "text": "Je suis désolé, Léa. Je ne voulais pas te faire de mal.",
+      "von": 44.48,
+      "bis": 48.6
+    },
+    {
+      "audio": 0,
+      "sprecher": "lea",
+      "text": "Tu dis toujours ça. La semaine dernière, tu as oublié notre rendez-vous au cinéma. Et maintenant, ça. Tu sais quoi ? Je n’ai plus envie de te parler. Laisse-moi tranquille !",
+      "von": 49.05,
+      "bis": 59.63
+    },
+    {
+      "audio": 0,
+      "sprecher": "malo",
+      "text": "Léa, attends ! … Léa !",
+      "von": 60.08,
+      "bis": 62.04
+    },
+    {
+      "audio": 1,
+      "sprecher": "lea",
+      "text": "Allô ?",
+      "von": 0.6,
+      "bis": 1.38
+    },
+    {
+      "audio": 1,
+      "sprecher": "malo",
+      "text": "Léa ? C’est Malo. S’il te plaît, ne raccroche pas !",
+      "von": 1.83,
+      "bis": 5.95
+    },
+    {
+      "audio": 1,
+      "sprecher": "lea",
+      "text": "… Bon. Je t’écoute. Deux minutes.",
+      "von": 6.4,
+      "bis": 9.08
+    },
+    {
+      "audio": 1,
+      "sprecher": "malo",
+      "text": "J’ai beaucoup réfléchi. Tu as raison : c’était ton secret, pas le mien. Je n’avais pas le droit d’en parler. Pardon.",
+      "von": 9.53,
+      "bis": 16.21
+    },
+    {
+      "audio": 1,
+      "sprecher": "lea",
+      "text": "Merci de le dire. Mais pourquoi est-ce que tu as fait ça ?",
+      "von": 16.66,
+      "bis": 19.92
+    },
+    {
+      "audio": 1,
+      "sprecher": "malo",
+      "text": "Hugo m’a dit que tu avais l’air triste à l’entraînement. Je voulais t’aider. C’était nul, je sais.",
+      "von": 20.37,
+      "bis": 26.17
+    },
+    {
+      "audio": 1,
+      "sprecher": "lea",
+      "text": "En fait, j’ai parlé à mes parents ce soir. Ils disent que c’est ma décision. J’arrête le basket après le tournoi de décembre. Je veux faire du théâtre.",
+      "von": 26.62,
+      "bis": 35.19
+    },
+    {
+      "audio": 1,
+      "sprecher": "malo",
+      "text": "Du théâtre ? Super ! Tu vas être géniale. Écoute, pour me faire pardonner, je t’invite au cinéma samedi. Et cette fois, je n’oublie pas : je mets trois alarmes sur mon portable !",
+      "von": 35.64,
+      "bis": 47.76
+    },
+    {
+      "audio": 1,
+      "sprecher": "lea",
+      "text": "Trois alarmes ? D’accord. Mais c’est moi qui choisis le film !",
+      "von": 48.21,
+      "bis": 52.29
+    },
+    {
+      "audio": 1,
+      "sprecher": "malo",
+      "text": "Promis. Et Léa… je ne répète plus jamais rien. Juré !",
+      "von": 52.74,
+      "bis": 58.54
+    },
+    {
+      "audio": 1,
+      "sprecher": "lea",
+      "text": "J’espère bien ! Bon, à demain, Malo.",
+      "von": 58.99,
+      "bis": 61.6
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : Dans la cour du lycée",
+      "frage": "Pourquoi est-ce que Léa est furieuse ?",
+      "optionen": [
+        "Malo a raconté son secret.",
+        "Malo a perdu son portable.",
+        "Malo ne veut plus jouer au basket.",
+        "Malo a oublié son anniversaire."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        2,
+        5
+      ],
+      "stelle": [
+        9.0,
+        34.39
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "qcm",
+      "frage": "Quel est le secret de Léa ?",
+      "optionen": [
+        "Elle est amoureuse d’Hugo.",
+        "Elle veut quitter l’équipe de basket.",
+        "Elle va déménager.",
+        "Elle a eu une mauvaise note."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        9.0,
+        16.76
+      ]
+    },
+    {
+      "id": "i3",
+      "typ": "vrai_faux",
+      "aussage": "Léa a raconté son secret à Malo samedi.",
+      "loesung": "vrai",
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        20.42,
+        26.06
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "stichwort",
+      "frage": "À qui est-ce que Malo a parlé du secret ?",
+      "art": "name",
+      "loesungen": [
+        "Hugo",
+        "à Hugo"
+      ],
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        26.51,
+        34.39
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "qcm_multi",
+      "frage": "Qui connaît maintenant le secret de Léa ? Coche les bonnes réponses.",
+      "optionen": [
+        "toute l’équipe",
+        "l’entraîneuse",
+        "les parents de Léa",
+        "le prof de sport"
+      ],
+      "loesung": [
+        0,
+        1
+      ],
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        34.84,
+        44.03
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "vrai_faux",
+      "aussage": "La semaine dernière, Malo a oublié un rendez-vous avec Léa.",
+      "loesung": "vrai",
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        49.05,
+        59.63
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "qcm",
+      "abschnitt": "Document 2 : Un appel le soir",
+      "frage": "Au début de l’appel, Léa …",
+      "optionen": [
+        "raccroche tout de suite.",
+        "accepte d’écouter Malo.",
+        "est très contente."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        12
+      ],
+      "stelle": [
+        6.4,
+        9.08
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "vrai_faux",
+      "aussage": "Malo pense que Léa a raison.",
+      "loesung": "vrai",
+      "zeilen": [
+        13
+      ],
+      "stelle": [
+        9.53,
+        16.21
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "qcm",
+      "frage": "Pourquoi est-ce que Malo a parlé à Hugo ?",
+      "optionen": [
+        "Il voulait aider Léa.",
+        "Il voulait se moquer de Léa.",
+        "Hugo lui a posé beaucoup de questions."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        15
+      ],
+      "stelle": [
+        20.37,
+        26.17
+      ]
+    },
+    {
+      "id": "i10",
+      "typ": "luecke_eingabe",
+      "satz": "Léa arrête le basket après le tournoi de ___.",
+      "loesungen": [
+        "décembre"
+      ],
+      "zeilen": [
+        16
+      ],
+      "stelle": [
+        26.62,
+        35.19
+      ]
+    },
+    {
+      "id": "i11",
+      "typ": "stichwort",
+      "frage": "Qu’est-ce que Léa veut faire à la place du basket ?",
+      "loesungen": [
+        "du théâtre",
+        "théâtre",
+        "faire du théâtre"
+      ],
+      "zeilen": [
+        16
+      ],
+      "stelle": [
+        26.62,
+        35.19
+      ]
+    },
+    {
+      "id": "i12",
+      "typ": "qcm_multi",
+      "frage": "Qu’est-ce que Malo promet ? Coche les bonnes réponses.",
+      "optionen": [
+        "Il invite Léa au cinéma.",
+        "Il met des alarmes sur son portable.",
+        "Il ne répète plus de secrets.",
+        "Il choisit le film.",
+        "Il arrête le basket."
+      ],
+      "loesung": [
+        0,
+        1,
+        2
+      ],
+      "zeilen": [
+        17,
+        19
+      ],
+      "stelle": [
+        35.64,
+        58.54
+      ]
+    }
+  ]
+}

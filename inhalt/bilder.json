@@ -130,5 +130,59 @@
     "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
     "lizenz": "CC BY 4.0",
     "titel": "Gâteau"
+  },
+  "bilder/twemoji/ile.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f3dd.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Île"
+  },
+  "bilder/twemoji/montagne.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/26f0.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Montagne"
+  },
+  "bilder/twemoji/desert.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f3dc.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Désert"
+  },
+  "bilder/twemoji/lettres.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/2709.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Lettre"
+  },
+  "bilder/twemoji/cle.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f511.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Clé"
+  },
+  "bilder/twemoji/carte.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f5fa.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Carte"
+  },
+  "bilder/twemoji/chien.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f415.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Chien"
+  },
+  "bilder/twemoji/bd.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f4ac.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Bulle de BD"
+  },
+  "bilder/twemoji/loupe.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f50d.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Loupe"
   }
 }

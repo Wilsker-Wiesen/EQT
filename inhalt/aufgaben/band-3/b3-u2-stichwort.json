@@ -1,0 +1,188 @@
+{
+  "id": "b3-u2-stichwort",
+  "lernjahr": 3,
+  "einheit": "u2",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "stichwort",
+  "titel": "Un message vocal",
+  "situation": "Malo ne répond pas au téléphone. Léa lui laisse un message.",
+  "consigne": "Écoute le message et note les informations.",
+  "audio": [
+    {
+      "pfad": "audio/band-3/b3-u2-stichwort.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "lea",
+      "name": "Léa",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "repondeur",
+      "name": "Répondeur de Malo",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "repondeur",
+      "text": "Salut, c’est Malo ! Je ne suis pas là. Laisse-moi un message après le bip !",
+      "von": 0.6,
+      "bis": 6.0
+    },
+    {
+      "audio": 0,
+      "sprecher": "lea",
+      "text": "Salut Malo, c’est Léa ! Tu ne réponds pas, alors je te laisse un message. C’est super important, et c’est secret !",
+      "von": 6.45,
+      "bis": 13.6
+    },
+    {
+      "audio": 0,
+      "sprecher": "lea",
+      "text": "Samedi prochain, c’est l’anniversaire d’Emma. Elle a seize ans, et on lui prépare une fête surprise.",
+      "von": 13.9,
+      "bis": 19.61
+    },
+    {
+      "audio": 0,
+      "sprecher": "lea",
+      "text": "La fête commence à sept heures et demie, chez mon oncle. Il a un grand jardin. L’adresse, c’est quatorze, rue des Mouettes. Je répète : quatorze, rue des Mouettes.",
+      "von": 19.91,
+      "bis": 29.16
+    },
+    {
+      "audio": 0,
+      "sprecher": "lea",
+      "text": "Tout le monde apporte quelque chose à manger. Toi, tu peux faire une salade de pâtes ? Ta salade de pâtes, c’est toujours la meilleure !",
+      "von": 29.46,
+      "bis": 36.84
+    },
+    {
+      "audio": 0,
+      "sprecher": "lea",
+      "text": "Pour le cadeau, on veut offrir un appareil photo à Emma. Chacun donne huit euros. Tu peux me donner l’argent lundi, au lycée.",
+      "von": 37.14,
+      "bis": 44.15
+    },
+    {
+      "audio": 0,
+      "sprecher": "lea",
+      "text": "Et surtout, attention : Emma ne doit rien savoir ! Tu ne dis rien, même si elle pose des questions, d’accord ?",
+      "von": 44.45,
+      "bis": 51.23
+    },
+    {
+      "audio": 0,
+      "sprecher": "lea",
+      "text": "Rappelle-moi ce soir, avant dix heures. Bisous, à plus !",
+      "von": 51.53,
+      "bis": 55.28
+    }
+  ],
+  "items": [
+    {
+      "id": "s1",
+      "frage": "Pour qui est la fête ?",
+      "art": "name",
+      "loesungen": [
+        "Emma",
+        "pour Emma"
+      ],
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        13.9,
+        19.61
+      ]
+    },
+    {
+      "id": "s2",
+      "frage": "À quelle heure est-ce que la fête commence ?",
+      "art": "uhrzeit",
+      "loesungen": [
+        "19 h 30",
+        "7 h 30",
+        "sept heures et demie"
+      ],
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        19.91,
+        29.16
+      ]
+    },
+    {
+      "id": "s3",
+      "frage": "Quelle est l’adresse de l’oncle ?",
+      "art": "ort",
+      "loesungen": [
+        "14 rue des Mouettes",
+        "14, rue des Mouettes",
+        "quatorze rue des Mouettes"
+      ],
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        19.91,
+        29.16
+      ]
+    },
+    {
+      "id": "s4",
+      "frage": "Qu’est-ce que Malo doit apporter ?",
+      "loesungen": [
+        "une salade de pâtes",
+        "salade de pâtes",
+        "des pâtes"
+      ],
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        29.46,
+        36.84
+      ]
+    },
+    {
+      "id": "s5",
+      "frage": "Combien d’euros est-ce que Malo donne pour le cadeau ?",
+      "art": "zahl",
+      "loesungen": [
+        "8",
+        "huit"
+      ],
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        37.14,
+        44.15
+      ]
+    },
+    {
+      "id": "s6",
+      "frage": "Avant quelle heure est-ce que Malo doit rappeler Léa ?",
+      "art": "uhrzeit",
+      "loesungen": [
+        "22 h",
+        "10 h",
+        "dix heures"
+      ],
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        51.53,
+        55.28
+      ]
+    }
+  ]
+}
