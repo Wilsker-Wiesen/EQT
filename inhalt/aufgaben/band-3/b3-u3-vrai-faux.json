@@ -1,0 +1,223 @@
+{
+  "id": "b3-u3-vrai-faux",
+  "lernjahr": 3,
+  "einheit": "u3",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "vrai_faux",
+  "titel": "Un engagement pendant l’échange",
+  "situation": "Inès est rentrée de son échange chez Jonas, en Allemagne. Son petit frère Hugo lui pose des questions.",
+  "consigne": "Écoute le dialogue. Vrai, faux ou on ne sait pas ?",
+  "audio": [
+    {
+      "pfad": "audio/band-3/b3-u3-vrai-faux.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "ines",
+      "name": "Inès",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "hugo",
+      "name": "Hugo",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "mit_on_ne_sait_pas": true,
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Inès, raconte ! C’était comment, en Allemagne ?",
+      "von": 0.6,
+      "bis": 5.04
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Génial ! Mais tu sais, je ne me suis pas seulement amusée. Avec Jonas, j’ai aussi travaillé comme bénévole.",
+      "von": 5.49,
+      "bis": 11.83
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Bénévole ? Ça veut dire quoi ?",
+      "von": 12.28,
+      "bis": 14.8
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Ça veut dire qu’on aide les autres, mais on ne gagne pas d’argent. Jonas fait ça depuis deux ans, tous les samedis.",
+      "von": 15.25,
+      "bis": 21.2
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Et qu’est-ce qu’il fait ?",
+      "von": 21.65,
+      "bis": 23.37
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Il est dans une association. Le matin, les bénévoles vont dans les supermarchés. Ils prennent la nourriture que les magasins ne peuvent plus vendre : du pain, des fruits, des légumes…",
+      "von": 23.82,
+      "bis": 33.76
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Et après ?",
+      "von": 34.21,
+      "bis": 35.77
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "L’après-midi, ils donnent la nourriture aux familles pauvres du quartier. Il y a beaucoup de familles avec des enfants, et aussi des personnes âgées.",
+      "von": 36.22,
+      "bis": 43.49
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Et toi, qu’est-ce que tu as fait ?",
+      "von": 43.94,
+      "bis": 46.14
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Moi, j’ai préparé des sacs avec des fruits et des légumes. Au début, j’étais un peu timide, parce que je ne parle pas très bien allemand. Mais les gens étaient très gentils. Une vieille dame m’a même parlé en français !",
+      "von": 46.59,
+      "bis": 57.9
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Trop bien ! Et c’était beaucoup de travail ?",
+      "von": 58.35,
+      "bis": 61.75
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Oui, on a travaillé six heures ! Le soir, je me suis couchée à neuf heures.",
+      "von": 62.2,
+      "bis": 66.61
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Neuf heures ? Comme moi !",
+      "von": 67.06,
+      "bis": 69.5
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Ha ha ! Mais tu sais quoi ? Ici aussi, à Montpellier, il y a des associations comme ça. Je me suis informée sur Internet hier soir. Je veux commencer en avril.",
+      "von": 69.95,
+      "bis": 79.34
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Je peux venir avec toi ?",
+      "von": 79.79,
+      "bis": 81.59
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Tu es encore un peu jeune. Mais on peut demander !",
+      "von": 82.04,
+      "bis": 84.85
+    }
+  ],
+  "items": [
+    {
+      "id": "v1",
+      "aussage": "Jonas est bénévole depuis deux ans.",
+      "loesung": "vrai",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        15.25,
+        21.2
+      ]
+    },
+    {
+      "id": "v2",
+      "aussage": "Les bénévoles gagnent un peu d’argent.",
+      "loesung": "faux",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        15.25,
+        21.2
+      ]
+    },
+    {
+      "id": "v3",
+      "aussage": "Le matin, les bénévoles vont dans les supermarchés.",
+      "loesung": "vrai",
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        23.82,
+        33.76
+      ]
+    },
+    {
+      "id": "v4",
+      "aussage": "L’association donne la nourriture aux écoles du quartier.",
+      "loesung": "faux",
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        36.22,
+        43.49
+      ]
+    },
+    {
+      "id": "v5",
+      "aussage": "Une vieille dame a parlé français avec Inès.",
+      "loesung": "vrai",
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        46.59,
+        57.9
+      ]
+    },
+    {
+      "id": "v6",
+      "aussage": "Jonas veut venir à Montpellier en avril.",
+      "loesung": "on_ne_sait_pas"
+    },
+    {
+      "id": "v7",
+      "aussage": "Inès veut aussi être bénévole à Montpellier.",
+      "loesung": "vrai",
+      "zeilen": [
+        13
+      ],
+      "stelle": [
+        69.95,
+        79.34
+      ]
+    }
+  ]
+}

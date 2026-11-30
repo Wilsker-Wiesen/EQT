@@ -1,0 +1,210 @@
+{
+  "id": "b3-u3-qcm-multi",
+  "lernjahr": 3,
+  "einheit": "u3",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "qcm_multi",
+  "titel": "Nouvelle bénévole",
+  "situation": "C’est dimanche. Jade est bénévole à « Coup de main » pour la première fois. Karim lui explique tout.",
+  "consigne": "Écoute le dialogue. Coche toutes les bonnes réponses.",
+  "audio": [
+    {
+      "pfad": "audio/band-3/b3-u3-qcm-multi.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "jade",
+      "name": "Jade",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "karim",
+      "name": "Karim",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "karim",
+      "text": "Bonjour ! Tu es Jade, c’est ça ? Bienvenue à « Coup de main » !",
+      "von": 0.6,
+      "bis": 5.52
+    },
+    {
+      "audio": 0,
+      "sprecher": "jade",
+      "text": "Bonjour ! Oui, c’est moi. C’est mon premier jour, je suis un peu stressée.",
+      "von": 5.97,
+      "bis": 10.92
+    },
+    {
+      "audio": 0,
+      "sprecher": "karim",
+      "text": "Pas de problème. Au début, tout le monde se sent comme ça ! Alors, le dimanche, on prépare un repas pour trente personnes âgées du quartier. Ce matin, tu travailles à la cuisine, avec Paul et moi.",
+      "von": 11.37,
+      "bis": 23.25
+    },
+    {
+      "audio": 0,
+      "sprecher": "jade",
+      "text": "D’accord. Qu’est-ce que je dois faire ?",
+      "von": 23.7,
+      "bis": 26.01
+    },
+    {
+      "audio": 0,
+      "sprecher": "karim",
+      "text": "D’abord, tu laves les légumes et tu prépares la salade. Après, à midi, tu mets la table avec Paul.",
+      "von": 26.46,
+      "bis": 32.74
+    },
+    {
+      "audio": 0,
+      "sprecher": "jade",
+      "text": "Et pendant le repas ?",
+      "von": 33.19,
+      "bis": 34.42
+    },
+    {
+      "audio": 0,
+      "sprecher": "karim",
+      "text": "Pendant le repas, tu peux t’asseoir à table avec les personnes âgées et parler avec elles. C’est très important pour elles : beaucoup habitent seules et ne parlent à personne pendant la semaine.",
+      "von": 34.87,
+      "bis": 45.31
+    },
+    {
+      "audio": 0,
+      "sprecher": "jade",
+      "text": "Ça, c’est facile, j’adore parler ! Et après le repas ?",
+      "von": 45.76,
+      "bis": 49.38
+    },
+    {
+      "audio": 0,
+      "sprecher": "karim",
+      "text": "Après, on débarrasse la table, et tout le monde fait la vaisselle ensemble. Vers trois heures, on a fini.",
+      "von": 49.83,
+      "bis": 55.71
+    },
+    {
+      "audio": 0,
+      "sprecher": "jade",
+      "text": "Super. Merci, Karim ! Je me sens déjà mieux.",
+      "von": 56.16,
+      "bis": 60.08
+    }
+  ],
+  "items": [
+    {
+      "id": "m1",
+      "frage": "Avec qui est-ce que Jade travaille à la cuisine ?",
+      "optionen": [
+        "avec Karim",
+        "avec Paul",
+        "avec Camille",
+        "avec monsieur Benali"
+      ],
+      "loesung": [
+        0,
+        1
+      ],
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        11.37,
+        23.25
+      ]
+    },
+    {
+      "id": "m2",
+      "frage": "Qu’est-ce que Jade fait avant le repas ?",
+      "optionen": [
+        "Elle lave les légumes.",
+        "Elle fait les courses.",
+        "Elle prépare la salade.",
+        "Elle met la table.",
+        "Elle prépare le dessert."
+      ],
+      "loesung": [
+        0,
+        2,
+        3
+      ],
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        26.46,
+        32.74
+      ]
+    },
+    {
+      "id": "m3",
+      "frage": "Qu’est-ce que Jade peut faire pendant le repas ?",
+      "optionen": [
+        "Elle mange avec les personnes âgées.",
+        "Elle fait des photos.",
+        "Elle parle avec les personnes âgées.",
+        "Elle joue de la musique."
+      ],
+      "loesung": [
+        0,
+        2
+      ],
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        34.87,
+        45.31
+      ]
+    },
+    {
+      "id": "m4",
+      "frage": "Pourquoi est-ce que le repas est important pour les personnes âgées ?",
+      "optionen": [
+        "Elles n’ont pas d’argent.",
+        "Beaucoup habitent seules.",
+        "Elles n’ont pas de cuisine.",
+        "Elles ne parlent à personne pendant la semaine."
+      ],
+      "loesung": [
+        1,
+        3
+      ],
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        34.87,
+        45.31
+      ]
+    },
+    {
+      "id": "m5",
+      "frage": "Qu’est-ce qu’on fait après le repas ?",
+      "optionen": [
+        "On passe l’aspirateur.",
+        "On débarrasse la table.",
+        "On fait la vaisselle.",
+        "On fait une promenade."
+      ],
+      "loesung": [
+        1,
+        2
+      ],
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        49.83,
+        55.71
+      ]
+    }
+  ]
+}

@@ -1,0 +1,476 @@
+{
+  "id": "b3-u3-ils-s-engagent",
+  "lernjahr": 3,
+  "einheit": "u3",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Ils s’engagent",
+  "situation": "Dans l’émission « Jeunes et solidaires », Camille parle avec Nathan. Il est bénévole dans un refuge pour animaux. Un refuge, c’est une maison pour les animaux qui n’ont pas de famille. Le samedi après, Camille va au refuge avec lui.",
+  "consigne": "Écoute les deux documents et réponds aux questions.",
+  "audio": [
+    {
+      "pfad": "audio/band-3/b3-u3-ils-s-engagent-1.mp3",
+      "titel": "Document 1 : L’émission « Jeunes et solidaires »"
+    },
+    {
+      "pfad": "audio/band-3/b3-u3-ils-s-engagent-2.mp3",
+      "titel": "Document 2 : Un samedi matin au refuge"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "nathan",
+      "name": "Nathan",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "camille",
+      "text": "Bonjour et bienvenue dans « Jeunes et solidaires », l’émission sur les jeunes qui s’engagent ! Aujourd’hui, mon invité s’appelle Nathan. Il a seize ans et il est bénévole dans un refuge pour animaux. Bonjour, Nathan !",
+      "von": 0.6,
+      "bis": 13.45
+    },
+    {
+      "audio": 0,
+      "sprecher": "nathan",
+      "text": "Bonjour, Camille !",
+      "von": 13.9,
+      "bis": 16.1
+    },
+    {
+      "audio": 0,
+      "sprecher": "camille",
+      "text": "Nathan, explique-nous : un refuge, qu’est-ce que c’est ?",
+      "von": 16.55,
+      "bis": 20.28
+    },
+    {
+      "audio": 0,
+      "sprecher": "nathan",
+      "text": "C’est une maison pour les animaux qui n’ont pas de famille. Au refuge des Collines, il y a surtout des chiens et des chats, mais aussi des lapins. En ce moment, nous avons quarante chiens !",
+      "von": 20.73,
+      "bis": 30.69
+    },
+    {
+      "audio": 0,
+      "sprecher": "camille",
+      "text": "Quarante ! Et pourquoi est-ce que ces animaux n’ont pas de famille ?",
+      "von": 31.14,
+      "bis": 34.69
+    },
+    {
+      "audio": 0,
+      "sprecher": "nathan",
+      "text": "Souvent, les gens achètent un petit chien pour Noël. Il est mignon. Mais après quelques mois, il est grand, il fait du bruit, il coûte cher… et la famille ne le veut plus. C’est triste.",
+      "von": 35.14,
+      "bis": 46.62
+    },
+    {
+      "audio": 0,
+      "sprecher": "camille",
+      "text": "Depuis quand est-ce que tu es bénévole ?",
+      "von": 47.07,
+      "bis": 49.01
+    },
+    {
+      "audio": 0,
+      "sprecher": "nathan",
+      "text": "Depuis un an et demi. Au début, je venais seulement pendant les vacances. Maintenant, je viens le mercredi après-midi et le samedi matin.",
+      "von": 49.46,
+      "bis": 57.9
+    },
+    {
+      "audio": 0,
+      "sprecher": "camille",
+      "text": "Et qu’est-ce que tu fais là-bas ?",
+      "von": 58.35,
+      "bis": 59.8
+    },
+    {
+      "audio": 0,
+      "sprecher": "nathan",
+      "text": "Le samedi matin, je promène les chiens. C’est ma tâche préférée ! Le mercredi, je nettoie la salle des chats et je leur donne à manger.",
+      "von": 60.25,
+      "bis": 68.45
+    },
+    {
+      "audio": 0,
+      "sprecher": "camille",
+      "text": "Tu as un animal préféré au refuge ?",
+      "von": 68.9,
+      "bis": 71.25
+    },
+    {
+      "audio": 0,
+      "sprecher": "nathan",
+      "text": "Oui, c’est Rocky, un vieux chien noir. Il a douze ans. Les familles ne veulent pas de vieux chiens… alors je passe beaucoup de temps avec lui.",
+      "von": 71.7,
+      "bis": 80.14
+    },
+    {
+      "audio": 0,
+      "sprecher": "camille",
+      "text": "Pourquoi est-ce que c’est important pour toi ?",
+      "von": 80.59,
+      "bis": 82.61
+    },
+    {
+      "audio": 0,
+      "sprecher": "nathan",
+      "text": "Au refuge, je me sens bien. Avec les animaux, j’oublie le stress du lycée. Et j’ai appris beaucoup de choses. Plus tard, je veux travailler avec les animaux.",
+      "von": 83.06,
+      "bis": 92.86
+    },
+    {
+      "audio": 1,
+      "sprecher": "nathan",
+      "text": "Salut Camille ! Tu es venue ! Bienvenue au refuge !",
+      "von": 0.6,
+      "bis": 5.68
+    },
+    {
+      "audio": 1,
+      "sprecher": "camille",
+      "text": "Salut Nathan ! Après l’émission, j’ai eu envie d’essayer. Alors, qu’est-ce qu’on fait ?",
+      "von": 6.13,
+      "bis": 11.59
+    },
+    {
+      "audio": 1,
+      "sprecher": "nathan",
+      "text": "D’abord, tu dois parler à Martine. C’est la responsable du refuge. Elle explique à tous les nouveaux ce qui est important.",
+      "von": 12.04,
+      "bis": 19.04
+    },
+    {
+      "audio": 1,
+      "sprecher": "camille",
+      "text": "Il y a beaucoup de choses à savoir ?",
+      "von": 19.49,
+      "bis": 21.33
+    },
+    {
+      "audio": 1,
+      "sprecher": "nathan",
+      "text": "Trois choses importantes. Un : on ne donne jamais à manger aux animaux sans demander. Deux : on ne promène jamais deux chiens en même temps. Trois : on se lave les mains après chaque animal.",
+      "von": 21.78,
+      "bis": 34.62
+    },
+    {
+      "audio": 1,
+      "sprecher": "camille",
+      "text": "D’accord. J’ai mis des vieux vêtements, c’est bien ?",
+      "von": 35.07,
+      "bis": 38.08
+    },
+    {
+      "audio": 1,
+      "sprecher": "nathan",
+      "text": "Parfait ! Et tu as pris des gants ? Pour nettoyer, c’est mieux.",
+      "von": 38.53,
+      "bis": 43.45
+    },
+    {
+      "audio": 1,
+      "sprecher": "camille",
+      "text": "Oui, ils sont dans mon sac.",
+      "von": 43.9,
+      "bis": 45.58
+    },
+    {
+      "audio": 1,
+      "sprecher": "nathan",
+      "text": "Super. Ce matin, on promène les chiens au bord de la rivière. Toi, tu prends Rocky : il est très calme. Moi, je prends Max. Il est jeune et il ne s’arrête jamais !",
+      "von": 46.03,
+      "bis": 57.19
+    },
+    {
+      "audio": 1,
+      "sprecher": "camille",
+      "text": "Oh, il est trop mignon, Rocky ! Mais il a l’air un peu triste.",
+      "von": 57.64,
+      "bis": 61.32
+    },
+    {
+      "audio": 1,
+      "sprecher": "nathan",
+      "text": "Il est surtout fatigué. On ne marche pas vite avec lui. Une heure, pas plus.",
+      "von": 61.77,
+      "bis": 67.49
+    },
+    {
+      "audio": 1,
+      "sprecher": "camille",
+      "text": "Nathan, j’ai une idée. Dans notre émission, on peut demander : « Qui veut donner une famille à Rocky ? »",
+      "von": 67.94,
+      "bis": 73.43
+    },
+    {
+      "audio": 1,
+      "sprecher": "nathan",
+      "text": "C’est génial comme idée ! On peut aussi mettre une photo de lui sur le site du lycée.",
+      "von": 73.88,
+      "bis": 79.44
+    },
+    {
+      "audio": 1,
+      "sprecher": "camille",
+      "text": "Et moi, samedi prochain, je viens encore. J’ai vraiment aimé ce matin !",
+      "von": 79.89,
+      "bis": 84.69
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "qcm_multi",
+      "abschnitt": "Document 1 : L’émission « Jeunes et solidaires »",
+      "frage": "Quels animaux est-ce qu’il y a au refuge ? Coche les bonnes images.",
+      "optionen": [
+        "des chiens",
+        "des chevaux",
+        "des chats",
+        "des oiseaux",
+        "des lapins"
+      ],
+      "bilder": [
+        "bilder/twemoji/chien.svg",
+        "bilder/twemoji/cheval.svg",
+        "bilder/twemoji/chat.svg",
+        "bilder/twemoji/oiseau.svg",
+        "bilder/twemoji/lapin.svg"
+      ],
+      "loesung": [
+        0,
+        2,
+        4
+      ],
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        20.73,
+        30.69
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "stichwort",
+      "frage": "Combien de chiens est-ce qu’il y a au refuge en ce moment ?",
+      "art": "zahl",
+      "loesungen": [
+        "40",
+        "quarante"
+      ],
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        20.73,
+        30.69
+      ]
+    },
+    {
+      "id": "i3",
+      "typ": "qcm",
+      "frage": "Pourquoi est-ce que beaucoup de chiens arrivent au refuge ?",
+      "optionen": [
+        "Ils sont malades.",
+        "Les familles ne les veulent plus.",
+        "Ils sont perdus dans la rue."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        35.14,
+        46.62
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "vrai_faux",
+      "aussage": "Nathan est bénévole depuis un an et demi.",
+      "loesung": "vrai",
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        49.46,
+        57.9
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "qcm",
+      "frage": "Qu’est-ce que Nathan fait le samedi matin ?",
+      "optionen": [
+        "Il donne à manger aux chats.",
+        "Il répare des vélos.",
+        "Il promène les chiens.",
+        "Il lit des livres aux enfants."
+      ],
+      "bilder": [
+        "bilder/twemoji/chat.svg",
+        "bilder/twemoji/velo.svg",
+        "bilder/twemoji/chien.svg",
+        "bilder/twemoji/livre.svg"
+      ],
+      "loesung": 2,
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        60.25,
+        68.45
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "stichwort",
+      "frage": "Comment s’appelle le chien préféré de Nathan ?",
+      "art": "name",
+      "loesungen": [
+        "Rocky"
+      ],
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        71.7,
+        80.14
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "qcm_multi",
+      "frage": "Pourquoi est-ce que le refuge est important pour Nathan ? Coche les bonnes réponses.",
+      "optionen": [
+        "Il se sent bien.",
+        "Il gagne un peu d’argent.",
+        "Il oublie le stress du lycée.",
+        "Il a appris beaucoup de choses.",
+        "Il a trouvé un chien pour sa famille."
+      ],
+      "loesung": [
+        0,
+        2,
+        3
+      ],
+      "zeilen": [
+        13
+      ],
+      "stelle": [
+        83.06,
+        92.86
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "qcm",
+      "abschnitt": "Document 2 : Un samedi matin au refuge",
+      "frage": "Qui est Martine ?",
+      "optionen": [
+        "la mère de Nathan",
+        "la responsable du refuge",
+        "une journaliste"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        16
+      ],
+      "stelle": [
+        12.04,
+        19.04
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "qcm_multi",
+      "frage": "Qu’est-ce qui est important au refuge ? Coche les bonnes réponses.",
+      "optionen": [
+        "On ne donne pas à manger aux animaux sans demander.",
+        "On ne parle pas aux chiens.",
+        "On ne promène pas deux chiens en même temps.",
+        "On se lave les mains après chaque animal.",
+        "On vient toujours avec ses parents."
+      ],
+      "loesung": [
+        0,
+        2,
+        3
+      ],
+      "zeilen": [
+        18
+      ],
+      "stelle": [
+        21.78,
+        34.62
+      ]
+    },
+    {
+      "id": "i10",
+      "typ": "qcm",
+      "frage": "Qu’est-ce que Camille a dans son sac ?",
+      "optionen": [
+        "une casquette",
+        "un parapluie",
+        "des chaussures",
+        "des gants"
+      ],
+      "bilder": [
+        "bilder/twemoji/casquette.svg",
+        "bilder/twemoji/parapluie.svg",
+        "bilder/twemoji/chaussures.svg",
+        "bilder/twemoji/gants.svg"
+      ],
+      "loesung": 3,
+      "zeilen": [
+        21
+      ],
+      "stelle": [
+        43.9,
+        45.58
+      ]
+    },
+    {
+      "id": "i11",
+      "typ": "luecke_eingabe",
+      "satz": "Camille veut trouver une ___ pour Rocky.",
+      "loesungen": [
+        "famille",
+        "nouvelle famille"
+      ],
+      "zeilen": [
+        25
+      ],
+      "stelle": [
+        67.94,
+        73.43
+      ]
+    },
+    {
+      "id": "i12",
+      "typ": "vrai_faux",
+      "aussage": "Camille ne veut pas revenir au refuge.",
+      "loesung": "faux",
+      "zeilen": [
+        27
+      ],
+      "stelle": [
+        79.89,
+        84.69
+      ]
+    }
+  ]
+}

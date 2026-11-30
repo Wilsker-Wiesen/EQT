@@ -1,0 +1,453 @@
+{
+  "id": "b3-u3-un-job-pour-l-ete",
+  "lernjahr": 3,
+  "einheit": "u3",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Un petit boulot pour l’été ?",
+  "situation": "Dans le podcast « Ados et argent », Thomas Lambert explique ce que les jeunes ont le droit de faire quand ils veulent travailler. Après, Théo parle de ses idées avec Zoé.",
+  "consigne": "Écoute les deux documents et réponds aux questions.",
+  "audio": [
+    {
+      "pfad": "audio/band-3/b3-u3-un-job-pour-l-ete-1.mp3",
+      "titel": "Document 1 : Le podcast « Ados et argent »"
+    },
+    {
+      "pfad": "audio/band-3/b3-u3-un-job-pour-l-ete-2.mp3",
+      "titel": "Document 2 : Théo a besoin d’argent"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "elodie",
+      "name": "Élodie",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "lambert",
+      "name": "Thomas Lambert",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "zoe",
+      "name": "Zoé",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "theo",
+      "name": "Théo",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "elodie",
+      "text": "Bonjour à tous et bienvenue dans « Ados et argent » ! Beaucoup de jeunes veulent gagner un peu d’argent pendant les vacances. Mais à quel âge est-ce qu’on peut travailler ? Et qu’est-ce qu’on a le droit de faire ? Pour répondre, j’ai invité Thomas Lambert. Il aide les jeunes à trouver un petit boulot.",
+      "von": 0.6,
+      "bis": 15.82
+    },
+    {
+      "audio": 0,
+      "sprecher": "lambert",
+      "text": "Bonjour !",
+      "von": 16.27,
+      "bis": 18.15
+    },
+    {
+      "audio": 0,
+      "sprecher": "elodie",
+      "text": "Alors, Thomas, à partir de quel âge est-ce qu’on peut avoir un petit boulot en France ?",
+      "von": 18.6,
+      "bis": 23.15
+    },
+    {
+      "audio": 0,
+      "sprecher": "lambert",
+      "text": "Pour beaucoup de boulots, il faut avoir seize ans. Mais à quatorze et à quinze ans, c’est possible aussi, seulement pendant les vacances scolaires.",
+      "von": 23.6,
+      "bis": 31.08
+    },
+    {
+      "audio": 0,
+      "sprecher": "elodie",
+      "text": "Et pour les jeunes de quatorze et quinze ans, qu’est-ce qui est important ?",
+      "von": 31.53,
+      "bis": 34.74
+    },
+    {
+      "audio": 0,
+      "sprecher": "lambert",
+      "text": "Plusieurs choses. D’abord, les parents doivent être d’accord : il faut leur autorisation. Ensuite, on ne peut pas travailler plus de sept heures par jour, et pas plus de trente-cinq heures par semaine.",
+      "von": 35.19,
+      "bis": 45.95
+    },
+    {
+      "audio": 0,
+      "sprecher": "lambert",
+      "text": "Il est aussi interdit de travailler la nuit, entre huit heures du soir et six heures du matin. Et bien sûr, les boulots dangereux sont interdits.",
+      "von": 46.25,
+      "bis": 55.57
+    },
+    {
+      "audio": 0,
+      "sprecher": "elodie",
+      "text": "Et on peut travailler pendant toutes les vacances ?",
+      "von": 56.02,
+      "bis": 58.45
+    },
+    {
+      "audio": 0,
+      "sprecher": "lambert",
+      "text": "Non ! Seulement la moitié des vacances. Les jeunes ont aussi besoin de vacances !",
+      "von": 58.9,
+      "bis": 64.54
+    },
+    {
+      "audio": 0,
+      "sprecher": "elodie",
+      "text": "Quels boulots est-ce que les jeunes font souvent ?",
+      "von": 64.99,
+      "bis": 67.01
+    },
+    {
+      "audio": 0,
+      "sprecher": "lambert",
+      "text": "Beaucoup travaillent dans les campings au bord de la mer. Ils font aussi du babysitting, ou ils aident dans les fermes : en été, il y a beaucoup de travail avec les fruits.",
+      "von": 67.46,
+      "bis": 76.46
+    },
+    {
+      "audio": 0,
+      "sprecher": "elodie",
+      "text": "Et pour finir, qu’est-ce que vous dites aux jeunes ?",
+      "von": 76.91,
+      "bis": 79.42
+    },
+    {
+      "audio": 0,
+      "sprecher": "lambert",
+      "text": "Commencez tôt ! Pour un boulot en juillet, il faut chercher en mars ou en avril. Et n’oubliez pas : un premier boulot, c’est aussi une expérience importante.",
+      "von": 79.87,
+      "bis": 89.67
+    },
+    {
+      "audio": 1,
+      "sprecher": "zoe",
+      "text": "Salut Théo ! Tu as l’air triste.",
+      "von": 0.6,
+      "bis": 3.0
+    },
+    {
+      "audio": 1,
+      "sprecher": "theo",
+      "text": "Je viens de regarder les prix des batteries électroniques. La moins chère coûte quatre cents euros ! Et moi, j’ai seulement vingt euros d’argent de poche par mois.",
+      "von": 3.45,
+      "bis": 11.49
+    },
+    {
+      "audio": 1,
+      "sprecher": "zoe",
+      "text": "Alors, cherche un petit boulot pour l’été !",
+      "von": 11.94,
+      "bis": 14.47
+    },
+    {
+      "audio": 1,
+      "sprecher": "theo",
+      "text": "J’ai demandé à mon oncle. Il a un café au bord de la mer. Mais il prend seulement des serveurs à partir de seize ans. Et moi, j’ai quinze ans.",
+      "von": 14.92,
+      "bis": 23.6
+    },
+    {
+      "audio": 1,
+      "sprecher": "zoe",
+      "text": "Et le babysitting ? Nos voisins ont deux petits enfants.",
+      "von": 24.05,
+      "bis": 27.37
+    },
+    {
+      "audio": 1,
+      "sprecher": "theo",
+      "text": "Le babysitting ? Non, merci ! Après une heure avec mon petit cousin, je suis toujours super fatigué.",
+      "von": 27.82,
+      "bis": 33.94
+    },
+    {
+      "audio": 1,
+      "sprecher": "zoe",
+      "text": "Bon. Tu joues bien de la batterie, non ? Tu peux donner des cours de batterie aux enfants ! Mon petit frère veut apprendre depuis longtemps.",
+      "von": 34.39,
+      "bis": 41.28
+    },
+    {
+      "audio": 1,
+      "sprecher": "theo",
+      "text": "Des cours… Ce n’est pas bête ! Je peux demander quinze euros par heure ?",
+      "von": 41.73,
+      "bis": 46.97
+    },
+    {
+      "audio": 1,
+      "sprecher": "zoe",
+      "text": "Pour commencer, dix euros, c’est bien. Et tu peux aussi promener les chiens des voisins le soir. Madame Lopez cherche quelqu’un, elle me l’a dit hier.",
+      "von": 47.42,
+      "bis": 55.34
+    },
+    {
+      "audio": 1,
+      "sprecher": "theo",
+      "text": "D’accord ! Des cours deux fois par semaine, et les chiens tous les soirs… Comme ça, j’ai ma batterie à la fin de l’été !",
+      "von": 55.79,
+      "bis": 63.59
+    },
+    {
+      "audio": 1,
+      "sprecher": "zoe",
+      "text": "Attention, tu dois aussi demander à tes parents !",
+      "von": 64.04,
+      "bis": 66.93
+    },
+    {
+      "audio": 1,
+      "sprecher": "theo",
+      "text": "Bien sûr… Ils vont être d’accord, je crois. Surtout si je joue chez les autres et pas à la maison !",
+      "von": 67.38,
+      "bis": 73.34
+    }
+  ],
+  "items": [
+    {
+      "id": "j1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : Le podcast « Ados et argent »",
+      "frage": "Pour beaucoup de boulots, quel âge est-ce qu’il faut avoir en France ?",
+      "optionen": [
+        "14 ans",
+        "16 ans",
+        "18 ans"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        23.6,
+        31.08
+      ]
+    },
+    {
+      "id": "j2",
+      "typ": "vrai_faux",
+      "aussage": "À 14 ans, on peut travailler pendant les vacances scolaires.",
+      "loesung": "vrai",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        23.6,
+        31.08
+      ]
+    },
+    {
+      "id": "j3",
+      "typ": "qcm_multi",
+      "frage": "Qu’est-ce qui est vrai pour les jeunes de 14 et 15 ans ? Coche les bonnes réponses.",
+      "optionen": [
+        "Les parents doivent être d’accord.",
+        "On travaille seulement le week-end.",
+        "pas plus de 7 heures par jour",
+        "pas plus de 35 heures par semaine",
+        "pas plus de 20 euros par jour"
+      ],
+      "loesung": [
+        0,
+        2,
+        3
+      ],
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        35.19,
+        45.95
+      ]
+    },
+    {
+      "id": "j4",
+      "typ": "luecke_eingabe",
+      "satz": "Pour les jeunes, il est interdit de travailler la ___.",
+      "loesungen": [
+        "nuit"
+      ],
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        46.25,
+        55.57
+      ]
+    },
+    {
+      "id": "j5",
+      "typ": "qcm",
+      "frage": "Combien de temps est-ce qu’on peut travailler pendant les vacances ?",
+      "optionen": [
+        "toutes les vacances",
+        "une semaine",
+        "la moitié des vacances"
+      ],
+      "loesung": 2,
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        58.9,
+        64.54
+      ]
+    },
+    {
+      "id": "j6",
+      "typ": "qcm_multi",
+      "frage": "Quels boulots est-ce que Thomas Lambert présente ? Coche les bonnes réponses.",
+      "optionen": [
+        "travailler dans un camping",
+        "vendre des glaces",
+        "faire du babysitting",
+        "aider dans une ferme",
+        "travailler dans un supermarché"
+      ],
+      "loesung": [
+        0,
+        2,
+        3
+      ],
+      "zeilen": [
+        10
+      ],
+      "stelle": [
+        67.46,
+        76.46
+      ]
+    },
+    {
+      "id": "j7",
+      "typ": "stichwort",
+      "frage": "Pour un boulot en juillet, quand est-ce qu’il faut chercher ?",
+      "loesungen": [
+        "en mars ou en avril",
+        "mars ou avril",
+        "en mars ou avril",
+        "en mars",
+        "en avril",
+        "mars",
+        "avril"
+      ],
+      "zeilen": [
+        12
+      ],
+      "stelle": [
+        79.87,
+        89.67
+      ]
+    },
+    {
+      "id": "j8",
+      "typ": "stichwort",
+      "abschnitt": "Document 2 : Théo a besoin d’argent",
+      "frage": "Combien coûte la batterie la moins chère ?",
+      "art": "zahl",
+      "loesungen": [
+        "400",
+        "quatre cents",
+        "400 euros",
+        "quatre cents euros",
+        "400 €"
+      ],
+      "zeilen": [
+        14
+      ],
+      "stelle": [
+        3.45,
+        11.49
+      ]
+    },
+    {
+      "id": "j9",
+      "typ": "qcm",
+      "frage": "Pourquoi est-ce que Théo ne peut pas travailler au café de son oncle ?",
+      "optionen": [
+        "Il est trop jeune.",
+        "Le café est fermé en été.",
+        "Il n’aime pas son oncle."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        16
+      ],
+      "stelle": [
+        14.92,
+        23.6
+      ]
+    },
+    {
+      "id": "j10",
+      "typ": "vrai_faux",
+      "aussage": "Théo aime bien faire du babysitting.",
+      "loesung": "faux",
+      "zeilen": [
+        18
+      ],
+      "stelle": [
+        27.82,
+        33.94
+      ]
+    },
+    {
+      "id": "j11",
+      "typ": "stichwort",
+      "frage": "Combien d’euros par heure est-ce que Zoé propose pour un cours ?",
+      "art": "zahl",
+      "loesungen": [
+        "10",
+        "dix",
+        "10 euros",
+        "dix euros",
+        "10 €"
+      ],
+      "zeilen": [
+        21
+      ],
+      "stelle": [
+        47.42,
+        55.34
+      ]
+    },
+    {
+      "id": "j12",
+      "typ": "qcm_multi",
+      "frage": "Quels boulots est-ce que Théo veut faire ? Coche les bonnes réponses.",
+      "optionen": [
+        "donner des cours de batterie",
+        "faire du babysitting",
+        "promener les chiens des voisins",
+        "travailler au café"
+      ],
+      "loesung": [
+        0,
+        2
+      ],
+      "zeilen": [
+        19,
+        21,
+        22
+      ],
+      "stelle": [
+        34.39,
+        63.59
+      ]
+    }
+  ]
+}

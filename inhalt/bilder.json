@@ -184,5 +184,35 @@
     "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
     "lizenz": "CC BY 4.0",
     "titel": "Loupe"
+  },
+  "bilder/twemoji/chat.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f408.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Chat"
+  },
+  "bilder/twemoji/lapin.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f407.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Lapin"
+  },
+  "bilder/twemoji/cheval.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f40e.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Cheval"
+  },
+  "bilder/twemoji/velo.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f6b2.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Vélo"
+  },
+  "bilder/twemoji/oiseau.svg": {
+    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f426.svg",
+    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
+    "lizenz": "CC BY 4.0",
+    "titel": "Oiseau"
   }
 }
