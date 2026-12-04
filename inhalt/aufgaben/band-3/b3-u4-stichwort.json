@@ -1,0 +1,227 @@
+{
+  "id": "b3-u4-stichwort",
+  "lernjahr": 3,
+  "einheit": "u4",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "stichwort",
+  "titel": "Que faire quand le cyclone arrive ?",
+  "situation": "Le cyclone arrive. La mère de Lucie explique à Romain ce qu’il faut faire.",
+  "consigne": "Écoute le dialogue et réponds en allemand ou avec un chiffre.",
+  "audio": [
+    {
+      "pfad": "audio/band-3/b3-u4-stichwort.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "mere",
+      "name": "La mère de Lucie",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "romain",
+      "name": "Romain",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "romain",
+      "text": "Tata, j’ai un peu peur. C’est mon premier cyclone !",
+      "von": 0.6,
+      "bis": 4.72
+    },
+    {
+      "audio": 0,
+      "sprecher": "mere",
+      "text": "Je comprends. Mais si on prépare bien tout, il n’y a pas de problème. Tu vas m’aider. D’abord, l’eau : il nous faut de l’eau pour trois jours.",
+      "von": 5.17,
+      "bis": 13.15
+    },
+    {
+      "audio": 0,
+      "sprecher": "romain",
+      "text": "Combien de bouteilles ?",
+      "von": 13.6,
+      "bis": 15.72
+    },
+    {
+      "audio": 0,
+      "sprecher": "mere",
+      "text": "On compte deux litres par personne et par jour. On est quatre, alors… tu comptes !",
+      "von": 16.17,
+      "bis": 20.57
+    },
+    {
+      "audio": 0,
+      "sprecher": "romain",
+      "text": "Vingt-quatre litres ! Il y en a assez dans le garage ?",
+      "von": 21.02,
+      "bis": 25.06
+    },
+    {
+      "audio": 0,
+      "sprecher": "mere",
+      "text": "Oui, j’en ai acheté hier. Ensuite, les portables : ils doivent tout de suite avoir cent pour cent de batterie ! Après, on n’aura peut-être plus d’électricité.",
+      "von": 25.51,
+      "bis": 34.39
+    },
+    {
+      "audio": 0,
+      "sprecher": "romain",
+      "text": "Et sans électricité, comment est-ce qu’on aura des infos ?",
+      "von": 34.84,
+      "bis": 38.4
+    },
+    {
+      "audio": 0,
+      "sprecher": "mere",
+      "text": "Avec la vieille radio de ton oncle. Elle fonctionne sans électricité. Tu peux vérifier si elle marche ?",
+      "von": 38.85,
+      "bis": 44.5
+    },
+    {
+      "audio": 0,
+      "sprecher": "romain",
+      "text": "D’accord. Et pendant le cyclone, on reste où ?",
+      "von": 44.95,
+      "bis": 48.51
+    },
+    {
+      "audio": 0,
+      "sprecher": "mere",
+      "text": "Dans la salle de bains. Elle n’a pas de fenêtre, alors c’est la pièce la plus sûre de la maison.",
+      "von": 48.96,
+      "bis": 53.51
+    },
+    {
+      "audio": 0,
+      "sprecher": "romain",
+      "text": "Et si on doit partir ?",
+      "von": 53.96,
+      "bis": 55.84
+    },
+    {
+      "audio": 0,
+      "sprecher": "mere",
+      "text": "Alors on prend le sac d’urgence. Dedans, il y a les papiers, un peu d’argent et des médicaments. Il est déjà prêt, à côté de la porte.",
+      "von": 56.29,
+      "bis": 63.75
+    }
+  ],
+  "items": [
+    {
+      "id": "s1",
+      "frage": "Für wie viele Tage braucht man Wasser?",
+      "art": "zahl",
+      "loesungen": [
+        "3",
+        "drei"
+      ],
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        5.17,
+        13.15
+      ]
+    },
+    {
+      "id": "s2",
+      "frage": "Wie viele Liter Wasser pro Person und Tag?",
+      "art": "zahl",
+      "loesungen": [
+        "2",
+        "zwei"
+      ],
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        16.17,
+        20.57
+      ]
+    },
+    {
+      "id": "s3",
+      "frage": "Was muss sofort eine volle Batterie haben?",
+      "loesungen": [
+        "die Handys",
+        "Handys",
+        "das Handy",
+        "Handy",
+        "die Telefone",
+        "Telefone",
+        "Smartphones",
+        "die Smartphones"
+      ],
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        25.51,
+        34.39
+      ]
+    },
+    {
+      "id": "s4",
+      "frage": "Womit bekommt man ohne Strom Informationen?",
+      "loesungen": [
+        "Radio",
+        "mit dem Radio",
+        "mit einem Radio",
+        "das Radio",
+        "ein Radio",
+        "mit dem alten Radio",
+        "altes Radio"
+      ],
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        38.85,
+        44.5
+      ]
+    },
+    {
+      "id": "s5",
+      "frage": "In welchem Raum bleibt man während des Zyklons?",
+      "loesungen": [
+        "Badezimmer",
+        "im Badezimmer",
+        "das Badezimmer",
+        "Bad",
+        "im Bad",
+        "das Bad"
+      ],
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        48.96,
+        53.51
+      ]
+    },
+    {
+      "id": "s6",
+      "frage": "Wo steht der Notfallrucksack?",
+      "loesungen": [
+        "neben der Tür",
+        "an der Tür",
+        "bei der Tür",
+        "Tür",
+        "neben der Haustür"
+      ],
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        56.29,
+        63.75
+      ]
+    }
+  ]
+}

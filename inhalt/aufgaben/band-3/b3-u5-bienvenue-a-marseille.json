@@ -1,0 +1,377 @@
+{
+  "id": "b3-u5-bienvenue-a-marseille",
+  "lernjahr": 3,
+  "einheit": "u5",
+  "niveau": "B1",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Bienvenue à Marseille",
+  "situation": "La classe d’Inès arrive à Marseille. Elle fait une visite guidée en bus. Pendant la pause, Inès et Karim se promènent sur le Vieux-Port.",
+  "consigne": "Écoute les deux documents et réponds aux questions.",
+  "audio": [
+    {
+      "pfad": "audio/band-3/b3-u5-bienvenue-a-marseille-1.mp3",
+      "titel": "Document 1 : Dans le bus"
+    },
+    {
+      "pfad": "audio/band-3/b3-u5-bienvenue-a-marseille-2.mp3",
+      "titel": "Document 2 : La pause sur le Vieux-Port"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "ines",
+      "name": "Inès",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "karim",
+      "name": "Karim",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "guide",
+      "name": "Le guide",
+      "stimme": "pocket:cml4937"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "guide",
+      "text": "Bonjour à tous et bienvenue à Marseille ! Je m’appelle Bruno, et je serai votre guide aujourd’hui. La visite dure trois heures. Dans le bus, restez assis, s’il vous plaît.",
+      "von": 0.6,
+      "bis": 11.52
+    },
+    {
+      "audio": 0,
+      "sprecher": "guide",
+      "text": "Nous commençons par la Corniche. Regardez à gauche : la mer ! Ces petites îles là-bas, ce sont les îles du Frioul. Et la petite île avec le vieux bâtiment, c’est le château d’If. C’était une prison. Dans le roman d’Alexandre Dumas, le comte de Monte-Cristo y est prisonnier pendant quatorze ans.",
+      "von": 11.82,
+      "bis": 29.7
+    },
+    {
+      "audio": 0,
+      "sprecher": "guide",
+      "text": "Ensuite, nous monterons à Notre-Dame de la Garde. Là-haut, il y a souvent beaucoup de vent, alors prenez vos vestes.",
+      "von": 30.0,
+      "bis": 37.8
+    },
+    {
+      "audio": 0,
+      "sprecher": "guide",
+      "text": "À midi, nous arriverons au Vieux-Port. Vous aurez une heure et demie de pause pour manger. Goûtez la vraie spécialité de Marseille : la bouillabaisse, une soupe de poissons. Mais attention, elle coûte cher : environ soixante euros !",
+      "von": 38.1,
+      "bis": 51.98
+    },
+    {
+      "audio": 0,
+      "sprecher": "guide",
+      "text": "Le bus part à treize heures trente, devant l’office de tourisme. Si vous n’êtes pas là, le bus partira sans vous !",
+      "von": 52.28,
+      "bis": 59.92
+    },
+    {
+      "audio": 1,
+      "sprecher": "karim",
+      "text": "Soixante euros pour une soupe ? Ils sont fous ! Moi, je prends une pizza.",
+      "von": 0.6,
+      "bis": 5.52
+    },
+    {
+      "audio": 1,
+      "sprecher": "ines",
+      "text": "Ou on achète des sandwichs et on mange au bord de l’eau ? C’est plus sympa. Et après, je veux une glace !",
+      "von": 5.97,
+      "bis": 12.44
+    },
+    {
+      "audio": 1,
+      "sprecher": "karim",
+      "text": "D’accord. Tiens, regarde ce bateau là-bas. Il va au château d’If, non ?",
+      "von": 12.89,
+      "bis": 17.73
+    },
+    {
+      "audio": 1,
+      "sprecher": "ines",
+      "text": "Oui, mais on n’a pas le temps. Il faut au moins deux heures pour aller là-bas et revenir. Une autre fois !",
+      "von": 18.18,
+      "bis": 24.04
+    },
+    {
+      "audio": 1,
+      "sprecher": "karim",
+      "text": "Inès… Je ne trouve plus mon portefeuille ! Il était dans ma poche !",
+      "von": 24.49,
+      "bis": 30.05
+    },
+    {
+      "audio": 1,
+      "sprecher": "ines",
+      "text": "Calme-toi. Tu l’as eu quand, la dernière fois ?",
+      "von": 30.5,
+      "bis": 33.46
+    },
+    {
+      "audio": 1,
+      "sprecher": "karim",
+      "text": "Au marché aux poissons… J’ai fait une photo, et j’ai mis mon portable dans ma poche. Peut-être qu’il est tombé à ce moment-là.",
+      "von": 33.91,
+      "bis": 42.35
+    },
+    {
+      "audio": 1,
+      "sprecher": "ines",
+      "text": "Alors on retourne au marché. Vite !",
+      "von": 42.8,
+      "bis": 45.23
+    },
+    {
+      "audio": 1,
+      "sprecher": "karim",
+      "text": "Regarde, la dame aux poissons fait des signes ! Elle a mon portefeuille ! Merci, madame, merci beaucoup !",
+      "von": 45.68,
+      "bis": 53.4
+    },
+    {
+      "audio": 1,
+      "sprecher": "ines",
+      "text": "Tu as eu de la chance. Bon, il est treize heures vingt. Il faut courir, sinon le bus part sans nous !",
+      "von": 53.85,
+      "bis": 59.83
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : Dans le bus",
+      "frage": "Combien de temps est-ce que la visite dure ?",
+      "optionen": [
+        "une heure et demie",
+        "trois heures",
+        "toute la journée"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        11.52
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "qcm",
+      "frage": "Qu’est-ce qu’on voit sur la petite île ?",
+      "optionen": [
+        "une plage",
+        "une église",
+        "une vieille prison"
+      ],
+      "loesung": 2,
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        11.82,
+        29.7
+      ]
+    },
+    {
+      "id": "i3",
+      "typ": "stichwort",
+      "frage": "Pendant combien d’années est-ce que le comte de Monte-Cristo est prisonnier dans le roman ?",
+      "art": "zahl",
+      "loesungen": [
+        "14",
+        "quatorze"
+      ],
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        11.82,
+        29.7
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "qcm",
+      "frage": "Qu’est-ce qu’il faut prendre pour Notre-Dame de la Garde ?",
+      "optionen": [
+        "une casquette",
+        "une veste",
+        "un parapluie",
+        "un maillot de bain"
+      ],
+      "bilder": [
+        "bilder/twemoji/casquette.svg",
+        "bilder/twemoji/veste.svg",
+        "bilder/twemoji/parapluie.svg",
+        "bilder/twemoji/maillot.svg"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        30.0,
+        37.8
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "qcm",
+      "frage": "Qu’est-ce que la bouillabaisse ?",
+      "optionen": [
+        "une pizza",
+        "une soupe de poissons",
+        "un sandwich",
+        "une glace"
+      ],
+      "bilder": [
+        "bilder/twemoji/pizza.svg",
+        "bilder/twemoji/soupe.svg",
+        "bilder/twemoji/sandwich.svg",
+        "bilder/twemoji/glace.svg"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        38.1,
+        51.98
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "stichwort",
+      "frage": "À quelle heure est-ce que le bus part après la pause ?",
+      "art": "uhrzeit",
+      "loesungen": [
+        "13 h 30",
+        "13h30",
+        "treize heures trente",
+        "1 h 30"
+      ],
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        52.28,
+        59.92
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "luecke_eingabe",
+      "satz": "Le bus part devant l’office de ___.",
+      "loesungen": [
+        "tourisme"
+      ],
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        52.28,
+        59.92
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "qcm_multi",
+      "abschnitt": "Document 2 : La pause sur le Vieux-Port",
+      "frage": "Qu’est-ce qu’Inès propose ? Coche les bonnes réponses.",
+      "optionen": [
+        "acheter des sandwichs",
+        "manger au bord de l’eau",
+        "manger une bouillabaisse",
+        "prendre une glace après"
+      ],
+      "loesung": [
+        0,
+        1,
+        3
+      ],
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        5.97,
+        12.44
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "vrai_faux",
+      "aussage": "Inès et Karim vont au château d’If pendant la pause.",
+      "loesung": "faux",
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        18.18,
+        24.04
+      ]
+    },
+    {
+      "id": "i10",
+      "typ": "stichwort",
+      "frage": "Qu’est-ce que Karim a perdu ?",
+      "loesungen": [
+        "son portefeuille",
+        "le portefeuille",
+        "portefeuille",
+        "un portefeuille"
+      ],
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        24.49,
+        30.05
+      ]
+    },
+    {
+      "id": "i11",
+      "typ": "qcm",
+      "frage": "Qui a trouvé l’objet de Karim ?",
+      "optionen": [
+        "le guide",
+        "une dame du marché aux poissons",
+        "un policier"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        13
+      ],
+      "stelle": [
+        45.68,
+        53.4
+      ]
+    },
+    {
+      "id": "i12",
+      "typ": "qcm",
+      "frage": "Pourquoi est-ce qu’Inès et Karim doivent courir à la fin ?",
+      "optionen": [
+        "Il pleut.",
+        "Le bus va bientôt partir.",
+        "Le marché ferme."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        14
+      ],
+      "stelle": [
+        53.85,
+        59.83
+      ]
+    }
+  ]
+}

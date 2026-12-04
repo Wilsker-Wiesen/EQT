@@ -1,0 +1,181 @@
+{
+  "id": "b3-u5-vrai-faux",
+  "lernjahr": 3,
+  "einheit": "u5",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "vrai_faux",
+  "titel": "Marseille, ville sportive",
+  "situation": "Pour un podcast sur le sport à Marseille, un journaliste parle avec Yasmine, quinze ans. Elle fait de la voile.",
+  "consigne": "Écoute l’interview. Vrai, faux ou on ne sait pas ?",
+  "audio": [
+    {
+      "pfad": "audio/band-3/b3-u5-vrai-faux.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "yasmine",
+      "name": "Yasmine",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "journaliste",
+      "name": "Le journaliste",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "mit_on_ne_sait_pas": true,
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "journaliste",
+      "text": "Yasmine, tu fais de la voile depuis quand ?",
+      "von": 0.6,
+      "bis": 4.0
+    },
+    {
+      "audio": 0,
+      "sprecher": "yasmine",
+      "text": "Depuis l’âge de huit ans. Mon père est marin pêcheur, alors j’ai toujours été sur l’eau. Un jour, il m’a montré le club de voile du quartier, et j’ai adoré tout de suite.",
+      "von": 4.45,
+      "bis": 13.52
+    },
+    {
+      "audio": 0,
+      "sprecher": "journaliste",
+      "text": "Tu t’entraînes souvent ?",
+      "von": 13.97,
+      "bis": 16.01
+    },
+    {
+      "audio": 0,
+      "sprecher": "yasmine",
+      "text": "Quatre fois par semaine : le mercredi, le vendredi soir, et le week-end. Le matin, avant l’école, je fais aussi du jogging.",
+      "von": 16.46,
+      "bis": 24.62
+    },
+    {
+      "audio": 0,
+      "sprecher": "journaliste",
+      "text": "Et ça marche bien ! Tu as gagné une médaille l’année dernière.",
+      "von": 25.07,
+      "bis": 29.51
+    },
+    {
+      "audio": 0,
+      "sprecher": "yasmine",
+      "text": "Oui, j’ai été deuxième à la grande compétition de France des moins de seize ans. J’étais un peu déçue, je voulais être la première ! Mais je suis quand même très contente.",
+      "von": 29.96,
+      "bis": 38.84
+    },
+    {
+      "audio": 0,
+      "sprecher": "journaliste",
+      "text": "En 2024, les compétitions de voile des Jeux olympiques ont eu lieu ici, à Marseille. Tu étais là ?",
+      "von": 39.29,
+      "bis": 47.65
+    },
+    {
+      "audio": 0,
+      "sprecher": "yasmine",
+      "text": "Oui, je suis allée les voir tous les jours avec mon club. C’était le plus beau moment de ma vie. Depuis, j’ai un rêve : participer un jour aux Jeux olympiques.",
+      "von": 48.1,
+      "bis": 56.46
+    },
+    {
+      "audio": 0,
+      "sprecher": "journaliste",
+      "text": "Et l’école dans tout ça ?",
+      "von": 56.91,
+      "bis": 58.79
+    },
+    {
+      "audio": 0,
+      "sprecher": "yasmine",
+      "text": "Ce n’est pas toujours facile. Je fais mes devoirs dans le bus. Mais mes notes sont bonnes, sinon mes parents ne me laissent pas faire de compétitions !",
+      "von": 59.24,
+      "bis": 66.46
+    }
+  ],
+  "items": [
+    {
+      "id": "v1",
+      "aussage": "Yasmine fait de la voile depuis l’âge de huit ans.",
+      "loesung": "vrai",
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        4.45,
+        13.52
+      ]
+    },
+    {
+      "id": "v2",
+      "aussage": "Le père de Yasmine travaille dans un club de voile.",
+      "loesung": "faux",
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        4.45,
+        13.52
+      ]
+    },
+    {
+      "id": "v3",
+      "aussage": "Yasmine s’entraîne seulement le week-end.",
+      "loesung": "faux",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        16.46,
+        24.62
+      ]
+    },
+    {
+      "id": "v4",
+      "aussage": "Yasmine a gagné la première place.",
+      "loesung": "faux",
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        29.96,
+        38.84
+      ]
+    },
+    {
+      "id": "v5",
+      "aussage": "Yasmine a vu les compétitions de voile des Jeux olympiques à Marseille.",
+      "loesung": "vrai",
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        48.1,
+        56.46
+      ]
+    },
+    {
+      "id": "v6",
+      "aussage": "Le frère de Yasmine fait aussi de la voile.",
+      "loesung": "on_ne_sait_pas"
+    },
+    {
+      "id": "v7",
+      "aussage": "Les parents de Yasmine trouvent l’école importante.",
+      "loesung": "vrai",
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        59.24,
+        66.46
+      ]
+    }
+  ]
+}

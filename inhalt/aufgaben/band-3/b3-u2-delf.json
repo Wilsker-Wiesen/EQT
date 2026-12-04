@@ -1,0 +1,230 @@
+{
+  "id": "b3-u2-delf",
+  "lernjahr": 3,
+  "einheit": "u2",
+  "niveau": "A2",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Entraînement DELF : quatre documents",
+  "situation": "Comme à l’examen du DELF, tu entends quatre documents courts. Écoute chaque document deux fois.",
+  "consigne": "Écoute les quatre documents et coche la bonne réponse.",
+  "audio": [
+    {
+      "pfad": "audio/band-3/b3-u2-delf-1.mp3",
+      "titel": "Document 1 : À la gare"
+    },
+    {
+      "pfad": "audio/band-3/b3-u2-delf-2.mp3",
+      "titel": "Document 2 : Un message"
+    },
+    {
+      "pfad": "audio/band-3/b3-u2-delf-3.mp3",
+      "titel": "Document 3 : À la radio"
+    },
+    {
+      "pfad": "audio/band-3/b3-u2-delf-4.mp3",
+      "titel": "Document 4 : Dans un magasin"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "f",
+      "name": "Voix de femme",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "m",
+      "name": "Voix d’homme",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "f",
+      "text": "Attention, s’il vous plaît. Le train pour Bordeaux de quatorze heures dix a quarante minutes de retard. Il part maintenant à quatorze heures cinquante. Pardon pour ce retard.",
+      "von": 0.6,
+      "bis": 10.0
+    },
+    {
+      "audio": 1,
+      "sprecher": "m",
+      "text": "Salut Emma, c’est Paul. Pour samedi, il y a un problème : la piscine est fermée. Alors, on va au parc ? Rendez-vous à quinze heures devant le cinéma. Prends ta veste, il fait froid ! Appelle-moi ce soir.",
+      "von": 0.6,
+      "bis": 13.12
+    },
+    {
+      "audio": 2,
+      "sprecher": "f",
+      "text": "Et voici la météo pour demain. Le matin, il y a du soleil sur toute la région. Mais l’après-midi, attention : il pleut dans le nord, avec un vent fort. Il fait entre cinq et neuf degrés.",
+      "von": 0.6,
+      "bis": 11.97
+    },
+    {
+      "audio": 3,
+      "sprecher": "m",
+      "text": "Bonjour, je cherche un cadeau pour ma sœur. Elle aime la musique.",
+      "von": 0.6,
+      "bis": 5.36
+    },
+    {
+      "audio": 3,
+      "sprecher": "f",
+      "text": "Nous avons des billets de concert à vingt-cinq euros. Ou alors ce livre sur les grands chanteurs français, à dix-huit euros.",
+      "von": 5.81,
+      "bis": 12.82
+    },
+    {
+      "audio": 3,
+      "sprecher": "m",
+      "text": "Le livre, c’est parfait. Elle adore lire. Vous pouvez le mettre dans un joli papier ?",
+      "von": 13.27,
+      "bis": 19.31
+    },
+    {
+      "audio": 3,
+      "sprecher": "f",
+      "text": "Bien sûr ! C’est gratuit.",
+      "von": 19.76,
+      "bis": 21.74
+    }
+  ],
+  "items": [
+    {
+      "id": "d1a",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : À la gare",
+      "frage": "Le train pour Bordeaux …",
+      "optionen": [
+        "ne part pas.",
+        "a quarante minutes de retard.",
+        "part à l’heure."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        10.0
+      ]
+    },
+    {
+      "id": "d1b",
+      "typ": "qcm",
+      "frage": "À quelle heure est-ce que le train part maintenant ?",
+      "optionen": [
+        "14 h 10",
+        "14 h 40",
+        "14 h 50"
+      ],
+      "loesung": 2,
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        10.0
+      ]
+    },
+    {
+      "id": "d2a",
+      "typ": "qcm",
+      "abschnitt": "Document 2 : Un message",
+      "frage": "Où est-ce que Paul veut aller samedi ?",
+      "optionen": [
+        "à la piscine",
+        "au parc",
+        "au cinéma"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        0.6,
+        13.12
+      ]
+    },
+    {
+      "id": "d2b",
+      "typ": "qcm",
+      "frage": "Qu’est-ce qu’Emma doit prendre ?",
+      "optionen": [
+        "une veste",
+        "un maillot de bain",
+        "une casquette"
+      ],
+      "bilder": [
+        "bilder/twemoji/veste.svg",
+        "bilder/twemoji/maillot.svg",
+        "bilder/twemoji/casquette.svg"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        0.6,
+        13.12
+      ]
+    },
+    {
+      "id": "d3a",
+      "typ": "qcm",
+      "abschnitt": "Document 3 : À la radio",
+      "frage": "Quel temps fait-il demain après-midi dans le nord ?",
+      "optionen": [
+        "Il y a du soleil.",
+        "Il neige.",
+        "Il pleut et il y a du vent."
+      ],
+      "loesung": 2,
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        0.6,
+        11.97
+      ]
+    },
+    {
+      "id": "d4a",
+      "typ": "qcm",
+      "abschnitt": "Document 4 : Dans un magasin",
+      "frage": "Qu’est-ce que l’homme achète ?",
+      "optionen": [
+        "des billets de concert",
+        "un livre",
+        "un CD"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        19.76,
+        21.74
+      ]
+    },
+    {
+      "id": "d4b",
+      "typ": "qcm",
+      "frage": "Combien coûte le cadeau ?",
+      "optionen": [
+        "18 euros",
+        "25 euros",
+        "8 euros"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        19.76,
+        21.74
+      ]
+    }
+  ]
+}

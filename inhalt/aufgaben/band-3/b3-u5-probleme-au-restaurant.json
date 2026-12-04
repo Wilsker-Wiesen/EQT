@@ -1,0 +1,401 @@
+{
+  "id": "b3-u5-probleme-au-restaurant",
+  "lernjahr": 3,
+  "einheit": "u5",
+  "niveau": "B1",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Problème au restaurant",
+  "situation": "Inès, son petit frère Hugo et leur mère passent un week-end à Marseille. Le soir, ils dînent dans un restaurant près du Vieux-Port.",
+  "consigne": "Écoute les deux documents et réponds aux questions.",
+  "audio": [
+    {
+      "pfad": "audio/band-3/b3-u5-probleme-au-restaurant-1.mp3",
+      "titel": "Document 1 : On choisit"
+    },
+    {
+      "pfad": "audio/band-3/b3-u5-probleme-au-restaurant-2.mp3",
+      "titel": "Document 2 : Ça ne va pas !"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "mere",
+      "name": "Madame Garnier",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "hugo",
+      "name": "Hugo",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "serveur",
+      "name": "Le serveur",
+      "stimme": "pocket:cml4937"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "serveur",
+      "text": "Bonsoir ! Vous avez choisi ?",
+      "von": 0.6,
+      "bis": 3.28
+    },
+    {
+      "audio": 0,
+      "sprecher": "mere",
+      "text": "Oui. Pour commencer, une salade provençale pour moi. Ensuite, je prends le poisson du jour, avec des légumes.",
+      "von": 3.73,
+      "bis": 10.73
+    },
+    {
+      "audio": 0,
+      "sprecher": "serveur",
+      "text": "Très bien. Et pour les jeunes ?",
+      "von": 11.18,
+      "bis": 13.86
+    },
+    {
+      "audio": 0,
+      "sprecher": "mere",
+      "text": "Ma fille prend les spaghettis aux fruits de mer. Elle est aux toilettes, mais elle m’a dit son choix. Et toi, Hugo ?",
+      "von": 14.31,
+      "bis": 20.7
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Moi, je veux une pizza avec du jambon et du fromage. Mais sans olives, s’il vous plaît ! Je déteste les olives.",
+      "von": 21.15,
+      "bis": 28.23
+    },
+    {
+      "audio": 0,
+      "sprecher": "serveur",
+      "text": "Pas de problème, sans olives. Et comme boissons ?",
+      "von": 28.68,
+      "bis": 32.72
+    },
+    {
+      "audio": 0,
+      "sprecher": "mere",
+      "text": "Une grande bouteille d’eau et un jus d’orange pour mon fils.",
+      "von": 33.17,
+      "bis": 36.46
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Et le dessert ? Il y a des glaces ?",
+      "von": 36.91,
+      "bis": 39.67
+    },
+    {
+      "audio": 0,
+      "sprecher": "serveur",
+      "text": "Bien sûr : vanille, chocolat, citron… Et notre spécialité, c’est la tarte aux pommes.",
+      "von": 40.12,
+      "bis": 46.4
+    },
+    {
+      "audio": 0,
+      "sprecher": "mere",
+      "text": "On verra pour le dessert après, Hugo. Merci, monsieur.",
+      "von": 46.85,
+      "bis": 50.27
+    },
+    {
+      "audio": 1,
+      "sprecher": "hugo",
+      "text": "Maman ! Regarde ma pizza ! Il y a des olives partout !",
+      "von": 0.6,
+      "bis": 4.64
+    },
+    {
+      "audio": 1,
+      "sprecher": "mere",
+      "text": "Ah oui… Excusez-moi, monsieur ! Mon fils a demandé une pizza sans olives.",
+      "von": 5.09,
+      "bis": 9.82
+    },
+    {
+      "audio": 1,
+      "sprecher": "serveur",
+      "text": "Oh, je suis désolé. C’est une erreur de la cuisine. Je vous apporte une autre pizza tout de suite.",
+      "von": 10.27,
+      "bis": 17.43
+    },
+    {
+      "audio": 1,
+      "sprecher": "mere",
+      "text": "Merci. Et mon poisson est froid. Vous pouvez me donner un poisson chaud, s’il vous plaît ?",
+      "von": 17.88,
+      "bis": 22.75
+    },
+    {
+      "audio": 1,
+      "sprecher": "serveur",
+      "text": "Je suis vraiment désolé, madame. Je vais voir le chef.",
+      "von": 23.2,
+      "bis": 27.08
+    },
+    {
+      "audio": 1,
+      "sprecher": "hugo",
+      "text": "Maman, il y a beaucoup de monde ce soir. Le pauvre serveur court partout !",
+      "von": 27.53,
+      "bis": 32.21
+    },
+    {
+      "audio": 1,
+      "sprecher": "serveur",
+      "text": "Voilà la nouvelle pizza, sans olives cette fois. Et votre poisson, bien chaud. Pardon pour tout ça : le dessert est gratuit.",
+      "von": 32.66,
+      "bis": 40.54
+    },
+    {
+      "audio": 1,
+      "sprecher": "hugo",
+      "text": "Super ! Alors je prends une glace au chocolat !",
+      "von": 40.99,
+      "bis": 44.71
+    },
+    {
+      "audio": 1,
+      "sprecher": "mere",
+      "text": "C’est très gentil, merci. … Monsieur, on peut payer, s’il vous plaît ?",
+      "von": 45.16,
+      "bis": 49.28
+    },
+    {
+      "audio": 1,
+      "sprecher": "serveur",
+      "text": "Voilà, madame. Ça fait soixante-dix-huit euros.",
+      "von": 49.73,
+      "bis": 53.21
+    },
+    {
+      "audio": 1,
+      "sprecher": "mere",
+      "text": "Attendez… Vous avez compté deux salades. Mais on a pris une seule salade.",
+      "von": 53.66,
+      "bis": 58.17
+    },
+    {
+      "audio": 1,
+      "sprecher": "serveur",
+      "text": "Vous avez raison. Pardon, ce n’est vraiment pas notre soirée ! Alors, ça fait soixante-six euros.",
+      "von": 58.62,
+      "bis": 64.58
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : On choisit",
+      "frage": "Qu’est-ce que madame Garnier prend comme plat ?",
+      "optionen": [
+        "une pizza",
+        "le poisson du jour",
+        "des spaghettis aux fruits de mer"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        3.73,
+        10.73
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "vrai_faux",
+      "aussage": "Inès est à table quand sa mère choisit les plats.",
+      "loesung": "faux"
+    },
+    {
+      "id": "i3",
+      "typ": "stichwort",
+      "frage": "Qu’est-ce que Hugo ne veut pas sur sa pizza ?",
+      "loesungen": [
+        "des olives",
+        "les olives",
+        "olives"
+      ],
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        21.15,
+        28.23
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "qcm_multi",
+      "frage": "Qu’est-ce que la famille prend à boire ? Coche les bonnes réponses.",
+      "optionen": [
+        "de l’eau",
+        "un coca",
+        "un jus d’orange",
+        "un jus de pomme"
+      ],
+      "loesung": [
+        0,
+        2
+      ],
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        33.17,
+        36.46
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "luecke_eingabe",
+      "satz": "La spécialité du restaurant, c’est la tarte aux ___.",
+      "loesungen": [
+        "pommes"
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "qcm",
+      "frage": "Qu’est-ce que la mère répond pour le dessert ?",
+      "optionen": [
+        "Non, pas de dessert.",
+        "On choisit plus tard.",
+        "Deux glaces au chocolat."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        46.85,
+        50.27
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "qcm_multi",
+      "abschnitt": "Document 2 : Ça ne va pas !",
+      "frage": "Quels sont les problèmes ? Coche les bonnes réponses.",
+      "optionen": [
+        "Il y a des olives sur la pizza.",
+        "Le poisson est froid.",
+        "Les spaghettis ne sont pas bons.",
+        "Il y a une erreur dans le prix.",
+        "Le serveur n’est pas sympa."
+      ],
+      "loesung": [
+        0,
+        1,
+        3
+      ],
+      "zeilen": [
+        10,
+        13,
+        20
+      ],
+      "stelle": [
+        0.6,
+        58.17
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "qcm",
+      "frage": "Selon le serveur, d’où vient l’erreur de la pizza ?",
+      "optionen": [
+        "de la cuisine",
+        "de Hugo",
+        "de la mère"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        12
+      ],
+      "stelle": [
+        10.27,
+        17.43
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "vrai_faux",
+      "aussage": "À la fin, le dessert est gratuit.",
+      "loesung": "vrai",
+      "zeilen": [
+        16
+      ],
+      "stelle": [
+        32.66,
+        40.54
+      ]
+    },
+    {
+      "id": "i10",
+      "typ": "stichwort",
+      "frage": "Quel dessert est-ce que Hugo choisit ?",
+      "loesungen": [
+        "une glace au chocolat",
+        "glace au chocolat",
+        "la glace au chocolat",
+        "une glace chocolat"
+      ],
+      "zeilen": [
+        16
+      ],
+      "stelle": [
+        32.66,
+        40.54
+      ]
+    },
+    {
+      "id": "i11",
+      "typ": "qcm",
+      "frage": "Quelle erreur est-ce que le serveur a faite pour le prix ?",
+      "optionen": [
+        "deux pizzas",
+        "deux salades",
+        "deux desserts"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        20
+      ],
+      "stelle": [
+        53.66,
+        58.17
+      ]
+    },
+    {
+      "id": "i12",
+      "typ": "stichwort",
+      "frage": "Combien est-ce que la famille paie à la fin ?",
+      "art": "zahl",
+      "loesungen": [
+        "66",
+        "soixante-six",
+        "66 euros",
+        "soixante-six euros",
+        "66 €"
+      ],
+      "zeilen": [
+        21
+      ],
+      "stelle": [
+        58.62,
+        64.58
+      ]
+    }
+  ]
+}

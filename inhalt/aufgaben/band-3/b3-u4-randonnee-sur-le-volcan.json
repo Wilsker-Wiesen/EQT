@@ -1,0 +1,433 @@
+{
+  "id": "b3-u4-randonnee-sur-le-volcan",
+  "lernjahr": 3,
+  "einheit": "u4",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Randonnée sur le volcan",
+  "situation": "Lucie et Romain veulent monter sur la montagne Pelée. D’abord, ils écoutent un podcast. Puis ils font la randonnée.",
+  "consigne": "Écoute les deux documents et réponds aux questions.",
+  "audio": [
+    {
+      "pfad": "audio/band-3/b3-u4-randonnee-sur-le-volcan-1.mp3",
+      "titel": "Document 1 : Le podcast « Martinique nature »"
+    },
+    {
+      "pfad": "audio/band-3/b3-u4-randonnee-sur-le-volcan-2.mp3",
+      "titel": "Document 2 : Sur le chemin"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "lucie",
+      "name": "Lucie",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "romain",
+      "name": "Romain",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "anim",
+      "name": "L’animatrice",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "guide",
+      "name": "Le guide",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Bonjour et bienvenue dans « Martinique nature » ! Aujourd’hui, nous parlons de la randonnée la plus célèbre de l’île : la montagne Pelée. Avec moi, il y a Patrick, guide de montagne depuis vingt ans. Patrick, la montagne Pelée, c’est quoi ?",
+      "von": 0.6,
+      "bis": 14.07
+    },
+    {
+      "audio": 0,
+      "sprecher": "guide",
+      "text": "C’est un volcan, dans le nord de l’île. Il fait mille trois cent quatre-vingt-dix-sept mètres. C’est le point le plus haut de la Martinique. Et il est toujours en activité : en 1902, il y a eu une grande catastrophe, et la ville de Saint-Pierre n’existait plus après.",
+      "von": 14.52,
+      "bis": 28.56
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Combien de temps est-ce qu’il faut pour monter ?",
+      "von": 29.01,
+      "bis": 30.92
+    },
+    {
+      "audio": 0,
+      "sprecher": "guide",
+      "text": "Environ deux heures pour monter, et une heure et demie pour descendre. C’est une randonnée assez difficile. Elle n’est pas pour les enfants de moins de dix ans.",
+      "von": 31.37,
+      "bis": 40.37
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Quand est-ce qu’il faut partir ?",
+      "von": 40.82,
+      "bis": 42.32
+    },
+    {
+      "audio": 0,
+      "sprecher": "guide",
+      "text": "Très tôt le matin, à six heures ou sept heures. Après, il fait trop chaud. Et souvent, à midi, les nuages arrivent, et on ne voit plus rien.",
+      "von": 42.77,
+      "bis": 51.21
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Qu’est-ce qu’il faut prendre dans son sac ?",
+      "von": 51.66,
+      "bis": 53.55
+    },
+    {
+      "audio": 0,
+      "sprecher": "guide",
+      "text": "Beaucoup d’eau : au moins un litre et demi par personne. Une casquette pour le soleil. Et une veste, parce qu’en haut, il fait souvent froid et il pleut. Et surtout de bonnes chaussures ! Le chemin est très glissant quand il pleut.",
+      "von": 54.0,
+      "bis": 67.08
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Et pour finir ?",
+      "von": 67.53,
+      "bis": 68.73
+    },
+    {
+      "audio": 0,
+      "sprecher": "guide",
+      "text": "Ne quittez jamais le chemin. Et regardez la météo avant de partir. S’il y a un danger, on ne monte pas !",
+      "von": 69.18,
+      "bis": 75.94
+    },
+    {
+      "audio": 1,
+      "sprecher": "romain",
+      "text": "Lucie, attends ! Je n’en peux plus… On marche depuis combien de temps ?",
+      "von": 0.6,
+      "bis": 6.32
+    },
+    {
+      "audio": 1,
+      "sprecher": "lucie",
+      "text": "Depuis une heure seulement ! Allez, courage, Romain ! On est presque à la moitié.",
+      "von": 6.77,
+      "bis": 11.62
+    },
+    {
+      "audio": 1,
+      "sprecher": "romain",
+      "text": "Seulement la moitié ? J’ai déjà bu presque toute mon eau !",
+      "von": 12.07,
+      "bis": 16.35
+    },
+    {
+      "audio": 1,
+      "sprecher": "lucie",
+      "text": "Je t’ai dit de prendre deux bouteilles ! Tiens, je te donne un peu de mon eau.",
+      "von": 16.8,
+      "bis": 20.77
+    },
+    {
+      "audio": 1,
+      "sprecher": "romain",
+      "text": "Merci. Oh, regarde, là, dans l’arbre ! Un petit oiseau vert. Il est très rapide !",
+      "von": 21.22,
+      "bis": 27.58
+    },
+    {
+      "audio": 1,
+      "sprecher": "lucie",
+      "text": "C’est un colibri ! Il y en a beaucoup ici. Tu as de la chance, ils sont difficiles à photographier.",
+      "von": 28.03,
+      "bis": 33.78
+    },
+    {
+      "audio": 1,
+      "sprecher": "romain",
+      "text": "Trop tard, il est parti… Et le temps change. Il commence à faire froid.",
+      "von": 34.23,
+      "bis": 39.95
+    },
+    {
+      "audio": 1,
+      "sprecher": "lucie",
+      "text": "Normal, on monte. Mets ta veste. Tu vois ? Le guide du podcast avait raison !",
+      "von": 40.4,
+      "bis": 46.3
+    },
+    {
+      "audio": 1,
+      "sprecher": "romain",
+      "text": "Lucie… Ce sont des nuages, là-haut ? On ne verra rien !",
+      "von": 46.75,
+      "bis": 51.99
+    },
+    {
+      "audio": 1,
+      "sprecher": "lucie",
+      "text": "Peut-être que les nuages vont partir avec le vent. On monte encore trente minutes, et on regarde. Si le temps est trop mauvais, on rentre.",
+      "von": 52.44,
+      "bis": 59.75
+    },
+    {
+      "audio": 1,
+      "sprecher": "romain",
+      "text": "D’accord. Mais à la maison, je mange tout le colombo de mamie !",
+      "von": 60.2,
+      "bis": 64.72
+    },
+    {
+      "audio": 1,
+      "sprecher": "lucie",
+      "text": "Ha ! Si tu arrives en haut, je te donne ma part !",
+      "von": 65.17,
+      "bis": 68.34
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : Le podcast « Martinique nature »",
+      "frage": "Qu’est-ce que la montagne Pelée ?",
+      "optionen": [
+        "une plage",
+        "un volcan",
+        "une forêt",
+        "une ville"
+      ],
+      "bilder": [
+        "bilder/twemoji/plage.svg",
+        "bilder/twemoji/volcan.svg",
+        "bilder/twemoji/arbre.svg",
+        "bilder/twemoji/ville.svg"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        14.52,
+        28.56
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "vrai_faux",
+      "aussage": "C’est le point le plus haut de la Martinique.",
+      "loesung": "vrai",
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        14.52,
+        28.56
+      ]
+    },
+    {
+      "id": "i3",
+      "typ": "stichwort",
+      "frage": "En quelle année est-ce qu’il y a eu la grande catastrophe de Saint-Pierre ?",
+      "art": "zahl",
+      "loesungen": [
+        "1902"
+      ],
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        14.52,
+        28.56
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "qcm",
+      "frage": "Combien de temps est-ce qu’il faut pour monter ?",
+      "optionen": [
+        "une heure",
+        "deux heures",
+        "quatre heures"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        31.37,
+        40.37
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "qcm",
+      "frage": "Pourquoi est-ce qu’il faut partir tôt le matin ?",
+      "optionen": [
+        "Le chemin ferme à midi.",
+        "Il fait trop chaud et les nuages arrivent.",
+        "Il y a beaucoup de touristes."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        42.77,
+        51.21
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "qcm_multi",
+      "frage": "Qu’est-ce qu’il faut prendre ? Coche les bonnes images.",
+      "optionen": [
+        "une casquette",
+        "un maillot de bain",
+        "une veste",
+        "des gants",
+        "de bonnes chaussures"
+      ],
+      "bilder": [
+        "bilder/twemoji/casquette.svg",
+        "bilder/twemoji/maillot.svg",
+        "bilder/twemoji/veste.svg",
+        "bilder/twemoji/gants.svg",
+        "bilder/twemoji/chaussures.svg"
+      ],
+      "loesung": [
+        0,
+        2,
+        4
+      ],
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        54.0,
+        67.08
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "luecke_eingabe",
+      "satz": "S’il y a un ___, on ne monte pas.",
+      "loesungen": [
+        "danger"
+      ],
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        69.18,
+        75.94
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "stichwort",
+      "abschnitt": "Document 2 : Sur le chemin",
+      "frage": "Depuis combien de temps est-ce que Lucie et Romain marchent ?",
+      "loesungen": [
+        "une heure",
+        "depuis une heure",
+        "1 heure",
+        "1 h",
+        "1h"
+      ],
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        6.77,
+        11.62
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "qcm",
+      "frage": "Quel est le problème de Romain ?",
+      "optionen": [
+        "Il a perdu sa casquette.",
+        "Il n’a presque plus d’eau.",
+        "Il a mal au pied."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        12
+      ],
+      "stelle": [
+        12.07,
+        16.35
+      ]
+    },
+    {
+      "id": "i10",
+      "typ": "qcm",
+      "frage": "Quel animal est-ce que Romain voit ?",
+      "optionen": [
+        "un serpent",
+        "un chat",
+        "un oiseau",
+        "un lézard"
+      ],
+      "bilder": [
+        "bilder/twemoji/serpent.svg",
+        "bilder/twemoji/chat.svg",
+        "bilder/twemoji/oiseau.svg",
+        "bilder/twemoji/lezard.svg"
+      ],
+      "loesung": 2,
+      "zeilen": [
+        14
+      ],
+      "stelle": [
+        21.22,
+        27.58
+      ]
+    },
+    {
+      "id": "i11",
+      "typ": "vrai_faux",
+      "aussage": "Romain a pu faire une photo de l’animal.",
+      "loesung": "faux",
+      "zeilen": [
+        14
+      ],
+      "stelle": [
+        21.22,
+        27.58
+      ]
+    },
+    {
+      "id": "i12",
+      "typ": "qcm",
+      "frage": "Qu’est-ce que Lucie propose ?",
+      "optionen": [
+        "Ils rentrent tout de suite.",
+        "Ils montent encore trente minutes et ils regardent.",
+        "Ils attendent le guide."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        19
+      ],
+      "stelle": [
+        52.44,
+        59.75
+      ]
+    }
+  ]
+}

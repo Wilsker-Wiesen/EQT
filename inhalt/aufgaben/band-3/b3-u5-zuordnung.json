@@ -1,0 +1,149 @@
+{
+  "id": "b3-u5-zuordnung",
+  "lernjahr": 3,
+  "einheit": "u5",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "zuordnung",
+  "titel": "Balade à Marseille",
+  "situation": "La classe d’Inès visite Marseille avec deux « greeters » : des habitants qui montrent leur ville aux touristes.",
+  "consigne": "Écoute. De quel endroit est-ce qu’on parle ? Attention : il y a une image de trop.",
+  "audio": [
+    {
+      "pfad": "audio/band-3/b3-u5-zuordnung-1.mp3",
+      "titel": "Endroit 1"
+    },
+    {
+      "pfad": "audio/band-3/b3-u5-zuordnung-2.mp3",
+      "titel": "Endroit 2"
+    },
+    {
+      "pfad": "audio/band-3/b3-u5-zuordnung-3.mp3",
+      "titel": "Endroit 3"
+    },
+    {
+      "pfad": "audio/band-3/b3-u5-zuordnung-4.mp3",
+      "titel": "Endroit 4"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "sophie",
+      "name": "Sophie",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "ahmed",
+      "name": "Ahmed",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "ziele": [
+    {
+      "id": "eglise",
+      "text": "Notre-Dame de la Garde",
+      "bild": "bilder/twemoji/eglise.svg"
+    },
+    {
+      "id": "ile",
+      "text": "le château d’If",
+      "bild": "bilder/twemoji/ile.svg"
+    },
+    {
+      "id": "port",
+      "text": "le Vieux-Port",
+      "bild": "bilder/twemoji/bateau.svg"
+    },
+    {
+      "id": "stade",
+      "text": "le stade Vélodrome",
+      "bild": "bilder/twemoji/stade.svg"
+    },
+    {
+      "id": "musee",
+      "text": "le MuCEM",
+      "bild": "bilder/twemoji/musee.svg"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "sophie",
+      "text": "Nous sommes ici sur la colline la plus haute de la ville. Les Marseillais appellent cette église « la Bonne Mère ». Depuis très longtemps, elle protège les marins et les pêcheurs. Et d’ici, on voit toute la ville et la mer !",
+      "von": 0.6,
+      "bis": 12.11
+    },
+    {
+      "audio": 1,
+      "sprecher": "ahmed",
+      "text": "Voilà le cœur de Marseille. Il y a deux mille six cents ans, des marins grecs sont arrivés ici, et la ville est née. Aujourd’hui, il y a beaucoup de bateaux. Et chaque matin, les pêcheurs vendent leurs poissons au bord de l’eau.",
+      "von": 0.6,
+      "bis": 14.16
+    },
+    {
+      "audio": 2,
+      "sprecher": "sophie",
+      "text": "Ici, le football, c’est une religion ! Soixante-sept mille personnes peuvent venir voir les matchs. Quand l’OM joue, toute la ville est en bleu et blanc, et on entend les supporters dans toute la ville !",
+      "von": 0.6,
+      "bis": 12.14
+    },
+    {
+      "audio": 3,
+      "sprecher": "ahmed",
+      "text": "Ce bâtiment moderne, tout noir, a ouvert en 2013. C’est un musée sur l’histoire et les cultures de la Méditerranée. De sa terrasse, on a une vue magnifique sur la mer. Et l’entrée est gratuite pour les jeunes de moins de dix-huit ans !",
+      "von": 0.6,
+      "bis": 16.0
+    }
+  ],
+  "items": [
+    {
+      "id": "a1",
+      "frage": "Endroit 1",
+      "loesung": "eglise",
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        12.11
+      ]
+    },
+    {
+      "id": "a2",
+      "frage": "Endroit 2",
+      "loesung": "port",
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        0.6,
+        14.16
+      ]
+    },
+    {
+      "id": "a3",
+      "frage": "Endroit 3",
+      "loesung": "stade",
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        0.6,
+        12.14
+      ]
+    },
+    {
+      "id": "a4",
+      "frage": "Endroit 4",
+      "loesung": "musee",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        0.6,
+        16.0
+      ]
+    }
+  ]
+}

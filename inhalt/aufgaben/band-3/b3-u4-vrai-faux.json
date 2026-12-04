@@ -1,0 +1,188 @@
+{
+  "id": "b3-u4-vrai-faux",
+  "lernjahr": 3,
+  "einheit": "u4",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "vrai_faux",
+  "titel": "Un cyclone arrive",
+  "situation": "C’est le mois de septembre. À la radio, on donne des informations sur un cyclone qui arrive en Martinique.",
+  "consigne": "Écoute les informations. Vrai, faux ou on ne sait pas ?",
+  "audio": [
+    {
+      "pfad": "audio/band-3/b3-u4-vrai-faux.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "radio",
+      "name": "La journaliste",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "meteo",
+      "name": "Le spécialiste météo",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "mit_on_ne_sait_pas": true,
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "radio",
+      "text": "Bonsoir, il est dix-huit heures, voici les infos. Attention : le cyclone Odile arrive sur la Martinique. Pour en parler, je suis avec notre spécialiste météo, Marc Joseph. Marc, quand est-ce que le cyclone va arriver ?",
+      "von": 0.6,
+      "bis": 13.87
+    },
+    {
+      "audio": 0,
+      "sprecher": "meteo",
+      "text": "Bonsoir. D’après nos informations, Odile arrivera jeudi soir, vers vingt-deux heures. Le vent sera très fort : cent cinquante kilomètres à l’heure. Il y aura aussi beaucoup de pluie.",
+      "von": 14.32,
+      "bis": 26.36
+    },
+    {
+      "audio": 0,
+      "sprecher": "radio",
+      "text": "Est-ce que c’est un grand danger ?",
+      "von": 26.81,
+      "bis": 28.35
+    },
+    {
+      "audio": 0,
+      "sprecher": "meteo",
+      "text": "Oui. Depuis ce soir, le niveau de danger est rouge : c’est le plus haut. C’est très sérieux. Personne ne doit sortir pendant le cyclone !",
+      "von": 28.8,
+      "bis": 37.88
+    },
+    {
+      "audio": 0,
+      "sprecher": "radio",
+      "text": "Et les écoles ?",
+      "von": 38.33,
+      "bis": 39.45
+    },
+    {
+      "audio": 0,
+      "sprecher": "meteo",
+      "text": "Toutes les écoles seront fermées jeudi et vendredi. Il n’y aura pas de bus non plus. Les magasins fermeront jeudi à midi.",
+      "von": 39.9,
+      "bis": 48.5
+    },
+    {
+      "audio": 0,
+      "sprecher": "radio",
+      "text": "Qu’est-ce que les habitants doivent faire maintenant ?",
+      "von": 48.95,
+      "bis": 50.95
+    },
+    {
+      "audio": 0,
+      "sprecher": "meteo",
+      "text": "Il faut préparer son kit d’urgence : de l’eau, à manger, une lampe et une radio. Et il faut rentrer les objets qui sont dans le jardin, par exemple les chaises et les tables.",
+      "von": 51.4,
+      "bis": 61.36
+    },
+    {
+      "audio": 0,
+      "sprecher": "radio",
+      "text": "Et après le cyclone ?",
+      "von": 61.81,
+      "bis": 63.21
+    },
+    {
+      "audio": 0,
+      "sprecher": "meteo",
+      "text": "Restez à la maison et écoutez la radio. Nous vous dirons quand vous pourrez sortir.",
+      "von": 63.66,
+      "bis": 69.06
+    },
+    {
+      "audio": 0,
+      "sprecher": "radio",
+      "text": "Merci, Marc. Prochaines infos à dix-neuf heures.",
+      "von": 69.51,
+      "bis": 72.53
+    }
+  ],
+  "items": [
+    {
+      "id": "v1",
+      "aussage": "Le cyclone arrivera jeudi soir.",
+      "loesung": "vrai",
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        14.32,
+        26.36
+      ]
+    },
+    {
+      "id": "v2",
+      "aussage": "Le vent ne sera pas très fort.",
+      "loesung": "faux",
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        14.32,
+        26.36
+      ]
+    },
+    {
+      "id": "v3",
+      "aussage": "Le niveau de danger est rouge.",
+      "loesung": "vrai",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        28.8,
+        37.88
+      ]
+    },
+    {
+      "id": "v4",
+      "aussage": "Les écoles seront fermées seulement jeudi.",
+      "loesung": "faux",
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        39.9,
+        48.5
+      ]
+    },
+    {
+      "id": "v5",
+      "aussage": "Les magasins resteront ouverts toute la journée de jeudi.",
+      "loesung": "faux",
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        39.9,
+        48.5
+      ]
+    },
+    {
+      "id": "v6",
+      "aussage": "Le dernier cyclone en Martinique était il y a deux ans.",
+      "loesung": "on_ne_sait_pas"
+    },
+    {
+      "id": "v7",
+      "aussage": "Il faut mettre une radio dans son kit d’urgence.",
+      "loesung": "vrai",
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        51.4,
+        61.36
+      ]
+    }
+  ]
+}

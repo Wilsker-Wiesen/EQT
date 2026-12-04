@@ -1,0 +1,212 @@
+{
+  "id": "b3-u4-qcm",
+  "lernjahr": 3,
+  "einheit": "u4",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "qcm",
+  "titel": "Le festival",
+  "situation": "À la radio, on présente un festival de musique à Fort-de-France.",
+  "consigne": "Écoute l’annonce et coche la bonne réponse.",
+  "audio": [
+    {
+      "pfad": "audio/band-3/b3-u4-qcm.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "anim",
+      "name": "L’animatrice",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "orga",
+      "name": "L’organisateur",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Et maintenant, une bonne nouvelle pour tous ceux qui aiment la musique ! Je suis avec Didier, qui organise le festival « Musiques des îles ». Didier, quand est-ce que le festival aura lieu ?",
+      "von": 0.6,
+      "bis": 10.19
+    },
+    {
+      "audio": 0,
+      "sprecher": "orga",
+      "text": "Cette année, le festival commencera le vendredi douze juillet et se terminera le dimanche quatorze juillet. Ça fera trois jours de musique, sur la plage de la Française, à Fort-de-France.",
+      "von": 10.64,
+      "bis": 22.36
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Qu’est-ce qu’on pourra écouter ?",
+      "von": 22.81,
+      "bis": 24.37
+    },
+    {
+      "audio": 0,
+      "sprecher": "orga",
+      "text": "Il y aura du zouk, de la biguine, du dancehall… et le samedi soir, un grand concert de bèlè, avec vingt joueurs de tambour !",
+      "von": 24.82,
+      "bis": 32.62
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Super ! Et combien coûtent les billets ?",
+      "von": 33.07,
+      "bis": 35.64
+    },
+    {
+      "audio": 0,
+      "sprecher": "orga",
+      "text": "Quinze euros pour une soirée, ou trente euros pour les trois jours. Et c’est gratuit pour les enfants de moins de douze ans.",
+      "von": 36.09,
+      "bis": 43.01
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Comment est-ce qu’on y va ?",
+      "von": 43.46,
+      "bis": 44.74
+    },
+    {
+      "audio": 0,
+      "sprecher": "orga",
+      "text": "Il y aura des bus en plus toute la nuit. Mais c’est mieux de venir à pied, si vous pouvez : il n’y aura pas de place pour les voitures.",
+      "von": 45.19,
+      "bis": 52.19
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Et pour manger ?",
+      "von": 52.64,
+      "bis": 53.71
+    },
+    {
+      "audio": 0,
+      "sprecher": "orga",
+      "text": "Il y aura des petits restaurants avec des spécialités de la Martinique, et beaucoup de jus de fruits frais !",
+      "von": 54.16,
+      "bis": 59.96
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Merci, Didier. On se retrouvera sur la plage !",
+      "von": 60.41,
+      "bis": 63.78
+    }
+  ],
+  "items": [
+    {
+      "id": "q1",
+      "frage": "Combien de jours est-ce que le festival dure ?",
+      "optionen": [
+        "deux jours",
+        "trois jours",
+        "une semaine"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        10.64,
+        22.36
+      ]
+    },
+    {
+      "id": "q2",
+      "frage": "Où est-ce que le festival aura lieu ?",
+      "optionen": [
+        "dans un stade",
+        "sur une plage",
+        "dans un parc"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        10.64,
+        22.36
+      ]
+    },
+    {
+      "id": "q3",
+      "frage": "Qu’est-ce qu’il y aura le samedi soir ?",
+      "optionen": [
+        "un concert de bèlè",
+        "un concert de zouk",
+        "un match de foot"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        24.82,
+        32.62
+      ]
+    },
+    {
+      "id": "q4",
+      "frage": "Combien coûte le billet pour les trois jours ?",
+      "optionen": [
+        "15 euros",
+        "12 euros",
+        "30 euros"
+      ],
+      "loesung": 2,
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        36.09,
+        43.01
+      ]
+    },
+    {
+      "id": "q5",
+      "frage": "Qui ne paie pas ?",
+      "optionen": [
+        "les enfants de moins de 12 ans",
+        "les élèves",
+        "les habitants de Fort-de-France"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        36.09,
+        43.01
+      ]
+    },
+    {
+      "id": "q6",
+      "frage": "Comment est-ce que c’est mieux de venir, selon Didier ?",
+      "optionen": [
+        "en voiture",
+        "à vélo",
+        "à pied"
+      ],
+      "loesung": 2,
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        45.19,
+        52.19
+      ]
+    }
+  ]
+}

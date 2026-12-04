@@ -1,0 +1,412 @@
+{
+  "id": "b3-u4-la-musique-des-antilles",
+  "lernjahr": 3,
+  "einheit": "u4",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "La musique des Antilles",
+  "situation": "Dans une émission de radio, un musicien parle de la musique de la Martinique. Le soir, Lucie et Romain vont à une soirée bèlè.",
+  "consigne": "Écoute les deux documents et réponds aux questions.",
+  "audio": [
+    {
+      "pfad": "audio/band-3/b3-u4-la-musique-des-antilles-1.mp3",
+      "titel": "Document 1 : L’émission « Rythmes des îles »"
+    },
+    {
+      "pfad": "audio/band-3/b3-u4-la-musique-des-antilles-2.mp3",
+      "titel": "Document 2 : À la soirée bèlè"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "anim",
+      "name": "L’animatrice",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "musicien",
+      "name": "Joël",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "lucie",
+      "name": "Lucie",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "romain",
+      "name": "Romain",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Bonsoir et bienvenue dans « Rythmes des îles » ! Ce soir, mon invité est Joël. Il joue du tambour depuis quarante ans et il donne des cours aux jeunes. Bonsoir, Joël !",
+      "von": 0.6,
+      "bis": 10.62
+    },
+    {
+      "audio": 0,
+      "sprecher": "musicien",
+      "text": "Bonsoir !",
+      "von": 11.07,
+      "bis": 12.79
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Joël, quand on pense à la musique des Antilles, on pense tout de suite au zouk. Mais il y a d’autres styles, non ?",
+      "von": 13.24,
+      "bis": 19.47
+    },
+    {
+      "audio": 0,
+      "sprecher": "musicien",
+      "text": "Bien sûr ! Le zouk est né dans les années quatre-vingt. C’est la musique la plus connue, on danse le zouk partout dans le monde. Mais la biguine est beaucoup plus vieille : elle a plus de cent ans. Et puis il y a le bèlè, ma passion.",
+      "von": 19.92,
+      "bis": 32.36
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Qu’est-ce que c’est, le bèlè ?",
+      "von": 32.81,
+      "bis": 34.54
+    },
+    {
+      "audio": 0,
+      "sprecher": "musicien",
+      "text": "C’est une musique très ancienne. Il y a le tambour, des chanteurs, et des danseurs. Avant, les gens faisaient des soirées bèlè après le travail dans les champs. On chante en créole, et tout le monde répond au refrain.",
+      "von": 34.99,
+      "bis": 48.39
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Et aujourd’hui, est-ce que les jeunes aiment encore le bèlè ?",
+      "von": 48.84,
+      "bis": 51.49
+    },
+    {
+      "audio": 0,
+      "sprecher": "musicien",
+      "text": "Oui, de plus en plus ! Dans mes cours, j’ai trente élèves, et la plus jeune a sept ans. Les jeunes écoutent du dancehall, bien sûr, mais ils veulent aussi connaître leur culture.",
+      "von": 51.94,
+      "bis": 63.02
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Où est-ce qu’on peut écouter du bèlè ?",
+      "von": 63.47,
+      "bis": 65.15
+    },
+    {
+      "audio": 0,
+      "sprecher": "musicien",
+      "text": "Chaque vendredi soir, il y a une soirée bèlè au centre culturel de mon quartier. C’est gratuit, et tout le monde peut danser, même les touristes !",
+      "von": 65.6,
+      "bis": 74.12
+    },
+    {
+      "audio": 1,
+      "sprecher": "lucie",
+      "text": "Alors, Romain, comment tu trouves ?",
+      "von": 0.6,
+      "bis": 3.11
+    },
+    {
+      "audio": 1,
+      "sprecher": "romain",
+      "text": "C’est incroyable ! Le son des tambours, on le sent dans le ventre ! Mais je ne comprends pas les paroles.",
+      "von": 3.56,
+      "bis": 10.64
+    },
+    {
+      "audio": 1,
+      "sprecher": "lucie",
+      "text": "C’est normal, ils chantent en créole. C’est ma langue maternelle, avec le français. La chanson parle d’un pêcheur qui attend sa femme au bord de la mer.",
+      "von": 11.09,
+      "bis": 19.45
+    },
+    {
+      "audio": 1,
+      "sprecher": "romain",
+      "text": "Tu parles créole ? Tu ne me l’as jamais dit !",
+      "von": 19.9,
+      "bis": 22.98
+    },
+    {
+      "audio": 1,
+      "sprecher": "lucie",
+      "text": "Avec mes grands-parents, je parle toujours créole. Au collège, on parle français, mais on a aussi un cours de créole.",
+      "von": 23.43,
+      "bis": 30.53
+    },
+    {
+      "audio": 1,
+      "sprecher": "romain",
+      "text": "Et ces gens qui dansent au milieu, ce sont des professionnels ?",
+      "von": 30.98,
+      "bis": 34.46
+    },
+    {
+      "audio": 1,
+      "sprecher": "lucie",
+      "text": "Non, ce sont des gens du quartier. Regarde, la vieille dame en robe jaune, c’est ma voisine. Elle a quatre-vingts ans et elle danse mieux que tout le monde !",
+      "von": 34.91,
+      "bis": 43.94
+    },
+    {
+      "audio": 1,
+      "sprecher": "romain",
+      "text": "Elle est impressionnante ! Et le monsieur au tambour, c’est Joël, de l’émission de radio ?",
+      "von": 44.39,
+      "bis": 50.19
+    },
+    {
+      "audio": 1,
+      "sprecher": "lucie",
+      "text": "Oui ! Après la soirée, je te le présente. Peut-être qu’il te donnera un cours !",
+      "von": 50.64,
+      "bis": 55.43
+    },
+    {
+      "audio": 1,
+      "sprecher": "romain",
+      "text": "Moi, au tambour ? Personne ne voudra m’écouter !",
+      "von": 55.88,
+      "bis": 60.0
+    },
+    {
+      "audio": 1,
+      "sprecher": "lucie",
+      "text": "Mais si ! Allez, viens danser maintenant !",
+      "von": 60.45,
+      "bis": 63.22
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : L’émission « Rythmes des îles »",
+      "frage": "De quel instrument est-ce que Joël joue ?",
+      "optionen": [
+        "de la guitare",
+        "du tambour",
+        "du piano",
+        "de la trompette"
+      ],
+      "bilder": [
+        "bilder/twemoji/guitare.svg",
+        "bilder/twemoji/tambour.svg",
+        "bilder/twemoji/piano.svg",
+        "bilder/twemoji/trompette.svg"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        10.62
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "qcm",
+      "frage": "Quel style de musique est le plus connu dans le monde ?",
+      "optionen": [
+        "le zouk",
+        "la biguine",
+        "le bèlè"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        19.92,
+        32.36
+      ]
+    },
+    {
+      "id": "i3",
+      "typ": "vrai_faux",
+      "aussage": "La biguine est plus vieille que le zouk.",
+      "loesung": "vrai",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        19.92,
+        32.36
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "qcm_multi",
+      "frage": "Qu’est-ce qu’il y a dans le bèlè ? Coche les bonnes réponses.",
+      "optionen": [
+        "le tambour",
+        "la guitare électrique",
+        "des chanteurs",
+        "des danseurs"
+      ],
+      "loesung": [
+        0,
+        2,
+        3
+      ],
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        34.99,
+        48.39
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "stichwort",
+      "frage": "Dans quelle langue est-ce qu’on chante le bèlè ?",
+      "loesungen": [
+        "en créole",
+        "créole",
+        "le créole"
+      ],
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        34.99,
+        48.39
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "stichwort",
+      "frage": "Combien d’élèves est-ce que Joël a dans ses cours ?",
+      "art": "zahl",
+      "loesungen": [
+        "30",
+        "trente"
+      ],
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        51.94,
+        63.02
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "qcm",
+      "frage": "Quand est-ce qu’il y a une soirée bèlè au centre culturel ?",
+      "optionen": [
+        "chaque samedi",
+        "chaque vendredi soir",
+        "une fois par mois"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        65.6,
+        74.12
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "vrai_faux",
+      "abschnitt": "Document 2 : À la soirée bèlè",
+      "aussage": "Romain comprend bien les paroles de la chanson.",
+      "loesung": "faux",
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        3.56,
+        10.64
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "qcm",
+      "frage": "De quoi parle la chanson ?",
+      "optionen": [
+        "d’un cyclone",
+        "d’un pêcheur qui attend sa femme",
+        "d’une fête au village"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        12
+      ],
+      "stelle": [
+        11.09,
+        19.45
+      ]
+    },
+    {
+      "id": "i10",
+      "typ": "qcm_multi",
+      "frage": "Avec qui ou où est-ce que Lucie parle créole ou apprend le créole ? Coche les bonnes réponses.",
+      "optionen": [
+        "avec ses grands-parents",
+        "avec Romain",
+        "dans un cours au collège",
+        "avec ses professeurs de maths"
+      ],
+      "loesung": [
+        0,
+        2
+      ],
+      "zeilen": [
+        14
+      ],
+      "stelle": [
+        23.43,
+        30.53
+      ]
+    },
+    {
+      "id": "i11",
+      "typ": "luecke_eingabe",
+      "satz": "La voisine de Lucie a ___ ans.",
+      "loesungen": [
+        "80",
+        "quatre-vingts",
+        "quatre-vingt",
+        "quatre vingts"
+      ],
+      "zeilen": [
+        16
+      ],
+      "stelle": [
+        34.91,
+        43.94
+      ]
+    },
+    {
+      "id": "i12",
+      "typ": "vrai_faux",
+      "aussage": "Après la soirée, Lucie veut présenter Joël à Romain.",
+      "loesung": "vrai",
+      "zeilen": [
+        18
+      ],
+      "stelle": [
+        50.64,
+        55.43
+      ]
+    }
+  ]
+}

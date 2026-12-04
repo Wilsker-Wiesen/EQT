@@ -1,0 +1,374 @@
+{
+  "id": "b3-u5-etre-ado",
+  "lernjahr": 3,
+  "einheit": "u5",
+  "niveau": "B1",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Être ado",
+  "situation": "Dans l’émission de radio « Parlons-en ! », des jeunes appellent pour parler de leurs problèmes. Une psychologue leur répond.",
+  "consigne": "Écoute les deux appels et réponds aux questions.",
+  "audio": [
+    {
+      "pfad": "audio/band-3/b3-u5-etre-ado-1.mp3",
+      "titel": "Document 1 : L’appel de Maxime"
+    },
+    {
+      "pfad": "audio/band-3/b3-u5-etre-ado-2.mp3",
+      "titel": "Document 2 : L’appel de Sarah"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "psy",
+      "name": "Hélène, la psychologue",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "maxime",
+      "name": "Maxime",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "sarah",
+      "name": "Sarah",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "anim",
+      "name": "L’animateur",
+      "stimme": "pocket:cml4937"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Bonsoir et bienvenue dans « Parlons-en ! ». Avec moi ce soir, Hélène, psychologue. Premier appel : Maxime, quatorze ans. Bonsoir, Maxime !",
+      "von": 0.6,
+      "bis": 10.88
+    },
+    {
+      "audio": 0,
+      "sprecher": "maxime",
+      "text": "Bonsoir. Voilà, j’ai un problème avec mes parents. Ils veulent toujours savoir où je suis et avec qui. Je dois rentrer à dix-neuf heures, même le samedi. Tous mes copains peuvent rentrer à vingt-deux heures !",
+      "von": 11.33,
+      "bis": 23.21
+    },
+    {
+      "audio": 0,
+      "sprecher": "psy",
+      "text": "Je comprends. Et tes parents, qu’est-ce qu’ils disent ?",
+      "von": 23.66,
+      "bis": 26.84
+    },
+    {
+      "audio": 0,
+      "sprecher": "maxime",
+      "text": "Ils disent que la ville est dangereuse, et que je suis encore trop jeune. Mais j’ai quatorze ans, pas huit ! Hier, on s’est disputés, et je suis parti dans ma chambre sans manger.",
+      "von": 27.29,
+      "bis": 38.29
+    },
+    {
+      "audio": 0,
+      "sprecher": "psy",
+      "text": "Tes parents ont peur pour toi, c’est normal. Mais toi, tu as besoin de liberté, c’est normal aussi. Il faut trouver un compromis.",
+      "von": 38.74,
+      "bis": 46.26
+    },
+    {
+      "audio": 0,
+      "sprecher": "maxime",
+      "text": "Un compromis ? Comment ?",
+      "von": 46.71,
+      "bis": 48.83
+    },
+    {
+      "audio": 0,
+      "sprecher": "psy",
+      "text": "Propose-leur un essai : le samedi, tu rentres à vingt et une heures, et tu leur envoies un message quand tu changes d’endroit. Si ça marche pendant un mois, ils te feront plus confiance.",
+      "von": 49.28,
+      "bis": 58.91
+    },
+    {
+      "audio": 0,
+      "sprecher": "maxime",
+      "text": "Ça peut marcher… Je vais leur parler ce soir. Mais sans crier !",
+      "von": 59.36,
+      "bis": 64.36
+    },
+    {
+      "audio": 1,
+      "sprecher": "anim",
+      "text": "Deuxième appel : Sarah, quinze ans. Bonsoir, Sarah !",
+      "von": 0.6,
+      "bis": 4.88
+    },
+    {
+      "audio": 1,
+      "sprecher": "sarah",
+      "text": "Bonsoir. Moi, mon problème, c’est les réseaux sociaux. Je passe cinq heures par jour sur mon portable. Le soir, je ne dors pas avant une heure du matin, et à l’école, je suis toujours fatiguée.",
+      "von": 5.33,
+      "bis": 16.42
+    },
+    {
+      "audio": 1,
+      "sprecher": "psy",
+      "text": "Tu sais pourquoi tu restes si longtemps sur ton portable ?",
+      "von": 16.87,
+      "bis": 19.75
+    },
+    {
+      "audio": 1,
+      "sprecher": "sarah",
+      "text": "J’ai peur de ne pas tout voir. Toutes mes amies postent des photos de leurs sorties. Et quand je vois ça, je me sens nulle, parce que ma vie est moins intéressante.",
+      "von": 20.2,
+      "bis": 28.15
+    },
+    {
+      "audio": 1,
+      "sprecher": "psy",
+      "text": "Tu sais, sur les réseaux, les gens montrent seulement les meilleurs moments. Ce n’est pas la vraie vie. Personne n’a une vie parfaite !",
+      "von": 28.6,
+      "bis": 34.85
+    },
+    {
+      "audio": 1,
+      "sprecher": "sarah",
+      "text": "C’est vrai… Mais comment est-ce que je peux changer ?",
+      "von": 35.3,
+      "bis": 37.52
+    },
+    {
+      "audio": 1,
+      "sprecher": "psy",
+      "text": "Commence par des petites choses. Le soir, laisse ton portable dans la cuisine, pas dans ta chambre. Et pendant le week-end, fais une activité sans écran : du sport, de la musique, une sortie avec une amie.",
+      "von": 37.97,
+      "bis": 49.5
+    },
+    {
+      "audio": 1,
+      "sprecher": "sarah",
+      "text": "Le portable dans la cuisine ? Ça va être dur ! Mais je vais essayer. Merci beaucoup !",
+      "von": 49.95,
+      "bis": 55.62
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : L’appel de Maxime",
+      "frage": "Quel est le problème de Maxime ?",
+      "optionen": [
+        "Il a de mauvaises notes.",
+        "Ses parents sont trop stricts.",
+        "Il n’a pas de copains."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        11.33,
+        23.21
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "stichwort",
+      "frage": "À quelle heure est-ce que Maxime doit rentrer le samedi ?",
+      "art": "uhrzeit",
+      "loesungen": [
+        "19 h",
+        "19h",
+        "dix-neuf heures",
+        "7 h"
+      ],
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        11.33,
+        23.21
+      ]
+    },
+    {
+      "id": "i3",
+      "typ": "qcm_multi",
+      "frage": "Pourquoi est-ce que les parents de Maxime veulent qu’il rentre tôt ? Coche les bonnes réponses.",
+      "optionen": [
+        "La ville est dangereuse.",
+        "Il doit faire ses devoirs.",
+        "Il est encore trop jeune.",
+        "Il doit s’occuper de sa petite sœur."
+      ],
+      "loesung": [
+        0,
+        2
+      ],
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        27.29,
+        38.29
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "vrai_faux",
+      "aussage": "Hier, Maxime et ses parents se sont disputés.",
+      "loesung": "vrai",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        27.29,
+        38.29
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "luecke_eingabe",
+      "satz": "Selon Hélène, Maxime et ses parents doivent trouver un ___.",
+      "loesungen": [
+        "compromis"
+      ],
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        38.74,
+        46.26
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "qcm",
+      "frage": "Qu’est-ce qu’Hélène propose à Maxime ?",
+      "optionen": [
+        "rentrer à 21 h et envoyer des messages",
+        "rester à la maison le samedi",
+        "partir chez ses grands-parents"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        49.28,
+        58.91
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "stichwort",
+      "abschnitt": "Document 2 : L’appel de Sarah",
+      "frage": "Combien d’heures par jour est-ce que Sarah passe sur son portable ?",
+      "art": "zahl",
+      "loesungen": [
+        "5",
+        "cinq",
+        "5 heures",
+        "cinq heures"
+      ],
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        5.33,
+        16.42
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "qcm_multi",
+      "frage": "Quels sont les problèmes de Sarah ? Coche les bonnes réponses.",
+      "optionen": [
+        "Elle dort très tard.",
+        "Elle a mal aux yeux.",
+        "Elle est fatiguée à l’école.",
+        "Elle a perdu ses amies."
+      ],
+      "loesung": [
+        0,
+        2
+      ],
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        5.33,
+        16.42
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "qcm",
+      "frage": "Pourquoi est-ce que Sarah reste si longtemps sur son portable ?",
+      "optionen": [
+        "Elle a peur de ne pas tout voir.",
+        "Elle travaille pour l’école.",
+        "Elle joue à des jeux vidéo."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        20.2,
+        28.15
+      ]
+    },
+    {
+      "id": "i10",
+      "typ": "vrai_faux",
+      "aussage": "Selon Hélène, les réseaux sociaux montrent la vraie vie des gens.",
+      "loesung": "faux",
+      "zeilen": [
+        12
+      ],
+      "stelle": [
+        28.6,
+        34.85
+      ]
+    },
+    {
+      "id": "i11",
+      "typ": "qcm_multi",
+      "frage": "Quels conseils est-ce qu’Hélène donne à Sarah ? Coche les bonnes réponses.",
+      "optionen": [
+        "laisser le portable dans la cuisine le soir",
+        "ne plus jamais utiliser les réseaux sociaux",
+        "faire une activité sans écran le week-end",
+        "acheter un nouveau portable"
+      ],
+      "loesung": [
+        0,
+        2
+      ],
+      "zeilen": [
+        14
+      ],
+      "stelle": [
+        37.97,
+        49.5
+      ]
+    },
+    {
+      "id": "i12",
+      "typ": "vrai_faux",
+      "aussage": "Sarah va essayer les conseils d’Hélène.",
+      "loesung": "vrai",
+      "zeilen": [
+        15
+      ],
+      "stelle": [
+        49.95,
+        55.62
+      ]
+    }
+  ]
+}
