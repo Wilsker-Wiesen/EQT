@@ -208,6 +208,12 @@ export function Spieler({ aufgabe, modus, variante, fertig, zurueck }: Props) {
       <h1>{aufgabe.titel}</h1>
       <p>{aufgabe.situation}</p>
       <p className="consigne">{aufgabe.consigne}</p>
+      {aufgabe.consigne_de && <p className="consigne-de">{aufgabe.consigne_de}</p>}
+      {aufgabe.worthilfen && aufgabe.worthilfen.length > 0 && (
+        <ul className="worthilfen">
+          {aufgabe.worthilfen.map((w) => <li key={w.fr}><span lang="fr">{w.fr}</span> – {w.de}</li>)}
+        </ul>
+      )}
     </section>
   )
 

@@ -177,10 +177,14 @@ const basis = {
   sperrgrund: text.optional(),
   audioquelle: z.enum(['eigen', 'klett']),
   titel: text,
-  /** Einleitungssatz auf Französisch */
+  /** Einleitungssatz; in Lernjahr 1 bis Unité 3 wie im Lehrwerk auch auf Deutsch */
   situation: text,
   /** Arbeitsanweisung auf Französisch */
   consigne: text,
+  /** deutsche Zeile unter der Consigne, wie Découvertes sie bis Band 1, Unité 3 (danach bei neuen Formaten) setzt */
+  consigne_de: text.optional(),
+  /** Worthilfen wie die Fußnoten im Lehrwerk: unbekannte Wörter aus Consigne oder Fragen, nicht aus dem Hörtext */
+  worthilfen: z.array(z.object({ fr: text, de: text })).optional(),
   audio: z.array(audioDatei).min(1),
   sprecher: z.array(sprecher).default([]),
   ablauf: ablauf.default({}),

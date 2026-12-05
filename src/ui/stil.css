@@ -96,6 +96,8 @@ legend { font-weight: 700; margin-bottom: 8px; }
 /* Aufgabe */
 .einleitung p { margin: 4px 0; }
 .consigne { font-style: italic; }
+.consigne-de { margin-top: -0.5em; font-size: 0.9em; opacity: 0.75; }
+.worthilfen { list-style: none; padding: 0; margin: 0.25em 0 0; font-size: 0.85em; opacity: 0.8; }
 .steuerung {
   position: sticky; top: 0; z-index: 2; background: var(--grund);
   padding: 10px 0; display: grid; gap: 8px; border-bottom: 1px solid var(--linie);

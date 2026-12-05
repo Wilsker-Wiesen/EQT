@@ -25,6 +25,10 @@ describe('Schema: gültige Aufgaben je Format', () => {
     expect(r.items[0].punkte).toBe(1)
     expect(r.ablauf).toEqual({ durchgaenge: 2, pause_s: 30, lesezeit_s: 60 })
   })
+  it('deutsche Consigne-Zeile und Worthilfen wie im Lehrwerk', () =>
+    expect(ok(basisAufgabe({ consigne_de: 'Hört zu und kreuzt an.', worthilfen: [{ fr: 'une buvette', de: 'ein Imbissstand' }] }))).toBe(true))
+  it('Worthilfe ohne deutsche Bedeutung', () =>
+    expect(ok(basisAufgabe({ worthilfen: [{ fr: 'une buvette', de: '' }] }))).toBe(false))
 })
 
 describe('Schema: Ablehnungen', () => {
