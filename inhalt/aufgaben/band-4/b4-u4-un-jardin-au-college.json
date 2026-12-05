@@ -66,119 +66,119 @@
       "sprecher": "journaliste",
       "text": "Ce matin, nous sommes dans un collège de Tours. Derrière le gymnase, il y a un endroit un peu spécial : un jardin de deux cents mètres carrés, avec des légumes, des fleurs et même des abeilles. Noé, tu es en quatrième. C’est toi qui vas me faire la visite ?",
       "von": 0.6,
-      "bis": 15.22
+      "bis": 14.89
     },
     {
       "audio": 0,
       "sprecher": "noe",
       "text": "Oui ! Le jardin existe depuis trois ans. Au début, il n’y avait que de l’herbe ici. C’est une classe de sixième qui a eu l’idée, avec monsieur Arnaud, notre prof de SVT. Aujourd’hui, trente élèves viennent chaque semaine, pendant la pause de midi.",
-      "von": 15.67,
-      "bis": 32.35
+      "von": 15.59,
+      "bis": 32.27
     },
     {
       "audio": 0,
       "sprecher": "journaliste",
       "text": "Et qu’est-ce qu’il y a dans votre jardin ?",
-      "von": 32.8,
-      "bis": 34.55
+      "von": 32.97,
+      "bis": 34.74
     },
     {
       "audio": 0,
       "sprecher": "noe",
       "text": "Des tomates, des salades, des courgettes, des fraises… Les légumes vont directement à la cantine. Le mois dernier, le cuisinier a fait une soupe avec nos courgettes, et tout le monde en a mangé deux fois !",
-      "von": 35.0,
-      "bis": 47.92
+      "von": 35.44,
+      "bis": 48.36
     },
     {
       "audio": 0,
       "sprecher": "arnaud",
       "text": "Le jardin, c’est aussi un endroit pour apprendre. En SVT, on étudie les plantes et les insectes ici, et pas seulement dans les livres. Et avec les restes de la cantine, on fait du compost. Comme ça, on jette beaucoup moins.",
-      "von": 48.37,
-      "bis": 61.61
+      "von": 49.06,
+      "bis": 62.3
     },
     {
       "audio": 0,
       "sprecher": "journaliste",
       "text": "Et pendant les vacances d’été, qui s’occupe du jardin ?",
-      "von": 62.06,
-      "bis": 64.9
+      "von": 63.0,
+      "bis": 65.77
     },
     {
       "audio": 0,
       "sprecher": "noe",
       "text": "Les familles ! Chaque semaine, une autre famille a la clé et vient donner de l’eau aux plantes. L’été dernier, c’était mes parents. Mon petit frère était très content : il a mangé toutes les fraises !",
-      "von": 65.35,
-      "bis": 76.91
+      "von": 66.47,
+      "bis": 78.03
     },
     {
       "audio": 0,
       "sprecher": "journaliste",
       "text": "Mais on m’a dit qu’il y a un problème ?",
-      "von": 77.36,
-      "bis": 79.08
+      "von": 78.73,
+      "bis": 80.48
     },
     {
       "audio": 0,
       "sprecher": "arnaud",
       "text": "Oui. Le département veut construire un nouveau gymnase, et le seul terrain libre, c’est… le jardin. Le département va décider en juin. Avant, nous allons en discuter avec les délégués des élèves.",
-      "von": 79.53,
-      "bis": 93.81
+      "von": 81.18,
+      "bis": 95.46
     },
     {
       "audio": 1,
       "sprecher": "principale",
       "text": "Bon, nous avons une question difficile aujourd’hui. Le département propose de construire le nouveau gymnase à la place du jardin. Je voudrais que chaque délégué donne son avis. Baptiste ?",
       "von": 0.6,
-      "bis": 10.57
+      "bis": 10.85
     },
     {
       "audio": 1,
       "sprecher": "baptiste",
       "text": "Moi, je comprends que le jardin soit important pour beaucoup d’élèves. Mais notre gymnase est trop petit et très vieux. En hiver, il fait froid, et quand il pleut, il y a de l’eau partout. Il faut qu’on ait un vrai gymnase ! Et puis, il y a beaucoup plus d’élèves qui font du sport que d’élèves qui viennent au jardin.",
-      "von": 11.02,
-      "bis": 29.86
+      "von": 11.55,
+      "bis": 30.39
     },
     {
       "audio": 1,
       "sprecher": "noe",
       "text": "C’est vrai, le gymnase est vieux. Mais je ne veux pas qu’on choisisse entre le sport et la nature. Le jardin, c’est trois ans de travail ! Et on parle tout le temps de protéger l’environnement. Ce serait bizarre de perdre le seul endroit vert du collège.",
-      "von": 30.31,
-      "bis": 45.39
+      "von": 31.09,
+      "bis": 46.17
     },
     {
       "audio": 1,
       "sprecher": "baptiste",
       "text": "Alors, qu’est-ce que tu proposes ?",
-      "von": 45.84,
-      "bis": 48.2
+      "von": 46.87,
+      "bis": 49.23
     },
     {
       "audio": 1,
       "sprecher": "noe",
       "text": "J’ai regardé le plan du collège. Il y a le grand parking des professeurs, à côté de l’entrée. On pourrait construire le gymnase là, et mettre le parking derrière, sous les arbres.",
-      "von": 48.65,
-      "bis": 59.81
+      "von": 49.93,
+      "bis": 61.09
     },
     {
       "audio": 1,
       "sprecher": "principale",
       "text": "C’est une idée intéressante, Noé. Mais les professeurs ne seront peut-être pas contents ! Bon. Je propose qu’on écrive une lettre au département avec les deux solutions. Et il faut que tous les élèves puissent donner leur avis : on va organiser un vote dans toutes les classes la semaine prochaine.",
-      "von": 60.26,
-      "bis": 75.15
+      "von": 61.79,
+      "bis": 76.76
     },
     {
       "audio": 1,
       "sprecher": "baptiste",
       "text": "D’accord. Et si le jardin doit vraiment disparaître ?",
-      "von": 75.6,
-      "bis": 79.72
+      "von": 77.46,
+      "bis": 81.58
     },
     {
       "audio": 1,
       "sprecher": "principale",
       "text": "Alors on cherchera un autre endroit ensemble. Monsieur Arnaud m’a dit qu’on pourrait aussi faire un jardin sur le toit du nouveau bâtiment. Mais ça, c’est pour plus tard.",
-      "von": 80.17,
-      "bis": 88.39
+      "von": 82.28,
+      "bis": 90.53
     }
   ],
   "items": [
@@ -197,8 +197,8 @@
         1
       ],
       "stelle": [
-        15.67,
-        32.35
+        15.59,
+        32.27
       ]
     },
     {
@@ -206,17 +206,17 @@
       "typ": "qcm",
       "frage": "Qui a eu l’idée du jardin ?",
       "optionen": [
-        "le cuisinier de la cantine",
-        "une classe de sixième, avec leur prof de SVT",
-        "les parents d’élèves"
+        "le cuisinier et le personnel de la cantine",
+        "des élèves de sixième et leur prof",
+        "les parents d’élèves du collège"
       ],
       "loesung": 1,
       "zeilen": [
         1
       ],
       "stelle": [
-        15.67,
-        32.35
+        15.59,
+        32.27
       ]
     },
     {
@@ -244,8 +244,8 @@
         3
       ],
       "stelle": [
-        35.0,
-        47.92
+        35.44,
+        48.36
       ]
     },
     {
@@ -257,8 +257,8 @@
         3
       ],
       "stelle": [
-        35.0,
-        47.92
+        35.44,
+        48.36
       ]
     },
     {
@@ -276,8 +276,8 @@
         4
       ],
       "stelle": [
-        48.37,
-        61.61
+        49.06,
+        62.3
       ]
     },
     {
@@ -285,35 +285,17 @@
       "typ": "qcm",
       "frage": "Qui s’occupe du jardin pendant les vacances d’été ?",
       "optionen": [
-        "les professeurs",
+        "les professeurs de SVT",
         "les familles des élèves",
-        "personne"
+        "les élèves de quatrième"
       ],
       "loesung": 1,
       "zeilen": [
         6
       ],
       "stelle": [
-        65.35,
-        76.91
-      ]
-    },
-    {
-      "id": "i7",
-      "typ": "qcm",
-      "frage": "Qu’est-ce que le département veut construire à la place du jardin ?",
-      "optionen": [
-        "un nouveau gymnase",
-        "une nouvelle cantine",
-        "un parking"
-      ],
-      "loesung": 0,
-      "zeilen": [
-        8
-      ],
-      "stelle": [
-        79.53,
-        93.81
+        66.47,
+        78.03
       ]
     },
     {
@@ -336,21 +318,21 @@
         10
       ],
       "stelle": [
-        11.02,
-        29.86
+        11.55,
+        30.39
       ]
     },
     {
       "id": "i9",
       "typ": "vrai_faux",
-      "aussage": "Noé pense qu’il faut choisir entre le sport et la nature.",
-      "loesung": "faux",
+      "aussage": "Noé est d’accord avec Baptiste sur l’état du gymnase.",
+      "loesung": "vrai",
       "zeilen": [
         11
       ],
       "stelle": [
-        30.31,
-        45.39
+        31.09,
+        46.17
       ]
     },
     {
@@ -358,17 +340,36 @@
       "typ": "qcm",
       "frage": "Où est-ce que Noé propose de construire le gymnase ?",
       "optionen": [
-        "sur le toit du collège",
-        "à la place du parking des professeurs",
-        "dans le parc de la ville"
+        "derrière le gymnase, sous les arbres",
+        "à la place du parking des profs",
+        "dans le parc à côté du collège"
       ],
       "loesung": 1,
       "zeilen": [
         13
       ],
       "stelle": [
-        48.65,
-        59.81
+        49.93,
+        61.09
+      ]
+    },
+    {
+      "id": "i13",
+      "typ": "qcm",
+      "frage": "Pourquoi est-ce que les professeurs ne seront peut-être pas contents ?",
+      "optionen": [
+        "Leur parking va changer de place.",
+        "Ils veulent garder le vieux gymnase.",
+        "Ils n’aiment pas venir au jardin."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        13,
+        14
+      ],
+      "stelle": [
+        49.93,
+        76.76
       ]
     },
     {
@@ -376,17 +377,17 @@
       "typ": "qcm",
       "frage": "Qu’est-ce que la principale va organiser ?",
       "optionen": [
-        "une fête au jardin",
+        "une fête dans le jardin du collège",
         "un vote dans toutes les classes",
-        "une visite du département"
+        "une visite des gens du département"
       ],
       "loesung": 1,
       "zeilen": [
         14
       ],
       "stelle": [
-        60.26,
-        75.15
+        61.79,
+        76.76
       ]
     },
     {
@@ -394,17 +395,17 @@
       "typ": "qcm",
       "frage": "Selon M. Arnaud, où est-ce qu’on pourrait faire un jardin plus tard ?",
       "optionen": [
+        "dans la cour de récréation",
         "sur le toit du nouveau bâtiment",
-        "dans la cour du collège",
-        "dans le parc de la ville"
+        "dans le parc de la ville voisine"
       ],
       "loesung": 0,
       "zeilen": [
         16
       ],
       "stelle": [
-        80.17,
-        88.39
+        82.28,
+        90.53
       ]
     }
   ]

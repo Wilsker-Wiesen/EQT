@@ -7,7 +7,7 @@
   "audioquelle": "eigen",
   "format": "gemischt",
   "titel": "Ça se passe bien ?",
-  "situation": "Jonas est à Montpellier depuis dix jours. On lui pose beaucoup de questions.",
+  "situation": "Jonas est en échange à Montpellier, chez Inès. On lui pose beaucoup de questions.",
   "consigne": "Écoutez les deux documents et répondez aux questions.",
   "worthilfen": [
     {
@@ -48,91 +48,91 @@
       "sprecher": "ines",
       "text": "Bonjour à tous et bienvenue sur Radio Lycée ! Aujourd’hui, j’ai un invité spécial : Jonas, mon correspondant allemand. Il est à Montpellier depuis dix jours. Salut Jonas !",
       "von": 0.6,
-      "bis": 10.96
+      "bis": 10.92
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "Salut Inès, salut tout le monde !",
-      "von": 11.41,
-      "bis": 14.17
+      "von": 11.62,
+      "bis": 14.38
     },
     {
       "audio": 0,
       "sprecher": "ines",
       "text": "Alors Jonas, ça se passe bien ?",
-      "von": 14.62,
-      "bis": 16.76
+      "von": 15.08,
+      "bis": 17.37
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "Oui, très bien ! Ta famille est super sympa. Et la ville est magnifique. J’adore le centre-ville avec ses petites rues. Et la mer, bien sûr ! Chez moi, elle est très loin.",
-      "von": 17.21,
-      "bis": 28.05
+      "von": 18.07,
+      "bis": 28.91
     },
     {
       "audio": 0,
       "sprecher": "ines",
       "text": "Qu’est-ce qui est différent en France ?",
-      "von": 28.5,
-      "bis": 30.36
+      "von": 29.61,
+      "bis": 31.47
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "D’abord, la bise ! Le premier soir, j’ai voulu dire bonjour avec la main à ta mère, comme chez nous. Mais elle m’a fait la bise ! Maintenant, ça va. Mais je ne sais toujours pas : c’est deux bises ou trois ?",
-      "von": 30.81,
-      "bis": 42.61
+      "von": 32.17,
+      "bis": 43.97
     },
     {
       "audio": 0,
       "sprecher": "ines",
       "text": "Ici, à Montpellier, c’est trois ! Mais à Paris, c’est deux.",
-      "von": 43.06,
-      "bis": 46.71
+      "von": 44.67,
+      "bis": 48.35
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "C’est compliqué ! Et au lycée, vous dites seulement « madame » ou « monsieur » aux profs, sans le nom. Chez nous, on dit « Frau Schmidt » ou « Herr Becker ».",
-      "von": 47.16,
-      "bis": 55.68
+      "von": 49.05,
+      "bis": 57.57
     },
     {
       "audio": 0,
       "sprecher": "ines",
       "text": "Et ton français ? Tu fais des progrès ?",
-      "von": 56.13,
-      "bis": 58.43
+      "von": 58.27,
+      "bis": 60.6
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "Je pense que oui. Je comprends beaucoup mieux qu’au début. Mais quand tes copains parlent vite, je suis perdu. Et ils utilisent des mots que je ne connais pas, comme « trop stylé ».",
-      "von": 58.88,
-      "bis": 69.4
+      "von": 61.3,
+      "bis": 71.82
     },
     {
       "audio": 0,
       "sprecher": "ines",
       "text": "Dernière question : qu’est-ce que tu veux encore faire avant de rentrer ?",
-      "von": 69.85,
-      "bis": 73.2
+      "von": 72.52,
+      "bis": 75.88
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "Je veux voir un match de rugby ! En Allemagne, ce sport n’est pas très connu. Ici, tout le monde parle de ça.",
-      "von": 73.65,
-      "bis": 80.65
+      "von": 76.58,
+      "bis": 83.58
     },
     {
       "audio": 0,
       "sprecher": "ines",
       "text": "Merci, Jonas ! Vous avez écouté Radio Lycée. À demain !",
-      "von": 81.1,
-      "bis": 85.25
+      "von": 84.28,
+      "bis": 88.49
     },
     {
       "audio": 1,
@@ -145,99 +145,99 @@
       "audio": 1,
       "sprecher": "roussel",
       "text": "Bonjour Jonas, c’est madame Roussel. Tu as deux minutes ?",
-      "von": 2.45,
-      "bis": 6.06
+      "von": 2.7,
+      "bis": 6.32
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "Oui, bien sûr, madame.",
-      "von": 6.51,
-      "bis": 8.87
+      "von": 7.02,
+      "bis": 9.38
     },
     {
       "audio": 1,
       "sprecher": "roussel",
       "text": "Madame Garnier m’a appelée ce matin. Elle m’a dit que samedi soir, tu es rentré très tard. Qu’est-ce qui s’est passé ?",
-      "von": 9.32,
-      "bis": 15.56
+      "von": 10.08,
+      "bis": 16.39
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "Oui, je suis désolé. Samedi, je suis allé au cinéma avec Inès et ses copains. Après le film, Inès est rentrée avec une copine. Moi, j’ai pris le tram, mais dans la mauvaise direction ! Et après, le dernier tram est parti sans moi.",
-      "von": 16.01,
-      "bis": 31.01
+      "von": 17.09,
+      "bis": 32.09
     },
     {
       "audio": 1,
       "sprecher": "roussel",
       "text": "Et tu n’as pas appelé la famille ?",
-      "von": 31.46,
-      "bis": 33.13
+      "von": 32.79,
+      "bis": 34.47
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "Non, la batterie de mon portable est tombée à zéro. Alors j’ai marché pendant presque une heure. Je suis rentré à onze heures et demie. Madame Garnier a eu très peur.",
-      "von": 33.58,
-      "bis": 44.26
+      "von": 35.17,
+      "bis": 45.85
     },
     {
       "audio": 1,
       "sprecher": "roussel",
       "text": "Je comprends. Bon, maintenant, tout va bien. Mais à partir d’aujourd’hui, tu fais attention à trois choses. Un : quand tu sors, ton portable a toujours de la batterie. Deux : tu as toujours l’adresse et le numéro de la famille sur un papier. Trois : tu ne rentres jamais seul le soir. D’accord ?",
-      "von": 44.71,
-      "bis": 61.77
+      "von": 46.55,
+      "bis": 63.79
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "D’accord, madame. Pas de problème.",
-      "von": 62.22,
-      "bis": 64.9
+      "von": 64.49,
+      "bis": 67.17
     },
     {
       "audio": 1,
       "sprecher": "roussel",
       "text": "Très bien. Et à part ça, tout va bien ?",
-      "von": 65.35,
-      "bis": 68.02
+      "von": 67.87,
+      "bis": 70.63
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "Oui, ça va beaucoup mieux. Au début, j’ai eu un peu le mal du pays. Mais maintenant, je ne veux plus rentrer en Allemagne !",
-      "von": 68.47,
-      "bis": 75.95
+      "von": 71.33,
+      "bis": 78.81
     },
     {
       "audio": 1,
       "sprecher": "roussel",
       "text": "Super, je suis contente ! Alors, autre chose : vendredi soir, on fait une grande fête au lycée pour la fin de l’échange, avec toutes les familles. Chaque élève allemand apporte une spécialité de chez lui. Tu as une idée ?",
-      "von": 76.4,
-      "bis": 88.87
+      "von": 79.51,
+      "bis": 92.09
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "Euh… Je peux faire des bretzels. Ma grand-mère m’a montré la recette.",
-      "von": 89.32,
-      "bis": 94.8
+      "von": 92.79,
+      "bis": 98.27
     },
     {
       "audio": 1,
       "sprecher": "roussel",
       "text": "Parfait ! Bon, je te laisse. Bonne journée, Jonas !",
-      "von": 95.25,
-      "bis": 99.32
+      "von": 98.97,
+      "bis": 103.12
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "Merci, madame. Au revoir !",
-      "von": 99.77,
-      "bis": 102.13
+      "von": 103.82,
+      "bis": 106.18
     }
   ],
   "items": [
@@ -258,7 +258,7 @@
       ],
       "stelle": [
         0.6,
-        10.96
+        10.92
       ]
     },
     {
@@ -285,8 +285,8 @@
         3
       ],
       "stelle": [
-        17.21,
-        28.05
+        18.07,
+        28.91
       ]
     },
     {
@@ -298,8 +298,8 @@
         5
       ],
       "stelle": [
-        30.81,
-        42.61
+        32.17,
+        43.97
       ]
     },
     {
@@ -317,8 +317,8 @@
         6
       ],
       "stelle": [
-        43.06,
-        46.71
+        44.67,
+        48.35
       ]
     },
     {
@@ -332,8 +332,8 @@
         7
       ],
       "stelle": [
-        47.16,
-        55.68
+        49.05,
+        57.57
       ]
     },
     {
@@ -345,8 +345,8 @@
         9
       ],
       "stelle": [
-        58.88,
-        69.4
+        61.3,
+        71.82
       ]
     },
     {
@@ -363,8 +363,8 @@
         11
       ],
       "stelle": [
-        73.65,
-        80.65
+        76.58,
+        83.58
       ]
     },
     {
@@ -373,18 +373,18 @@
       "abschnitt": "Document 2 : Au téléphone",
       "frage": "Pourquoi est-ce que madame Roussel appelle Jonas ?",
       "optionen": [
-        "Il est malade.",
-        "Il est rentré très tard samedi soir.",
+        "Il n’est pas venu en cours lundi.",
+        "Il est rentré chez Inès trop tard.",
         "Il a oublié son journal de bord.",
-        "Il a perdu son portable."
+        "Il a perdu les clés de la famille."
       ],
       "loesung": 1,
       "zeilen": [
         16
       ],
       "stelle": [
-        9.32,
-        15.56
+        10.08,
+        16.39
       ]
     },
     {
@@ -392,11 +392,11 @@
       "typ": "qcm_multi",
       "frage": "Pourquoi est-ce que Jonas est rentré tard ? Cochez les bonnes réponses.",
       "optionen": [
-        "Il a pris le tram dans la mauvaise direction.",
+        "Il a pris le mauvais tram.",
         "Le dernier tram est parti.",
-        "La batterie de son portable est tombée à zéro.",
+        "Son portable n’a plus marché.",
         "Le film a fini à minuit.",
-        "Il a perdu ses clés."
+        "Il a perdu son billet de tram."
       ],
       "loesung": [
         0,
@@ -408,8 +408,8 @@
         19
       ],
       "stelle": [
-        16.01,
-        44.26
+        17.09,
+        45.85
       ]
     },
     {
@@ -426,8 +426,8 @@
         19
       ],
       "stelle": [
-        33.58,
-        44.26
+        35.17,
+        45.85
       ]
     },
     {
@@ -438,8 +438,8 @@
         "Le portable a toujours de la batterie.",
         "L’adresse et le numéro sont sur un papier.",
         "Jonas ne rentre jamais seul le soir.",
-        "Jonas ne va plus au cinéma.",
-        "Jonas rentre avant huit heures."
+        "Jonas ne va plus au cinéma le soir.",
+        "Jonas rentre toujours avant huit heures."
       ],
       "bilder": [
         "bilder/twemoji/batterie.svg",
@@ -457,8 +457,8 @@
         20
       ],
       "stelle": [
-        44.71,
-        61.77
+        46.55,
+        63.79
       ]
     },
     {
@@ -482,8 +482,8 @@
         25
       ],
       "stelle": [
-        89.32,
-        94.8
+        92.79,
+        98.27
       ]
     }
   ]

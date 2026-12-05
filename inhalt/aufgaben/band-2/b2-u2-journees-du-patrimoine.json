@@ -57,126 +57,126 @@
       "sprecher": "anim",
       "text": "Bonjour ! Samedi et dimanche, ce sont les journées du patrimoine. Partout en France, on peut visiter des endroits qui sont souvent fermés. Et souvent, c’est gratuit ! Paul, qu’est-ce qu’il y a à Paris ?",
       "von": 0.6,
-      "bis": 12.4
+      "bis": 12.49
     },
     {
       "audio": 0,
       "sprecher": "paul",
       "text": "Beaucoup de choses ! Pour les fans d’histoire, il y a l’Assemblée nationale. Mais attention : là-bas, il y a toujours beaucoup de monde. Arrivez le matin !",
-      "von": 12.85,
-      "bis": 22.01
+      "von": 13.19,
+      "bis": 22.35
     },
     {
       "audio": 0,
       "sprecher": "paul",
       "text": "Pour les jeunes, il y a un super programme : on peut visiter un atelier du métro et regarder les rames de près.",
-      "von": 22.31,
-      "bis": 27.87
+      "von": 22.8,
+      "bis": 28.36
     },
     {
       "audio": 0,
       "sprecher": "paul",
       "text": "Et pour les courageux : les égouts de Paris ! Ce sont des tunnels sous la ville, avec beaucoup d’eau… et beaucoup de rats !",
-      "von": 28.17,
-      "bis": 35.49
+      "von": 28.81,
+      "bis": 36.13
     },
     {
       "audio": 0,
       "sprecher": "anim",
-      "text": "Et pour les fans d’art ?",
-      "von": 35.94,
-      "bis": 37.19
+      "text": "Et pour les fans de musique et de danse ?",
+      "von": 36.83,
+      "bis": 38.85
     },
     {
       "audio": 0,
       "sprecher": "paul",
-      "text": "Dans le treizième arrondissement, des artistes montrent leur travail. Et dimanche après-midi, il y a une visite street art avec un guide, de quatorze heures à seize heures.",
-      "von": 37.64,
-      "bis": 48.48
+      "text": "Il y a l’Opéra Garnier. On peut visiter la grande salle et regarder la scène de près. Et dimanche après-midi, il y a une visite avec un guide, de quatorze heures à seize heures.",
+      "von": 39.55,
+      "bis": 50.39
     },
     {
       "audio": 0,
       "sprecher": "paul",
-      "text": "Le rendez-vous est devant la station de métro Place d’Italie.",
-      "von": 48.78,
-      "bis": 52.42
+      "text": "Mais attention : pour la visite, on doit réserver sur Internet. Il y a seulement trente places !",
+      "von": 50.84,
+      "bis": 57.52
     },
     {
       "audio": 1,
       "sprecher": "louise",
       "text": "Samir, tu as entendu la radio ? On fait quoi samedi ?",
       "von": 0.6,
-      "bis": 4.06
+      "bis": 4.18
     },
     {
       "audio": 1,
       "sprecher": "samir",
       "text": "Oui ! Moi, je veux visiter l’atelier du métro. J’adore les rames !",
-      "von": 4.51,
-      "bis": 10.15
+      "von": 4.88,
+      "bis": 10.52
     },
     {
       "audio": 1,
       "sprecher": "louise",
       "text": "Bof, les métros… Et les égouts ?",
-      "von": 10.6,
-      "bis": 12.63
+      "von": 11.22,
+      "bis": 13.25
     },
     {
       "audio": 1,
       "sprecher": "samir",
       "text": "Les égouts ? Beurk ! Il y a des rats partout !",
-      "von": 13.08,
-      "bis": 16.88
+      "von": 13.95,
+      "bis": 17.75
     },
     {
       "audio": 1,
       "sprecher": "louise",
-      "text": "Ha ha, tu as peur des rats ! Bon, d’accord : samedi matin, l’atelier du métro. Mais dimanche, on fait la visite street art.",
-      "von": 17.33,
-      "bis": 25.11
+      "text": "Ha ha, tu as peur des rats ! Bon, d’accord : samedi matin, l’atelier du métro. Mais dimanche, on fait la visite de l’Opéra. J’ai déjà réservé deux places !",
+      "von": 18.45,
+      "bis": 28.15
     },
     {
       "audio": 1,
       "sprecher": "samir",
       "text": "D’accord. Et l’Assemblée nationale ?",
-      "von": 25.56,
-      "bis": 28.72
+      "von": 28.85,
+      "bis": 32.01
     },
     {
       "audio": 1,
       "sprecher": "louise",
       "text": "Non. J’ai regardé en ligne : on attend deux heures !",
-      "von": 29.17,
-      "bis": 32.57
+      "von": 32.71,
+      "bis": 36.15
     },
     {
       "audio": 1,
       "sprecher": "samir",
       "text": "Bon. Samedi, rendez-vous à quelle heure ?",
-      "von": 33.02,
-      "bis": 36.02
+      "von": 36.85,
+      "bis": 39.85
     },
     {
       "audio": 1,
       "sprecher": "louise",
       "text": "À neuf heures et quart, devant chez moi, au douze, rue Daguerre. On prend la ligne quatre.",
-      "von": 36.47,
-      "bis": 41.94
+      "von": 40.55,
+      "bis": 45.95
     },
     {
       "audio": 1,
       "sprecher": "samir",
       "text": "Neuf heures et quart, un samedi ? Oh là là… Et je prends quoi ?",
-      "von": 42.39,
-      "bis": 47.71
+      "von": 46.65,
+      "bis": 51.97
     },
     {
       "audio": 1,
       "sprecher": "louise",
       "text": "Ton portable pour les photos, ta carte de métro et un sandwich.",
-      "von": 48.16,
-      "bis": 52.04
+      "von": 52.67,
+      "bis": 56.42
     }
   ],
   "items": [
@@ -186,9 +186,9 @@
       "abschnitt": "Document 1 : À la radio",
       "frage": "Pendant les journées du patrimoine, on peut …",
       "optionen": [
-        "visiter des endroits qui sont souvent fermés.",
-        "acheter des livres d’histoire.",
-        "regarder des films au cinéma."
+        "visiter des endroits souvent fermés.",
+        "acheter des livres d’histoire au musée.",
+        "regarder des films gratuits au cinéma."
       ],
       "loesung": 0,
       "zeilen": [
@@ -196,7 +196,7 @@
       ],
       "stelle": [
         0.6,
-        12.4
+        12.49
       ]
     },
     {
@@ -213,8 +213,8 @@
         1
       ],
       "stelle": [
-        12.85,
-        22.01
+        13.19,
+        22.35
       ]
     },
     {
@@ -238,8 +238,8 @@
         2
       ],
       "stelle": [
-        22.31,
-        27.87
+        22.8,
+        28.36
       ]
     },
     {
@@ -251,14 +251,14 @@
         3
       ],
       "stelle": [
-        28.17,
-        35.49
+        28.81,
+        36.13
       ]
     },
     {
       "id": "i5",
       "typ": "stichwort",
-      "frage": "Dimanche, la visite street art commence à quelle heure ?",
+      "frage": "Dimanche, la visite de l’Opéra avec un guide commence à quelle heure ?",
       "loesungen": [
         "14 h",
         "14h",
@@ -272,50 +272,31 @@
         5
       ],
       "stelle": [
-        37.64,
-        48.48
+        39.55,
+        50.39
       ]
     },
     {
       "id": "i6",
-      "typ": "luecke_eingabe",
-      "satz": "Le rendez-vous pour la visite street art est devant la station de métro ___.",
+      "typ": "stichwort",
+      "frage": "Pour la visite de l’Opéra avec un guide, il y a combien de places ?",
       "loesungen": [
-        "Place d’Italie",
-        "Place d'Italie",
-        "place d’Italie",
-        "Italie"
+        "30",
+        "trente"
       ],
+      "art": "zahl",
       "zeilen": [
         6
       ],
       "stelle": [
-        48.78,
-        52.42
+        50.84,
+        57.52
       ]
     },
     {
       "id": "i7",
       "typ": "qcm",
       "abschnitt": "Document 2 : Louise et Samir",
-      "frage": "Samedi matin, Louise et Samir vont …",
-      "optionen": [
-        "à l’atelier du métro.",
-        "dans les égouts.",
-        "à l’Assemblée nationale."
-      ],
-      "loesung": 0,
-      "zeilen": [
-        8
-      ],
-      "stelle": [
-        4.51,
-        10.15
-      ]
-    },
-    {
-      "id": "i8",
-      "typ": "qcm",
       "frage": "Samir ne veut pas aller dans les égouts. Pourquoi ?",
       "optionen": [
         "Il a peur des rats.",
@@ -327,8 +308,21 @@
         10
       ],
       "stelle": [
-        13.08,
-        16.88
+        13.95,
+        17.75
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "vrai_faux",
+      "aussage": "Samedi matin, Louise et Samir visitent l’Opéra.",
+      "loesung": "faux",
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        18.45,
+        28.15
       ]
     },
     {
@@ -337,16 +331,16 @@
       "frage": "Pourquoi est-ce qu’ils ne vont pas à l’Assemblée nationale ?",
       "optionen": [
         "On attend deux heures.",
-        "C’est trop loin.",
-        "C’est fermé."
+        "C’est trop loin de chez eux.",
+        "La visite coûte trop cher."
       ],
       "loesung": 0,
       "zeilen": [
         13
       ],
       "stelle": [
-        29.17,
-        32.57
+        32.71,
+        36.15
       ]
     },
     {
@@ -365,8 +359,8 @@
         15
       ],
       "stelle": [
-        36.47,
-        41.94
+        40.55,
+        45.95
       ]
     },
     {
@@ -384,14 +378,14 @@
         15
       ],
       "stelle": [
-        36.47,
-        41.94
+        40.55,
+        45.95
       ]
     },
     {
       "id": "i12",
       "typ": "qcm_multi",
-      "frage": "Qu’est-ce que Samir prend ? Cochez les bonnes réponses.",
+      "frage": "Qu’est-ce que Samir prend ? Cochez les trois bonnes réponses.",
       "optionen": [
         "son portable",
         "sa carte de métro",
@@ -407,8 +401,8 @@
         17
       ],
       "stelle": [
-        48.16,
-        52.04
+        52.67,
+        56.42
       ]
     }
   ]

@@ -6,8 +6,8 @@
   "status": "freigegeben",
   "audioquelle": "eigen",
   "format": "gemischt",
-  "titel": "Le tremplin du lycée",
-  "situation": "Module « En avant, la musique ! » · Ce soir, c’est la finale du concours de musique d’un lycée. Document 1 : avant le concert, la radio du lycée interviewe un groupe. Document 2 : à la fin de la soirée, le président du jury annonce les résultats.",
+  "titel": "Une soirée musicale au lycée",
+  "situation": "Ce soir, il y a une grande soirée de musique dans un lycée. Document 1 : avant le concert, la radio du lycée interviewe un groupe. Document 2 : à la fin de la soirée, un homme prend la parole.",
   "consigne": "Lisez d’abord les questions. Écoutez les deux documents, puis répondez.",
   "audio": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "pfad": "audio/band-4/b4-u4-le-tremplin-du-lycee-2.mp3",
-      "titel": "Document 2 : Les résultats"
+      "titel": "Document 2 : À la fin de la soirée"
     }
   ],
   "sprecher": [
@@ -67,64 +67,64 @@
       "audio": 0,
       "sprecher": "romane",
       "text": "Un peu, oui ! Surtout moi, parce que je chante. Mais on a beaucoup répété, alors ça va aller.",
-      "von": 18.13,
-      "bis": 24.6
+      "von": 18.38,
+      "bis": 24.66
     },
     {
       "audio": 0,
       "sprecher": "elias",
       "text": "Présentez-nous votre groupe.",
-      "von": 25.05,
-      "bis": 27.41
+      "von": 25.36,
+      "bis": 27.72
     },
     {
       "audio": 0,
       "sprecher": "mael",
       "text": "On est quatre : Romane au chant, moi à la guitare, ma sœur Louise à la batterie et notre copain Sacha au piano. On a créé le groupe il y a un an, juste après la Fête de la musique. On répète deux fois par semaine dans le garage de mon grand-père. Heureusement, il n’entend plus très bien !",
-      "von": 27.86,
-      "bis": 45.26
+      "von": 28.42,
+      "bis": 45.82
     },
     {
       "audio": 0,
       "sprecher": "elias",
       "text": "Vous jouez quel genre de musique ?",
-      "von": 45.71,
-      "bis": 48.07
+      "von": 46.52,
+      "bis": 48.88
     },
     {
       "audio": 0,
       "sprecher": "romane",
       "text": "De la pop, avec un peu de rock. Toutes nos chansons sont en français, et c’est moi qui les écris. Ce soir, on va jouer « Demain », une chanson sur l’amitié… et sur la peur de grandir.",
-      "von": 48.52,
-      "bis": 58.37
+      "von": 49.58,
+      "bis": 59.39
     },
     {
       "audio": 0,
       "sprecher": "elias",
       "text": "Qu’est-ce que le gagnant va recevoir ?",
-      "von": 58.82,
-      "bis": 61.42
+      "von": 60.09,
+      "bis": 62.69
     },
     {
       "audio": 0,
       "sprecher": "mael",
       "text": "Le premier prix, c’est l’enregistrement d’une chanson dans un vrai studio, à Paris. Et le groupe gagnant va jouer au festival de la ville, en juillet. Ce serait notre rêve !",
-      "von": 61.87,
-      "bis": 72.07
+      "von": 63.39,
+      "bis": 73.59
     },
     {
       "audio": 0,
       "sprecher": "elias",
       "text": "Et si vous ne gagnez pas ?",
-      "von": 72.52,
-      "bis": 74.48
+      "von": 74.29,
+      "bis": 76.25
     },
     {
       "audio": 0,
       "sprecher": "romane",
       "text": "Ce n’est pas grave. On fait de la musique parce qu’on aime ça, pas pour gagner. Mais bon… on aimerait bien gagner quand même !",
-      "von": 74.93,
-      "bis": 81.59
+      "von": 76.95,
+      "bis": 83.64
     },
     {
       "audio": 1,
@@ -137,43 +137,43 @@
       "audio": 1,
       "sprecher": "president",
       "text": "Le prix du jury va au groupe… « Électron libre » ! Nous avons choisi leur morceau pour sa musique très originale. Bravo !",
-      "von": 11.5,
-      "bis": 19.78
+      "von": 11.65,
+      "bis": 19.93
     },
     {
       "audio": 1,
       "sprecher": "president",
       "text": "Mais ce n’est pas fini. Cette année, il y a aussi un prix du public. Pendant la soirée, les spectateurs ont voté avec leur téléphone. Nous avons compté plus de quatre cents votes. Et le prix du public va à… « Les Oiseaux de nuit » !",
-      "von": 20.08,
-      "bis": 33.48
+      "von": 20.38,
+      "bis": 33.78
     },
     {
       "audio": 1,
       "sprecher": "romane",
       "text": "Quoi ? C’est nous ? Je n’arrive pas à y croire !",
-      "von": 33.93,
-      "bis": 36.98
+      "von": 34.48,
+      "bis": 37.59
     },
     {
       "audio": 1,
       "sprecher": "president",
       "text": "Avec ce prix, votre chanson « Demain » passera pendant un mois sur la radio régionale. Et vous aussi, vous allez jouer au festival de la ville, en juillet !",
-      "von": 37.43,
-      "bis": 46.83
+      "von": 38.29,
+      "bis": 47.69
     },
     {
       "audio": 1,
       "sprecher": "mael",
       "text": "Merci, merci à tous ! On voudrait remercier le public, nos familles… et mon grand-père, pour son garage !",
-      "von": 47.28,
-      "bis": 54.28
+      "von": 48.39,
+      "bis": 55.39
     },
     {
       "audio": 1,
       "sprecher": "romane",
       "text": "Et bravo à « Électron libre » : vous étiez géniaux. On se retrouve au festival, et on jouera une chanson ensemble !",
-      "von": 54.73,
-      "bis": 61.27
+      "von": 56.09,
+      "bis": 62.42
     }
   ],
   "items": [
@@ -183,9 +183,9 @@
       "abschnitt": "Document 1 : Avant le concert",
       "frage": "Qu’est-ce qui se passe ce soir au lycée ?",
       "optionen": [
-        "un concert des professeurs",
+        "un concert des professeurs du lycée",
         "la finale d’un concours de musique",
-        "la Fête de la musique"
+        "la Fête de la musique au lycée"
       ],
       "loesung": 1,
       "zeilen": [
@@ -229,8 +229,8 @@
         3
       ],
       "stelle": [
-        27.86,
-        45.26
+        28.42,
+        45.82
       ]
     },
     {
@@ -238,30 +238,30 @@
       "typ": "qcm",
       "frage": "Où est-ce que le groupe répète ?",
       "optionen": [
-        "au lycée",
-        "dans le garage du grand-père de Maël",
-        "dans un studio"
+        "dans la salle de musique du lycée",
+        "chez le grand-père de Maël",
+        "dans un studio de la ville"
       ],
       "loesung": 1,
       "zeilen": [
         3
       ],
       "stelle": [
-        27.86,
-        45.26
+        28.42,
+        45.82
       ]
     },
     {
       "id": "i5",
       "typ": "vrai_faux",
-      "aussage": "Les chansons du groupe sont en anglais.",
-      "loesung": "faux",
+      "aussage": "Romane écrit elle-même les chansons du groupe.",
+      "loesung": "vrai",
       "zeilen": [
         5
       ],
       "stelle": [
-        48.52,
-        58.37
+        49.58,
+        59.39
       ]
     },
     {
@@ -269,10 +269,10 @@
       "typ": "qcm_multi",
       "frage": "Qu’est-ce que le gagnant va recevoir ? Cochez les bonnes réponses.",
       "optionen": [
-        "l’enregistrement d’une chanson dans un studio",
-        "une nouvelle guitare",
+        "enregistrer une chanson à Paris",
+        "une nouvelle guitare électrique",
         "jouer au festival de la ville",
-        "de l’argent"
+        "de l’argent pour acheter du matériel"
       ],
       "loesung": [
         0,
@@ -282,14 +282,14 @@
         7
       ],
       "stelle": [
-        61.87,
-        72.07
+        63.39,
+        73.59
       ]
     },
     {
       "id": "i7",
       "typ": "qcm",
-      "abschnitt": "Document 2 : Les résultats",
+      "abschnitt": "Document 2 : À la fin de la soirée",
       "frage": "Quel groupe a gagné le prix du jury ?",
       "optionen": [
         "« Les Oiseaux de nuit »",
@@ -301,26 +301,8 @@
         11
       ],
       "stelle": [
-        11.5,
-        19.78
-      ]
-    },
-    {
-      "id": "i8",
-      "typ": "qcm",
-      "frage": "Comment est-ce que le public a voté ?",
-      "optionen": [
-        "sur un papier",
-        "avec son téléphone",
-        "sur le site du lycée"
-      ],
-      "loesung": 1,
-      "zeilen": [
-        12
-      ],
-      "stelle": [
-        20.08,
-        33.48
+        11.65,
+        19.93
       ]
     },
     {
@@ -339,8 +321,8 @@
         12
       ],
       "stelle": [
-        20.08,
-        33.48
+        20.38,
+        33.78
       ]
     },
     {
@@ -352,8 +334,21 @@
         12
       ],
       "stelle": [
-        20.08,
-        33.48
+        20.38,
+        33.78
+      ]
+    },
+    {
+      "id": "i13",
+      "typ": "vrai_faux",
+      "aussage": "Romane était sûre de gagner le prix du public.",
+      "loesung": "faux",
+      "zeilen": [
+        13
+      ],
+      "stelle": [
+        34.48,
+        37.59
       ]
     },
     {
@@ -361,17 +356,17 @@
       "typ": "qcm",
       "frage": "Avec le prix du public, …",
       "optionen": [
-        "le groupe peut vendre sa chanson dans les magasins.",
-        "la chanson « Demain » passe pendant un mois à la radio.",
-        "le groupe peut enregistrer une chanson à Paris."
+        "le groupe vend sa chanson dans les magasins.",
+        "la chanson « Demain » passe un mois à la radio.",
+        "le groupe enregistre une chanson à Paris."
       ],
       "loesung": 1,
       "zeilen": [
         14
       ],
       "stelle": [
-        37.43,
-        46.83
+        38.29,
+        47.69
       ]
     },
     {
@@ -379,17 +374,17 @@
       "typ": "qcm",
       "frage": "Qu’est-ce que Romane dit au groupe « Électron libre » ?",
       "optionen": [
-        "que le jury a fait une erreur",
-        "qu’ils étaient géniaux et qu’ils joueront une chanson ensemble au festival",
-        "qu’elle veut chanter dans leur groupe"
+        "Elle pense que le jury a fait une erreur.",
+        "Elle les félicite et veut jouer avec eux.",
+        "Elle voudrait chanter dans leur groupe."
       ],
       "loesung": 1,
       "zeilen": [
         16
       ],
       "stelle": [
-        54.73,
-        61.27
+        56.09,
+        62.42
       ]
     }
   ]

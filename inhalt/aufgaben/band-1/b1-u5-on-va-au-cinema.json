@@ -48,78 +48,78 @@
       "audio": 0,
       "sprecher": "chloe",
       "text": "Salut Louis, c’est Chloé. Tu es libre demain ?",
-      "von": 2.45,
-      "bis": 5.57
+      "von": 2.7,
+      "bis": 5.85
     },
     {
       "audio": 0,
       "sprecher": "ethan",
       "text": "Demain ? Samedi ? Oui, pourquoi ?",
-      "von": 6.02,
-      "bis": 9.5
+      "von": 6.55,
+      "bis": 10.03
     },
     {
       "audio": 0,
       "sprecher": "chloe",
       "text": "Je voudrais aller au cinéma. Il y a un film génial avec Léna Martin.",
-      "von": 9.95,
-      "bis": 14.28
+      "von": 10.73,
+      "bis": 14.94
     },
     {
       "audio": 0,
       "sprecher": "ethan",
       "text": "Ah oui, bonne idée ! C’est à quelle heure ?",
-      "von": 14.73,
-      "bis": 17.33
+      "von": 15.64,
+      "bis": 18.24
     },
     {
       "audio": 0,
       "sprecher": "chloe",
       "text": "Le film est à deux heures ou à six heures moins le quart.",
-      "von": 17.78,
-      "bis": 20.92
+      "von": 18.94,
+      "bis": 22.04
     },
     {
       "audio": 0,
       "sprecher": "ethan",
       "text": "À deux heures, je ne suis pas libre. J’ai un match de basket.",
-      "von": 21.37,
-      "bis": 25.33
+      "von": 22.74,
+      "bis": 26.7
     },
     {
       "audio": 0,
       "sprecher": "chloe",
       "text": "Alors, à six heures moins le quart. On a rendez-vous devant le cinéma, à cinq heures et demie.",
-      "von": 25.78,
-      "bis": 30.96
+      "von": 27.4,
+      "bis": 32.59
     },
     {
       "audio": 0,
       "sprecher": "ethan",
       "text": "D’accord. Et le cinéma, il est où ?",
-      "von": 31.41,
-      "bis": 34.57
+      "von": 33.29,
+      "bis": 36.45
     },
     {
       "audio": 0,
       "sprecher": "chloe",
       "text": "Dans la rue Lepic, au numéro douze. La station de métro, c’est Abbesses.",
-      "von": 35.02,
-      "bis": 39.78
+      "von": 37.15,
+      "bis": 41.91
     },
     {
       "audio": 0,
       "sprecher": "ethan",
       "text": "Rue Lepic, numéro douze. Super ! Est-ce que j’invite Yanis aussi ?",
-      "von": 40.23,
-      "bis": 45.87
+      "von": 42.61,
+      "bis": 48.25
     },
     {
       "audio": 0,
       "sprecher": "chloe",
       "text": "Oui, bonne idée ! À demain !",
-      "von": 46.32,
-      "bis": 48.57
+      "von": 48.95,
+      "bis": 51.26
     },
     {
       "audio": 1,
@@ -132,78 +132,78 @@
       "audio": 1,
       "sprecher": "ethan",
       "text": "Pour le film avec Léna Martin, s’il vous plaît. Trois billets.",
-      "von": 3.73,
-      "bis": 7.77
+      "von": 3.98,
+      "bis": 8.02
     },
     {
       "audio": 1,
       "sprecher": "vendeur",
       "text": "Vous avez quel âge ?",
-      "von": 8.22,
-      "bis": 10.1
+      "von": 8.72,
+      "bis": 10.6
     },
     {
       "audio": 1,
       "sprecher": "chloe",
       "text": "Moi, j’ai treize ans, et mes amis ont quatorze ans.",
-      "von": 10.55,
-      "bis": 13.55
+      "von": 11.3,
+      "bis": 14.37
     },
     {
       "audio": 1,
       "sprecher": "vendeur",
       "text": "Alors, c’est sept euros le billet. Ça fait vingt et un euros.",
-      "von": 14.0,
-      "bis": 18.12
+      "von": 15.07,
+      "bis": 19.19
     },
     {
       "audio": 1,
       "sprecher": "ethan",
       "text": "Voilà. Et on peut manger une glace dans la salle ?",
-      "von": 18.57,
-      "bis": 22.13
+      "von": 19.89,
+      "bis": 23.45
     },
     {
       "audio": 1,
       "sprecher": "vendeur",
       "text": "Non, les glaces, c’est interdit dans la salle. Mais les boissons, c’est d’accord.",
-      "von": 22.58,
-      "bis": 28.46
+      "von": 24.15,
+      "bis": 30.03
     },
     {
       "audio": 1,
       "sprecher": "ethan",
       "text": "Alors, trois cocas, s’il vous plaît.",
-      "von": 28.91,
-      "bis": 31.59
+      "von": 30.73,
+      "bis": 33.41
     },
     {
       "audio": 1,
       "sprecher": "vendeur",
       "text": "Trois cocas, ça fait six euros.",
-      "von": 32.04,
-      "bis": 34.64
+      "von": 34.11,
+      "bis": 36.71
     },
     {
       "audio": 1,
       "sprecher": "chloe",
       "text": "Euh… Louis, où est Yanis ? Le film commence dans dix minutes !",
-      "von": 35.09,
-      "bis": 38.97
+      "von": 37.41,
+      "bis": 41.29
     },
     {
       "audio": 1,
       "sprecher": "ethan",
       "text": "Je ne sais pas. Il arrive toujours trop tard !",
-      "von": 39.42,
-      "bis": 42.74
+      "von": 41.99,
+      "bis": 45.31
     },
     {
       "audio": 1,
       "sprecher": "chloe",
       "text": "Regarde, là-bas ! C’est Yanis !",
-      "von": 43.19,
-      "bis": 45.76
+      "von": 46.01,
+      "bis": 48.65
     }
   ],
   "items": [
@@ -222,8 +222,8 @@
         2
       ],
       "stelle": [
-        6.02,
-        9.5
+        6.55,
+        10.03
       ]
     },
     {
@@ -231,7 +231,7 @@
       "typ": "qcm",
       "frage": "À deux heures, Louis …",
       "optionen": [
-        "a cours.",
+        "a un cours de judo.",
         "va chez sa grand-mère.",
         "a un match de basket."
       ],
@@ -240,19 +240,17 @@
         6
       ],
       "stelle": [
-        21.37,
-        25.33
+        22.74,
+        26.7
       ]
     },
     {
       "id": "i3",
       "typ": "stichwort",
-      "frage": "Le film commence à … h …",
+      "frage": "Le film commence à …",
       "art": "uhrzeit",
       "loesungen": [
         "17h45",
-        "17 h 45",
-        "17:45",
         "six heures moins le quart"
       ],
       "zeilen": [
@@ -260,27 +258,25 @@
         7
       ],
       "stelle": [
-        17.78,
-        30.96
+        18.94,
+        32.59
       ]
     },
     {
       "id": "i4",
       "typ": "stichwort",
-      "frage": "Ils ont rendez-vous à … h …",
+      "frage": "Ils ont rendez-vous à …",
       "art": "uhrzeit",
       "loesungen": [
         "17h30",
-        "17 h 30",
-        "17:30",
         "cinq heures et demie"
       ],
       "zeilen": [
         7
       ],
       "stelle": [
-        25.78,
-        30.96
+        27.4,
+        32.59
       ]
     },
     {
@@ -296,8 +292,8 @@
         9
       ],
       "stelle": [
-        35.02,
-        39.78
+        37.15,
+        41.91
       ]
     },
     {
@@ -320,8 +316,8 @@
         16
       ],
       "stelle": [
-        14.0,
-        18.12
+        15.07,
+        19.19
       ]
     },
     {
@@ -333,8 +329,8 @@
         18
       ],
       "stelle": [
-        22.58,
-        28.46
+        24.15,
+        30.03
       ]
     },
     {
@@ -351,8 +347,8 @@
         22
       ],
       "stelle": [
-        39.42,
-        42.74
+        41.99,
+        45.31
       ]
     }
   ]

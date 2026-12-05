@@ -43,57 +43,57 @@
       "audio": 0,
       "sprecher": "clara",
       "text": "Bonjour Paul ! Alors, vendredi, à Nice, il fait beau. Il y a du soleil toute la journée, et il fait chaud : vingt-huit degrés. C’est un temps génial pour aller à la plage.",
-      "von": 7.25,
-      "bis": 17.72
+      "von": 7.5,
+      "bis": 17.87
     },
     {
       "audio": 0,
       "sprecher": "clara",
       "text": "Samedi, c’est différent. Le matin, il y a du vent sur la mer. Attention si vous faites du bateau ! L’après-midi, il pleut. Et le soir, il y a un orage. Restez à la maison et regardez un film !",
-      "von": 18.02,
-      "bis": 30.6
+      "von": 18.32,
+      "bis": 30.73
     },
     {
       "audio": 0,
       "sprecher": "clara",
       "text": "Dimanche matin, il fait encore mauvais, et il fait froid pour Nice : seize degrés. Mais l’après-midi, le soleil est là, et il fait vingt-cinq degrés. Alors, allez à la plage !",
-      "von": 30.9,
-      "bis": 41.18
+      "von": 31.18,
+      "bis": 41.38
     },
     {
       "audio": 0,
       "sprecher": "paul",
       "text": "Merci, Clara ! Et maintenant, nous avons Théo au téléphone. Bonjour Théo !",
-      "von": 41.63,
-      "bis": 46.87
+      "von": 42.08,
+      "bis": 47.32
     },
     {
       "audio": 0,
       "sprecher": "theo",
       "text": "Bonjour ! J’ai une question pour Clara. Samedi, je vais faire un tour à vélo avec mon club. C’est une bonne idée ?",
-      "von": 47.32,
-      "bis": 54.72
+      "von": 48.02,
+      "bis": 55.42
     },
     {
       "audio": 0,
       "sprecher": "clara",
       "text": "Samedi matin, oui. Mais rentrez avant midi ! L’après-midi, il pleut. Prenez votre vélo vendredi !",
-      "von": 55.17,
-      "bis": 61.51
+      "von": 56.12,
+      "bis": 62.47
     },
     {
       "audio": 0,
       "sprecher": "theo",
       "text": "D’accord. Merci, Clara !",
-      "von": 61.96,
-      "bis": 65.28
+      "von": 63.17,
+      "bis": 66.49
     },
     {
       "audio": 0,
       "sprecher": "paul",
       "text": "Bon week-end à tous !",
-      "von": 65.73,
-      "bis": 67.61
+      "von": 67.19,
+      "bis": 69.07
     }
   ],
   "items": [
@@ -108,8 +108,8 @@
         1
       ],
       "stelle": [
-        7.25,
-        17.72
+        7.5,
+        17.87
       ]
     },
     {
@@ -124,8 +124,8 @@
         1
       ],
       "stelle": [
-        7.25,
-        17.72
+        7.5,
+        17.87
       ]
     },
     {
@@ -138,8 +138,8 @@
         2
       ],
       "stelle": [
-        18.02,
-        30.6
+        18.32,
+        30.73
       ]
     },
     {
@@ -152,8 +152,8 @@
         2
       ],
       "stelle": [
-        18.02,
-        30.6
+        18.32,
+        30.73
       ]
     },
     {
@@ -166,8 +166,8 @@
         2
       ],
       "stelle": [
-        18.02,
-        30.6
+        18.32,
+        30.73
       ]
     },
     {
@@ -181,8 +181,8 @@
         3
       ],
       "stelle": [
-        30.9,
-        41.18
+        31.18,
+        41.38
       ]
     },
     {
@@ -195,8 +195,8 @@
         3
       ],
       "stelle": [
-        30.9,
-        41.18
+        31.18,
+        41.38
       ]
     },
     {
@@ -211,8 +211,8 @@
         6
       ],
       "stelle": [
-        55.17,
-        61.51
+        56.12,
+        62.47
       ]
     }
   ]

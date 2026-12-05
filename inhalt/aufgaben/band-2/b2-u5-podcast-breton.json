@@ -7,7 +7,7 @@
   "audioquelle": "eigen",
   "format": "gemischt",
   "titel": "« Breizh, c’est nous ! » – un podcast",
-  "situation": "Sur Internet, tu trouves « Breizh, c’est nous ! », le podcast de Maëlys, quinze ans. Elle habite près de Brest. Aujourd’hui, elle parle de la langue bretonne, puis elle fait une interview.",
+  "situation": "Sur Internet, tu trouves « Breizh, c’est nous ! », le podcast de Maëlys, quinze ans. Aujourd’hui, elle parle de la langue bretonne, puis elle fait une interview.",
   "consigne": "Lisez d’abord les questions. Écoutez les deux parties du podcast, puis répondez aux questions.",
   "audio": [
     {
@@ -43,98 +43,98 @@
       "sprecher": "maelys",
       "text": "Demat ! Ça veut dire « bonjour » en breton. Bienvenue dans « Breizh, c’est nous ! », le podcast pour découvrir la Bretagne. Moi, c’est Maëlys, j’ai quinze ans et j’habite à côté de Brest, tout à l’ouest de la France.",
       "von": 0.6,
-      "bis": 13.71
+      "bis": 13.88
     },
     {
       "audio": 0,
       "sprecher": "maelys",
       "text": "Aujourd’hui, je vous parle de notre langue : le breton. Le breton, ce n’est pas du français avec un accent ! C’est une vraie langue, une langue celte, comme la langue du pays de Galles, en Grande-Bretagne.",
-      "von": 14.01,
-      "bis": 25.33
+      "von": 14.33,
+      "bis": 25.73
     },
     {
       "audio": 0,
       "sprecher": "maelys",
       "text": "Quand vous venez en Bretagne, vous voyez le breton partout : le nom des villes est en français et en breton. Par exemple, Quimper, en breton, c’est Kemper.",
-      "von": 25.63,
-      "bis": 34.33
+      "von": 26.18,
+      "bis": 34.96
     },
     {
       "audio": 0,
       "sprecher": "maelys",
       "text": "Aujourd’hui, beaucoup de personnes qui parlent breton sont des grands-parents. Mais il y a des écoles où les enfants apprennent tout en breton : les maths, l’histoire, la musique… Ce sont les écoles Diwan.",
-      "von": 34.63,
-      "bis": 45.17
+      "von": 35.41,
+      "bis": 46.0
     },
     {
       "audio": 0,
       "sprecher": "maelys",
       "text": "Et moi ? Ma grand-mère me parle souvent en breton. Je comprends beaucoup, mais je parle seulement un peu. Trois mots pour vous : « Breizh », c’est la Bretagne, « trugarez », c’est merci, et « kenavo », c’est au revoir !",
-      "von": 45.47,
-      "bis": 57.47
+      "von": 46.45,
+      "bis": 58.15
     },
     {
       "audio": 1,
       "sprecher": "maelys",
       "text": "Pour la deuxième partie, j’ai invité Ronan. Il a seize ans et il fait un travail intéressant pendant les vacances. Ronan, tu nous expliques ?",
       "von": 0.6,
-      "bis": 9.06
+      "bis": 8.62
     },
     {
       "audio": 1,
       "sprecher": "ronan",
       "text": "Salut ! L’été, je travaille avec mon oncle. Il est pêcheur, mais il ne pêche pas de poissons : il ramasse des algues !",
-      "von": 9.51,
-      "bis": 17.79
+      "von": 9.32,
+      "bis": 17.6
     },
     {
       "audio": 1,
       "sprecher": "maelys",
       "text": "Des algues ? Mais pourquoi ?",
-      "von": 18.24,
-      "bis": 20.38
+      "von": 18.3,
+      "bis": 20.55
     },
     {
       "audio": 1,
       "sprecher": "ronan",
       "text": "Avec les algues, on fait des produits pour la cuisine, des crèmes pour la peau, et même des médicaments.",
-      "von": 20.83,
-      "bis": 27.35
+      "von": 21.25,
+      "bis": 27.77
     },
     {
       "audio": 1,
       "sprecher": "maelys",
       "text": "Et ta journée, elle commence quand ?",
-      "von": 27.8,
-      "bis": 30.11
+      "von": 28.47,
+      "bis": 30.76
     },
     {
       "audio": 1,
       "sprecher": "ronan",
       "text": "Ça change avec la marée. On travaille toujours à marée basse. Parfois, je commence à quatre heures du matin !",
-      "von": 30.56,
-      "bis": 37.08
+      "von": 31.46,
+      "bis": 37.98
     },
     {
       "audio": 1,
       "sprecher": "maelys",
       "text": "Aïe ! Et qu’est-ce que tu aimes dans ce travail ?",
-      "von": 37.53,
-      "bis": 40.22
+      "von": 38.68,
+      "bis": 41.45
     },
     {
       "audio": 1,
       "sprecher": "ronan",
       "text": "La mer, le ciel, les oiseaux… Et c’est un vrai travail : je gagne de l’argent pour acheter une planche de surf. Mais c’est difficile. Le soir, je suis très fatigué !",
-      "von": 40.67,
-      "bis": 51.35
+      "von": 42.15,
+      "bis": 52.83
     },
     {
       "audio": 1,
       "sprecher": "maelys",
       "text": "Merci, Ronan ! Et vous, à la semaine prochaine. Kenavo !",
-      "von": 51.8,
-      "bis": 56.37
+      "von": 53.53,
+      "bis": 57.98
     }
   ],
   "items": [
@@ -154,7 +154,7 @@
       ],
       "stelle": [
         0.6,
-        13.71
+        13.88
       ]
     },
     {
@@ -166,26 +166,8 @@
         1
       ],
       "stelle": [
-        14.01,
-        25.33
-      ]
-    },
-    {
-      "id": "p3",
-      "typ": "qcm",
-      "frage": "En Bretagne, le nom des villes est …",
-      "optionen": [
-        "seulement en français.",
-        "seulement en breton.",
-        "en français et en breton."
-      ],
-      "loesung": 2,
-      "zeilen": [
-        2
-      ],
-      "stelle": [
-        25.63,
-        34.33
+        14.33,
+        25.73
       ]
     },
     {
@@ -202,8 +184,8 @@
         2
       ],
       "stelle": [
-        25.63,
-        34.33
+        26.18,
+        34.96
       ]
     },
     {
@@ -220,26 +202,47 @@
         3
       ],
       "stelle": [
-        34.63,
-        45.17
+        35.41,
+        46.0
       ]
     },
     {
       "id": "p6",
-      "typ": "luecke_auswahl",
-      "satz": "En breton, « merci », c’est « ___ ».",
-      "optionen": [
-        "demat",
-        "trugarez",
-        "kenavo"
-      ],
-      "loesung": 1,
+      "typ": "zuordnung",
+      "frage": "« Breizh », c’est …",
+      "loesung": "bretagne",
       "zeilen": [
         4
       ],
       "stelle": [
-        45.47,
-        57.47
+        46.45,
+        58.15
+      ]
+    },
+    {
+      "id": "p6b",
+      "typ": "zuordnung",
+      "frage": "« Trugarez », c’est …",
+      "loesung": "merci",
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        46.45,
+        58.15
+      ]
+    },
+    {
+      "id": "p6c",
+      "typ": "zuordnung",
+      "frage": "« Kenavo », c’est …",
+      "loesung": "au-revoir",
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        46.45,
+        58.15
       ]
     },
     {
@@ -257,31 +260,32 @@
         6
       ],
       "stelle": [
-        9.51,
-        17.79
+        9.32,
+        17.6
       ]
     },
     {
       "id": "p8",
       "typ": "qcm_multi",
-      "frage": "Avec les algues, on fait … (deux ou trois réponses)",
+      "frage": "Avec les algues, on fait … Cochez les trois bonnes réponses.",
       "optionen": [
         "des produits pour la cuisine",
-        "des vêtements",
+        "des vêtements de sport",
         "des crèmes pour la peau",
+        "des sacs en plastique",
         "des médicaments"
       ],
       "loesung": [
         0,
         2,
-        3
+        4
       ],
       "zeilen": [
         8
       ],
       "stelle": [
-        20.83,
-        27.35
+        21.25,
+        27.77
       ]
     },
     {
@@ -293,8 +297,8 @@
         10
       ],
       "stelle": [
-        30.56,
-        37.08
+        31.46,
+        37.98
       ]
     },
     {
@@ -318,8 +322,8 @@
         10
       ],
       "stelle": [
-        30.56,
-        37.08
+        31.46,
+        37.98
       ]
     },
     {
@@ -328,8 +332,8 @@
       "frage": "Avec l’argent, Ronan veut acheter …",
       "optionen": [
         "une planche de surf.",
-        "un kayak.",
-        "un smartphone."
+        "un vélo électrique.",
+        "un nouveau smartphone."
       ],
       "bilder": [
         "bilder/twemoji/surf.svg",
@@ -341,9 +345,31 @@
         12
       ],
       "stelle": [
-        40.67,
-        51.35
+        42.15,
+        52.83
       ]
+    }
+  ],
+  "ziele": [
+    {
+      "id": "merci",
+      "text": "merci"
+    },
+    {
+      "id": "bonjour",
+      "text": "bonjour"
+    },
+    {
+      "id": "au-revoir",
+      "text": "au revoir"
+    },
+    {
+      "id": "bretagne",
+      "text": "la Bretagne"
+    },
+    {
+      "id": "breton",
+      "text": "la langue bretonne"
     }
   ]
 }

@@ -7,7 +7,7 @@
   "audioquelle": "eigen",
   "format": "gemischt",
   "titel": "L’Europe en train",
-  "situation": "Maëlle vient d’avoir dix-huit ans. Elle entend une émission de radio sur un programme européen. Un mois plus tard, elle appelle son frère Noé pendant son voyage.",
+  "situation": "Maëlle entend une émission de radio sur un programme européen pour les jeunes. Quelques mois plus tard, elle appelle son frère Noé pendant son voyage.",
   "consigne": "Écoutez les deux documents et répondez aux questions.",
   "audio": [
     {
@@ -59,78 +59,78 @@
       "audio": 0,
       "sprecher": "experte",
       "text": "DiscoverEU, c’est un programme de l’Union européenne. Il existe depuis deux mille dix-huit. Les jeunes de dix-huit ans peuvent gagner un pass pour voyager gratuitement en Europe, surtout en train. Vous pouvez partir entre un jour et un mois.",
-      "von": 14.13,
-      "bis": 27.12
+      "von": 14.38,
+      "bis": 27.29
     },
     {
       "audio": 0,
       "sprecher": "journaliste",
       "text": "Gratuitement ? Mais il doit y avoir des conditions…",
-      "von": 27.57,
-      "bis": 31.45
+      "von": 27.99,
+      "bis": 31.87
     },
     {
       "audio": 0,
       "sprecher": "experte",
       "text": "Oui, deux fois par an, on peut participer sur internet. Il faut avoir dix-huit ans et venir d’un pays de l’Union européenne. Ensuite, on répond à un petit quiz sur l’Europe. Comme il y a plus de jeunes que de pass, tout le monde ne gagne pas.",
-      "von": 31.9,
-      "bis": 45.47
+      "von": 32.57,
+      "bis": 46.13
     },
     {
       "audio": 0,
       "sprecher": "journaliste",
       "text": "Et le pass paie tout ? L’hôtel, les repas ?",
-      "von": 45.92,
-      "bis": 50.44
+      "von": 46.83,
+      "bis": 51.35
     },
     {
       "audio": 0,
       "sprecher": "experte",
       "text": "Non, seulement le transport. Pour dormir et manger, il faut payer soi-même. Mais les participants reçoivent aussi une carte pour payer moins cher dans les musées, les auberges de jeunesse ou les activités culturelles.",
-      "von": 50.89,
-      "bis": 63.15
+      "von": 52.05,
+      "bis": 64.01
     },
     {
       "audio": 0,
       "sprecher": "journaliste",
       "text": "Est-ce qu’on doit partir seul ?",
-      "von": 63.6,
-      "bis": 65.8
+      "von": 64.71,
+      "bis": 66.91
     },
     {
       "audio": 0,
       "sprecher": "experte",
       "text": "Pas du tout. On peut aussi participer en groupe : cinq personnes au maximum. Et les jeunes qui ont un handicap reçoivent une aide spéciale, par exemple pour voyager avec une personne qui les accompagne.",
-      "von": 66.25,
-      "bis": 77.34
+      "von": 67.61,
+      "bis": 78.58
     },
     {
       "audio": 0,
       "sprecher": "journaliste",
       "text": "Un conseil pour bien préparer son voyage ?",
-      "von": 77.79,
-      "bis": 80.87
+      "von": 79.28,
+      "bis": 82.36
     },
     {
       "audio": 0,
       "sprecher": "experte",
       "text": "Ne choisissez pas trop de villes ! Beaucoup de jeunes veulent voir dix pays en trois semaines. Ils passent leur temps dans les trains et ils rentrent très fatigués. C’est mieux de rester plusieurs jours au même endroit et prendre le temps de rencontrer les gens.",
-      "von": 81.32,
-      "bis": 93.33
+      "von": 83.06,
+      "bis": 95.2
     },
     {
       "audio": 0,
       "sprecher": "journaliste",
       "text": "Pourquoi est-ce que l’Europe paie ces voyages ?",
-      "von": 93.78,
-      "bis": 96.62
+      "von": 95.9,
+      "bis": 98.74
     },
     {
       "audio": 0,
       "sprecher": "experte",
       "text": "Parce que voyager, c’est le meilleur moyen de surmonter les préjugés ! Quand on a mangé, dormi et discuté avec des jeunes d’autres pays, on se sent plus européen. Et beaucoup de participants n’avaient jamais pris le train seuls avant.",
-      "von": 97.07,
-      "bis": 109.15
+      "von": 99.44,
+      "bis": 111.66
     },
     {
       "audio": 1,
@@ -142,93 +142,93 @@
     {
       "audio": 1,
       "sprecher": "maelle",
-      "text": "Je sais, désolée ! Mon portable était en panne de batterie, et dans le train de nuit, il n’y avait pas de prise.",
-      "von": 7.81,
-      "bis": 13.88
+      "text": "Je sais, désolée ! Mon portable était à plat, et dans le train de nuit, il n’y avait pas de prise.",
+      "von": 8.06,
+      "bis": 13.69
     },
     {
       "audio": 1,
       "sprecher": "noe",
       "text": "Tu es où, maintenant ?",
-      "von": 14.33,
-      "bis": 16.21
+      "von": 14.39,
+      "bis": 16.27
     },
     {
       "audio": 1,
       "sprecher": "maelle",
       "text": "À Ljubljana, en Slovénie ! Je suis partie de Strasbourg il y a deux semaines. J’ai fait Berlin, Prague, Vienne, et ce soir, je pars pour Venise.",
-      "von": 16.66,
-      "bis": 25.29
+      "von": 16.97,
+      "bis": 25.63
     },
     {
       "audio": 1,
       "sprecher": "noe",
       "text": "Toute seule ? Tu n’as pas peur ?",
-      "von": 25.74,
-      "bis": 28.02
+      "von": 26.33,
+      "bis": 28.61
     },
     {
       "audio": 1,
       "sprecher": "maelle",
       "text": "Je ne suis jamais vraiment seule ! À Prague, j’ai rencontré Lucía, une Espagnole qui a gagné le même pass que moi. On voyage ensemble depuis Vienne. On parle anglais, un peu français, un peu espagnol… On se comprend toujours.",
-      "von": 28.47,
-      "bis": 41.29
+      "von": 29.31,
+      "bis": 42.02
     },
     {
       "audio": 1,
       "sprecher": "noe",
       "text": "Et le train de nuit, c’était comment ?",
-      "von": 41.74,
-      "bis": 44.34
+      "von": 42.72,
+      "bis": 45.32
     },
     {
       "audio": 1,
       "sprecher": "maelle",
       "text": "Bizarre, mais drôle ! On était six dans une toute petite pièce avec des lits. Il y avait un vieux monsieur autrichien qui faisait beaucoup de bruit toute la nuit, et deux étudiantes polonaises qui ont partagé leurs gâteaux avec nous. Je n’ai presque pas dormi, mais j’ai appris trois mots de polonais !",
-      "von": 44.79,
-      "bis": 59.36
+      "von": 46.02,
+      "bis": 60.83
     },
     {
       "audio": 1,
       "sprecher": "noe",
       "text": "Et ton budget, ça va ?",
-      "von": 59.81,
-      "bis": 61.85
+      "von": 61.53,
+      "bis": 63.57
     },
     {
       "audio": 1,
       "sprecher": "maelle",
       "text": "C’est la partie difficile. Vienne, c’est cher ! Alors on dort dans des auberges de jeunesse et on fait nos courses au supermarché. Hier, on a mangé des sandwichs au bord de la rivière. C’était parfait.",
-      "von": 62.3,
-      "bis": 74.32
+      "von": 64.27,
+      "bis": 76.39
     },
     {
       "audio": 1,
       "sprecher": "noe",
       "text": "Qu’est-ce qui t’a le plus plu jusqu’ici ?",
-      "von": 74.77,
-      "bis": 77.37
+      "von": 77.09,
+      "bis": 79.69
     },
     {
       "audio": 1,
       "sprecher": "maelle",
       "text": "Berlin, bien sûr. On a pris des vélos et on a suivi le chemin du mur de Berlin. C’est fou de penser que la ville était divisée en deux. Si j’avais plus de temps, j’y retournerais tout de suite.",
-      "von": 77.82,
-      "bis": 87.77
+      "von": 80.39,
+      "bis": 90.2
     },
     {
       "audio": 1,
       "sprecher": "noe",
       "text": "Et Venise, après ?",
-      "von": 88.22,
-      "bis": 90.26
+      "von": 90.9,
+      "bis": 92.94
     },
     {
       "audio": 1,
       "sprecher": "maelle",
       "text": "Après Venise, je rentre. Il me reste quatre jours. Dis à maman que je l’appelle demain matin ! Et je vais acheter un câble pour mon portable à la gare !",
-      "von": 90.71,
-      "bis": 99.14
+      "von": 93.64,
+      "bis": 102.03
     }
   ],
   "items": [
@@ -238,9 +238,9 @@
       "abschnitt": "Document 1 : À la radio",
       "frage": "Qui peut participer à DiscoverEU ?",
       "optionen": [
-        "les jeunes de dix-huit ans qui viennent d’un pays de l’Union européenne",
-        "tous les étudiants européens",
-        "les jeunes de quinze à vingt-cinq ans"
+        "les jeunes de l’Union européenne qui ont dix-huit ans",
+        "tous les étudiants des universités européennes",
+        "tous les jeunes Européens entre quinze et vingt-cinq ans"
       ],
       "loesung": 0,
       "zeilen": [
@@ -248,21 +248,21 @@
         3
       ],
       "stelle": [
-        14.13,
-        45.47
+        14.38,
+        46.13
       ]
     },
     {
       "id": "i2",
       "typ": "vrai_faux",
-      "aussage": "Tous les jeunes qui participent au quiz gagnent un pass.",
-      "loesung": "faux",
+      "aussage": "Il y a moins de pass que de jeunes qui veulent participer.",
+      "loesung": "vrai",
       "zeilen": [
         3
       ],
       "stelle": [
-        31.9,
-        45.47
+        32.57,
+        46.13
       ]
     },
     {
@@ -283,8 +283,8 @@
         5
       ],
       "stelle": [
-        50.89,
-        63.15
+        52.05,
+        64.01
       ]
     },
     {
@@ -299,8 +299,8 @@
         7
       ],
       "stelle": [
-        66.25,
-        77.34
+        67.61,
+        78.58
       ]
     },
     {
@@ -317,8 +317,8 @@
         9
       ],
       "stelle": [
-        81.32,
-        93.33
+        83.06,
+        95.2
       ]
     },
     {
@@ -326,17 +326,17 @@
       "typ": "qcm",
       "frage": "Selon l’experte, pourquoi est-ce que l’Europe paie ces voyages ?",
       "optionen": [
-        "pour gagner de l’argent",
-        "pour que les jeunes surmontent leurs préjugés",
-        "pour attirer des touristes"
+        "Les trains ont besoin de plus de clients.",
+        "Voyager aide à perdre ses préjugés.",
+        "L’Europe veut attirer plus de touristes."
       ],
       "loesung": 1,
       "zeilen": [
         11
       ],
       "stelle": [
-        97.07,
-        109.15
+        99.44,
+        111.66
       ]
     },
     {
@@ -345,9 +345,9 @@
       "abschnitt": "Document 2 : Appel depuis Ljubljana",
       "frage": "Pourquoi est-ce que Maëlle n’a pas donné de nouvelles ?",
       "optionen": [
-        "Elle a perdu son portable.",
+        "Elle a perdu son portable à Prague.",
         "Son portable n’avait plus de batterie.",
-        "Elle n’avait pas de réseau."
+        "Il n’y avait pas de réseau dans le train."
       ],
       "bilder": [
         "bilder/twemoji/loupe.svg",
@@ -359,8 +359,8 @@
         13
       ],
       "stelle": [
-        7.81,
-        13.88
+        8.06,
+        13.69
       ]
     },
     {
@@ -369,16 +369,16 @@
       "satz": "Maëlle est partie de ___.",
       "optionen": [
         "Strasbourg",
-        "Berlin",
-        "Venise"
+        "Paris",
+        "Berlin"
       ],
       "loesung": 0,
       "zeilen": [
         15
       ],
       "stelle": [
-        16.66,
-        25.29
+        16.97,
+        25.63
       ]
     },
     {
@@ -386,17 +386,17 @@
       "typ": "qcm",
       "frage": "Qui est Lucía ?",
       "optionen": [
-        "une Espagnole qui voyage aussi avec un pass DiscoverEU",
-        "une amie de lycée de Maëlle",
-        "une étudiante qui habite à Prague"
+        "une Espagnole qui a gagné le même pass",
+        "une amie de lycée de Maëlle à Strasbourg",
+        "une étudiante qui habite et étudie à Prague"
       ],
       "loesung": 0,
       "zeilen": [
         17
       ],
       "stelle": [
-        28.47,
-        41.29
+        29.31,
+        42.02
       ]
     },
     {
@@ -408,8 +408,8 @@
         19
       ],
       "stelle": [
-        44.79,
-        59.36
+        46.02,
+        60.83
       ]
     },
     {
@@ -430,8 +430,8 @@
         21
       ],
       "stelle": [
-        62.3,
-        74.32
+        64.27,
+        76.39
       ]
     },
     {
@@ -448,8 +448,8 @@
         23
       ],
       "stelle": [
-        77.82,
-        87.77
+        80.39,
+        90.2
       ]
     }
   ]

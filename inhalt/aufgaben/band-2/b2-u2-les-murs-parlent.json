@@ -57,63 +57,63 @@
       "sprecher": "journaliste",
       "text": "Je suis dans le treizième arrondissement de Paris, sur le boulevard Vincent-Auriol. Ici, sur les murs des grands immeubles, il y a des œuvres de street art géantes. Le week-end, il y a beaucoup de touristes.",
       "von": 0.6,
-      "bis": 11.86
+      "bis": 11.83
     },
     {
       "audio": 0,
       "sprecher": "journaliste",
       "text": "Monsieur, bonjour ! Vous habitez ici ?",
-      "von": 12.16,
-      "bis": 15.11
+      "von": 12.28,
+      "bis": 15.24
     },
     {
       "audio": 0,
       "sprecher": "monsieur",
       "text": "Oui, depuis trente ans.",
-      "von": 15.56,
-      "bis": 18.0
+      "von": 15.94,
+      "bis": 18.38
     },
     {
       "audio": 0,
       "sprecher": "journaliste",
       "text": "Et vous aimez les œuvres sur les murs ?",
-      "von": 18.45,
-      "bis": 20.39
+      "von": 19.08,
+      "bis": 21.05
     },
     {
       "audio": 0,
       "sprecher": "monsieur",
       "text": "J’adore ! Les murs gris, c’est triste. Avec les couleurs, le quartier a l’air content !",
-      "von": 20.84,
-      "bis": 26.88
+      "von": 21.75,
+      "bis": 27.79
     },
     {
       "audio": 0,
       "sprecher": "journaliste",
       "text": "Et les touristes ?",
-      "von": 27.33,
-      "bis": 28.53
+      "von": 28.49,
+      "bis": 29.64
     },
     {
       "audio": 0,
       "sprecher": "monsieur",
       "text": "Ils marchent avec un plan et ils prennent des photos. Pour moi, c’est sympa.",
-      "von": 28.98,
-      "bis": 33.74
+      "von": 30.34,
+      "bis": 35.1
     },
     {
       "audio": 0,
       "sprecher": "journaliste",
       "text": "Et les tags sur les portes et dans le métro, vous aimez aussi ?",
-      "von": 34.19,
-      "bis": 37.3
+      "von": 35.8,
+      "bis": 38.89
     },
     {
       "audio": 0,
       "sprecher": "monsieur",
       "text": "Ah non ! Les tags sur les portes, je n’aime pas du tout. C’est horrible !",
-      "von": 37.75,
-      "bis": 43.23
+      "von": 39.59,
+      "bis": 45.07
     },
     {
       "audio": 1,
@@ -126,78 +126,78 @@
       "audio": 1,
       "sprecher": "nina",
       "text": "J’ai vingt-deux ans. Mais je dessine depuis l’âge de dix ans. D’abord, j’ai dessiné des bandes dessinées : des petites vignettes avec des animaux.",
-      "von": 8.21,
-      "bis": 16.14
+      "von": 8.46,
+      "bis": 16.27
     },
     {
       "audio": 1,
       "sprecher": "anim",
       "text": "Et le street art ?",
-      "von": 16.59,
-      "bis": 18.39
+      "von": 16.97,
+      "bis": 18.77
     },
     {
       "audio": 1,
       "sprecher": "nina",
       "text": "À quatorze ans, avec un copain, j’ai tagué mon nom sur un mur du collège. Un agent a arrêté mon copain et moi. Mes parents… pas contents du tout !",
-      "von": 18.84,
-      "bis": 27.05
+      "von": 19.47,
+      "bis": 27.54
     },
     {
       "audio": 1,
       "sprecher": "anim",
       "text": "Et aujourd’hui ?",
-      "von": 27.5,
-      "bis": 29.3
+      "von": 28.24,
+      "bis": 30.04
     },
     {
       "audio": 1,
       "sprecher": "nina",
       "text": "Aujourd’hui, je demande toujours d’abord au propriétaire du mur. S’il répond non, je ne dessine pas.",
-      "von": 29.75,
-      "bis": 35.44
+      "von": 30.74,
+      "bis": 36.54
     },
     {
       "audio": 1,
       "sprecher": "anim",
       "text": "Ta dernière œuvre, c’est quoi ?",
-      "von": 35.89,
-      "bis": 37.85
+      "von": 37.24,
+      "bis": 39.2
     },
     {
       "audio": 1,
       "sprecher": "nina",
       "text": "C’est un grand chat orange avec des lunettes. Il lit un livre dans un parc.",
-      "von": 38.3,
-      "bis": 42.4
+      "von": 39.9,
+      "bis": 44.03
     },
     {
       "audio": 1,
       "sprecher": "anim",
       "text": "Pourquoi un chat ?",
-      "von": 42.85,
-      "bis": 44.73
+      "von": 44.73,
+      "bis": 46.61
     },
     {
       "audio": 1,
       "sprecher": "nina",
       "text": "Le chat, c’est mon personnage. Il est curieux, comme moi. Et il lit, parce que pour moi, les livres, c’est important. C’est mon message pour les jeunes !",
-      "von": 45.18,
-      "bis": 53.92
+      "von": 47.31,
+      "bis": 56.27
     },
     {
       "audio": 1,
       "sprecher": "anim",
       "text": "Le street art, c’est ton travail ?",
-      "von": 54.37,
-      "bis": 56.97
+      "von": 56.97,
+      "bis": 59.57
     },
     {
       "audio": 1,
       "sprecher": "nina",
       "text": "Pas encore. Le matin, je travaille dans un magasin de vêtements. L’après-midi, je dessine. Mais en mars, j’ai un grand projet : une œuvre géante pour une école, à Lyon !",
-      "von": 57.42,
-      "bis": 68.15
+      "von": 60.27,
+      "bis": 70.93
     }
   ],
   "items": [
@@ -208,8 +208,8 @@
       "frage": "Le reportage est …",
       "optionen": [
         "dans le treizième arrondissement.",
-        "à Montmartre.",
-        "dans les catacombes."
+        "dans le dix-huitième arrondissement.",
+        "dans le cinquième arrondissement."
       ],
       "loesung": 0,
       "zeilen": [
@@ -217,7 +217,7 @@
       ],
       "stelle": [
         0.6,
-        11.86
+        11.83
       ]
     },
     {
@@ -225,9 +225,9 @@
       "typ": "qcm",
       "frage": "Sur les grands murs, il y a …",
       "optionen": [
-        "des tags.",
+        "des tags noirs.",
         "des œuvres géantes.",
-        "des photos."
+        "des photos géantes."
       ],
       "loesung": 1,
       "zeilen": [
@@ -235,7 +235,7 @@
       ],
       "stelle": [
         0.6,
-        11.86
+        11.83
       ]
     },
     {
@@ -247,8 +247,8 @@
         2
       ],
       "stelle": [
-        15.56,
-        18.0
+        15.94,
+        18.38
       ]
     },
     {
@@ -265,8 +265,8 @@
         4
       ],
       "stelle": [
-        20.84,
-        26.88
+        21.75,
+        27.79
       ]
     },
     {
@@ -278,8 +278,8 @@
         8
       ],
       "stelle": [
-        37.75,
-        43.23
+        39.59,
+        45.07
       ]
     },
     {
@@ -298,8 +298,8 @@
         10
       ],
       "stelle": [
-        8.21,
-        16.14
+        8.46,
+        16.27
       ]
     },
     {
@@ -316,8 +316,8 @@
         10
       ],
       "stelle": [
-        8.21,
-        16.14
+        8.46,
+        16.27
       ]
     },
     {
@@ -326,16 +326,16 @@
       "frage": "À quatorze ans, …",
       "optionen": [
         "un agent a arrêté Nina et son copain.",
-        "Nina a gagné un concours.",
-        "Nina a visité Lyon."
+        "Nina a gagné un concours de BD.",
+        "Nina a visité un musée avec son copain."
       ],
       "loesung": 0,
       "zeilen": [
         12
       ],
       "stelle": [
-        18.84,
-        27.05
+        19.47,
+        27.54
       ]
     },
     {
@@ -352,8 +352,8 @@
         14
       ],
       "stelle": [
-        29.75,
-        35.44
+        30.74,
+        36.54
       ]
     },
     {
@@ -377,8 +377,8 @@
         16
       ],
       "stelle": [
-        38.3,
-        42.4
+        39.9,
+        44.03
       ]
     },
     {
@@ -395,8 +395,8 @@
         20
       ],
       "stelle": [
-        57.42,
-        68.15
+        60.27,
+        70.93
       ]
     },
     {
@@ -412,8 +412,8 @@
         20
       ],
       "stelle": [
-        57.42,
-        68.15
+        60.27,
+        70.93
       ]
     }
   ]

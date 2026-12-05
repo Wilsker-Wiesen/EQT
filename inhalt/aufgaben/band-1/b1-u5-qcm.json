@@ -38,120 +38,120 @@
       "audio": 0,
       "sprecher": "lambert",
       "text": "Bonjour Yanis, c’est madame Lambert. Tu as le temps ?",
-      "von": 2.53,
-      "bis": 5.78
+      "von": 2.78,
+      "bis": 5.87
     },
     {
       "audio": 0,
       "sprecher": "yanis",
       "text": "Oui, bien sûr. Qu’est-ce qu’il y a ?",
-      "von": 6.23,
-      "bis": 8.67
+      "von": 6.57,
+      "bis": 9.01
     },
     {
       "audio": 0,
       "sprecher": "lambert",
       "text": "J’ai un problème. Nadia est malade. Elle ne peut pas jouer ce soir.",
-      "von": 9.12,
-      "bis": 13.35
+      "von": 9.71,
+      "bis": 13.88
     },
     {
       "audio": 0,
       "sprecher": "yanis",
       "text": "Oh non ! Et le spectacle ? Nadia, c’est la star de la pièce !",
-      "von": 13.8,
-      "bis": 19.44
+      "von": 14.58,
+      "bis": 20.22
     },
     {
       "audio": 0,
       "sprecher": "lambert",
       "text": "Écoute, Yanis. Tu es toujours là aux répétitions. Alors, est-ce que tu prends son rôle ce soir ?",
-      "von": 19.89,
-      "bis": 25.63
+      "von": 20.92,
+      "bis": 26.77
     },
     {
       "audio": 0,
       "sprecher": "yanis",
       "text": "Moi ? Mais Nadia joue une fille !",
-      "von": 26.08,
-      "bis": 29.16
+      "von": 27.47,
+      "bis": 30.55
     },
     {
       "audio": 0,
       "sprecher": "lambert",
       "text": "Ce n’est pas un problème. Avec une casquette, ça va aller !",
-      "von": 29.61,
-      "bis": 33.1
+      "von": 31.25,
+      "bis": 34.71
     },
     {
       "audio": 0,
       "sprecher": "yanis",
       "text": "Et mon rôle ? Qui va jouer mon rôle ?",
-      "von": 33.55,
-      "bis": 36.55
+      "von": 35.41,
+      "bis": 38.41
     },
     {
       "audio": 0,
       "sprecher": "lambert",
-      "text": "Malik. Il est toujours là aux répétitions, comme toi.",
-      "von": 37.0,
-      "bis": 40.29
+      "text": "Rayan. Il est toujours là aux répétitions, comme toi.",
+      "von": 39.11,
+      "bis": 42.46
     },
     {
       "audio": 0,
       "sprecher": "yanis",
       "text": "D’accord. Mais j’ai peur. Le stress, c’est l’horreur !",
-      "von": 40.74,
-      "bis": 46.14
+      "von": 43.16,
+      "bis": 48.56
     },
     {
       "audio": 0,
       "sprecher": "lambert",
-      "text": "C’est normal. Prends ton cahier et viens au collège à cinq heures. On va faire une répétition avec Malik.",
-      "von": 46.59,
-      "bis": 52.62
+      "text": "C’est normal. Prends ton cahier et viens au collège à cinq heures. On va faire une répétition avec Rayan.",
+      "von": 49.26,
+      "bis": 55.33
     },
     {
       "audio": 0,
       "sprecher": "yanis",
       "text": "À cinq heures ? D’accord. Et à la fin du spectacle, il y a la chanson avec Inès. Je chante la chanson de Nadia ?",
-      "von": 53.07,
-      "bis": 60.63
+      "von": 56.03,
+      "bis": 63.59
     },
     {
       "audio": 0,
       "sprecher": "lambert",
       "text": "Oui, avec Inès. Mais tout le monde va chanter avec vous. Ça va aller !",
-      "von": 61.08,
-      "bis": 66.15
+      "von": 64.29,
+      "bis": 69.35
     },
     {
       "audio": 0,
       "sprecher": "yanis",
       "text": "Et le spectacle commence à quelle heure ?",
-      "von": 66.6,
-      "bis": 69.36
+      "von": 70.05,
+      "bis": 72.81
     },
     {
       "audio": 0,
       "sprecher": "lambert",
       "text": "À sept heures et demie. Tes parents sont là ce soir ?",
-      "von": 69.81,
-      "bis": 72.54
+      "von": 73.51,
+      "bis": 76.19
     },
     {
       "audio": 0,
       "sprecher": "yanis",
       "text": "Oui, avec ma sœur. Elle va filmer le spectacle avec son portable.",
-      "von": 72.99,
-      "bis": 78.07
+      "von": 76.89,
+      "bis": 81.97
     },
     {
       "audio": 0,
       "sprecher": "lambert",
       "text": "Super ! Merci, Yanis. Tu es vraiment un ami pour Nadia. À plus tard !",
-      "von": 78.52,
-      "bis": 83.79
+      "von": 82.67,
+      "bis": 87.93
     }
   ],
   "items": [
@@ -168,8 +168,8 @@
         3
       ],
       "stelle": [
-        9.12,
-        13.35
+        9.71,
+        13.88
       ]
     },
     {
@@ -185,8 +185,8 @@
         5
       ],
       "stelle": [
-        19.89,
-        25.63
+        20.92,
+        26.77
       ]
     },
     {
@@ -194,7 +194,7 @@
       "frage": "Qui va jouer le rôle de Yanis ?",
       "optionen": [
         "Inès",
-        "Malik",
+        "Rayan",
         "madame Lambert"
       ],
       "loesung": 1,
@@ -202,8 +202,8 @@
         9
       ],
       "stelle": [
-        37.0,
-        40.29
+        39.11,
+        42.46
       ]
     },
     {
@@ -219,8 +219,8 @@
         10
       ],
       "stelle": [
-        40.74,
-        46.14
+        43.16,
+        48.56
       ]
     },
     {
@@ -236,15 +236,15 @@
         11
       ],
       "stelle": [
-        46.59,
-        52.62
+        49.26,
+        55.33
       ]
     },
     {
       "id": "q6",
       "frage": "À la fin du spectacle, Yanis …",
       "optionen": [
-        "danse avec Malik.",
+        "danse avec Rayan.",
         "joue du piano.",
         "chante avec Inès."
       ],
@@ -254,15 +254,15 @@
         13
       ],
       "stelle": [
-        61.08,
-        66.15
+        56.03,
+        69.35
       ]
     },
     {
       "id": "q7",
       "frage": "Qui va filmer le spectacle ?",
       "optionen": [
-        "Malik",
+        "Rayan",
         "la sœur de Yanis",
         "le père de Yanis"
       ],
@@ -271,8 +271,8 @@
         16
       ],
       "stelle": [
-        72.99,
-        78.07
+        76.89,
+        81.97
       ]
     }
   ]

@@ -75,50 +75,50 @@
       "audio": 0,
       "sprecher": "chef",
       "text": "Aujourd’hui, on fait un jeu. Les élèves ont les yeux fermés, et ils goûtent des aliments. Ensuite, ils doivent dire : c’est sucré, salé, acide ou amer ?",
-      "von": 17.65,
-      "bis": 27.93
+      "von": 17.9,
+      "bis": 28.18
     },
     {
       "audio": 0,
       "sprecher": "journ",
       "text": "Et c’est facile ?",
-      "von": 28.38,
-      "bis": 30.18
+      "von": 28.88,
+      "bis": 30.68
     },
     {
       "audio": 0,
       "sprecher": "chef",
       "text": "Pas du tout ! Par exemple, le chocolat noir : beaucoup d’élèves disent « sucré », mais il est surtout amer. Et le citron, il est acide, bien sûr !",
-      "von": 30.63,
-      "bis": 39.79
+      "von": 31.38,
+      "bis": 40.54
     },
     {
       "audio": 0,
       "sprecher": "journ",
       "text": "Et après le jeu ?",
-      "von": 40.24,
-      "bis": 41.88
+      "von": 41.24,
+      "bis": 42.88
     },
     {
       "audio": 0,
       "sprecher": "chef",
       "text": "Après, on fait la cuisine ensemble : une soupe de légumes et une tarte aux pommes. Tout est bio, et tout vient des fermes de la région.",
-      "von": 42.33,
-      "bis": 50.37
+      "von": 43.58,
+      "bis": 51.62
     },
     {
       "audio": 0,
       "sprecher": "journ",
       "text": "Pourquoi est-ce que la semaine du goût est importante ?",
-      "von": 50.82,
-      "bis": 54.06
+      "von": 52.32,
+      "bis": 55.56
     },
     {
       "audio": 0,
       "sprecher": "chef",
       "text": "Aujourd’hui, les jeunes mangent souvent vite, devant leur téléphone. Moi, je veux donner envie aux jeunes de découvrir de nouveaux goûts et de faire la cuisine à la maison.",
-      "von": 54.51,
-      "bis": 64.23
+      "von": 56.26,
+      "bis": 65.98
     },
     {
       "audio": 1,
@@ -131,71 +131,71 @@
       "audio": 1,
       "sprecher": "leonie",
       "text": "Oui, j’ai adoré ! Mais j’ai fait trois fautes. Le pamplemousse, j’ai dit « sucré », mais il est amer !",
-      "von": 3.73,
-      "bis": 9.69
+      "von": 3.98,
+      "bis": 9.9
     },
     {
       "audio": 1,
       "sprecher": "journ",
       "text": "Et à la maison, tu fais la cuisine ?",
-      "von": 10.14,
-      "bis": 12.66
+      "von": 10.6,
+      "bis": 13.12
     },
     {
       "audio": 1,
       "sprecher": "leonie",
       "text": "Oui, le week-end, avec mon père. Le dimanche, on fait souvent une quiche ou des crêpes. Mais pendant la semaine, on n’a pas le temps.",
-      "von": 13.11,
-      "bis": 21.31
+      "von": 13.82,
+      "bis": 21.89
     },
     {
       "audio": 1,
       "sprecher": "journ",
       "text": "Rayan, et toi ?",
-      "von": 21.76,
-      "bis": 24.04
+      "von": 22.59,
+      "bis": 24.87
     },
     {
       "audio": 1,
       "sprecher": "rayan",
       "text": "Moi, je ne fais jamais la cuisine. Mais je suis végétarien depuis un an. Je ne mange pas de viande et pas de poisson.",
-      "von": 24.49,
-      "bis": 31.73
+      "von": 25.57,
+      "bis": 32.81
     },
     {
       "audio": 1,
       "sprecher": "journ",
       "text": "Pourquoi ?",
-      "von": 32.18,
-      "bis": 33.66
+      "von": 33.51,
+      "bis": 34.99
     },
     {
       "audio": 1,
       "sprecher": "rayan",
       "text": "Pour les animaux et pour l’environnement. À la cantine, il y a un menu végétarien une fois par semaine, le lundi. Les autres jours, je mange seulement les légumes et le fromage.",
-      "von": 34.11,
-      "bis": 45.83
+      "von": 35.69,
+      "bis": 47.41
     },
     {
       "audio": 1,
       "sprecher": "journ",
       "text": "Et le matin, qu’est-ce que vous mangez ?",
-      "von": 46.28,
-      "bis": 48.64
+      "von": 48.11,
+      "bis": 50.47
     },
     {
       "audio": 1,
       "sprecher": "rayan",
       "text": "Moi, un grand chocolat chaud et du pain avec du beurre.",
-      "von": 49.09,
-      "bis": 53.13
+      "von": 51.17,
+      "bis": 55.21
     },
     {
       "audio": 1,
       "sprecher": "leonie",
       "text": "Moi, le matin, je n’ai pas faim. Je mange seulement un yaourt.",
-      "von": 53.58,
-      "bis": 57.32
+      "von": 55.91,
+      "bis": 59.73
     }
   ],
   "items": [
@@ -245,8 +245,8 @@
         1
       ],
       "stelle": [
-        17.65,
-        27.93
+        17.9,
+        28.18
       ]
     },
     {
@@ -263,8 +263,8 @@
         3
       ],
       "stelle": [
-        30.63,
-        39.79
+        31.38,
+        40.54
       ]
     },
     {
@@ -285,8 +285,8 @@
         5
       ],
       "stelle": [
-        42.33,
-        50.37
+        43.58,
+        51.62
       ]
     },
     {
@@ -294,17 +294,17 @@
       "typ": "qcm",
       "frage": "Le chef veut donner envie aux jeunes …",
       "optionen": [
-        "de manger vite.",
+        "de manger vite devant leur téléphone.",
         "de faire la cuisine à la maison.",
-        "de manger à la cantine."
+        "de manger plus souvent à la cantine."
       ],
       "loesung": 1,
       "zeilen": [
         7
       ],
       "stelle": [
-        54.51,
-        64.23
+        56.26,
+        65.98
       ]
     },
     {
@@ -321,8 +321,8 @@
         9
       ],
       "stelle": [
-        3.73,
-        9.69
+        3.98,
+        9.9
       ]
     },
     {
@@ -339,8 +339,8 @@
         11
       ],
       "stelle": [
-        13.11,
-        21.31
+        13.82,
+        21.89
       ]
     },
     {
@@ -352,8 +352,8 @@
         13
       ],
       "stelle": [
-        24.49,
-        31.73
+        25.57,
+        32.81
       ]
     },
     {
@@ -367,8 +367,8 @@
         15
       ],
       "stelle": [
-        34.11,
-        45.83
+        35.69,
+        47.41
       ]
     },
     {
@@ -385,8 +385,8 @@
         18
       ],
       "stelle": [
-        53.58,
-        57.32
+        55.91,
+        59.73
       ]
     }
   ]

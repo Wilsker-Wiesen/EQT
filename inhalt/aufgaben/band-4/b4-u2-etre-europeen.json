@@ -64,106 +64,106 @@
       "audio": 0,
       "sprecher": "amir",
       "text": "Moi, c’est Amir. Je suis né à Alep, en Syrie. Quand j’avais onze ans, nous avons dû quitter notre pays à cause de la guerre. Nous sommes arrivés en France comme réfugiés. Au début, je ne parlais pas un mot de français. Pendant un an, j’ai suivi une classe spéciale pour apprendre la langue, avec des élèves d’Ukraine, d’Afghanistan et du Brésil. Aujourd’hui, je suis en première, et je veux devenir médecin. L’Europe m’a donné une deuxième chance. Mais parfois, j’entends encore des remarques racistes. Alors je dis : l’Europe, ce sont aussi des valeurs, et il faut les défendre tous les jours.",
-      "von": 29.59,
-      "bis": 66.19
+      "von": 29.84,
+      "bis": 66.44
     },
     {
       "audio": 0,
       "sprecher": "rafael",
       "text": "Je suis Rafael, je viens de Porto, au Portugal. Je fais une année Erasmus à l’université de Strasbourg. Dans ma résidence, il y a des étudiants de quinze nationalités différentes. On cuisine ensemble, on se dispute sur le foot, on se moque de nos accents… Avant, je pensais que les Allemands étaient froids et les Français arrogants. Après une semaine, je n’avais plus de préjugés ! Et puis, l’Europe, c’est aussi des choses très concrètes : je paie en euros comme chez moi, et j’appelle ma mère tous les soirs sans payer plus cher, comme si j’étais au Portugal.",
-      "von": 66.64,
-      "bis": 100.68
+      "von": 67.14,
+      "bis": 101.18
     },
     {
       "audio": 1,
       "sprecher": "ines",
       "text": "Bon, Malik, on doit trouver trois arguments pour l’Europe et trois arguments contre. On commence par « pour » ?",
       "von": 0.6,
-      "bis": 7.01
+      "bis": 7.16
     },
     {
       "audio": 1,
       "sprecher": "malik",
       "text": "D’accord. Premier argument : la paix. Depuis mille neuf cent quarante-cinq, les pays de l’Union européenne ne se sont plus fait la guerre. Avant, la France et l’Allemagne se faisaient la guerre tous les trente ans !",
-      "von": 7.46,
-      "bis": 20.78
+      "von": 7.86,
+      "bis": 21.18
     },
     {
       "audio": 1,
       "sprecher": "ines",
       "text": "Deuxième : on peut voyager, étudier et travailler partout sans passeport et sans visa. Comme Rafael avec Erasmus.",
-      "von": 21.23,
-      "bis": 28.42
+      "von": 21.88,
+      "bis": 29.1
     },
     {
       "audio": 1,
       "sprecher": "malik",
       "text": "Et troisième : ensemble, on est plus forts. Pour l’écologie, par exemple, un seul pays ne peut pas changer grand-chose. Vingt-sept pays, si.",
-      "von": 28.87,
-      "bis": 38.59
+      "von": 29.8,
+      "bis": 39.52
     },
     {
       "audio": 1,
       "sprecher": "ines",
       "text": "Très bien. Maintenant, les arguments contre. Ou plutôt, les problèmes.",
-      "von": 39.04,
-      "bis": 43.95
+      "von": 40.22,
+      "bis": 45.16
     },
     {
       "audio": 1,
       "sprecher": "malik",
       "text": "Beaucoup de gens trouvent que l’Europe est loin d’eux. Ils ne comprennent pas qui décide quoi à Bruxelles. D’ailleurs, aux élections européennes, beaucoup de jeunes ne votent pas.",
-      "von": 44.4,
-      "bis": 54.12
+      "von": 45.86,
+      "bis": 55.58
     },
     {
       "audio": 1,
       "sprecher": "ines",
       "text": "Oui. Et il y a encore des préjugés et de la discrimination, comme Amir l’a dit. Ce n’est pas parce qu’il n’y a plus de frontières entre les pays qu’il n’y en a plus dans la tête des gens.",
-      "von": 54.57,
-      "bis": 64.05
+      "von": 56.28,
+      "bis": 65.82
     },
     {
       "audio": 1,
       "sprecher": "malik",
       "text": "Joli ! Tu devrais dire ça pendant la discussion. Et le troisième ?",
-      "von": 64.5,
-      "bis": 69.98
+      "von": 66.52,
+      "bis": 72.0
     },
     {
       "audio": 1,
       "sprecher": "ines",
       "text": "Les pays ne sont pas toujours d’accord. Quand il faut décider quelque chose ensemble, ça prend parfois des années.",
-      "von": 70.43,
-      "bis": 76.24
+      "von": 72.7,
+      "bis": 78.47
     },
     {
       "audio": 1,
       "sprecher": "malik",
       "text": "C’est vrai. Si c’était moi le président de l’Europe, je ferais tout plus vite !",
-      "von": 76.69,
-      "bis": 81.13
+      "von": 79.17,
+      "bis": 83.61
     },
     {
       "audio": 1,
       "sprecher": "ines",
       "text": "Toi, président ? Tu n’arrives même pas à être à l’heure en cours !",
-      "von": 81.58,
-      "bis": 84.9
+      "von": 84.31,
+      "bis": 87.62
     },
     {
       "audio": 1,
       "sprecher": "malik",
       "text": "Très drôle. Bon, et qui commence pendant la discussion ? Toi ou moi ?",
-      "von": 85.35,
-      "bis": 90.51
+      "von": 88.32,
+      "bis": 93.48
     },
     {
       "audio": 1,
       "sprecher": "ines",
       "text": "Toi. Tu parles mieux que moi devant les gens. Moi, je préfère répondre aux questions du public.",
-      "von": 90.96,
-      "bis": 96.5
+      "von": 94.18,
+      "bis": 99.73
     }
   ],
   "items": [
@@ -194,7 +194,7 @@
     {
       "id": "i2",
       "typ": "vrai_faux",
-      "aussage": "Le lycée de Léna est en Allemagne.",
+      "aussage": "Léna remarque à peine qu’elle change de pays pour aller au lycée.",
       "loesung": "vrai",
       "zeilen": [
         0
@@ -219,8 +219,8 @@
         1
       ],
       "stelle": [
-        29.59,
-        66.19
+        29.84,
+        66.44
       ]
     },
     {
@@ -237,8 +237,8 @@
         1
       ],
       "stelle": [
-        29.59,
-        66.19
+        29.84,
+        66.44
       ]
     },
     {
@@ -246,17 +246,17 @@
       "typ": "qcm",
       "frage": "Pour Amir, l’Europe, c’est aussi …",
       "optionen": [
-        "des valeurs qu’il faut défendre.",
-        "un pays sans problèmes.",
-        "la même monnaie partout."
+        "des valeurs qu’on doit protéger chaque jour.",
+        "un continent où il n’y a plus de problèmes.",
+        "une monnaie commune pour tous les pays."
       ],
       "loesung": 0,
       "zeilen": [
         1
       ],
       "stelle": [
-        29.59,
-        66.19
+        29.84,
+        66.44
       ]
     },
     {
@@ -271,8 +271,8 @@
         2
       ],
       "stelle": [
-        66.64,
-        100.68
+        67.14,
+        101.18
       ]
     },
     {
@@ -284,8 +284,8 @@
         2
       ],
       "stelle": [
-        66.64,
-        100.68
+        67.14,
+        101.18
       ]
     },
     {
@@ -294,9 +294,9 @@
       "frage": "De quels avantages concrets de l’Europe est-ce que Rafael parle ? Cochez les deux bonnes réponses.",
       "optionen": [
         "Il paie avec la même monnaie qu’au Portugal.",
-        "Il voyage gratuitement en train.",
+        "Il voyage gratuitement en train partout.",
         "Il téléphone à sa mère sans payer plus cher.",
-        "Il ne paie pas l’université."
+        "Il ne paie rien pour ses études à l’université."
       ],
       "loesung": [
         0,
@@ -306,8 +306,8 @@
         2
       ],
       "stelle": [
-        66.64,
-        100.68
+        67.14,
+        101.18
       ]
     },
     {
@@ -332,8 +332,8 @@
         6
       ],
       "stelle": [
-        7.46,
-        38.59
+        7.86,
+        39.52
       ]
     },
     {
@@ -350,8 +350,8 @@
         8
       ],
       "stelle": [
-        44.4,
-        54.12
+        45.86,
+        55.58
       ]
     },
     {
@@ -360,16 +360,16 @@
       "frage": "Que veut dire Inès avec sa phrase sur les frontières ?",
       "optionen": [
         "Il faut de nouveau des frontières entre les pays.",
-        "Les préjugés existent encore, même sans frontières entre les pays.",
-        "Les gens ne voyagent pas assez."
+        "Les préjugés restent, même sans frontières.",
+        "Les gens ne voyagent pas assez en Europe."
       ],
       "loesung": 1,
       "zeilen": [
         9
       ],
       "stelle": [
-        54.57,
-        64.05
+        56.28,
+        65.82
       ]
     },
     {
@@ -377,17 +377,17 @@
       "typ": "qcm",
       "frage": "Pourquoi est-ce qu’Inès se moque de Malik à la fin ?",
       "optionen": [
-        "Il n’est jamais à l’heure.",
-        "Il ne connaît pas Bruxelles.",
-        "Il ne vote pas."
+        "Il est souvent en retard en cours.",
+        "Il ne sait pas où est Bruxelles.",
+        "Il ne vote jamais aux élections."
       ],
       "loesung": 0,
       "zeilen": [
         13
       ],
       "stelle": [
-        81.58,
-        84.9
+        84.31,
+        87.62
       ]
     }
   ]

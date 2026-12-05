@@ -7,7 +7,7 @@
   "audioquelle": "eigen",
   "format": "gemischt",
   "titel": "Une semaine en classe de découvertes",
-  "situation": "La classe de Noé passe une semaine dans un centre de vacances au bord de la mer, près de Saint-Malo. Le premier soir, Clémence, qui travaille au centre, présente le programme. Puis Noé appelle sa mère.",
+  "situation": "La classe de Noé passe une semaine dans un centre de vacances en Bretagne, près de Saint-Malo. Le premier soir, Clémence, qui travaille au centre, présente le programme. Puis Noé appelle sa mère.",
   "consigne": "Lisez d’abord les questions. Écoutez les deux documents, puis répondez aux questions.",
   "audio": [
     {
@@ -42,105 +42,105 @@
       "sprecher": "anim",
       "text": "Bonsoir tout le monde, et bienvenue au centre ! Je suis Clémence, et je suis avec vous toute la semaine. D’abord, quelques informations : le petit-déjeuner est à huit heures, et le soir, à dix heures, tout le monde est dans sa chambre.",
       "von": 0.6,
-      "bis": 13.96
+      "bis": 13.46
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Maintenant, le programme. Demain, lundi, on va à Saint-Malo. On visite la ville à pied, et on va voir la mer et les îles.",
-      "von": 14.26,
-      "bis": 22.06
+      "von": 13.91,
+      "bis": 21.45
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Mardi, c’est la journée sport : le matin, char à voile, et l’après-midi, kayak. Attention : pour le kayak, il faut savoir nager. Qui ne sait pas nager ? Personne ? Parfait !",
-      "von": 22.36,
-      "bis": 33.14
+      "von": 21.9,
+      "bis": 32.72
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Mercredi matin, la marée est très basse. Alors, on fait de la pêche à pied avec un pêcheur du village. Il va vous montrer les animaux et les plantes de la mer. L’après-midi, vous êtes libres.",
-      "von": 33.44,
-      "bis": 44.43
+      "von": 33.17,
+      "bis": 44.08
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Jeudi, on prend le bateau pour aller sur une île. Et vendredi soir, c’est la grande fête, avec des galettes et de la musique bretonne !",
-      "von": 44.73,
-      "bis": 51.91
+      "von": 44.53,
+      "bis": 51.72
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Une dernière chose : les portables. Vous pouvez appeler vos parents le soir, entre sept et huit heures. Après, je les ramasse !",
-      "von": 52.21,
-      "bis": 59.81
+      "von": 52.17,
+      "bis": 59.9
     },
     {
       "audio": 1,
       "sprecher": "maman",
       "text": "Allô, Noé ? Alors, ça va ? Et le voyage en car ?",
       "von": 0.6,
-      "bis": 4.35
+      "bis": 4.32
     },
     {
       "audio": 1,
       "sprecher": "noe",
       "text": "Ça va. Mais il a été très long : sept heures ! Et Lucas a été malade dans le car.",
-      "von": 4.8,
-      "bis": 11.32
+      "von": 5.02,
+      "bis": 11.54
     },
     {
       "audio": 1,
       "sprecher": "maman",
       "text": "Oh non ! Et ta chambre, elle est comment ?",
-      "von": 11.77,
-      "bis": 14.52
+      "von": 12.24,
+      "bis": 14.99
     },
     {
       "audio": 1,
       "sprecher": "noe",
       "text": "Elle est petite, mais on voit la mer. Je suis avec Hugo et Sacha. Ils sont sympas.",
-      "von": 14.97,
-      "bis": 21.01
+      "von": 15.69,
+      "bis": 21.73
     },
     {
       "audio": 1,
       "sprecher": "maman",
       "text": "Et le programme ?",
-      "von": 21.46,
-      "bis": 22.66
+      "von": 22.43,
+      "bis": 23.67
     },
     {
       "audio": 1,
       "sprecher": "noe",
       "text": "Il est génial ! Mardi, on fait du char à voile et du kayak. Mais mercredi, on va faire de la pêche à pied, et ça, je ne sais pas… J’ai un peu peur des animaux de la mer !",
-      "von": 23.11,
-      "bis": 34.27
+      "von": 24.37,
+      "bis": 35.53
     },
     {
       "audio": 1,
       "sprecher": "maman",
       "text": "Tu vas voir, ça va être sympa. Et vendredi ?",
-      "von": 34.72,
-      "bis": 38.0
+      "von": 36.23,
+      "bis": 39.49
     },
     {
       "audio": 1,
       "sprecher": "noe",
       "text": "Vendredi, il y a une fête. Maman, tu peux m’aider ? J’ai oublié mon pull bleu à la maison, et il fait froid le soir. Tu peux l’envoyer ici ?",
-      "von": 38.45,
-      "bis": 47.85
+      "von": 40.19,
+      "bis": 49.59
     },
     {
       "audio": 1,
       "sprecher": "maman",
       "text": "Ton pull ? Mais vous rentrez samedi ! Prends le pull de Hugo ! Bon, il est presque huit heures. Bisous, mon chéri !",
-      "von": 48.3,
-      "bis": 55.06
+      "von": 50.29,
+      "bis": 57.09
     }
   ],
   "items": [
@@ -160,7 +160,7 @@
       ],
       "stelle": [
         0.6,
-        13.96
+        13.46
       ]
     },
     {
@@ -177,8 +177,8 @@
         1
       ],
       "stelle": [
-        14.26,
-        22.06
+        13.91,
+        21.45
       ]
     },
     {
@@ -195,8 +195,8 @@
         2
       ],
       "stelle": [
-        22.36,
-        33.14
+        21.9,
+        32.72
       ]
     },
     {
@@ -208,8 +208,8 @@
         2
       ],
       "stelle": [
-        22.36,
-        33.14
+        21.9,
+        32.72
       ]
     },
     {
@@ -227,8 +227,8 @@
         3
       ],
       "stelle": [
-        33.44,
-        44.43
+        33.17,
+        44.08
       ]
     },
     {
@@ -237,7 +237,7 @@
       "frage": "Quand est-ce que les élèves peuvent appeler leurs parents ?",
       "optionen": [
         "le matin, après le petit-déjeuner",
-        "à midi",
+        "à midi, après le repas",
         "le soir, entre sept et huit heures"
       ],
       "loesung": 2,
@@ -245,8 +245,8 @@
         5
       ],
       "stelle": [
-        52.21,
-        59.81
+        52.17,
+        59.9
       ]
     },
     {
@@ -265,8 +265,8 @@
         7
       ],
       "stelle": [
-        4.8,
-        11.32
+        5.02,
+        11.54
       ]
     },
     {
@@ -283,8 +283,8 @@
         9
       ],
       "stelle": [
-        14.97,
-        21.01
+        15.69,
+        21.73
       ]
     },
     {
@@ -296,8 +296,8 @@
         11
       ],
       "stelle": [
-        23.11,
-        34.27
+        24.37,
+        35.53
       ]
     },
     {
@@ -314,8 +314,8 @@
         13
       ],
       "stelle": [
-        38.45,
-        47.85
+        40.19,
+        49.59
       ]
     },
     {
@@ -332,8 +332,8 @@
         14
       ],
       "stelle": [
-        48.3,
-        55.06
+        50.29,
+        57.09
       ]
     }
   ]

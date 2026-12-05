@@ -75,56 +75,56 @@
       "sprecher": "prof",
       "text": "Bonjour à tous ! Aujourd’hui, on parle de notre sondage : le samedi, vous faites quoi ?",
       "von": 0.6,
-      "bis": 6.34
+      "bis": 6.32
     },
     {
       "audio": 0,
       "sprecher": "prof",
       "text": "Dans notre classe, il y a vingt-huit élèves.",
-      "von": 6.64,
-      "bis": 9.31
+      "von": 6.77,
+      "bis": 9.41
     },
     {
       "audio": 0,
       "sprecher": "prof",
       "text": "Douze élèves font du sport : du foot, du basket ou du tennis.",
-      "von": 9.61,
-      "bis": 13.44
+      "von": 9.86,
+      "bis": 13.62
     },
     {
       "audio": 0,
       "sprecher": "prof",
       "text": "Huit élèves regardent des séries à la télé ou sur l’ordinateur.",
-      "von": 13.74,
-      "bis": 17.36
+      "von": 14.07,
+      "bis": 17.98
     },
     {
       "audio": 0,
       "sprecher": "prof",
       "text": "Cinq élèves font du shopping avec les copains.",
-      "von": 17.66,
-      "bis": 20.34
+      "von": 18.43,
+      "bis": 21.16
     },
     {
       "audio": 0,
       "sprecher": "prof",
       "text": "Et trois élèves… restent au lit le matin !",
-      "von": 20.64,
-      "bis": 22.64
+      "von": 21.61,
+      "bis": 23.61
     },
     {
       "audio": 0,
       "sprecher": "eleve",
       "text": "Madame, et vous ? Le samedi, vous faites quoi ?",
-      "von": 23.09,
-      "bis": 26.49
+      "von": 24.31,
+      "bis": 27.71
     },
     {
       "audio": 0,
       "sprecher": "prof",
       "text": "Moi ? Le samedi matin, je fais du tennis avec mon fils. Et l’après-midi, je travaille… sur vos interrogations écrites !",
-      "von": 26.94,
-      "bis": 34.28
+      "von": 28.41,
+      "bis": 35.68
     },
     {
       "audio": 1,
@@ -137,64 +137,64 @@
       "audio": 1,
       "sprecher": "lou",
       "text": "Oui ! J’ai vingt-trois ans et je suis graffeuse à Paris.",
-      "von": 8.29,
-      "bis": 11.45
+      "von": 8.54,
+      "bis": 11.78
     },
     {
       "audio": 1,
       "sprecher": "anim",
       "text": "Le graff, c’est interdit, non ?",
-      "von": 11.9,
-      "bis": 14.42
+      "von": 12.48,
+      "bis": 15.0
     },
     {
       "audio": 1,
       "sprecher": "lou",
       "text": "Dans la rue, oui, c’est interdit. Mais je travaille pour la ville de Paris. Je fais des graffs dans les collèges et les piscines.",
-      "von": 14.87,
-      "bis": 21.79
+      "von": 15.7,
+      "bis": 22.5
     },
     {
       "audio": 1,
       "sprecher": "anim",
       "text": "Et ton style, c’est quoi ?",
-      "von": 22.24,
-      "bis": 24.36
+      "von": 23.2,
+      "bis": 25.32
     },
     {
       "audio": 1,
       "sprecher": "lou",
       "text": "Mon style ? Des chats, des chevaux et des perroquets ! J’ai un perroquet. Il s’appelle Coco.",
-      "von": 24.81,
-      "bis": 30.71
+      "von": 26.02,
+      "bis": 31.8
     },
     {
       "audio": 1,
       "sprecher": "anim",
       "text": "Tu as toujours un carnet avec toi ?",
-      "von": 31.16,
-      "bis": 33.68
+      "von": 32.5,
+      "bis": 35.02
     },
     {
       "audio": 1,
       "sprecher": "lou",
       "text": "Oui ! Je fais des dessins dans le métro et dans le bus.",
-      "von": 34.13,
-      "bis": 37.38
+      "von": 35.72,
+      "bis": 38.99
     },
     {
       "audio": 1,
       "sprecher": "anim",
       "text": "Et tu travailles aussi avec des élèves ?",
-      "von": 37.83,
-      "bis": 40.51
+      "von": 39.69,
+      "bis": 42.37
     },
     {
       "audio": 1,
       "sprecher": "lou",
       "text": "Oui, le mercredi après-midi, je travaille avec des élèves du quartier, au parc. Et c’est gratuit !",
-      "von": 40.96,
-      "bis": 46.6
+      "von": 43.07,
+      "bis": 48.84
     }
   ],
   "items": [
@@ -211,8 +211,8 @@
         1
       ],
       "stelle": [
-        6.64,
-        9.31
+        6.77,
+        9.41
       ]
     },
     {
@@ -224,8 +224,8 @@
         2
       ],
       "stelle": [
-        9.61,
-        13.44
+        9.86,
+        13.62
       ]
     },
     {
@@ -237,8 +237,8 @@
         3
       ],
       "stelle": [
-        13.74,
-        17.36
+        14.07,
+        17.98
       ]
     },
     {
@@ -250,8 +250,8 @@
         4
       ],
       "stelle": [
-        17.66,
-        20.34
+        18.43,
+        21.16
       ]
     },
     {
@@ -263,8 +263,8 @@
         5
       ],
       "stelle": [
-        20.64,
-        22.64
+        21.61,
+        23.61
       ]
     },
     {
@@ -281,8 +281,8 @@
         7
       ],
       "stelle": [
-        26.94,
-        34.28
+        28.41,
+        35.68
       ]
     },
     {
@@ -299,21 +299,21 @@
         9
       ],
       "stelle": [
-        8.29,
-        11.45
+        8.54,
+        11.78
       ]
     },
     {
       "id": "i8",
       "typ": "vrai_faux",
-      "aussage": "Dans la rue, le graff est interdit.",
-      "loesung": "vrai",
+      "aussage": "Dans la rue, le graff, c’est d’accord.",
+      "loesung": "faux",
       "zeilen": [
         11
       ],
       "stelle": [
-        14.87,
-        21.79
+        15.7,
+        22.5
       ]
     },
     {
@@ -341,8 +341,8 @@
         13
       ],
       "stelle": [
-        24.81,
-        30.71
+        26.02,
+        31.8
       ]
     },
     {
@@ -354,8 +354,8 @@
         17
       ],
       "stelle": [
-        40.96,
-        46.6
+        43.07,
+        48.84
       ]
     }
   ]

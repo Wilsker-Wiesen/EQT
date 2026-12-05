@@ -5,10 +5,10 @@
   "niveau": "B1",
   "status": "freigegeben",
   "audioquelle": "eigen",
-  "format": "qcm",
-  "titel": "« Vive le Québec libre ! »",
+  "format": "gemischt",
+  "titel": "De Gaulle à Montréal, été 1967",
   "situation": "Dans le podcast d’histoire « Il était une fois », l’animatrice reçoit un historien. Il raconte la visite du général de Gaulle au Québec en 1967.",
-  "consigne": "Lisez d’abord les questions. Écoutez, puis cochez la bonne réponse.",
+  "consigne": "Lisez d’abord les questions. Écoutez, puis répondez.",
   "audio": [
     {
       "pfad": "audio/band-4/b4-u1-qcm.mp3"
@@ -46,119 +46,119 @@
       "sprecher": "anim",
       "text": "Bonjour à toutes et à tous, et bienvenue dans « Il était une fois » ! Aujourd’hui, nous parlons de quatre mots qui ont fait beaucoup de bruit : « Vive le Québec libre ! ». Avec moi, l’historien Paul Lévesque. Bonjour !",
       "von": 0.6,
-      "bis": 13.12
+      "bis": 12.67
     },
     {
       "audio": 0,
       "sprecher": "historien",
       "text": "Bonjour !",
-      "von": 13.57,
-      "bis": 15.45
+      "von": 13.37,
+      "bis": 15.25
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Alors, nous sommes en mille neuf cent soixante-sept. Pourquoi est-ce que le président français Charles de Gaulle va au Canada cet été-là ?",
-      "von": 15.9,
-      "bis": 22.39
+      "von": 15.95,
+      "bis": 22.77
     },
     {
       "audio": 0,
       "sprecher": "historien",
       "text": "Cette année-là, le Canada fête ses cent ans. Et à Montréal, il y a une Exposition universelle, l’Expo soixante-sept. Des présidents et des rois du monde entier viennent la visiter. De Gaulle est invité, lui aussi.",
-      "von": 22.84,
-      "bis": 36.32
+      "von": 23.47,
+      "bis": 36.95
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "L’Expo soixante-sept, c’était un grand succès, non ?",
-      "von": 36.77,
-      "bis": 40.1
+      "von": 37.65,
+      "bis": 40.95
     },
     {
       "audio": 0,
       "sprecher": "historien",
       "text": "Un très grand succès ! Il y a eu plus de cinquante millions de visites en six mois. Les Montréalais étaient très fiers : le monde entier regardait leur ville.",
-      "von": 40.55,
-      "bis": 49.95
+      "von": 41.65,
+      "bis": 51.05
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Et il prend l’avion, j’imagine ?",
-      "von": 50.4,
-      "bis": 52.5
+      "von": 51.75,
+      "bis": 53.77
     },
     {
       "audio": 0,
       "sprecher": "historien",
       "text": "Non, pas du tout ! Il traverse l’océan en bateau, et il arrive d’abord dans la ville de Québec. Le lendemain, il part en voiture vers Montréal, sur une vieille route le long du fleuve Saint-Laurent. Et partout, il y a du monde au bord de la route : des familles, des enfants avec des drapeaux. De Gaulle est très impressionné.",
-      "von": 52.95,
-      "bis": 70.43
+      "von": 54.47,
+      "bis": 71.95
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Et puis, il arrive à Montréal…",
-      "von": 70.88,
-      "bis": 72.99
+      "von": 72.65,
+      "bis": 74.75
     },
     {
       "audio": 0,
       "sprecher": "historien",
       "text": "Oui, le soir du vingt-quatre juillet, à l’hôtel de ville. Normalement, il ne devait pas parler au balcon. Ce n’était pas dans le programme. Mais les gens l’appellent, et il décide de dire quelques mots. Vers la fin de son discours, il crie : « Vive Montréal ! Vive le Québec ! Vive le Québec libre ! »",
-      "von": 73.44,
-      "bis": 92.52
+      "von": 75.45,
+      "bis": 94.53
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Pourquoi est-ce que ces mots posent un problème ?",
-      "von": 92.97,
-      "bis": 95.53
+      "von": 95.23,
+      "bis": 97.77
     },
     {
       "audio": 0,
       "sprecher": "historien",
       "text": "Parce que « Québec libre », c’était le slogan des Québécois qui voulaient l’indépendance, c’est-à-dire un pays à eux, sans le Canada. À Ottawa, le Premier ministre canadien est très en colère. Pour lui, le président d’un autre pays n’a pas à dire aux Canadiens ce qu’ils doivent faire. Il dit que ces paroles sont « inacceptables ».",
-      "von": 95.98,
-      "bis": 114.18
+      "von": 98.47,
+      "bis": 116.67
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Et comment est-ce que l’histoire se termine ?",
-      "von": 114.63,
-      "bis": 116.72
+      "von": 117.37,
+      "bis": 119.55
     },
     {
       "audio": 0,
       "sprecher": "historien",
       "text": "De Gaulle devait encore aller à Ottawa, la capitale. Mais il ne va pas à Ottawa : il rentre directement en France.",
-      "von": 117.17,
-      "bis": 124.01
+      "von": 120.25,
+      "bis": 127.09
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Est-ce que ces quatre mots ont changé quelque chose pour le Québec ?",
-      "von": 124.46,
-      "bis": 127.52
+      "von": 127.79,
+      "bis": 130.82
     },
     {
       "audio": 0,
       "sprecher": "historien",
       "text": "Le Québec n’est pas devenu indépendant, bien sûr. Mais grâce à ce discours, le monde entier a parlé des Québécois et de leur envie de protéger leur langue et leur culture. Encore aujourd’hui, presque tout le monde au Québec connaît cette phrase.",
-      "von": 127.97,
-      "bis": 143.05
+      "von": 131.52,
+      "bis": 146.6
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Merci beaucoup ! Et à vous qui nous écoutez : à la semaine prochaine dans « Il était une fois » !",
-      "von": 143.5,
-      "bis": 148.47
+      "von": 147.3,
+      "bis": 152.27
     }
   ],
   "items": [
@@ -166,22 +166,55 @@
       "id": "q1",
       "frage": "Pourquoi est-ce que de Gaulle va au Canada en 1967 ?",
       "optionen": [
-        "Il veut voir les Jeux olympiques.",
+        "Il veut voir les Jeux olympiques de Montréal.",
         "Il est invité à l’Exposition universelle de Montréal.",
-        "Il passe ses vacances au bord du Saint-Laurent."
+        "Il veut passer ses vacances au bord du Saint-Laurent."
       ],
       "loesung": 1,
       "zeilen": [
         3
       ],
       "stelle": [
-        22.84,
-        36.32
+        23.47,
+        36.95
+      ],
+      "typ": "qcm"
+    },
+    {
+      "id": "q7",
+      "typ": "stichwort",
+      "frage": "L’Expo 67 a eu combien de visites en six mois ? (plus de … millions)",
+      "art": "zahl",
+      "loesungen": [
+        "50",
+        "cinquante",
+        "plus de 50",
+        "plus de cinquante"
+      ],
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        41.65,
+        51.05
+      ]
+    },
+    {
+      "id": "q8",
+      "typ": "vrai_faux",
+      "aussage": "De Gaulle visite d’abord Montréal, puis la ville de Québec.",
+      "loesung": "faux",
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        54.47,
+        71.95
       ]
     },
     {
       "id": "q2",
-      "frage": "Comment est-ce que de Gaulle voyage de Québec à Montréal ?",
+      "frage": "Comment est-ce que de Gaulle voyage ensuite jusqu’à Montréal ?",
       "optionen": [
         "en avion",
         "en bateau",
@@ -192,67 +225,89 @@
         7
       ],
       "stelle": [
-        52.95,
-        70.43
-      ]
+        54.47,
+        71.95
+      ],
+      "typ": "qcm"
     },
     {
       "id": "q3",
-      "frage": "Pendant ce voyage, …",
+      "frage": "Pourquoi est-ce que de Gaulle est très impressionné pendant ce voyage ?",
       "optionen": [
-        "beaucoup de gens attendent de Gaulle au bord de la route.",
-        "il pleut toute la journée.",
-        "de Gaulle ne voit presque personne."
+        "Partout, des familles l’attendent au bord de la route.",
+        "Il roule très vite sur une route moderne et neuve.",
+        "Il ne rencontre presque personne pendant le voyage."
       ],
       "loesung": 0,
       "zeilen": [
         7
       ],
       "stelle": [
-        52.95,
-        70.43
-      ]
+        54.47,
+        71.95
+      ],
+      "typ": "qcm"
     },
     {
       "id": "q4",
       "frage": "Le discours au balcon de l’hôtel de ville …",
       "optionen": [
-        "était dans le programme depuis des mois.",
-        "n’était pas dans le programme.",
-        "a eu lieu le matin."
+        "était prévu depuis des semaines.",
+        "n’était pas prévu au programme.",
+        "a eu lieu un matin de juillet."
       ],
       "loesung": 1,
       "zeilen": [
         9
       ],
       "stelle": [
-        73.44,
-        92.52
-      ]
+        75.45,
+        94.53
+      ],
+      "typ": "qcm"
     },
     {
       "id": "q5",
-      "frage": "Pourquoi est-ce que le Canada n’est pas content ?",
+      "frage": "Pourquoi est-ce que le Premier ministre canadien est en colère ?",
       "optionen": [
-        "De Gaulle a parlé en anglais.",
-        "De Gaulle a utilisé le slogan des Québécois qui voulaient l’indépendance.",
-        "De Gaulle est arrivé en retard."
+        "De Gaulle a parlé trop longtemps au balcon.",
+        "De Gaulle a repris un slogan pour l’indépendance.",
+        "De Gaulle a parlé anglais devant les Québécois."
       ],
       "loesung": 1,
       "zeilen": [
         11
       ],
       "stelle": [
-        95.98,
-        114.18
+        98.47,
+        116.67
+      ],
+      "typ": "qcm"
+    },
+    {
+      "id": "q9",
+      "typ": "qcm",
+      "frage": "Selon le Premier ministre canadien, …",
+      "optionen": [
+        "de Gaulle doit rester plus longtemps à Montréal.",
+        "ce n’est pas à de Gaulle de décider pour le Canada.",
+        "de Gaulle doit aussi faire son discours en anglais."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        98.47,
+        116.67
       ]
     },
     {
       "id": "q6",
       "frage": "Après le discours, de Gaulle …",
       "optionen": [
-        "va à Ottawa, comme dans le programme.",
-        "reste une semaine de plus à Montréal.",
+        "va à Ottawa, comme prévu dans le programme.",
+        "reste encore une semaine à Montréal.",
         "rentre en France sans aller à Ottawa."
       ],
       "loesung": 2,
@@ -260,8 +315,22 @@
         13
       ],
       "stelle": [
-        117.17,
-        124.01
+        120.25,
+        127.09
+      ],
+      "typ": "qcm"
+    },
+    {
+      "id": "q10",
+      "typ": "vrai_faux",
+      "aussage": "Après ce discours, on a parlé des Québécois dans le monde entier.",
+      "loesung": "vrai",
+      "zeilen": [
+        15
+      ],
+      "stelle": [
+        131.52,
+        146.6
       ]
     }
   ]

@@ -52,35 +52,35 @@
       "sprecher": "lina",
       "text": "Salut Emma ! C’est Lina. Je suis à Nice avec ma famille pour trois jours. Il fait beau et très chaud ! Et toi, à Paris ? Il pleut, non ?",
       "von": 0.6,
-      "bis": 9.59
+      "bis": 9.45
     },
     {
       "audio": 0,
       "sprecher": "lina",
       "text": "Ce matin, on visite la vieille ville. Les rues sont petites et très jolies, et les maisons sont jaunes et rouges. Il y a un marché avec des fleurs et des fruits.",
-      "von": 9.89,
-      "bis": 18.35
+      "von": 9.9,
+      "bis": 18.58
     },
     {
       "audio": 0,
       "sprecher": "lina",
       "text": "Mon père achète de la socca. C’est une spécialité de Nice. C’est chaud, et j’adore ! Adam trouve ça nul. Il adore les glaces.",
-      "von": 18.65,
-      "bis": 26.72
+      "von": 19.03,
+      "bis": 27.23
     },
     {
       "audio": 0,
       "sprecher": "lina",
       "text": "L’après-midi, on va à la plage. Adam va nager, et moi, je vais lire sous un palmier. J’ai ma bande dessinée de Paris avec moi.",
-      "von": 27.02,
-      "bis": 34.87
+      "von": 27.68,
+      "bis": 35.7
     },
     {
       "audio": 0,
       "sprecher": "lina",
       "text": "Demain, on va faire un tour à vélo sur la promenade des Anglais. Ma mère adore le vélo. Et dimanche, on va prendre un bateau pour voir les dauphins ! Je vais faire des photos pour toi. Bisous, à lundi !",
-      "von": 35.17,
-      "bis": 46.36
+      "von": 36.15,
+      "bis": 47.32
     },
     {
       "audio": 1,
@@ -93,85 +93,85 @@
       "audio": 1,
       "sprecher": "guide",
       "text": "Attention : il est interdit de sauter dans l’eau ! Et ne bougez pas trop, s’il vous plaît.",
-      "von": 7.1,
-      "bis": 12.58
+      "von": 7.25,
+      "bis": 12.73
     },
     {
       "audio": 1,
       "sprecher": "lina",
       "text": "Monsieur, est-ce qu’on va voir des dauphins ?",
-      "von": 13.03,
-      "bis": 15.18
+      "von": 13.43,
+      "bis": 15.55
     },
     {
       "audio": 1,
       "sprecher": "guide",
       "text": "Peut-être ! Les dauphins sont parfois là le matin. Mais ils sont libres, ce n’est pas un spectacle ! Regardez à gauche : c’est la colline du Château.",
-      "von": 15.63,
-      "bis": 24.87
+      "von": 16.25,
+      "bis": 25.49
     },
     {
       "audio": 1,
       "sprecher": "adam",
       "text": "Il fait froid sur la mer !",
-      "von": 25.32,
-      "bis": 27.44
+      "von": 26.19,
+      "bis": 28.31
     },
     {
       "audio": 1,
       "sprecher": "guide",
       "text": "Oui, sur la mer, il y a toujours du vent. Vous avez une veste ?",
-      "von": 27.89,
-      "bis": 32.65
+      "von": 29.01,
+      "bis": 33.77
     },
     {
       "audio": 1,
       "sprecher": "adam",
       "text": "Non… Lina, tu as un pull dans ton sac ?",
-      "von": 33.1,
-      "bis": 37.14
+      "von": 34.47,
+      "bis": 38.51
     },
     {
       "audio": 1,
       "sprecher": "lina",
       "text": "Oui, voilà. Mais c’est mon pull rose !",
-      "von": 37.59,
-      "bis": 40.22
+      "von": 39.21,
+      "bis": 41.93
     },
     {
       "audio": 1,
       "sprecher": "adam",
       "text": "Ce n’est pas un problème ! J’ai froid !",
-      "von": 40.67,
-      "bis": 44.15
+      "von": 42.63,
+      "bis": 46.11
     },
     {
       "audio": 1,
       "sprecher": "lina",
       "text": "Regardez ! Là, devant le bateau ! Un dauphin !",
-      "von": 44.6,
-      "bis": 48.34
+      "von": 46.81,
+      "bis": 50.4
     },
     {
       "audio": 1,
       "sprecher": "guide",
       "text": "Oh, il y a trois dauphins ! Vous avez de la chance ! Ne parlez pas trop fort, s’il vous plaît.",
-      "von": 48.79,
-      "bis": 54.91
+      "von": 51.1,
+      "bis": 57.22
     },
     {
       "audio": 1,
       "sprecher": "adam",
       "text": "C’est génial ! Je vais faire une vidéo pour mes copains. Ils vont adorer !",
-      "von": 55.36,
-      "bis": 60.12
+      "von": 57.92,
+      "bis": 62.68
     },
     {
       "audio": 1,
       "sprecher": "lina",
       "text": "Et moi, je vais faire des photos pour Emma !",
-      "von": 60.57,
-      "bis": 62.86
+      "von": 63.38,
+      "bis": 65.71
     }
   ],
   "items": [
@@ -191,7 +191,7 @@
       ],
       "stelle": [
         0.6,
-        9.59
+        9.45
       ]
     },
     {
@@ -218,8 +218,8 @@
         1
       ],
       "stelle": [
-        9.89,
-        18.35
+        9.9,
+        18.58
       ]
     },
     {
@@ -231,8 +231,8 @@
         2
       ],
       "stelle": [
-        18.65,
-        26.72
+        19.03,
+        27.23
       ]
     },
     {
@@ -240,8 +240,8 @@
       "typ": "qcm",
       "frage": "L’après-midi, Lina va …",
       "optionen": [
-        "nager.",
-        "faire du vélo.",
+        "nager dans la mer.",
+        "faire du vélo en ville.",
         "lire sous un palmier."
       ],
       "loesung": 2,
@@ -249,8 +249,8 @@
         3
       ],
       "stelle": [
-        27.02,
-        34.87
+        27.68,
+        35.7
       ]
     },
     {
@@ -260,20 +260,20 @@
       "optionen": [
         "en bateau.",
         "à vélo.",
-        "à pied."
+        "en roller."
       ],
       "bilder": [
         "bilder/twemoji/bateau.svg",
         "bilder/twemoji/velo.svg",
-        "bilder/twemoji/chaussures.svg"
+        "bilder/twemoji/roller.svg"
       ],
       "loesung": 1,
       "zeilen": [
         4
       ],
       "stelle": [
-        35.17,
-        46.36
+        36.15,
+        47.32
       ]
     },
     {
@@ -301,14 +301,14 @@
     {
       "id": "i7",
       "typ": "vrai_faux",
-      "aussage": "Sur le bateau, on peut sauter dans l’eau.",
-      "loesung": "faux",
+      "aussage": "Sur le bateau, il est interdit de sauter dans l’eau.",
+      "loesung": "vrai",
       "zeilen": [
         6
       ],
       "stelle": [
-        7.1,
-        12.58
+        7.25,
+        12.73
       ]
     },
     {
@@ -326,8 +326,8 @@
         12
       ],
       "stelle": [
-        33.1,
-        40.22
+        34.47,
+        41.93
       ]
     },
     {
@@ -343,8 +343,8 @@
         15
       ],
       "stelle": [
-        48.79,
-        54.91
+        51.1,
+        57.22
       ]
     },
     {
@@ -361,8 +361,8 @@
         16
       ],
       "stelle": [
-        55.36,
-        60.12
+        57.92,
+        62.68
       ]
     }
   ]

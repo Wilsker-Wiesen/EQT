@@ -57,140 +57,140 @@
       "sprecher": "clara",
       "text": "Bon, on commence ? D’abord, on cherche un nom pour notre podcast. Vous avez des idées ?",
       "von": 0.6,
-      "bis": 6.37
+      "bis": 6.29
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "« La voix du collège » ?",
-      "von": 6.82,
-      "bis": 8.78
+      "von": 6.99,
+      "bis": 8.95
     },
     {
       "audio": 0,
       "sprecher": "enzo",
       "text": "Bof… C’est un peu triste. Pourquoi pas « Les Oreilles de Jean-Moulin » ?",
-      "von": 9.23,
-      "bis": 13.59
+      "von": 9.65,
+      "bis": 14.01
     },
     {
       "audio": 0,
       "sprecher": "clara",
       "text": "C’est drôle ! J’aime bien. Qui est d’accord ? … Super, alors on choisit « Les Oreilles de Jean-Moulin ».",
-      "von": 14.04,
-      "bis": 19.96
+      "von": 14.71,
+      "bis": 20.57
     },
     {
       "audio": 0,
       "sprecher": "clara",
       "text": "Maintenant, les sujets. Moi, je propose trois parties : les nouvelles du collège, une interview, et à la fin, une chanson ou un poème d’un élève.",
-      "von": 20.26,
-      "bis": 29.39
+      "von": 21.02,
+      "bis": 29.88
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "Pour l’interview, on peut inviter madame Petit, de la cantine. Tout le monde lui pose toujours la même question : pourquoi il y a toujours du poisson le vendredi ?",
-      "von": 29.84,
-      "bis": 40.04
+      "von": 30.58,
+      "bis": 40.78
     },
     {
       "audio": 0,
       "sprecher": "enzo",
       "text": "Non, pour le premier épisode, il faut quelqu’un de connu. Pourquoi pas Yanis, de troisième ? Il a gagné la course de dix kilomètres de la ville !",
-      "von": 40.49,
-      "bis": 49.41
+      "von": 41.48,
+      "bis": 50.4
     },
     {
       "audio": 0,
       "sprecher": "clara",
       "text": "Bonne idée, Enzo. Tu lui écris ? Et qui fait quoi ? Sami, tu as un bon ordinateur. Tu fais le son et le montage ?",
-      "von": 49.86,
-      "bis": 57.77
+      "von": 51.1,
+      "bis": 59.25
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "D’accord. Et Clara, tu présentes. Tu as une super voix.",
-      "von": 58.22,
-      "bis": 63.86
+      "von": 59.95,
+      "bis": 65.59
     },
     {
       "audio": 0,
       "sprecher": "enzo",
       "text": "Et moi, je fais l’interview. On poste l’épisode sur le site du collège dans deux semaines, le vendredi ?",
-      "von": 64.31,
-      "bis": 71.39
+      "von": 66.29,
+      "bis": 73.37
     },
     {
       "audio": 0,
       "sprecher": "clara",
       "text": "Parfait !",
-      "von": 71.84,
-      "bis": 72.62
+      "von": 74.07,
+      "bis": 74.89
     },
     {
       "audio": 1,
       "sprecher": "clara",
       "text": "Bonjour à tous et bienvenue dans le premier épisode des « Oreilles de Jean-Moulin » ! D’abord, les nouvelles du collège. Le voyage à Londres pour les élèves de cinquième est en mai. Et bonne nouvelle : à la cantine, il y a maintenant un menu végétarien, chaque jeudi.",
       "von": 0.6,
-      "bis": 14.59
+      "bis": 14.58
     },
     {
       "audio": 1,
       "sprecher": "clara",
       "text": "Et maintenant, l’interview. Enzo, à toi !",
-      "von": 14.89,
-      "bis": 18.23
+      "von": 15.03,
+      "bis": 18.34
     },
     {
       "audio": 1,
       "sprecher": "enzo",
       "text": "Merci, Clara. Notre invité, c’est Yanis, quatorze ans, élève de troisième. Yanis, tu as gagné la course de la ville. Tu as couru les dix kilomètres en combien de temps ?",
-      "von": 18.68,
-      "bis": 30.72
+      "von": 19.04,
+      "bis": 31.08
     },
     {
       "audio": 1,
       "sprecher": "yanis",
       "text": "En quarante-deux minutes. J’ai été très content !",
-      "von": 31.17,
-      "bis": 35.05
+      "von": 31.78,
+      "bis": 35.66
     },
     {
       "audio": 1,
       "sprecher": "enzo",
       "text": "Tu fais beaucoup d’entraînement ?",
-      "von": 35.5,
-      "bis": 37.7
+      "von": 36.36,
+      "bis": 38.56
     },
     {
       "audio": 1,
       "sprecher": "yanis",
       "text": "Trois fois par semaine, avec un club d’athlétisme. Et le dimanche, je cours avec ma mère. Ma mère m’a donné la passion de la course.",
-      "von": 38.15,
-      "bis": 47.71
+      "von": 39.26,
+      "bis": 48.82
     },
     {
       "audio": 1,
       "sprecher": "enzo",
       "text": "Et après ?",
-      "von": 48.16,
-      "bis": 49.8
+      "von": 49.52,
+      "bis": 51.16
     },
     {
       "audio": 1,
       "sprecher": "yanis",
       "text": "La course de la région, en septembre. J’ai envie de gagner, bien sûr !",
-      "von": 50.25,
-      "bis": 55.65
+      "von": 51.86,
+      "bis": 57.26
     },
     {
       "audio": 1,
       "sprecher": "clara",
       "text": "Et pour finir, la chanson d’un élève : voici Lucas, de quatrième B, avec sa guitare !",
-      "von": 56.1,
-      "bis": 61.57
+      "von": 57.96,
+      "bis": 63.43
     }
   ],
   "items": [
@@ -209,8 +209,8 @@
         3
       ],
       "stelle": [
-        14.04,
-        19.96
+        14.71,
+        20.57
       ]
     },
     {
@@ -232,8 +232,8 @@
         4
       ],
       "stelle": [
-        20.26,
-        29.39
+        21.02,
+        29.88
       ]
     },
     {
@@ -246,44 +246,47 @@
         6
       ],
       "stelle": [
-        29.84,
-        49.41
+        30.58,
+        50.4
       ]
     },
     {
       "id": "n4",
-      "typ": "qcm",
-      "frage": "Qui fait le son et le montage ?",
-      "optionen": [
-        "Clara",
-        "Sami",
-        "Enzo"
-      ],
-      "loesung": 1,
+      "typ": "zuordnung",
+      "frage": "Sami …",
+      "loesung": "son",
       "zeilen": [
         7
       ],
       "stelle": [
-        49.86,
-        57.77
+        51.1,
+        59.25
       ]
     },
     {
       "id": "n5",
-      "typ": "qcm",
-      "frage": "Qui présente le podcast ?",
-      "optionen": [
-        "Clara",
-        "Sami",
-        "Enzo"
-      ],
-      "loesung": 0,
+      "typ": "zuordnung",
+      "frage": "Clara …",
+      "loesung": "presente",
       "zeilen": [
         8
       ],
       "stelle": [
-        58.22,
-        63.86
+        59.95,
+        65.59
+      ]
+    },
+    {
+      "id": "n5b",
+      "typ": "zuordnung",
+      "frage": "Enzo …",
+      "loesung": "interview",
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        66.29,
+        73.37
       ]
     },
     {
@@ -302,8 +305,8 @@
         9
       ],
       "stelle": [
-        64.31,
-        71.39
+        66.29,
+        73.37
       ]
     },
     {
@@ -327,7 +330,7 @@
       ],
       "stelle": [
         0.6,
-        14.59
+        14.58
       ]
     },
     {
@@ -345,8 +348,8 @@
         14
       ],
       "stelle": [
-        31.17,
-        35.05
+        31.78,
+        35.66
       ]
     },
     {
@@ -363,8 +366,8 @@
         16
       ],
       "stelle": [
-        38.15,
-        47.71
+        39.26,
+        48.82
       ]
     },
     {
@@ -376,8 +379,8 @@
         18
       ],
       "stelle": [
-        50.25,
-        55.65
+        51.86,
+        57.26
       ]
     },
     {
@@ -386,7 +389,7 @@
       "frage": "À la fin de l’épisode, Lucas …",
       "optionen": [
         "lit un poème.",
-        "chante une chanson avec sa guitare.",
+        "chante une chanson.",
         "parle du voyage à Londres."
       ],
       "bilder": [
@@ -399,9 +402,27 @@
         19
       ],
       "stelle": [
-        56.1,
-        61.57
+        57.96,
+        63.43
       ]
+    }
+  ],
+  "ziele": [
+    {
+      "id": "interview",
+      "text": "fait l’interview."
+    },
+    {
+      "id": "nouvelles",
+      "text": "écrit les nouvelles du collège."
+    },
+    {
+      "id": "son",
+      "text": "fait le son et le montage."
+    },
+    {
+      "id": "presente",
+      "text": "présente le podcast."
     }
   ]
 }

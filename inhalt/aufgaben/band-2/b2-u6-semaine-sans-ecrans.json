@@ -38,6 +38,10 @@
   ],
   "worthilfen": [
     {
+      "fr": "la CPE (conseillère principale d’éducation)",
+      "de": "die Leiterin der Schulaufsicht"
+    },
+    {
       "fr": "un défi",
       "de": "eine Herausforderung"
     },
@@ -54,100 +58,100 @@
     {
       "audio": 0,
       "sprecher": "cpe",
-      "text": "Bonjour à tous ! Ici madame Diallo. Vous connaissez les résultats de notre sondage : en moyenne, vous passez trois heures par jour devant un écran. Alors, voilà notre défi : du lundi quatorze au dimanche vingt juin, c’est la semaine sans écrans !",
+      "text": "Bonjour à tous ! Ici madame Diallo. Vous connaissez les résultats de notre sondage : en moyenne, vous passez trois heures par jour devant un écran. Alors, voilà notre défi : la semaine sans écrans ! Elle commence le lundi quatorze juin. Et elle finit le dimanche vingt juin.",
       "von": 0.6,
-      "bis": 14.3
+      "bis": 16.67
     },
     {
       "audio": 0,
       "sprecher": "cpe",
       "text": "C’est facile. Pendant sept jours, pas de télévision, pas de jeux vidéo, pas de réseaux sociaux. Votre portable, c’est seulement pour appeler vos parents.",
-      "von": 14.6,
-      "bis": 23.5
+      "von": 17.12,
+      "bis": 26.03
     },
     {
       "audio": 0,
       "sprecher": "cpe",
       "text": "Et l’ordinateur pour les devoirs ? Pas de problème : vous avez le droit de l’utiliser au CDI.",
-      "von": 23.8,
-      "bis": 28.73
+      "von": 26.48,
+      "bis": 31.54
     },
     {
       "audio": 0,
       "sprecher": "cpe",
       "text": "Pour vous aider, le collège propose des activités : du ping-pong à la récré, un club d’échecs le mardi, et le jeudi soir, une grande soirée jeux au gymnase. Vos parents peuvent venir aussi !",
-      "von": 29.03,
-      "bis": 39.79
+      "von": 31.99,
+      "bis": 42.81
     },
     {
       "audio": 0,
       "sprecher": "cpe",
       "text": "À la fin, chaque classe qui participe gagne un prix : une sortie à la piscine pour toute la classe. Donnez votre nom à votre professeur principal avant vendredi !",
-      "von": 40.09,
-      "bis": 49.18
+      "von": 43.26,
+      "bis": 52.31
     },
     {
       "audio": 1,
       "sprecher": "leonie",
       "text": "Alors, Mathéo, ta semaine sans écrans, ça a été ?",
       "von": 0.6,
-      "bis": 3.93
+      "bis": 3.91
     },
     {
       "audio": 1,
       "sprecher": "matheo",
       "text": "Oh là là, les deux premiers jours, ça a été horrible ! Le soir, je n’ai pas su quoi faire. Et j’ai eu peur de ne pas voir les messages de mes copains.",
-      "von": 4.38,
-      "bis": 12.74
+      "von": 4.61,
+      "bis": 12.97
     },
     {
       "audio": 1,
       "sprecher": "leonie",
       "text": "Et après ?",
-      "von": 13.19,
-      "bis": 14.05
+      "von": 13.67,
+      "bis": 14.55
     },
     {
       "audio": 1,
       "sprecher": "matheo",
       "text": "Après, ça a été super. Mercredi, j’ai fait du vélo avec mon père, et jeudi, j’ai gagné trois parties d’échecs à la soirée jeux ! Maintenant, j’adore les échecs !",
-      "von": 14.5,
-      "bis": 24.62
+      "von": 15.25,
+      "bis": 25.37
     },
     {
       "audio": 1,
       "sprecher": "leonie",
       "text": "Moi, mon grand problème, c’est la musique. D’habitude, j’écoute de la musique en streaming toute la journée. Alors, j’ai pris la radio de ma grand-mère !",
-      "von": 25.07,
-      "bis": 33.64
+      "von": 26.07,
+      "bis": 34.67
     },
     {
       "audio": 1,
       "sprecher": "matheo",
       "text": "Et tu as fait les sept jours ?",
-      "von": 34.09,
-      "bis": 36.21
+      "von": 35.37,
+      "bis": 37.49
     },
     {
       "audio": 1,
       "sprecher": "leonie",
       "text": "Oui ! J’ai lu deux romans, et j’ai très bien dormi. Le matin, je ne suis pas fatiguée.",
-      "von": 36.66,
-      "bis": 42.08
+      "von": 38.19,
+      "bis": 43.43
     },
     {
       "audio": 1,
       "sprecher": "matheo",
       "text": "Et notre classe a gagné la sortie à la piscine ! On va à la piscine la semaine prochaine !",
-      "von": 42.53,
-      "bis": 48.41
+      "von": 44.13,
+      "bis": 50.01
     },
     {
       "audio": 1,
       "sprecher": "leonie",
       "text": "Super ! Mais maintenant, je veux mon portable, hein. J’ai deux cents messages à lire !",
-      "von": 48.86,
-      "bis": 53.82
+      "von": 50.71,
+      "bis": 55.74
     }
   ],
   "items": [
@@ -167,13 +171,13 @@
       ],
       "stelle": [
         0.6,
-        14.3
+        16.67
       ]
     },
     {
       "id": "e2",
       "typ": "qcm_multi",
-      "frage": "Pendant la semaine, qu’est-ce qui est interdit ? (trois réponses)",
+      "frage": "Pendant la semaine, qu’est-ce qui est interdit ? Cochez les trois bonnes réponses.",
       "optionen": [
         "la télévision",
         "les jeux vidéo",
@@ -189,8 +193,8 @@
         1
       ],
       "stelle": [
-        14.6,
-        23.5
+        17.12,
+        26.03
       ]
     },
     {
@@ -208,8 +212,8 @@
         2
       ],
       "stelle": [
-        23.8,
-        28.73
+        26.48,
+        31.54
       ]
     },
     {
@@ -226,8 +230,8 @@
         3
       ],
       "stelle": [
-        29.03,
-        39.79
+        31.99,
+        42.81
       ]
     },
     {
@@ -249,22 +253,22 @@
         4
       ],
       "stelle": [
-        40.09,
-        49.18
+        43.26,
+        52.31
       ]
     },
     {
       "id": "e6",
       "typ": "vrai_faux",
       "abschnitt": "Document 2 : Après la semaine",
-      "aussage": "Pour Mathéo, les deux premiers jours ont été difficiles.",
-      "loesung": "vrai",
+      "aussage": "Pour Mathéo, les deux premiers jours ont été faciles.",
+      "loesung": "faux",
       "zeilen": [
         6
       ],
       "stelle": [
-        4.38,
-        12.74
+        4.61,
+        12.97
       ]
     },
     {
@@ -273,16 +277,16 @@
       "frage": "Mercredi, Mathéo …",
       "optionen": [
         "a fait du vélo avec son père.",
-        "a joué au ping-pong.",
-        "est allé à la piscine."
+        "a joué au ping-pong avec Léonie.",
+        "est allé à la piscine avec sa classe."
       ],
       "loesung": 0,
       "zeilen": [
         8
       ],
       "stelle": [
-        14.5,
-        24.62
+        15.25,
+        25.37
       ]
     },
     {
@@ -298,8 +302,8 @@
         8
       ],
       "stelle": [
-        14.5,
-        24.62
+        15.25,
+        25.37
       ]
     },
     {
@@ -316,14 +320,14 @@
         9
       ],
       "stelle": [
-        25.07,
-        33.64
+        26.07,
+        34.67
       ]
     },
     {
       "id": "e10",
       "typ": "qcm_multi",
-      "frage": "Pendant la semaine, Léonie … (deux réponses)",
+      "frage": "Pendant la semaine, Léonie … Cochez les deux bonnes réponses.",
       "optionen": [
         "a lu deux romans.",
         "a très bien dormi.",
@@ -338,8 +342,8 @@
         11
       ],
       "stelle": [
-        36.66,
-        42.08
+        38.19,
+        43.43
       ]
     },
     {
@@ -351,8 +355,8 @@
         12
       ],
       "stelle": [
-        42.53,
-        48.41
+        44.13,
+        50.01
       ]
     }
   ]

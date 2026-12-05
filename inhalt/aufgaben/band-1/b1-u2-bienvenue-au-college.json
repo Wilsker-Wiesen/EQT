@@ -6,8 +6,8 @@
   "status": "freigegeben",
   "audioquelle": "eigen",
   "format": "gemischt",
-  "titel": "Bienvenue au collège !",
-  "situation": "Hannah kommt aus Köln und ist jetzt am Collège Jean-Moulin in Paris. Im Hof spricht sie mit Malo. Danach sind beide mit Monsieur Ba im Klassenraum.",
+  "titel": "Une nouvelle au collège",
+  "situation": "Hannah kommt aus Hamburg und ist jetzt am Collège Jean-Moulin in Paris. Im Hof spricht sie mit Malo. Danach sind beide mit Monsieur Ba im Klassenraum.",
   "consigne": "Écoutez les deux documents. Cochez la bonne réponse ou notez la réponse.",
   "audio": [
     {
@@ -48,65 +48,65 @@
     {
       "audio": 0,
       "sprecher": "hannah",
-      "text": "Salut ! Je m’appelle Hannah. Je suis de Cologne, en Allemagne.",
-      "von": 3.65,
-      "bis": 7.74
+      "text": "Salut ! Je m’appelle Hannah. Je suis de Hambourg, en Allemagne.",
+      "von": 3.9,
+      "bis": 7.94
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Moi, c’est Malo. Bienvenue au collège ! Tu parles bien français !",
-      "von": 8.19,
-      "bis": 12.95
+      "von": 8.64,
+      "bis": 13.4
     },
     {
       "audio": 0,
       "sprecher": "hannah",
       "text": "Merci ! Papa est français. Il est de Lyon.",
-      "von": 13.4,
-      "bis": 16.54
+      "von": 14.1,
+      "bis": 17.22
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Et tu aimes quoi, Hannah ?",
-      "von": 16.99,
-      "bis": 19.03
+      "von": 17.92,
+      "bis": 19.96
     },
     {
       "audio": 0,
       "sprecher": "hannah",
       "text": "J’adore le basket. Et la musique, aussi. Et toi ?",
-      "von": 19.48,
-      "bis": 23.12
+      "von": 20.66,
+      "bis": 24.19
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Moi, j’aime le foot et les jeux vidéo. Mais le basket, c’est cool aussi. Il y a un club de basket au collège, avec monsieur Ba.",
-      "von": 23.57,
-      "bis": 31.45
+      "von": 24.89,
+      "bis": 32.77
     },
     {
       "audio": 0,
       "sprecher": "hannah",
       "text": "Super ! Et toi, Malo ? Tu es dans un club ?",
-      "von": 31.9,
-      "bis": 35.6
+      "von": 33.47,
+      "bis": 37.2
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Oui, dans le club théâtre. On prépare une pièce. C’est cool !",
-      "von": 36.05,
-      "bis": 41.13
+      "von": 37.9,
+      "bis": 42.98
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Allez, viens ! On cherche la salle de classe. C’est là-bas.",
-      "von": 41.43,
-      "bis": 45.79
+      "von": 43.43,
+      "bis": 47.79
     },
     {
       "audio": 1,
@@ -119,85 +119,85 @@
       "audio": 1,
       "sprecher": "hannah",
       "text": "Merci, monsieur !",
-      "von": 7.57,
-      "bis": 8.77
+      "von": 7.82,
+      "bis": 9.06
     },
     {
       "audio": 1,
       "sprecher": "ba",
       "text": "Alors, les élèves, on prépare une pièce de théâtre ! Une idée, s’il vous plaît ?",
-      "von": 9.22,
-      "bis": 14.38
+      "von": 9.76,
+      "bis": 14.92
     },
     {
       "audio": 1,
       "sprecher": "malo",
       "text": "Une pièce avec un chien et un chat !",
-      "von": 14.83,
-      "bis": 17.83
+      "von": 15.62,
+      "bis": 18.62
     },
     {
       "audio": 1,
       "sprecher": "hannah",
       "text": "Et avec une chanson !",
-      "von": 18.28,
-      "bis": 19.56
+      "von": 19.32,
+      "bis": 20.6
     },
     {
       "audio": 1,
       "sprecher": "ba",
       "text": "Super ! Hannah, tu chantes ?",
-      "von": 20.01,
-      "bis": 22.61
+      "von": 21.3,
+      "bis": 23.9
     },
     {
       "audio": 1,
       "sprecher": "hannah",
       "text": "Oui, monsieur. J’adore chanter !",
-      "von": 23.06,
-      "bis": 25.54
+      "von": 24.6,
+      "bis": 27.0
     },
     {
       "audio": 1,
       "sprecher": "ba",
       "text": "Alors, Hannah chante. Et Malo… Malo joue le chien !",
-      "von": 25.99,
-      "bis": 30.27
+      "von": 27.7,
+      "bis": 31.98
     },
     {
       "audio": 1,
       "sprecher": "malo",
       "text": "Le chien ? Oh non… C’est nul !",
-      "von": 30.72,
-      "bis": 33.24
+      "von": 32.68,
+      "bis": 35.2
     },
     {
       "audio": 1,
       "sprecher": "ba",
       "text": "Malo ! Le chien, c’est super ! Et il chante, aussi.",
-      "von": 33.69,
-      "bis": 38.53
+      "von": 35.9,
+      "bis": 40.74
     },
     {
       "audio": 1,
       "sprecher": "hannah",
       "text": "Allez, Malo ! Pourquoi pas ?",
-      "von": 38.98,
-      "bis": 41.02
+      "von": 41.44,
+      "bis": 43.42
     },
     {
       "audio": 1,
       "sprecher": "malo",
       "text": "Bon… D’accord.",
-      "von": 41.47,
-      "bis": 43.91
+      "von": 44.12,
+      "bis": 46.56
     },
     {
       "audio": 1,
       "sprecher": "ba",
       "text": "Super ! Alors, on travaille ensemble. Hannah, Malo, sur la scène, s’il vous plaît !",
-      "von": 44.36,
-      "bis": 49.92
+      "von": 47.26,
+      "bis": 52.82
     }
   ],
   "items": [
@@ -207,30 +207,30 @@
       "abschnitt": "Document 1 : Dans la cour",
       "frage": "Hannah est de …",
       "optionen": [
-        "Cassel.",
-        "Cologne.",
-        "Coblence."
+        "Hanovre.",
+        "Hambourg.",
+        "Brême."
       ],
       "loesung": 1,
       "zeilen": [
         1
       ],
       "stelle": [
-        3.65,
-        7.74
+        3.9,
+        7.94
       ]
     },
     {
       "id": "i2",
       "typ": "vrai_faux",
-      "aussage": "Le papa de Hannah est de Lyon.",
-      "loesung": "vrai",
+      "aussage": "Le papa de Hannah est de Paris.",
+      "loesung": "faux",
       "zeilen": [
         3
       ],
       "stelle": [
-        13.4,
-        16.54
+        14.1,
+        17.22
       ]
     },
     {
@@ -257,68 +257,8 @@
         5
       ],
       "stelle": [
-        19.48,
-        23.12
-      ]
-    },
-    {
-      "id": "i4",
-      "typ": "qcm_multi",
-      "frage": "Malo aime … Cochez les trois bonnes images.",
-      "optionen": [
-        "le basket",
-        "la musique",
-        "le foot",
-        "les jeux vidéo"
-      ],
-      "bilder": [
-        "bilder/twemoji/basket.svg",
-        "bilder/twemoji/musique.svg",
-        "bilder/twemoji/foot.svg",
-        "bilder/twemoji/jeu-video.svg"
-      ],
-      "loesung": [
-        0,
-        2,
-        3
-      ],
-      "zeilen": [
-        6
-      ],
-      "stelle": [
-        23.57,
-        31.45
-      ]
-    },
-    {
-      "id": "i5",
-      "typ": "stichwort",
-      "frage": "Le club de basket, c’est avec …",
-      "art": "name",
-      "loesungen": [
-        "monsieur Ba",
-        "M. Ba",
-        "Ba"
-      ],
-      "zeilen": [
-        6
-      ],
-      "stelle": [
-        23.57,
-        31.45
-      ]
-    },
-    {
-      "id": "i12",
-      "typ": "vrai_faux",
-      "aussage": "Malo est dans le club théâtre.",
-      "loesung": "vrai",
-      "zeilen": [
-        8
-      ],
-      "stelle": [
-        36.05,
-        41.13
+        20.66,
+        24.19
       ]
     },
     {
@@ -329,25 +269,25 @@
       "optionen": [
         "un match de foot.",
         "une pièce de théâtre.",
-        "une BD."
+        "un concert de rap."
       ],
       "loesung": 1,
       "zeilen": [
         12
       ],
       "stelle": [
-        9.22,
-        14.38
+        9.76,
+        14.92
       ]
     },
     {
       "id": "i7",
       "typ": "qcm_multi",
-      "frage": "Les idées de Malo et de Hannah, c’est … Cochez les deux bonnes réponses.",
+      "frage": "Les idées de Malo et de Hannah pour la pièce, c’est … Cochez les deux bonnes réponses.",
       "optionen": [
-        "une pièce avec un chien et un chat",
+        "un chien et un chat",
         "une chanson",
-        "une BD",
+        "un cheval et un lapin",
         "un jeu vidéo"
       ],
       "loesung": [
@@ -359,21 +299,8 @@
         14
       ],
       "stelle": [
-        14.83,
-        19.56
-      ]
-    },
-    {
-      "id": "i8",
-      "typ": "vrai_faux",
-      "aussage": "Hannah adore chanter.",
-      "loesung": "vrai",
-      "zeilen": [
-        16
-      ],
-      "stelle": [
-        23.06,
-        25.54
+        15.62,
+        20.6
       ]
     },
     {
@@ -395,8 +322,8 @@
         17
       ],
       "stelle": [
-        25.99,
-        30.27
+        27.7,
+        31.98
       ]
     },
     {
@@ -408,8 +335,8 @@
         18
       ],
       "stelle": [
-        30.72,
-        33.24
+        32.68,
+        35.2
       ]
     },
     {
@@ -421,8 +348,8 @@
         21
       ],
       "stelle": [
-        41.47,
-        43.91
+        44.12,
+        46.56
       ]
     }
   ]

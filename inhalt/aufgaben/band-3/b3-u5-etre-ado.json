@@ -2,7 +2,7 @@
   "id": "b3-u5-etre-ado",
   "lernjahr": 3,
   "einheit": "u5",
-  "niveau": "B1",
+  "niveau": "A2+",
   "status": "freigegeben",
   "audioquelle": "eigen",
   "format": "gemischt",
@@ -13,10 +13,6 @@
     {
       "fr": "un appel",
       "de": "ein Anruf"
-    },
-    {
-      "fr": "strict / stricte",
-      "de": "streng"
     }
   ],
   "audio": [
@@ -63,50 +59,50 @@
       "audio": 0,
       "sprecher": "maxime",
       "text": "Bonsoir. Voilà, j’ai un problème avec mes parents. Ils veulent toujours savoir où je suis et avec qui. Je dois rentrer à dix-neuf heures, même le samedi. Tous mes copains peuvent rentrer à vingt-deux heures !",
-      "von": 10.53,
-      "bis": 23.61
+      "von": 10.78,
+      "bis": 23.86
     },
     {
       "audio": 0,
       "sprecher": "psy",
       "text": "Je comprends. Et tes parents, qu’est-ce qu’ils disent ?",
-      "von": 24.06,
-      "bis": 27.26
+      "von": 24.56,
+      "bis": 27.73
     },
     {
       "audio": 0,
       "sprecher": "maxime",
       "text": "Ils disent que la ville est dangereuse, et que je suis encore trop jeune. Mais j’ai quatorze ans, pas huit ! Hier, on s’est disputés, et je suis parti dans ma chambre sans manger.",
-      "von": 27.71,
-      "bis": 38.95
+      "von": 28.43,
+      "bis": 39.67
     },
     {
       "audio": 0,
       "sprecher": "psy",
       "text": "Tes parents ont peur pour toi, c’est normal. Mais toi, tu as besoin de liberté, c’est normal aussi. Il faut trouver un compromis.",
-      "von": 39.4,
-      "bis": 47.22
+      "von": 40.37,
+      "bis": 48.22
     },
     {
       "audio": 0,
       "sprecher": "maxime",
       "text": "Un compromis ? Comment ?",
-      "von": 47.67,
-      "bis": 49.79
+      "von": 48.92,
+      "bis": 51.04
     },
     {
       "audio": 0,
       "sprecher": "psy",
       "text": "Propose-leur un essai : le samedi, tu rentres à vingt et une heures, et tu leur envoies un message quand tu changes d’endroit. Si ça marche pendant un mois, ils te feront plus confiance.",
-      "von": 50.24,
-      "bis": 59.8
+      "von": 51.74,
+      "bis": 61.34
     },
     {
       "audio": 0,
       "sprecher": "maxime",
       "text": "Ça peut marcher… Je vais leur parler ce soir. Mais sans crier !",
-      "von": 60.25,
-      "bis": 64.85
+      "von": 62.04,
+      "bis": 66.64
     },
     {
       "audio": 1,
@@ -119,50 +115,50 @@
       "audio": 1,
       "sprecher": "lucas",
       "text": "Bonsoir. Moi, mon problème, c’est les réseaux sociaux. Je passe cinq heures par jour sur mon portable. Le soir, je ne dors pas avant une heure du matin, et à l’école, je suis toujours fatigué.",
-      "von": 5.89,
-      "bis": 18.73
+      "von": 6.14,
+      "bis": 18.98
     },
     {
       "audio": 1,
       "sprecher": "psy",
       "text": "Tu sais pourquoi tu restes si longtemps sur ton portable ?",
-      "von": 19.18,
-      "bis": 22.07
+      "von": 19.68,
+      "bis": 22.62
     },
     {
       "audio": 1,
       "sprecher": "lucas",
       "text": "J’ai peur de ne pas tout voir. Tous mes amis postent des photos de leurs sorties. Et quand je vois ça, je me sens nul, parce que ma vie est moins intéressante.",
-      "von": 22.52,
-      "bis": 32.56
+      "von": 23.32,
+      "bis": 33.36
     },
     {
       "audio": 1,
       "sprecher": "psy",
       "text": "Tu sais, sur les réseaux, les gens montrent seulement les meilleurs moments. Ce n’est pas la vraie vie. Personne n’a une vie parfaite !",
-      "von": 33.01,
-      "bis": 39.29
+      "von": 34.06,
+      "bis": 40.44
     },
     {
       "audio": 1,
       "sprecher": "lucas",
       "text": "C’est vrai… Mais comment est-ce que je peux changer ?",
-      "von": 39.74,
-      "bis": 43.22
+      "von": 41.14,
+      "bis": 44.62
     },
     {
       "audio": 1,
       "sprecher": "psy",
       "text": "Commence par des petites choses. Le soir, laisse ton portable dans la cuisine, pas dans ta chambre. Et pendant le week-end, fais une activité sans écran : du sport, de la musique, une sortie avec des amis.",
-      "von": 43.67,
-      "bis": 55.2
+      "von": 45.32,
+      "bis": 56.85
     },
     {
       "audio": 1,
       "sprecher": "lucas",
       "text": "Le portable dans la cuisine ? Ça va être dur ! Mais je vais essayer. Merci beaucoup !",
-      "von": 55.65,
-      "bis": 61.69
+      "von": 57.55,
+      "bis": 63.59
     }
   ],
   "items": [
@@ -172,17 +168,18 @@
       "abschnitt": "Document 1 : L’appel de Maxime",
       "frage": "Quel est le problème de Maxime ?",
       "optionen": [
-        "Il a de mauvaises notes.",
-        "Ses parents sont trop stricts.",
-        "Il n’a pas de copains."
+        "Il a de très mauvaises notes en maths.",
+        "Ses parents lui laissent peu de liberté.",
+        "Ses copains ne veulent plus le voir."
       ],
       "loesung": 1,
       "zeilen": [
-        1
+        1,
+        4
       ],
       "stelle": [
-        10.53,
-        23.61
+        10.78,
+        48.22
       ]
     },
     {
@@ -200,8 +197,8 @@
         1
       ],
       "stelle": [
-        10.53,
-        23.61
+        10.78,
+        23.86
       ]
     },
     {
@@ -222,21 +219,21 @@
         3
       ],
       "stelle": [
-        27.71,
-        38.95
+        28.43,
+        39.67
       ]
     },
     {
       "id": "i4",
       "typ": "vrai_faux",
-      "aussage": "Hier, Maxime et ses parents se sont disputés.",
+      "aussage": "Hier soir, Maxime n’a pas dîné avec sa famille.",
       "loesung": "vrai",
       "zeilen": [
         3
       ],
       "stelle": [
-        27.71,
-        38.95
+        28.43,
+        39.67
       ]
     },
     {
@@ -250,8 +247,8 @@
         4
       ],
       "stelle": [
-        39.4,
-        47.22
+        40.37,
+        48.22
       ]
     },
     {
@@ -259,17 +256,17 @@
       "typ": "qcm",
       "frage": "Qu’est-ce qu’Hélène propose à Maxime ?",
       "optionen": [
-        "rentrer à 21 h et envoyer des messages",
-        "rester à la maison le samedi",
-        "partir chez ses grands-parents"
+        "rentrer à 21 h et envoyer un message",
+        "rentrer à 22 h comme tous ses copains",
+        "rester à la maison tout le week-end"
       ],
       "loesung": 0,
       "zeilen": [
         6
       ],
       "stelle": [
-        50.24,
-        59.8
+        51.74,
+        61.34
       ]
     },
     {
@@ -288,8 +285,8 @@
         9
       ],
       "stelle": [
-        5.89,
-        18.73
+        6.14,
+        18.98
       ]
     },
     {
@@ -310,8 +307,8 @@
         9
       ],
       "stelle": [
-        5.89,
-        18.73
+        6.14,
+        18.98
       ]
     },
     {
@@ -319,17 +316,17 @@
       "typ": "qcm",
       "frage": "Pourquoi est-ce que Lucas reste si longtemps sur son portable ?",
       "optionen": [
-        "Il a peur de ne pas tout voir.",
-        "Il travaille pour l’école.",
-        "Il joue à des jeux vidéo."
+        "Il veut tout savoir sur ses amis.",
+        "Il fait ses devoirs sur son portable.",
+        "Il joue tous les soirs à des jeux vidéo."
       ],
       "loesung": 0,
       "zeilen": [
         11
       ],
       "stelle": [
-        22.52,
-        32.56
+        23.32,
+        33.36
       ]
     },
     {
@@ -341,8 +338,8 @@
         12
       ],
       "stelle": [
-        33.01,
-        39.29
+        34.06,
+        40.44
       ]
     },
     {
@@ -363,8 +360,8 @@
         14
       ],
       "stelle": [
-        43.67,
-        55.2
+        45.32,
+        56.85
       ]
     },
     {
@@ -376,8 +373,8 @@
         15
       ],
       "stelle": [
-        55.65,
-        61.69
+        57.55,
+        63.59
       ]
     }
   ]

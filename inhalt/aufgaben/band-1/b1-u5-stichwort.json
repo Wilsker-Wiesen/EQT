@@ -7,7 +7,7 @@
   "audioquelle": "eigen",
   "format": "stichwort",
   "titel": "À la buvette",
-  "situation": "C’est la pause pendant le spectacle. Chloé et son frère Hugo sont à la buvette du collège. Monsieur Roux, le père d’un élève, travaille à la buvette.",
+  "situation": "C’est la pause pendant le spectacle. Chloé et son frère Hugo sont à la buvette du collège. Monsieur Morel, le père d’un élève, travaille à la buvette.",
   "consigne": "Lisez d’abord les questions. Écoutez, puis complétez.",
   "audio": [
     {
@@ -26,15 +26,15 @@
       "stimme": "pocket:cml2114"
     },
     {
-      "id": "roux",
-      "name": "Monsieur Roux",
+      "id": "morel",
+      "name": "Monsieur Morel",
       "stimme": "pocket:cml4937"
     }
   ],
   "transkript": [
     {
       "audio": 0,
-      "sprecher": "roux",
+      "sprecher": "morel",
       "text": "Bonsoir ! Qu’est-ce que vous prenez ?",
       "von": 0.6,
       "bis": 3.2
@@ -43,113 +43,113 @@
       "audio": 0,
       "sprecher": "chloe",
       "text": "Bonsoir, monsieur. Une crêpe, ça coûte combien ?",
-      "von": 3.65,
-      "bis": 7.18
+      "von": 3.9,
+      "bis": 7.41
     },
     {
       "audio": 0,
-      "sprecher": "roux",
+      "sprecher": "morel",
       "text": "Une crêpe, ça fait deux euros. Et avec du chocolat, deux euros vingt.",
-      "von": 7.63,
-      "bis": 12.95
+      "von": 8.11,
+      "bis": 13.43
     },
     {
       "audio": 0,
       "sprecher": "chloe",
       "text": "Alors, une crêpe avec du chocolat, s’il vous plaît. Hugo, tu prends une crêpe aussi ?",
-      "von": 13.4,
-      "bis": 18.11
+      "von": 14.13,
+      "bis": 18.93
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "Non, je voudrais une glace.",
-      "von": 18.56,
-      "bis": 21.24
+      "von": 19.63,
+      "bis": 22.31
     },
     {
       "audio": 0,
-      "sprecher": "roux",
+      "sprecher": "morel",
       "text": "Les glaces ? Désolé, nous n’avons plus de glaces ce soir.",
-      "von": 21.69,
-      "bis": 26.77
+      "von": 23.01,
+      "bis": 28.09
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "Oh non ! Alors… les gaufres, elles coûtent combien ?",
-      "von": 27.22,
-      "bis": 31.58
+      "von": 28.79,
+      "bis": 33.15
     },
     {
       "audio": 0,
-      "sprecher": "roux",
+      "sprecher": "morel",
       "text": "Les gaufres coûtent trois euros.",
-      "von": 32.03,
-      "bis": 34.47
+      "von": 33.85,
+      "bis": 36.29
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "Trois euros ? D’accord, une gaufre, s’il vous plaît.",
-      "von": 34.92,
-      "bis": 38.96
+      "von": 36.99,
+      "bis": 41.03
     },
     {
       "audio": 0,
       "sprecher": "chloe",
       "text": "Et les boissons ? Il y a quoi ?",
-      "von": 39.41,
-      "bis": 41.38
+      "von": 41.73,
+      "bis": 43.68
     },
     {
       "audio": 0,
-      "sprecher": "roux",
+      "sprecher": "morel",
       "text": "Il y a de l’eau minérale, du coca et du jus de fruits. L’eau, c’est un euro. Le coca et le jus de fruits, un euro dix.",
-      "von": 41.83,
-      "bis": 50.83
+      "von": 44.38,
+      "bis": 53.38
     },
     {
       "audio": 0,
       "sprecher": "chloe",
       "text": "Pour moi, un jus de fruits, s’il vous plaît. Et pour Hugo, de l’eau. Il est toujours malade après un coca !",
-      "von": 51.28,
-      "bis": 57.16
+      "von": 54.08,
+      "bis": 59.99
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "Mais non ! C’est pas vrai !",
-      "von": 57.61,
-      "bis": 59.65
+      "von": 60.69,
+      "bis": 62.73
     },
     {
       "audio": 0,
       "sprecher": "chloe",
       "text": "Ça fait combien, monsieur ?",
-      "von": 60.1,
-      "bis": 61.52
+      "von": 63.43,
+      "bis": 64.91
     },
     {
       "audio": 0,
-      "sprecher": "roux",
+      "sprecher": "morel",
       "text": "Alors… deux euros vingt, trois euros, un euro dix et un euro… Ça fait sept euros trente.",
-      "von": 61.97,
-      "bis": 68.81
+      "von": 65.61,
+      "bis": 72.45
     },
     {
       "audio": 0,
       "sprecher": "chloe",
       "text": "Voilà sept euros trente.",
-      "von": 69.26,
-      "bis": 70.71
+      "von": 73.15,
+      "bis": 74.78
     },
     {
       "audio": 0,
-      "sprecher": "roux",
+      "sprecher": "morel",
       "text": "Merci ! Et attention : le spectacle, c’est dans cinq minutes !",
-      "von": 71.16,
-      "bis": 75.52
+      "von": 75.48,
+      "bis": 79.84
     }
   ],
   "items": [
@@ -171,8 +171,8 @@
         2
       ],
       "stelle": [
-        7.63,
-        12.95
+        8.11,
+        13.43
       ]
     },
     {
@@ -195,8 +195,8 @@
         2
       ],
       "stelle": [
-        7.63,
-        12.95
+        8.11,
+        13.43
       ]
     },
     {
@@ -217,8 +217,8 @@
         7
       ],
       "stelle": [
-        32.03,
-        34.47
+        33.85,
+        36.29
       ]
     },
     {
@@ -234,8 +234,8 @@
         8
       ],
       "stelle": [
-        21.69,
-        38.96
+        23.01,
+        41.03
       ]
     },
     {
@@ -256,8 +256,8 @@
         10
       ],
       "stelle": [
-        41.83,
-        50.83
+        44.38,
+        53.38
       ]
     },
     {
@@ -280,8 +280,8 @@
         10
       ],
       "stelle": [
-        41.83,
-        50.83
+        44.38,
+        53.38
       ]
     },
     {
@@ -304,8 +304,8 @@
         14
       ],
       "stelle": [
-        61.97,
-        68.81
+        65.61,
+        72.45
       ]
     }
   ]

@@ -7,7 +7,7 @@
   "audioquelle": "eigen",
   "format": "gemischt",
   "titel": "Salut de Paris !",
-  "situation": "Chloé aus Paris und Ben aus Dresden sind neue Brieffreunde. Sie schicken sich Sprachnachrichten.",
+  "situation": "Chloé aus Paris und Ben aus Dresden sind neue Brieffreunde. Sie schicken sich Videonachrichten.",
   "consigne": "Écoutez les deux documents. Cochez la bonne réponse ou notez la réponse.",
   "audio": [
     {
@@ -38,49 +38,49 @@
       "sprecher": "chloe",
       "text": "Coucou, Ben ! C’est Chloé, de Paris. Ça va ?",
       "von": 0.6,
-      "bis": 4.32
+      "bis": 4.28
     },
     {
       "audio": 0,
       "sprecher": "chloe",
       "text": "Alors, voilà : je m’appelle Chloé, et j’ai douze ans.",
-      "von": 4.62,
-      "bis": 8.27
+      "von": 4.73,
+      "bis": 8.32
     },
     {
       "audio": 0,
       "sprecher": "chloe",
       "text": "Je suis à Paris, dans le quartier des Batignolles. C’est un quartier super !",
-      "von": 8.57,
-      "bis": 12.93
+      "von": 8.77,
+      "bis": 13.02
     },
     {
       "audio": 0,
       "sprecher": "chloe",
-      "text": "Ici, il y a un parc. Il est cool, le parc !",
-      "von": 13.23,
-      "bis": 16.37
+      "text": "Ici, je suis dans le parc. Il est cool, le parc !",
+      "von": 13.47,
+      "bis": 16.79
     },
     {
       "audio": 0,
       "sprecher": "chloe",
       "text": "Et là, c’est le café de madame Martin. Elle est super sympa.",
-      "von": 16.67,
-      "bis": 20.54
+      "von": 17.24,
+      "bis": 21.0
     },
     {
       "audio": 0,
       "sprecher": "chloe",
       "text": "Et voilà Sami. C’est un copain. Il est sympa. Et voilà Lucie : c’est une amie. Elle a onze ans.",
-      "von": 20.84,
-      "bis": 27.31
+      "von": 21.45,
+      "bis": 27.82
     },
     {
       "audio": 0,
       "sprecher": "chloe",
       "text": "Et toi, Ben ? Tu es comment ? Et Dresde, c’est comment ? À bientôt ! Bisou !",
-      "von": 27.61,
-      "bis": 33.53
+      "von": 28.27,
+      "bis": 34.25
     },
     {
       "audio": 1,
@@ -93,43 +93,43 @@
       "audio": 1,
       "sprecher": "ben",
       "text": "Alors, moi, j’ai treize ans.",
-      "von": 7.26,
-      "bis": 9.3
+      "von": 7.41,
+      "bis": 9.45
     },
     {
       "audio": 1,
       "sprecher": "ben",
       "text": "Voilà Paula. Paula et moi, on est frère et sœur. Elle a sept ans. Elle est sympa.",
-      "von": 9.6,
-      "bis": 15.8
+      "von": 9.9,
+      "bis": 16.1
     },
     {
       "audio": 1,
       "sprecher": "ben",
-      "text": "Et voilà Kalle. C’est un ami. Il est de Cologne, mais il est là, à Dresde.",
-      "von": 16.1,
-      "bis": 21.82
+      "text": "Et voilà Kalle. C’est un ami. Il est de Munich, mais il est là, à Dresde.",
+      "von": 16.55,
+      "bis": 22.43
     },
     {
       "audio": 1,
       "sprecher": "ben",
       "text": "Et voilà Pepe, le perroquet de mamie. Attention, Pepe ! Pardon, Chloé… Pepe est là, sur le portable !",
-      "von": 22.12,
-      "bis": 30.0
+      "von": 22.88,
+      "bis": 30.76
     },
     {
       "audio": 1,
       "sprecher": "ben",
       "text": "Et Dresde ? Dresde, c’est cool. Mais Paris… Paris, c’est super ! La tour Eiffel, le métro…",
-      "von": 30.3,
-      "bis": 39.06
+      "von": 31.21,
+      "bis": 39.97
     },
     {
       "audio": 1,
       "sprecher": "ben",
       "text": "Allez, Chloé, à bientôt, à Paris ou à Dresde ! Salut !",
-      "von": 39.36,
-      "bis": 43.72
+      "von": 40.42,
+      "bis": 44.78
     }
   ],
   "items": [
@@ -147,8 +147,8 @@
         1
       ],
       "stelle": [
-        4.62,
-        8.27
+        4.73,
+        8.32
       ]
     },
     {
@@ -159,8 +159,8 @@
         2
       ],
       "stelle": [
-        8.57,
-        12.93
+        8.77,
+        13.02
       ],
       "optionen": [
         "les Batignolles.",
@@ -188,26 +188,8 @@
         3
       ],
       "stelle": [
-        13.23,
-        16.37
-      ]
-    },
-    {
-      "id": "i4",
-      "typ": "qcm",
-      "frage": "Sami, c’est …",
-      "optionen": [
-        "un frère.",
-        "un copain.",
-        "un voisin."
-      ],
-      "loesung": 1,
-      "zeilen": [
-        5
-      ],
-      "stelle": [
-        20.84,
-        27.31
+        13.47,
+        16.79
       ]
     },
     {
@@ -219,8 +201,8 @@
         5
       ],
       "stelle": [
-        20.84,
-        27.31
+        21.45,
+        27.82
       ]
     },
     {
@@ -237,8 +219,8 @@
         8
       ],
       "stelle": [
-        7.26,
-        9.3
+        7.41,
+        9.45
       ]
     },
     {
@@ -255,26 +237,8 @@
         9
       ],
       "stelle": [
-        9.6,
-        15.8
-      ]
-    },
-    {
-      "id": "i10",
-      "typ": "qcm",
-      "frage": "Kalle est de …",
-      "optionen": [
-        "Cologne.",
-        "Cassel.",
-        "Dresde."
-      ],
-      "loesung": 0,
-      "zeilen": [
-        10
-      ],
-      "stelle": [
-        16.1,
-        21.82
+        9.9,
+        16.1
       ]
     },
     {
@@ -296,8 +260,8 @@
         11
       ],
       "stelle": [
-        22.12,
-        30.0
+        22.88,
+        30.76
       ]
     },
     {
@@ -309,8 +273,8 @@
         12
       ],
       "stelle": [
-        30.3,
-        39.06
+        31.21,
+        39.97
       ]
     }
   ]

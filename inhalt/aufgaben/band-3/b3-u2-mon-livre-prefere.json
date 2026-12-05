@@ -16,7 +16,7 @@
     },
     {
       "pfad": "audio/band-3/b3-u2-mon-livre-prefere-2.mp3",
-      "titel": "Document 2 : Au club lecture"
+      "titel": "Document 2 : Malo a lu le livre"
     }
   ],
   "sprecher": [
@@ -37,49 +37,49 @@
       "sprecher": "lea",
       "text": "Bonjour et bienvenue dans « Page après page », le podcast des lecteurs du lycée ! Je m’appelle Léa, et aujourd’hui, je vous présente mon livre préféré : « Les Lettres de l’île ».",
       "von": 0.6,
-      "bis": 10.38
+      "bis": 10.19
     },
     {
       "audio": 0,
       "sprecher": "lea",
       "text": "Le héros s’appelle Elias. Il a quatorze ans et il habite à Lyon. Ses parents ont beaucoup de problèmes. Alors cet été, ils l’envoient chez sa grand-mère, sur une petite île en Bretagne. Là-bas, il n’y a pas de voitures, et presque pas de réseau. Elias est furieux !",
-      "von": 10.68,
-      "bis": 25.57
+      "von": 10.64,
+      "bis": 25.52
     },
     {
       "audio": 0,
       "sprecher": "lea",
       "text": "Un jour, dans une vieille chambre de la maison, il trouve des lettres. Elles sont très vieilles : elles ont plus de soixante ans.",
-      "von": 25.87,
-      "bis": 32.31
+      "von": 25.97,
+      "bis": 32.55
     },
     {
       "audio": 0,
       "sprecher": "lea",
       "text": "Les lettres parlent de deux amis, un garçon et une fille, qui ne pouvaient pas se voir. Elias veut savoir qui ils étaient. Avec Maëlle, une fille de l’île, il commence une enquête.",
-      "von": 32.61,
-      "bis": 42.54
+      "von": 33.0,
+      "bis": 42.93
     },
     {
       "audio": 0,
       "sprecher": "lea",
       "text": "Je ne vous raconte pas la fin, bien sûr ! Mais je peux vous dire une chose : à la fin de l’été, Elias ne veut plus rentrer à Lyon.",
-      "von": 42.84,
-      "bis": 49.45
+      "von": 43.38,
+      "bis": 50.01
     },
     {
       "audio": 0,
       "sprecher": "lea",
       "text": "Pourquoi est-ce que j’adore ce livre ? D’abord, parce que je voulais toujours savoir la suite : je l’ai lu en deux jours ! Ensuite, parce que l’amitié entre Elias et Maëlle est très belle. Ils ne sont pas toujours d’accord, mais ils sont toujours là l’un pour l’autre.",
-      "von": 49.75,
-      "bis": 63.21
+      "von": 50.46,
+      "bis": 64.03
     },
     {
       "audio": 0,
       "sprecher": "lea",
       "text": "Le livre fait deux cents pages, il n’est pas trop difficile, et vous pouvez le trouver au CDI. Ma note : cinq sur cinq !",
-      "von": 63.51,
-      "bis": 70.38
+      "von": 64.48,
+      "bis": 71.5
     },
     {
       "audio": 1,
@@ -92,78 +92,78 @@
       "audio": 1,
       "sprecher": "lea",
       "text": "Et alors ? Tu as aimé ?",
-      "von": 4.77,
-      "bis": 6.59
+      "von": 5.02,
+      "bis": 6.85
     },
     {
       "audio": 1,
       "sprecher": "malo",
       "text": "Bof… pas trop. Le début est très lent. Pendant cinquante pages, il ne se passe rien !",
-      "von": 7.04,
-      "bis": 12.84
+      "von": 7.55,
+      "bis": 13.35
     },
     {
       "audio": 1,
       "sprecher": "lea",
       "text": "Mais c’est normal ! Au début, on doit découvrir l’île et les personnages.",
-      "von": 13.29,
-      "bis": 17.91
+      "von": 14.05,
+      "bis": 18.66
     },
     {
       "audio": 1,
       "sprecher": "malo",
       "text": "Peut-être. Mais il y a trop de descriptions : la mer, le vent, les maisons… Moi, je préfère quand il y a de l’action.",
-      "von": 18.36,
-      "bis": 26.24
+      "von": 19.36,
+      "bis": 27.24
     },
     {
       "audio": 1,
       "sprecher": "lea",
       "text": "Et les personnages ? Tu n’as pas aimé Maëlle ?",
-      "von": 26.69,
-      "bis": 29.39
+      "von": 27.94,
+      "bis": 30.64
     },
     {
       "audio": 1,
       "sprecher": "malo",
       "text": "Si, Maëlle est géniale. Elle est drôle et courageuse. Mais Elias, je ne l’aime pas. Il n’est jamais content !",
-      "von": 29.84,
-      "bis": 38.44
+      "von": 31.34,
+      "bis": 39.94
     },
     {
       "audio": 1,
       "sprecher": "lea",
       "text": "Il est un peu comme toi le lundi matin !",
-      "von": 38.89,
-      "bis": 40.98
+      "von": 40.64,
+      "bis": 42.76
     },
     {
       "audio": 1,
       "sprecher": "malo",
       "text": "Très drôle… Bon, la fin est vraiment bien, c’est vrai. Je ne l’ai pas vue venir. Je donne trois sur cinq.",
-      "von": 41.43,
-      "bis": 48.67
+      "von": 43.46,
+      "bis": 50.7
     },
     {
       "audio": 1,
       "sprecher": "lea",
       "text": "Trois ? Seulement ? Et toi, qu’est-ce que tu nous proposes, alors ?",
-      "von": 49.12,
-      "bis": 53.27
+      "von": 51.4,
+      "bis": 55.72
     },
     {
       "audio": 1,
       "sprecher": "malo",
       "text": "Une BD : « Le Dernier Match ». C’est l’histoire d’une équipe de foot de filles qui veut gagner une grande compétition. Il y a de l’action, de l’humour, et les dessins sont très beaux.",
-      "von": 53.72,
-      "bis": 64.48
+      "von": 56.42,
+      "bis": 67.18
     },
     {
       "audio": 1,
       "sprecher": "lea",
       "text": "Une histoire de foot ? Bon… je vais essayer. Mais si je n’aime pas, je te le dis !",
-      "von": 64.93,
-      "bis": 69.73
+      "von": 67.88,
+      "bis": 72.69
     }
   ],
   "items": [
@@ -189,8 +189,8 @@
         1
       ],
       "stelle": [
-        10.68,
-        25.57
+        10.64,
+        25.52
       ]
     },
     {
@@ -198,18 +198,18 @@
       "typ": "qcm",
       "frage": "Pourquoi est-ce qu’Elias passe l’été chez sa grand-mère ?",
       "optionen": [
-        "Ses parents ont beaucoup de problèmes.",
-        "Ses parents travaillent dans un autre pays.",
-        "Il est malade.",
-        "Il a de mauvaises notes."
+        "Ça ne va pas bien chez ses parents.",
+        "Ses parents partent en voyage.",
+        "Il est malade depuis longtemps.",
+        "Il a eu de mauvaises notes au lycée."
       ],
       "loesung": 0,
       "zeilen": [
         1
       ],
       "stelle": [
-        10.68,
-        25.57
+        10.64,
+        25.52
       ]
     },
     {
@@ -233,8 +233,8 @@
         2
       ],
       "stelle": [
-        25.87,
-        32.31
+        25.97,
+        32.55
       ]
     },
     {
@@ -250,8 +250,8 @@
         3
       ],
       "stelle": [
-        32.61,
-        42.54
+        33.0,
+        42.93
       ]
     },
     {
@@ -263,24 +263,26 @@
         4
       ],
       "stelle": [
-        42.84,
-        49.45
+        43.38,
+        50.01
       ]
     },
     {
       "id": "i6",
-      "typ": "luecke_eingabe",
-      "satz": "Léa a lu le livre en ___ jours.",
-      "loesungen": [
-        "deux",
-        "2"
+      "typ": "qcm",
+      "frage": "Pourquoi est-ce que Léa a lu le livre en deux jours ?",
+      "optionen": [
+        "Elle voulait savoir ce qui se passe après.",
+        "Elle devait le présenter dans le podcast.",
+        "Elle avait beaucoup de temps libre."
       ],
+      "loesung": 0,
       "zeilen": [
         5
       ],
       "stelle": [
-        49.75,
-        63.21
+        50.46,
+        64.03
       ]
     },
     {
@@ -297,21 +299,21 @@
         6
       ],
       "stelle": [
-        63.51,
-        70.38
+        64.48,
+        71.5
       ]
     },
     {
       "id": "i8",
       "typ": "qcm_multi",
-      "abschnitt": "Document 2 : Au club lecture",
+      "abschnitt": "Document 2 : Malo a lu le livre",
       "frage": "Qu’est-ce que Malo n’aime pas dans le livre ? Cochez les bonnes réponses.",
       "optionen": [
         "Le début est trop lent.",
         "Il y a trop de descriptions.",
         "Elias n’est jamais content.",
         "Maëlle n’est pas sympa.",
-        "La fin est nulle."
+        "La fin est vraiment nulle."
       ],
       "loesung": [
         0,
@@ -324,21 +326,21 @@
         13
       ],
       "stelle": [
-        7.04,
-        38.44
+        7.55,
+        39.94
       ]
     },
     {
       "id": "i9",
       "typ": "vrai_faux",
-      "aussage": "Malo trouve Maëlle drôle et courageuse.",
+      "aussage": "Malo préfère Maëlle à Elias.",
       "loesung": "vrai",
       "zeilen": [
         13
       ],
       "stelle": [
-        29.84,
-        38.44
+        31.34,
+        39.94
       ]
     },
     {
@@ -356,8 +358,8 @@
         15
       ],
       "stelle": [
-        41.43,
-        48.67
+        43.46,
+        50.7
       ]
     },
     {
@@ -381,8 +383,8 @@
         17
       ],
       "stelle": [
-        53.72,
-        64.48
+        56.42,
+        67.18
       ]
     },
     {
@@ -397,8 +399,8 @@
         17
       ],
       "stelle": [
-        53.72,
-        64.48
+        56.42,
+        67.18
       ]
     }
   ]

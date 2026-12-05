@@ -30,8 +30,8 @@ PUBLIC = WURZEL / "public"
 
 VORLAUF_S = 0.6  # Stille am Anfang
 NACHLAUF_S = 0.8  # Stille am Ende
-PAUSE_WECHSEL_S = 0.45  # zwischen zwei Sprechern
-PAUSE_GLEICH_S = 0.3  # gleicher Sprecher, neue Zeile
+PAUSE_WECHSEL_S = 0.7  # zwischen zwei Sprechern (Lehrwerks-Audios lassen deutlich Luft)
+PAUSE_GLEICH_S = 0.45  # gleicher Sprecher, neue Zeile
 
 _modelle: dict[str, PiperVoice] = {}
 

@@ -17,7 +17,7 @@ describe('Klassenarbeit: genau zwei Durchgänge', () => {
     z = lauf([zeit(1)], std, z)
     expect(z).toEqual({ phase: 'hoeren', durchgang: 1, track: 0 })
     z = lauf([ende], std, z)
-    expect(z).toEqual({ phase: 'pause', nachDurchgang: 1, restMs: 30000 })
+    expect(z).toEqual({ phase: 'pause', durchgang: 2, track: 0, restMs: 30000 })
     expect(audioDarfLaufen(z)).toBe(false)
     z = lauf([zeit(30)], std, z)
     expect(z).toEqual({ phase: 'hoeren', durchgang: 2, track: 0 })
@@ -46,11 +46,17 @@ describe('Klassenarbeit: genau zwei Durchgänge', () => {
     expect(lauf([{ typ: 'start' }, zeit(60), ende, ende]).phase).toBe('pause')
   })
 
-  it('mehrere Tracks pro Durchgang', () => {
-    const e = { ...std, anzahlTracks: 3 }
-    let z = lauf([{ typ: 'start' }, zeit(60), ende, ende], e)
-    expect(z).toEqual({ phase: 'hoeren', durchgang: 1, track: 2 })
-    z = lauf([ende, zeit(30), ende, ende, ende], e, z)
+  it('jedes Dokument zweimal, dann das nächste', () => {
+    const e = { ...std, anzahlTracks: 2 }
+    let z = lauf([{ typ: 'start' }, zeit(60)], e)
+    expect(z).toEqual({ phase: 'hoeren', durchgang: 1, track: 0 })
+    z = lauf([ende, zeit(30)], e, z)
+    expect(z).toEqual({ phase: 'hoeren', durchgang: 2, track: 0 })
+    z = lauf([ende], e, z)
+    expect(z).toEqual({ phase: 'pause', durchgang: 1, track: 1, restMs: 30000 })
+    z = lauf([zeit(30)], e, z)
+    expect(z).toEqual({ phase: 'hoeren', durchgang: 1, track: 1 })
+    z = lauf([ende, zeit(30), ende], e, z)
     expect(z.phase).toBe('fertig')
   })
 

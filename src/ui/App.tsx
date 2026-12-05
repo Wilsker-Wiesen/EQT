@@ -1,6 +1,6 @@
 /** Rahmen der App: Lernstand wählen, Übersicht, Aufgabe starten. */
 import { useEffect, useMemo, useState } from 'react'
-import { alleAufgaben, bildNachweise, einheiten, einheitName, FORMAT_NAMEN, MIT_ENTWUERFEN, stimmen } from '../daten/laden'
+import { alleAufgaben, bildNachweise, einheiten, einheitName, MIT_ENTWUERFEN, stimmen } from '../daten/laden'
 import type { Aufgabe } from '../daten/schema'
 import type { Gesamt } from '../logik/auswertung'
 import { freischaltHinweis, fuerLernjahr, hauptEinheit, istUnite, unites, sichtbareAufgaben, sortiereNachBuch } from '../logik/freischaltung'
@@ -107,6 +107,9 @@ function Uebersicht({ e, ergebnisse, oeffne, einstellen }: {
     gruppen.set(k, [...(gruppen.get(k) ?? []), a])
   }
 
+  const frei = liste.filter((a) => !freischaltHinweis(a, e, einheiten)).length
+  const erledigt = liste.filter((a) => !freischaltHinweis(a, e, einheiten) && ergebnisse[a.id]).length
+
   return (
     <main className="uebersicht">
       <header className="leiste">
@@ -115,6 +118,13 @@ function Uebersicht({ e, ergebnisse, oeffne, einstellen }: {
           {e.lernjahr}. Lernjahr · {einheitName(e.lernjahr, hauptEinheit(einheiten, e.lernjahr, e.einheit))} ⚙︎
         </button>
       </header>
+      <section className="held">
+        <h1>Salut ! Prêt·e à écouter ?</h1>
+        <p>{erledigt} von {frei} Hörtexten geschafft</p>
+        <div className="fortschritt" role="progressbar" aria-valuemin={0} aria-valuemax={frei} aria-valuenow={erledigt}>
+          <span style={{ width: `${frei ? Math.round((erledigt / frei) * 100) : 0}%` }} />
+        </div>
+      </section>
       {liste.length === 0 && <p className="leer">Für diese Auswahl gibt es noch keine Aufgaben.</p>}
       {[...gruppen.entries()].map(([k, as]) => {
         const [lj, ein] = k.split('|')
@@ -126,14 +136,14 @@ function Uebersicht({ e, ergebnisse, oeffne, einstellen }: {
                 const sperre = freischaltHinweis(a, e, einheiten)
                 const erg = ergebnisse[a.id]
                 return (
-                  <li key={a.id} className={`karte ${sperre ? 'gesperrt' : ''}`}>
+                  <li key={a.id} className={`karte ${sperre ? 'gesperrt' : ''} ${erg ? 'erledigt' : ''}`}>
                     <div className="karte-text">
                       <b>{a.titel}</b>
                       <span className="meta">
                         {!istUnite(a.einheit) && `${einheitName(a.lernjahr, a.einheit)} · `}
-                        {FORMAT_NAMEN[a.format]} <small className="ger">{a.niveau}</small>
+                        {a.items.length} questions · {a.audio.length > 1 ? `${a.audio.length} documents` : '1 document'} <small className="ger">{a.niveau}</small>
                         {a.status === 'entwurf' && ' · Entwurf'}
-                        {erg && ` · beste: ${erg.beste}/${erg.max}`}
+                        {erg && <span className="abzeichen">★ {erg.beste}/{erg.max}</span>}
                       </span>
                     </div>
                     {sperre ? (
@@ -141,7 +151,7 @@ function Uebersicht({ e, ergebnisse, oeffne, einstellen }: {
                     ) : (
                       <div className="karte-knoepfe">
                         <button type="button" onClick={() => oeffne(a, 'ueben')}>{MODUS_NAMEN.ueben}</button>
-                        <button type="button" className="defi" onClick={() => oeffne(a, 'defi')} title="zweimal hören, wie in der Klassenarbeit">
+                        <button type="button" className="defi" onClick={() => oeffne(a, 'defi')} title="jedes Dokument zweimal hören, wie in der Klassenarbeit">
                           {MODUS_NAMEN.defi}
                         </button>
                       </div>
@@ -153,7 +163,7 @@ function Uebersicht({ e, ergebnisse, oeffne, einstellen }: {
           </section>
         )
       })}
-      <p className="hinweis legende"><b>Üben:</b> so oft hören, wie du willst. <b>Défi:</b> zweimal hören, wie in der Klassenarbeit.</p>
+      <p className="hinweis legende"><b>Üben:</b> so oft hören, wie du willst. <b>Défi:</b> jedes Dokument zweimal hören, wie in der Klassenarbeit.</p>
     </main>
   )
 }

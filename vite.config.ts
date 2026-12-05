@@ -30,8 +30,8 @@ export default defineConfig({
         lang: 'de',
         display: 'standalone',
         start_url: '.',
-        background_color: '#f7f5f0',
-        theme_color: '#1f5fbf',
+        background_color: '#ffffff',
+        theme_color: '#ffc629',
         icons: [{ src: 'icon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any maskable' }],
       },
       workbox: {

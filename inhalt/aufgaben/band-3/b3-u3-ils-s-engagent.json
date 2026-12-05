@@ -7,7 +7,7 @@
   "audioquelle": "eigen",
   "format": "gemischt",
   "titel": "Ils s’engagent",
-  "situation": "Dans l’émission « Jeunes et solidaires », Camille parle avec Nathan. Il est bénévole dans un refuge pour animaux. Un refuge, c’est une maison pour les animaux qui n’ont pas de famille. Une semaine plus tard, Camille va au refuge avec lui.",
+  "situation": "Dans l’émission « Jeunes et solidaires », Camille parle avec Nathan. Il est bénévole dans un refuge pour animaux. Une semaine plus tard, Camille va au refuge avec lui.",
   "consigne": "Écoutez les deux documents et répondez aux questions.",
   "audio": [
     {
@@ -16,7 +16,7 @@
     },
     {
       "pfad": "audio/band-3/b3-u3-ils-s-engagent-2.mp3",
-      "titel": "Document 2 : Un samedi matin au refuge"
+      "titel": "Document 2 : Camille au refuge"
     }
   ],
   "sprecher": [
@@ -37,7 +37,7 @@
       "sprecher": "camille",
       "text": "Bonjour et bienvenue dans « Jeunes et solidaires », l’émission sur les jeunes qui s’engagent ! Aujourd’hui, mon invité s’appelle Nathan. Il a seize ans et il est bénévole dans un refuge pour animaux. Bonjour, Nathan !",
       "von": 0.6,
-      "bis": 13.45
+      "bis": 13.2
     },
     {
       "audio": 0,
@@ -50,85 +50,85 @@
       "audio": 0,
       "sprecher": "camille",
       "text": "Nathan, explique-nous : un refuge, qu’est-ce que c’est ?",
-      "von": 16.55,
-      "bis": 20.28
+      "von": 16.8,
+      "bis": 20.43
     },
     {
       "audio": 0,
       "sprecher": "nathan",
       "text": "C’est une maison pour les animaux qui n’ont pas de famille. Au refuge des Collines, il y a surtout des chiens et des chats, mais aussi des lapins. En ce moment, nous avons quarante chiens !",
-      "von": 20.73,
-      "bis": 30.69
+      "von": 21.13,
+      "bis": 31.09
     },
     {
       "audio": 0,
       "sprecher": "camille",
       "text": "Quarante ! Et pourquoi est-ce que ces animaux n’ont pas de famille ?",
-      "von": 31.14,
-      "bis": 34.69
+      "von": 31.79,
+      "bis": 35.36
     },
     {
       "audio": 0,
       "sprecher": "nathan",
       "text": "Souvent, les gens achètent un petit chien pour Noël. Il est mignon. Mais après quelques mois, il est grand, il fait du bruit, il coûte cher… et la famille ne le veut plus. C’est triste.",
-      "von": 35.14,
-      "bis": 46.62
+      "von": 36.06,
+      "bis": 47.54
     },
     {
       "audio": 0,
       "sprecher": "camille",
       "text": "Depuis quand est-ce que tu es bénévole ?",
-      "von": 47.07,
-      "bis": 49.01
+      "von": 48.24,
+      "bis": 50.27
     },
     {
       "audio": 0,
       "sprecher": "nathan",
       "text": "Depuis un an et demi. Au début, je venais seulement pendant les vacances. Maintenant, je viens le mercredi après-midi et le samedi matin.",
-      "von": 49.46,
-      "bis": 57.9
+      "von": 50.97,
+      "bis": 59.41
     },
     {
       "audio": 0,
       "sprecher": "camille",
       "text": "Et qu’est-ce que tu fais là-bas ?",
-      "von": 58.35,
-      "bis": 59.8
+      "von": 60.11,
+      "bis": 61.57
     },
     {
       "audio": 0,
       "sprecher": "nathan",
       "text": "Le samedi matin, je promène les chiens. C’est ma tâche préférée ! Le mercredi, je nettoie la salle des chats et je leur donne à manger.",
-      "von": 60.25,
-      "bis": 68.45
+      "von": 62.27,
+      "bis": 70.47
     },
     {
       "audio": 0,
       "sprecher": "camille",
       "text": "Tu as un animal préféré au refuge ?",
-      "von": 68.9,
-      "bis": 71.25
+      "von": 71.17,
+      "bis": 73.51
     },
     {
       "audio": 0,
       "sprecher": "nathan",
       "text": "Oui, c’est Rocky, un vieux chien noir. Il a douze ans. Les familles ne veulent pas de vieux chiens… alors je passe beaucoup de temps avec lui.",
-      "von": 71.7,
-      "bis": 80.14
+      "von": 74.21,
+      "bis": 82.65
     },
     {
       "audio": 0,
       "sprecher": "camille",
       "text": "Pourquoi est-ce que c’est important pour toi ?",
-      "von": 80.59,
-      "bis": 82.61
+      "von": 83.35,
+      "bis": 85.39
     },
     {
       "audio": 0,
       "sprecher": "nathan",
       "text": "Au refuge, je me sens bien. Avec les animaux, j’oublie le stress du lycée. Et j’ai appris beaucoup de choses. Plus tard, je veux travailler avec les animaux.",
-      "von": 83.06,
-      "bis": 92.86
+      "von": 86.09,
+      "bis": 95.89
     },
     {
       "audio": 1,
@@ -141,92 +141,92 @@
       "audio": 1,
       "sprecher": "camille",
       "text": "Salut Nathan ! Après l’émission, j’ai eu envie d’essayer. Alors, qu’est-ce qu’on fait ?",
-      "von": 6.13,
-      "bis": 11.59
+      "von": 6.38,
+      "bis": 11.94
     },
     {
       "audio": 1,
       "sprecher": "nathan",
       "text": "D’abord, tu dois parler à Martine. C’est la responsable du refuge. Elle explique à tous les nouveaux ce qui est important.",
-      "von": 12.04,
-      "bis": 19.04
+      "von": 12.64,
+      "bis": 19.64
     },
     {
       "audio": 1,
       "sprecher": "camille",
       "text": "Il y a beaucoup de choses à savoir ?",
-      "von": 19.49,
-      "bis": 21.33
+      "von": 20.34,
+      "bis": 22.25
     },
     {
       "audio": 1,
       "sprecher": "nathan",
       "text": "Trois choses importantes. Un : on ne donne jamais à manger aux animaux sans demander. Deux : on ne promène jamais deux chiens en même temps. Trois : on se lave les mains après chaque animal.",
-      "von": 21.78,
-      "bis": 34.62
+      "von": 22.95,
+      "bis": 35.79
     },
     {
       "audio": 1,
       "sprecher": "camille",
-      "text": "D’accord. J’ai mis des vieux vêtements, c’est bien ?",
-      "von": 35.07,
-      "bis": 38.08
+      "text": "D’accord. J’ai mis de vieux vêtements, c’est bien ?",
+      "von": 36.49,
+      "bis": 39.52
     },
     {
       "audio": 1,
       "sprecher": "nathan",
       "text": "Parfait ! Et tu as pris des gants ? Pour nettoyer, c’est mieux.",
-      "von": 38.53,
-      "bis": 43.45
+      "von": 40.22,
+      "bis": 45.14
     },
     {
       "audio": 1,
       "sprecher": "camille",
       "text": "Oui, ils sont dans mon sac.",
-      "von": 43.9,
-      "bis": 45.58
+      "von": 45.84,
+      "bis": 47.48
     },
     {
       "audio": 1,
       "sprecher": "nathan",
       "text": "Super. Ce matin, on promène les chiens au bord de la rivière. Toi, tu prends Rocky : il est très calme. Moi, je prends Max. Il est jeune et il ne s’arrête jamais !",
-      "von": 46.03,
-      "bis": 57.19
+      "von": 48.18,
+      "bis": 59.34
     },
     {
       "audio": 1,
       "sprecher": "camille",
       "text": "Oh, il est trop mignon, Rocky ! Mais il a l’air un peu triste.",
-      "von": 57.64,
-      "bis": 61.32
+      "von": 60.04,
+      "bis": 63.74
     },
     {
       "audio": 1,
       "sprecher": "nathan",
       "text": "Il est surtout fatigué. On ne marche pas vite avec lui. Une heure, pas plus.",
-      "von": 61.77,
-      "bis": 67.49
+      "von": 64.44,
+      "bis": 70.16
     },
     {
       "audio": 1,
       "sprecher": "camille",
       "text": "Nathan, j’ai une idée. Dans notre émission, on peut demander : « Qui veut donner une famille à Rocky ? »",
-      "von": 67.94,
-      "bis": 73.43
+      "von": 70.86,
+      "bis": 76.44
     },
     {
       "audio": 1,
       "sprecher": "nathan",
       "text": "C’est génial comme idée ! On peut aussi mettre une photo de lui sur le site du lycée.",
-      "von": 73.88,
-      "bis": 79.44
+      "von": 77.14,
+      "bis": 82.7
     },
     {
       "audio": 1,
       "sprecher": "camille",
       "text": "Et moi, samedi prochain, je viens encore. J’ai vraiment aimé ce matin !",
-      "von": 79.89,
-      "bis": 84.69
+      "von": 83.4,
+      "bis": 88.04
     }
   ],
   "items": [
@@ -258,8 +258,8 @@
         3
       ],
       "stelle": [
-        20.73,
-        30.69
+        21.13,
+        31.09
       ]
     },
     {
@@ -275,26 +275,26 @@
         3
       ],
       "stelle": [
-        20.73,
-        30.69
+        21.13,
+        31.09
       ]
     },
     {
       "id": "i3",
       "typ": "qcm",
-      "frage": "Pourquoi est-ce que beaucoup de chiens arrivent au refuge ?",
+      "frage": "Pourquoi est-ce que beaucoup de familles ne veulent plus leur chien ?",
       "optionen": [
-        "Ils sont malades.",
-        "Les familles ne les veulent plus.",
-        "Ils sont perdus dans la rue."
+        "Le chien devient grand et coûte cher.",
+        "Le chien est souvent très malade.",
+        "Les enfants ont peur du gros chien."
       ],
-      "loesung": 1,
+      "loesung": 0,
       "zeilen": [
         5
       ],
       "stelle": [
-        35.14,
-        46.62
+        36.06,
+        47.54
       ]
     },
     {
@@ -306,8 +306,8 @@
         7
       ],
       "stelle": [
-        49.46,
-        57.9
+        50.97,
+        59.41
       ]
     },
     {
@@ -331,8 +331,8 @@
         9
       ],
       "stelle": [
-        60.25,
-        68.45
+        62.27,
+        70.47
       ]
     },
     {
@@ -347,8 +347,8 @@
         11
       ],
       "stelle": [
-        71.7,
-        80.14
+        74.21,
+        82.65
       ]
     },
     {
@@ -371,27 +371,27 @@
         13
       ],
       "stelle": [
-        83.06,
-        92.86
+        86.09,
+        95.89
       ]
     },
     {
       "id": "i8",
       "typ": "qcm",
-      "abschnitt": "Document 2 : Un samedi matin au refuge",
+      "abschnitt": "Document 2 : Camille au refuge",
       "frage": "Qui est Martine ?",
       "optionen": [
         "la mère de Nathan",
         "la responsable du refuge",
-        "une journaliste"
+        "une journaliste de radio"
       ],
       "loesung": 1,
       "zeilen": [
         16
       ],
       "stelle": [
-        12.04,
-        19.04
+        12.64,
+        19.64
       ]
     },
     {
@@ -399,10 +399,10 @@
       "typ": "qcm_multi",
       "frage": "Qu’est-ce qui est important au refuge ? Cochez les bonnes réponses.",
       "optionen": [
-        "On ne donne pas à manger aux animaux sans demander.",
-        "On ne parle pas aux chiens.",
-        "On ne promène pas deux chiens en même temps.",
-        "On se lave les mains après chaque animal.",
+        "On demande avant de donner à manger.",
+        "On ne parle jamais fort aux chiens.",
+        "On promène un seul chien en même temps.",
+        "On se lave souvent les mains.",
         "On vient toujours avec ses parents."
       ],
       "loesung": [
@@ -414,8 +414,8 @@
         18
       ],
       "stelle": [
-        21.78,
-        34.62
+        22.95,
+        35.79
       ]
     },
     {
@@ -439,8 +439,8 @@
         21
       ],
       "stelle": [
-        43.9,
-        45.58
+        45.84,
+        47.48
       ]
     },
     {
@@ -455,8 +455,8 @@
         25
       ],
       "stelle": [
-        67.94,
-        73.43
+        70.86,
+        76.44
       ]
     },
     {
@@ -468,8 +468,8 @@
         27
       ],
       "stelle": [
-        79.89,
-        84.69
+        83.4,
+        88.04
       ]
     }
   ]

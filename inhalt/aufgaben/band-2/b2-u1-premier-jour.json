@@ -7,7 +7,7 @@
   "audioquelle": "eigen",
   "format": "gemischt",
   "titel": "Premier jour à Lyon",
-  "situation": "Maëlle est de Guadeloupe. Aujourd’hui, c’est son premier jour dans un collège de Lyon. À midi, elle est à la cantine. Le soir, elle téléphone à son grand-père.",
+  "situation": "Aujourd’hui, c’est le premier jour de Maëlle dans un collège de Lyon. À midi, elle est à la cantine. Le soir, elle téléphone à son grand-père.",
   "consigne": "Écoutez les deux documents et répondez aux questions.",
   "audio": [
     {
@@ -48,99 +48,99 @@
       "audio": 0,
       "sprecher": "maelle",
       "text": "Oui, bien sûr ! Je m’appelle Maëlle. Je suis nouvelle.",
-      "von": 4.45,
-      "bis": 8.42
+      "von": 4.7,
+      "bis": 8.55
     },
     {
       "audio": 0,
       "sprecher": "noe",
       "text": "Tu es d’où ? Tu n’es pas de Lyon, non ?",
-      "von": 8.87,
-      "bis": 11.47
+      "von": 9.25,
+      "bis": 11.85
     },
     {
       "audio": 0,
       "sprecher": "maelle",
       "text": "Non, je suis de Guadeloupe, aux Antilles. Ma famille et moi, nous sommes à Lyon pour deux ans.",
-      "von": 11.92,
-      "bis": 17.23
+      "von": 12.55,
+      "bis": 17.91
     },
     {
       "audio": 0,
       "sprecher": "noe",
       "text": "La Guadeloupe ! Les plages, le soleil… Et pourquoi Lyon ?",
-      "von": 17.68,
-      "bis": 23.0
+      "von": 18.61,
+      "bis": 23.93
     },
     {
       "audio": 0,
       "sprecher": "maelle",
       "text": "Mon père est ingénieur du son. Il a un nouveau travail ici, dans un grand studio de musique.",
-      "von": 23.45,
-      "bis": 28.66
+      "von": 24.63,
+      "bis": 30.08
     },
     {
       "audio": 0,
       "sprecher": "noe",
       "text": "Cool ! Et alors, le collège, tu trouves ça comment ?",
-      "von": 29.11,
-      "bis": 32.75
+      "von": 30.78,
+      "bis": 34.42
     },
     {
       "audio": 0,
       "sprecher": "maelle",
       "text": "Il est très grand ! Je ne trouve pas les salles de cours. Et l’emploi du temps est horrible : le mardi, on a cours de huit heures à cinq heures et demie !",
-      "von": 33.2,
-      "bis": 41.35
+      "von": 35.12,
+      "bis": 43.08
     },
     {
       "audio": 0,
       "sprecher": "noe",
       "text": "Oui, le mardi, c’est long. Mais le jeudi, on a deux heures de sport au gymnase. Tu aimes ça ?",
-      "von": 41.8,
-      "bis": 47.76
+      "von": 43.78,
+      "bis": 49.74
     },
     {
       "audio": 0,
       "sprecher": "maelle",
       "text": "J’adore ! Chez moi, je fais du surf le samedi et le dimanche.",
-      "von": 48.21,
-      "bis": 52.4
+      "von": 50.44,
+      "bis": 54.45
     },
     {
       "audio": 0,
       "sprecher": "noe",
       "text": "Du surf ? Ici, à Lyon, il n’y a pas la mer… Mais il y a un club d’escalade au collège !",
-      "von": 52.85,
-      "bis": 59.45
+      "von": 55.15,
+      "bis": 61.75
     },
     {
       "audio": 0,
       "sprecher": "maelle",
       "text": "Pourquoi pas ! Et le repas, ici, il est bon ?",
-      "von": 59.9,
-      "bis": 63.06
+      "von": 62.45,
+      "bis": 65.75
     },
     {
       "audio": 0,
       "sprecher": "noe",
       "text": "Bof. Le lundi, c’est poisson. Moi, je préfère le vendredi : c’est le jour des pizzas !",
-      "von": 63.51,
-      "bis": 69.23
+      "von": 66.45,
+      "bis": 72.17
     },
     {
       "audio": 0,
       "sprecher": "maelle",
       "text": "Moi, je ne mange pas de viande, alors…",
-      "von": 69.68,
-      "bis": 71.49
+      "von": 72.87,
+      "bis": 74.62
     },
     {
       "audio": 0,
       "sprecher": "noe",
       "text": "Pas de problème. Il y a toujours un repas sans viande.",
-      "von": 71.94,
-      "bis": 75.66
+      "von": 75.32,
+      "bis": 79.04
     },
     {
       "audio": 1,
@@ -153,64 +153,64 @@
       "audio": 1,
       "sprecher": "maelle",
       "text": "Bonjour, Papi ! Ça va. Le collège est très grand, mais les profs ont l’air sympa. Surtout la prof d’anglais : elle est très drôle.",
-      "von": 5.49,
-      "bis": 13.8
+      "von": 5.74,
+      "bis": 14.51
     },
     {
       "audio": 1,
       "sprecher": "papi",
       "text": "Et les élèves ?",
-      "von": 14.25,
-      "bis": 16.13
+      "von": 15.21,
+      "bis": 17.09
     },
     {
       "audio": 1,
       "sprecher": "maelle",
       "text": "J’ai déjà un ami. Il s’appelle Noé. Il est grand, il a les cheveux bruns et courts, et il porte des lunettes. Il est très sympa.",
-      "von": 16.58,
-      "bis": 24.08
+      "von": 17.79,
+      "bis": 25.39
     },
     {
       "audio": 1,
       "sprecher": "papi",
       "text": "Super ! Et tu n’as pas froid, à Lyon ?",
-      "von": 24.53,
-      "bis": 28.33
+      "von": 26.09,
+      "bis": 29.89
     },
     {
       "audio": 1,
       "sprecher": "maelle",
       "text": "Si ! Aujourd’hui, il fait très froid ! Demain, je vais porter mon nouvel anorak.",
-      "von": 28.78,
-      "bis": 33.71
+      "von": 30.59,
+      "bis": 35.52
     },
     {
       "audio": 1,
       "sprecher": "papi",
       "text": "Ici, à Pointe-à-Pitre, il fait très chaud. Je pense à toi, ma grande. Tu es triste ?",
-      "von": 34.16,
-      "bis": 40.04
+      "von": 36.22,
+      "bis": 42.1
     },
     {
       "audio": 1,
       "sprecher": "maelle",
       "text": "Un peu… Je pense beaucoup à la mer, à la plage… et à toi !",
-      "von": 40.49,
-      "bis": 43.55
+      "von": 42.8,
+      "bis": 45.94
     },
     {
       "audio": 1,
       "sprecher": "papi",
       "text": "Moi aussi. Écoute : à Noël, Mamie et moi, nous allons à Lyon !",
-      "von": 44.0,
-      "bis": 49.16
+      "von": 46.64,
+      "bis": 51.8
     },
     {
       "audio": 1,
       "sprecher": "maelle",
       "text": "C’est vrai ? Génial ! Merci, Papi !",
-      "von": 49.61,
-      "bis": 52.87
+      "von": 52.5,
+      "bis": 55.71
     }
   ],
   "items": [
@@ -229,8 +229,8 @@
         3
       ],
       "stelle": [
-        11.92,
-        17.23
+        12.55,
+        17.91
       ]
     },
     {
@@ -247,8 +247,8 @@
         5
       ],
       "stelle": [
-        23.45,
-        28.66
+        24.63,
+        30.08
       ]
     },
     {
@@ -262,8 +262,8 @@
         5
       ],
       "stelle": [
-        23.45,
-        28.66
+        24.63,
+        30.08
       ]
     },
     {
@@ -283,8 +283,8 @@
         7
       ],
       "stelle": [
-        33.2,
-        41.35
+        35.12,
+        43.08
       ]
     },
     {
@@ -301,8 +301,8 @@
         8
       ],
       "stelle": [
-        41.8,
-        47.76
+        43.78,
+        49.74
       ]
     },
     {
@@ -324,27 +324,22 @@
         13
       ],
       "stelle": [
-        48.21,
-        71.49
+        50.44,
+        74.62
       ]
     },
     {
       "id": "i7",
-      "typ": "qcm",
+      "typ": "vrai_faux",
       "abschnitt": "Document 2 : Au téléphone avec Papi",
-      "frage": "Pour Maëlle, la prof d’anglais est …",
-      "optionen": [
-        "très drôle.",
-        "horrible.",
-        "triste."
-      ],
-      "loesung": 0,
+      "aussage": "Pour Maëlle, la prof d’anglais est très drôle.",
+      "loesung": "vrai",
       "zeilen": [
         16
       ],
       "stelle": [
-        5.49,
-        13.8
+        5.74,
+        14.51
       ]
     },
     {
@@ -366,8 +361,8 @@
         18
       ],
       "stelle": [
-        16.58,
-        24.08
+        17.79,
+        25.39
       ]
     },
     {
@@ -382,8 +377,8 @@
         18
       ],
       "stelle": [
-        16.58,
-        24.08
+        17.79,
+        25.39
       ]
     },
     {
@@ -405,8 +400,8 @@
         20
       ],
       "stelle": [
-        28.78,
-        33.71
+        30.59,
+        35.52
       ]
     },
     {
@@ -418,8 +413,8 @@
         21
       ],
       "stelle": [
-        34.16,
-        40.04
+        36.22,
+        42.1
       ]
     },
     {
@@ -436,8 +431,8 @@
         23
       ],
       "stelle": [
-        44.0,
-        49.16
+        46.64,
+        51.8
       ]
     }
   ]

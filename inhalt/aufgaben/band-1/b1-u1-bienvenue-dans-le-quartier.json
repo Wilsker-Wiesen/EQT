@@ -43,147 +43,147 @@
       "sprecher": "lena",
       "text": "Salut ! Tu es qui ?",
       "von": 0.6,
-      "bis": 2.25
+      "bis": 2.21
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "Salut ! Je m’appelle Jonas. Je suis de Cologne, en Allemagne.",
-      "von": 2.7,
-      "bis": 8.02
+      "von": 2.91,
+      "bis": 8.23
     },
     {
       "audio": 0,
       "sprecher": "lena",
       "text": "De Cologne ? Cool ! Moi, c’est Léna. Je suis la voisine. Bienvenue à Paris, Jonas !",
-      "von": 8.47,
-      "bis": 14.71
+      "von": 8.93,
+      "bis": 15.11
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "Merci ! Et ici, c’est où ? C’est la rue Lepic ?",
-      "von": 15.16,
-      "bis": 18.8
+      "von": 15.81,
+      "bis": 19.45
     },
     {
       "audio": 0,
       "sprecher": "lena",
       "text": "Oui, c’est la rue Lepic. On est à Montmartre.",
-      "von": 19.25,
-      "bis": 22.22
+      "von": 20.15,
+      "bis": 23.06
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "Merci ! Et ça, c’est quoi ? Un chat ?",
-      "von": 22.67,
-      "bis": 26.47
+      "von": 23.76,
+      "bis": 27.56
     },
     {
       "audio": 0,
       "sprecher": "lena",
       "text": "Oui. C’est Caramel, le chat de mamie. Et toi ? Tiens… c’est quoi, ça ?",
-      "von": 26.92,
-      "bis": 31.86
+      "von": 28.26,
+      "bis": 33.22
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "Ça ? C’est Rio, le perroquet de papa. Il est super !",
-      "von": 32.31,
-      "bis": 36.91
+      "von": 33.92,
+      "bis": 38.52
     },
     {
       "audio": 0,
       "sprecher": "lena",
       "text": "Il est cool ! Moi, j’ai onze ans. Et toi, Jonas ?",
-      "von": 37.36,
-      "bis": 41.52
+      "von": 39.22,
+      "bis": 43.24
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "J’ai douze ans.",
-      "von": 41.97,
-      "bis": 43.77
+      "von": 43.94,
+      "bis": 45.74
     },
     {
       "audio": 1,
       "sprecher": "lena",
       "text": "Allez, Jonas ! On fait un tour ? Regarde, ici, c’est la place. Et là, c’est le café de monsieur Diallo.",
       "von": 0.6,
-      "bis": 7.91
+      "bis": 7.93
     },
     {
       "audio": 1,
       "sprecher": "diallo",
       "text": "Bonjour, Léna ! Ça va ? Et le garçon, c’est qui ?",
-      "von": 8.36,
-      "bis": 12.0
+      "von": 8.63,
+      "bis": 12.27
     },
     {
       "audio": 1,
       "sprecher": "lena",
       "text": "Bonjour, monsieur Diallo ! C’est Jonas, le voisin. Il est de Cologne.",
-      "von": 12.45,
-      "bis": 16.95
+      "von": 12.97,
+      "bis": 17.58
     },
     {
       "audio": 1,
       "sprecher": "diallo",
       "text": "De Cologne ? Super ! Bienvenue, Jonas !",
-      "von": 17.4,
-      "bis": 21.6
+      "von": 18.28,
+      "bis": 22.48
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "Merci, monsieur !",
-      "von": 22.05,
-      "bis": 24.01
+      "von": 23.18,
+      "bis": 25.14
     },
     {
       "audio": 1,
       "sprecher": "lena",
       "text": "Et voilà le parc. Et là, c’est la station de métro : la station Abbesses.",
-      "von": 24.46,
-      "bis": 29.1
+      "von": 25.84,
+      "bis": 30.42
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "Abbesses ? Cool ! Et la tour Eiffel, c’est où ?",
-      "von": 29.55,
-      "bis": 33.67
+      "von": 31.12,
+      "bis": 35.24
     },
     {
       "audio": 1,
       "sprecher": "lena",
       "text": "La tour Eiffel ? Ah, Jonas… Ça, c’est pour bientôt !",
-      "von": 34.12,
-      "bis": 37.77
+      "von": 35.94,
+      "bis": 39.66
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "Oh, pardon, Léna. Le portable… Oui, maman ? Je suis dans le parc, avec Léna. D’accord. À plus, maman !",
-      "von": 38.22,
-      "bis": 46.02
+      "von": 40.36,
+      "bis": 48.16
     },
     {
       "audio": 1,
       "sprecher": "lena",
       "text": "Alors, Jonas, ça va ?",
-      "von": 46.47,
-      "bis": 48.44
+      "von": 48.86,
+      "bis": 50.76
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "Oui, ça va ! Le quartier, il est super. Merci, Léna ! À bientôt !",
-      "von": 48.89,
-      "bis": 54.69
+      "von": 51.46,
+      "bis": 57.26
     }
   ],
   "items": [
@@ -202,8 +202,8 @@
         1
       ],
       "stelle": [
-        2.7,
-        8.02
+        2.91,
+        8.23
       ]
     },
     {
@@ -231,21 +231,8 @@
         7
       ],
       "stelle": [
-        26.92,
-        36.91
-      ]
-    },
-    {
-      "id": "i3",
-      "typ": "vrai_faux",
-      "aussage": "Rio, c’est le perroquet de papa.",
-      "loesung": "vrai",
-      "zeilen": [
-        7
-      ],
-      "stelle": [
-        32.31,
-        36.91
+        28.26,
+        38.52
       ]
     },
     {
@@ -261,8 +248,8 @@
         8
       ],
       "stelle": [
-        37.36,
-        41.52
+        39.22,
+        43.24
       ]
     },
     {
@@ -271,16 +258,16 @@
       "abschnitt": "Document 2 : On fait un tour",
       "frage": "C’est dans le quartier. Cochez les trois bonnes images.",
       "optionen": [
-        "la place et le café",
+        "le café",
         "le parc",
         "la station de métro",
-        "la tour Eiffel"
+        "le cinéma"
       ],
       "bilder": [
         "bilder/twemoji/cafe.svg",
         "bilder/twemoji/arbre.svg",
         "bilder/twemoji/metro.svg",
-        "bilder/twemoji/ville.svg"
+        "bilder/twemoji/cinema.svg"
       ],
       "loesung": [
         0,
@@ -293,7 +280,7 @@
       ],
       "stelle": [
         0.6,
-        29.1
+        30.42
       ]
     },
     {
@@ -312,20 +299,7 @@
       ],
       "stelle": [
         0.6,
-        12.0
-      ]
-    },
-    {
-      "id": "i7",
-      "typ": "vrai_faux",
-      "aussage": "Pour monsieur Diallo, Cologne, c’est super.",
-      "loesung": "vrai",
-      "zeilen": [
-        13
-      ],
-      "stelle": [
-        17.4,
-        21.6
+        12.27
       ]
     },
     {
@@ -336,8 +310,8 @@
         15
       ],
       "stelle": [
-        24.46,
-        29.1
+        25.84,
+        30.42
       ],
       "optionen": [
         "Pigalle.",
@@ -354,14 +328,17 @@
         "maman",
         "la maman de Jonas",
         "sa maman",
-        "c’est maman"
+        "c’est maman",
+        "sa mère",
+        "la mère de Jonas",
+        "mère"
       ],
       "zeilen": [
         18
       ],
       "stelle": [
-        38.22,
-        46.02
+        40.36,
+        48.16
       ]
     },
     {
@@ -378,8 +355,8 @@
         18
       ],
       "stelle": [
-        38.22,
-        46.02
+        40.36,
+        48.16
       ]
     }
   ]

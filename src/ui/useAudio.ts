@@ -19,7 +19,14 @@ export interface Audio {
   beimEnde: React.MutableRefObject<(() => void) | null>
 }
 
-export function useAudio(urls: string[]): Audio {
+/**
+ * Abspieltempo je Lernjahr: Die Sprachausgabe spricht schneller als die Lehrwerks-Audios
+ * (gemessen: Découvertes 1/2 etwa 100–130, Découvertes 3/4 etwa 150 Wörter pro Minute).
+ * Langsamer abspielen bei gleicher Tonhöhe; die Zeitmarken bleiben gültig.
+ */
+export const TEMPO_JE_LERNJAHR: Record<number, number> = { 1: 0.85, 2: 0.8, 3: 0.92, 4: 0.88 }
+
+export function useAudio(urls: string[], tempo = 1): Audio {
   const el = useRef<HTMLAudioElement | null>(null)
   const quellen = useRef<string[]>([])
   const stopBei = useRef<number | null>(null)
@@ -84,10 +91,14 @@ export function useAudio(urls: string[]): Audio {
       a.src = quellen.current[t]
       setTrack(t)
     }
+    // nach jedem Quellwechsel neu setzen (manche Browser setzen das Tempo zurück)
+    a.preservesPitch = true
+    a.defaultPlaybackRate = tempo
+    a.playbackRate = tempo
     stopBei.current = bis ?? null
     a.currentTime = ab
     void a.play()
-  }, [])
+  }, [tempo])
 
   const pause = useCallback(() => el.current?.pause(), [])
   const weiter = useCallback(() => void el.current?.play(), [])

@@ -7,7 +7,7 @@
   "audioquelle": "eigen",
   "format": "gemischt",
   "titel": "Nouvelle ville, nouvelle famille",
-  "situation": "Lina a quatorze ans. Depuis septembre, elle habite à Grenoble. Dans le document 1, elle parle à la radio. Dans le document 2, son père téléphone de Paris.",
+  "situation": "Lina a quatorze ans. Elle habite à Grenoble depuis peu. Dans le document 1, elle parle à la radio. Dans le document 2, son père téléphone de Paris.",
   "consigne": "Lisez d’abord les questions. Écoutez les deux documents, puis répondez aux questions.",
   "audio": [
     {
@@ -48,71 +48,71 @@
       "audio": 0,
       "sprecher": "lina",
       "text": "Oui. Mes parents ne sont plus ensemble depuis trois ans. D’abord, j’ai habité avec ma mère à Paris. Et puis ma mère a rencontré Karim. Il est ingénieur, et il travaille à Grenoble. Alors, on est partis à Grenoble.",
-      "von": 9.57,
-      "bis": 22.96
+      "von": 9.82,
+      "bis": 23.21
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Et Karim a des enfants ?",
-      "von": 23.41,
-      "bis": 25.45
+      "von": 23.91,
+      "bis": 25.95
     },
     {
       "audio": 0,
       "sprecher": "lina",
       "text": "Oui, un fils, Noé. Il a douze ans. Maintenant, c’est un peu mon petit frère.",
-      "von": 25.9,
-      "bis": 31.26
+      "von": 26.65,
+      "bis": 31.94
     },
     {
       "audio": 0,
       "sprecher": "lina",
       "text": "Au début, ça n’a pas été facile ! On a dû partager la salle de bains, et Noé est entré dans ma chambre sans demander.",
-      "von": 31.56,
-      "bis": 38.0
+      "von": 32.39,
+      "bis": 38.73
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Et maintenant ?",
-      "von": 38.45,
-      "bis": 40.09
+      "von": 39.43,
+      "bis": 41.07
     },
     {
       "audio": 0,
       "sprecher": "lina",
       "text": "Maintenant, ça va bien. On joue souvent aux jeux vidéo ensemble. Et Noé est super fort en maths : il fait mes devoirs de maths avec moi !",
-      "von": 40.54,
-      "bis": 48.45
+      "von": 41.77,
+      "bis": 49.48
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Et tes amis de Paris ?",
-      "von": 48.9,
-      "bis": 50.78
+      "von": 50.18,
+      "bis": 52.06
     },
     {
       "audio": 0,
       "sprecher": "lina",
       "text": "Je pense souvent à eux. On parle tous les soirs sur Internet. Mais à Grenoble, j’ai aussi une nouvelle copine, Inès. Et ici, il y a les montagnes ! En janvier, j’ai appris à faire du ski.",
-      "von": 51.23,
-      "bis": 62.57
+      "von": 52.76,
+      "bis": 64.16
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Et ton père ?",
-      "von": 63.02,
-      "bis": 64.74
+      "von": 64.86,
+      "bis": 66.58
     },
     {
       "audio": 0,
       "sprecher": "lina",
       "text": "Il habite toujours à Paris. Je vais chez lui pendant les vacances, et un week-end par mois. En TGV, Paris, c’est à trois heures.",
-      "von": 65.19,
-      "bis": 72.68
+      "von": 67.28,
+      "bis": 74.98
     },
     {
       "audio": 1,
@@ -125,71 +125,71 @@
       "audio": 1,
       "sprecher": "lina",
       "text": "Salut papa ! Oui, ça va. Et toi ?",
-      "von": 4.05,
-      "bis": 7.25
+      "von": 4.3,
+      "bis": 7.49
     },
     {
       "audio": 1,
       "sprecher": "papa",
       "text": "Très bien. Écoute, pour les prochaines vacances, j’ai une idée. On peut partir une semaine en Bretagne, tous les deux, au bord de la mer. Tu es d’accord ?",
-      "von": 7.7,
-      "bis": 17.9
+      "von": 8.19,
+      "bis": 18.39
     },
     {
       "audio": 1,
       "sprecher": "lina",
       "text": "En Bretagne ? Super ! Mais… je peux venir avec Noé ? Il n’est pas encore allé à la mer.",
-      "von": 18.35,
-      "bis": 23.73
+      "von": 19.09,
+      "bis": 24.47
     },
     {
       "audio": 1,
       "sprecher": "papa",
       "text": "Avec Noé ? Euh… Je dois d’abord parler avec ta mère et Karim. Mais pourquoi pas !",
-      "von": 24.18,
-      "bis": 30.78
+      "von": 25.17,
+      "bis": 31.77
     },
     {
       "audio": 1,
       "sprecher": "lina",
       "text": "Merci, papa ! Et on prend le train ?",
-      "von": 31.23,
-      "bis": 33.82
+      "von": 32.47,
+      "bis": 35.03
     },
     {
       "audio": 1,
       "sprecher": "papa",
       "text": "Non, je viens vous chercher en voiture. J’arrive à Grenoble le vendredi soir, et on part samedi matin, très tôt.",
-      "von": 34.27,
-      "bis": 41.35
+      "von": 35.73,
+      "bis": 42.81
     },
     {
       "audio": 1,
       "sprecher": "lina",
       "text": "Et on dort où ?",
-      "von": 41.8,
-      "bis": 42.81
+      "von": 43.51,
+      "bis": 44.49
     },
     {
       "audio": 1,
       "sprecher": "papa",
       "text": "Dans un petit hôtel à Saint-Malo, à côté de la plage.",
-      "von": 43.26,
-      "bis": 47.3
+      "von": 45.19,
+      "bis": 49.23
     },
     {
       "audio": 1,
       "sprecher": "lina",
       "text": "Génial ! Ah, papa, une chose : Noé a peur des chiens. Et toi, tu as Max…",
-      "von": 47.75,
-      "bis": 53.45
+      "von": 49.93,
+      "bis": 55.89
     },
     {
       "audio": 1,
       "sprecher": "papa",
       "text": "Pas de problème. Pendant les vacances, Max va rester chez ma voisine.",
-      "von": 53.9,
-      "bis": 58.18
+      "von": 56.59,
+      "bis": 60.87
     }
   ],
   "items": [
@@ -214,20 +214,28 @@
     },
     {
       "id": "i2",
-      "typ": "qcm",
+      "typ": "zuordnung",
       "frage": "Karim, c’est …",
-      "optionen": [
-        "le père de Lina.",
-        "le copain de la mère de Lina.",
-        "l’oncle de Lina."
-      ],
-      "loesung": 1,
+      "loesung": "copain-mere",
       "zeilen": [
         1
       ],
       "stelle": [
-        9.57,
-        22.96
+        9.82,
+        23.21
+      ]
+    },
+    {
+      "id": "i2b",
+      "typ": "zuordnung",
+      "frage": "Noé, c’est …",
+      "loesung": "fils-karim",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        26.65,
+        31.94
       ]
     },
     {
@@ -245,8 +253,8 @@
         3
       ],
       "stelle": [
-        25.9,
-        31.26
+        26.65,
+        31.94
       ]
     },
     {
@@ -258,8 +266,8 @@
         4
       ],
       "stelle": [
-        31.56,
-        38.0
+        32.39,
+        38.73
       ]
     },
     {
@@ -280,8 +288,8 @@
         6
       ],
       "stelle": [
-        40.54,
-        48.45
+        41.77,
+        49.48
       ]
     },
     {
@@ -293,23 +301,21 @@
         8
       ],
       "stelle": [
-        51.23,
-        62.57
+        52.76,
+        64.16
       ]
     },
     {
       "id": "i7",
-      "typ": "luecke_eingabe",
-      "satz": "En janvier, Lina a appris à faire du ___.",
-      "loesungen": [
-        "ski"
-      ],
+      "typ": "zuordnung",
+      "frage": "Inès, c’est …",
+      "loesung": "copine",
       "zeilen": [
         8
       ],
       "stelle": [
-        51.23,
-        62.57
+        52.76,
+        64.16
       ]
     },
     {
@@ -327,8 +333,8 @@
         10
       ],
       "stelle": [
-        65.19,
-        72.68
+        67.28,
+        74.98
       ]
     },
     {
@@ -351,8 +357,8 @@
         13
       ],
       "stelle": [
-        7.7,
-        17.9
+        8.19,
+        18.39
       ]
     },
     {
@@ -364,8 +370,8 @@
         14
       ],
       "stelle": [
-        18.35,
-        23.73
+        19.09,
+        24.47
       ]
     },
     {
@@ -382,8 +388,8 @@
         17
       ],
       "stelle": [
-        34.27,
-        41.35
+        35.73,
+        42.81
       ]
     },
     {
@@ -393,16 +399,38 @@
       "optionen": [
         "venir avec eux.",
         "rester chez une voisine.",
-        "rester chez Lina."
+        "rester chez la mère de Lina."
       ],
       "loesung": 1,
       "zeilen": [
         21
       ],
       "stelle": [
-        53.9,
-        58.18
+        56.59,
+        60.87
       ]
+    }
+  ],
+  "ziele": [
+    {
+      "id": "ami-paris",
+      "text": "une amie de Paris"
+    },
+    {
+      "id": "copain-mere",
+      "text": "le copain de la mère de Lina"
+    },
+    {
+      "id": "pere",
+      "text": "le père de Lina"
+    },
+    {
+      "id": "fils-karim",
+      "text": "le fils de Karim"
+    },
+    {
+      "id": "copine",
+      "text": "une nouvelle copine de Lina à Grenoble"
     }
   ]
 }

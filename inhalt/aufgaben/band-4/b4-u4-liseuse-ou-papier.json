@@ -7,7 +7,7 @@
   "audioquelle": "eigen",
   "format": "gemischt",
   "titel": "Liseuse ou livre papier ?",
-  "situation": "Module « Coups de cœur de lecture » · Document 1 : au CDI d’un lycée, le club de lecture parle du livre du mois. Document 2 : à la radio, une libraire répond aux questions d’un journaliste.",
+  "situation": "Document 1 : au CDI d’un lycée, le club de lecture parle du livre du mois. Document 2 : à la radio, une libraire répond aux questions d’un journaliste.",
   "consigne": "Lisez d’abord les questions. Écoutez les deux documents, puis répondez.",
   "audio": [
     {
@@ -62,63 +62,63 @@
       "sprecher": "duval",
       "text": "Bonjour à tous, et bienvenue au club de lecture ! Ce mois-ci, nous avons lu « L’Île aux secrets ». Alors, qui veut commencer ? Thomas ?",
       "von": 0.6,
-      "bis": 8.73
+      "bis": 8.77
     },
     {
       "audio": 0,
       "sprecher": "thomas",
       "text": "Moi, j’ai adoré. Elsa part chercher son père, qui a disparu sur une petite île en Bretagne. C’est passionnant ! Quand j’ai lu les premières pages, j’ai cru que c’était un livre pour enfants. Mais pas du tout : c’est plein de suspense.",
-      "von": 9.18,
-      "bis": 23.46
+      "von": 9.47,
+      "bis": 23.75
     },
     {
       "audio": 0,
       "sprecher": "nils",
       "text": "Moi, j’ai moins aimé. Le début est trop long : il ne se passe rien pendant cent pages ! Et la fin, je l’avais devinée dès le chapitre six.",
-      "von": 23.91,
-      "bis": 32.59
+      "von": 24.45,
+      "bis": 33.13
     },
     {
       "audio": 0,
       "sprecher": "duval",
       "text": "Tu n’as rien aimé, Nils ?",
-      "von": 33.04,
-      "bis": 34.63
+      "von": 33.83,
+      "bis": 35.39
     },
     {
       "audio": 0,
       "sprecher": "nils",
       "text": "Si, les descriptions de l’île. Quand on les lit, on entend presque la mer. Et le vieux pêcheur, il est génial.",
-      "von": 35.08,
-      "bis": 43.2
+      "von": 36.09,
+      "bis": 44.21
     },
     {
       "audio": 0,
       "sprecher": "duval",
       "text": "Merci pour vos avis. Maintenant, j’ai une nouvelle : le CDI a acheté dix liseuses ! Vous pourrez les prendre pour deux semaines, comme les livres. Il y a déjà deux cents romans sur ces liseuses.",
-      "von": 43.65,
-      "bis": 54.21
+      "von": 44.91,
+      "bis": 55.39
     },
     {
       "audio": 0,
       "sprecher": "thomas",
       "text": "Génial ! Comme ça, je n’aurai plus besoin de porter trois livres dans mon sac.",
-      "von": 54.66,
-      "bis": 60.22
+      "von": 56.09,
+      "bis": 61.65
     },
     {
       "audio": 0,
       "sprecher": "nils",
       "text": "Moi, je préfère le papier. J’aime l’odeur des livres, et puis, je passe déjà assez de temps devant les écrans.",
-      "von": 60.67,
-      "bis": 67.03
+      "von": 62.35,
+      "bis": 68.71
     },
     {
       "audio": 0,
       "sprecher": "duval",
       "text": "Les deux sont possibles, Nils ! Le prochain livre du club existera dans les deux versions. On se retrouve le trois mai, à midi et demi.",
-      "von": 67.48,
-      "bis": 75.02
+      "von": 69.41,
+      "bis": 77.04
     },
     {
       "audio": 1,
@@ -131,50 +131,50 @@
       "audio": 1,
       "sprecher": "helene",
       "text": "Je ne crois pas. On disait la même chose il y a quinze ans, quand les premières liseuses sont arrivées. Mais aujourd’hui, les gens achètent toujours beaucoup plus de livres papier que de livres numériques.",
-      "von": 15.73,
-      "bis": 25.05
+      "von": 15.98,
+      "bis": 25.26
     },
     {
       "audio": 1,
       "sprecher": "animateur",
       "text": "Mais les liseuses ont des avantages, non ?",
-      "von": 25.5,
-      "bis": 28.18
+      "von": 25.96,
+      "bis": 28.64
     },
     {
       "audio": 1,
       "sprecher": "helene",
       "text": "Bien sûr ! On peut emporter beaucoup de livres en voyage, et on peut faire les lettres plus grandes. C’est pratique pour les personnes qui voient mal. Moi-même, j’en utilise une en vacances.",
-      "von": 28.63,
-      "bis": 39.31
+      "von": 29.34,
+      "bis": 39.76
     },
     {
       "audio": 1,
       "sprecher": "animateur",
       "text": "Alors, pourquoi est-ce que le papier résiste ?",
-      "von": 39.76,
-      "bis": 42.68
+      "von": 40.46,
+      "bis": 43.38
     },
     {
       "audio": 1,
       "sprecher": "helene",
       "text": "Pour plusieurs raisons. D’abord, un livre, c’est un objet : on le touche, on l’offre, on le prête à un ami. Ensuite, beaucoup de lecteurs disent qu’ils se souviennent mieux de ce qu’ils ont lu sur papier. Et puis, quand on lit un livre papier, on ne reçoit pas de messages ! On est seul avec l’histoire.",
-      "von": 43.13,
-      "bis": 59.36
+      "von": 44.08,
+      "bis": 60.41
     },
     {
       "audio": 1,
       "sprecher": "animateur",
       "text": "Et les jeunes, ils lisent encore ?",
-      "von": 59.81,
-      "bis": 61.93
+      "von": 61.11,
+      "bis": 63.23
     },
     {
       "audio": 1,
       "sprecher": "helene",
       "text": "Oui, plus qu’on le croit ! Grâce aux réseaux sociaux, beaucoup d’ados découvrent des romans et viennent les acheter chez nous. Le samedi, ma librairie est pleine de lycéens. Ce qui est triste, ce n’est pas la liseuse. C’est quand on ne lit plus du tout.",
-      "von": 62.38,
-      "bis": 75.79
+      "von": 63.93,
+      "bis": 77.16
     }
   ],
   "items": [
@@ -185,16 +185,16 @@
       "frage": "Où se passe l’histoire de « L’Île aux secrets » ?",
       "optionen": [
         "sur une île en Bretagne",
-        "à Paris",
-        "sur un bateau"
+        "dans un village de Normandie",
+        "sur un bateau de pêcheurs"
       ],
       "loesung": 0,
       "zeilen": [
         1
       ],
       "stelle": [
-        9.18,
-        23.46
+        9.47,
+        23.75
       ]
     },
     {
@@ -211,8 +211,8 @@
         1
       ],
       "stelle": [
-        9.18,
-        23.46
+        9.47,
+        23.75
       ]
     },
     {
@@ -220,10 +220,10 @@
       "typ": "qcm_multi",
       "frage": "Qu’est-ce que Nils critique ? Cochez les bonnes réponses.",
       "optionen": [
-        "Le début est trop long.",
-        "Les personnages sont ennuyeux.",
-        "Il avait deviné la fin.",
-        "Le livre est trop cher."
+        "Au début, l’histoire avance très lentement.",
+        "Les personnages ne sont pas intéressants.",
+        "La fin ne l’a pas surpris.",
+        "Le livre coûte beaucoup trop cher."
       ],
       "loesung": [
         0,
@@ -233,8 +233,8 @@
         2
       ],
       "stelle": [
-        23.91,
-        32.59
+        24.45,
+        33.13
       ]
     },
     {
@@ -242,17 +242,17 @@
       "typ": "qcm",
       "frage": "Qu’est-ce que Nils a aimé ?",
       "optionen": [
-        "les dialogues",
+        "les dialogues entre les personnages",
         "les descriptions de l’île",
-        "la fin"
+        "la fin de l’histoire"
       ],
       "loesung": 1,
       "zeilen": [
         4
       ],
       "stelle": [
-        35.08,
-        43.2
+        36.09,
+        44.21
       ]
     },
     {
@@ -268,27 +268,27 @@
         5
       ],
       "stelle": [
-        43.65,
-        54.21
+        44.91,
+        55.39
       ]
     },
     {
       "id": "i6",
       "typ": "vrai_faux",
-      "aussage": "Nils préfère lire sur une liseuse.",
-      "loesung": "faux",
+      "aussage": "Nils ne veut pas passer encore plus de temps devant un écran.",
+      "loesung": "vrai",
       "zeilen": [
         7
       ],
       "stelle": [
-        60.67,
-        67.03
+        62.35,
+        68.71
       ]
     },
     {
       "id": "i7",
       "typ": "stichwort",
-      "frage": "Quel jour est-ce que le club se retrouve la prochaine fois ?",
+      "frage": "À quelle date est-ce que le club se retrouve la prochaine fois ?",
       "art": "text",
       "loesungen": [
         "le 3 mai",
@@ -301,8 +301,8 @@
         8
       ],
       "stelle": [
-        67.48,
-        75.02
+        69.41,
+        77.04
       ]
     },
     {
@@ -335,8 +335,8 @@
         10
       ],
       "stelle": [
-        15.73,
-        25.05
+        15.98,
+        25.26
       ]
     },
     {
@@ -345,9 +345,9 @@
       "frage": "Quels avantages de la liseuse est-ce qu’Hélène donne ? Cochez les bonnes réponses.",
       "optionen": [
         "On peut emporter beaucoup de livres en voyage.",
-        "Les livres sont gratuits.",
+        "Les livres numériques sont toujours gratuits.",
         "On peut faire les lettres plus grandes.",
-        "On peut lire sans lumière."
+        "On peut lire le soir sans allumer la lumière."
       ],
       "loesung": [
         0,
@@ -357,8 +357,8 @@
         12
       ],
       "stelle": [
-        28.63,
-        39.31
+        29.34,
+        39.76
       ]
     },
     {
@@ -367,7 +367,7 @@
       "frage": "Selon Hélène, pourquoi est-ce que le livre papier résiste ?",
       "optionen": [
         "parce que les livres papier sont moins chers",
-        "parce qu’un livre est un objet qu’on peut offrir et prêter",
+        "parce qu’on peut offrir ou prêter un livre",
         "parce que les liseuses sont difficiles à utiliser"
       ],
       "loesung": 1,
@@ -375,8 +375,8 @@
         14
       ],
       "stelle": [
-        43.13,
-        59.36
+        44.08,
+        60.41
       ]
     },
     {
@@ -384,17 +384,17 @@
       "typ": "qcm",
       "frage": "Qu’est-ce qui est triste, selon Hélène ?",
       "optionen": [
-        "les liseuses",
-        "les réseaux sociaux",
-        "quand on ne lit plus du tout"
+        "quand on lit seulement sur une liseuse",
+        "quand on ne lit plus jamais",
+        "quand les ados vont sur les réseaux sociaux"
       ],
-      "loesung": 2,
+      "loesung": 1,
       "zeilen": [
         16
       ],
       "stelle": [
-        62.38,
-        75.79
+        63.93,
+        77.16
       ]
     }
   ]

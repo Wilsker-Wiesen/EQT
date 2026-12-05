@@ -6,7 +6,7 @@ import { bewerteAufgabe, stelleFuer, type Antwort, type Gesamt } from '../logik/
 import { audioDarfLaufen, audioGesperrt, KA_START, kaSchritt, lesezeitSekunden, type KaZustand } from '../logik/klassenarbeit'
 import type { Modus } from '../logik/lernstand'
 import { ItemAnsicht } from './ItemAnsicht'
-import { useAudio, type Audio } from './useAudio'
+import { TEMPO_JE_LERNJAHR, useAudio, type Audio } from './useAudio'
 
 export const MODUS_NAMEN: Record<Modus, string> = { ueben: 'Üben', defi: 'Défi' }
 
@@ -156,7 +156,7 @@ interface Props {
 export function Spieler({ aufgabe, modus, variante, fertig, zurueck }: Props) {
   const v = aufgabe.varianten[variante] ? variante : 'standard'
   const urls = useMemo(() => aufgabe.audio.map((t) => audioUrl(variantenPfad(t.pfad, v))), [aufgabe, v])
-  const audio = useAudio(urls)
+  const audio = useAudio(urls, TEMPO_JE_LERNJAHR[aufgabe.lernjahr] ?? 1)
   const [antworten, setAntworten] = useState<Record<string, Antwort>>({})
   const [gesamt, setGesamt] = useState<Gesamt | undefined>()
   const [runde, setRunde] = useState<string[]>(() => aufgabe.items.map((i) => i.id))
@@ -259,7 +259,7 @@ export function Spieler({ aufgabe, modus, variante, fertig, zurueck }: Props) {
     ka.phase === 'bereit' ? null
       : ka.phase === 'lesezeit' ? `Lesezeit: noch ${Math.ceil(ka.restMs / 1000)} s`
         : ka.phase === 'hoeren' ? `${ka.durchgang}. Hören${aufgabe.audio.length > 1 ? ` · ${aufgabe.audio[ka.track].titel ?? `Teil ${ka.track + 1}`}` : ''}`
-          : ka.phase === 'pause' ? `Pause: noch ${Math.ceil(ka.restMs / 1000)} s bis zum ${ka.nachDurchgang + 1}. Hören`
+          : ka.phase === 'pause' ? `Pause: noch ${Math.ceil(ka.restMs / 1000)} s bis zum ${ka.durchgang}. Hören${aufgabe.audio.length > 1 ? ` · ${aufgabe.audio[ka.track].titel ?? `Teil ${ka.track + 1}`}` : ''}`
             : 'Hören beendet. Prüfe deine Antworten und gib ab.'
   return (
     <main>

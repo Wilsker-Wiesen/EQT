@@ -51,161 +51,161 @@
       "sprecher": "roussel",
       "text": "Bonjour. Je peux t’aider ?",
       "von": 0.6,
-      "bis": 2.5
+      "bis": 2.56
     },
     {
       "audio": 0,
       "sprecher": "rayan",
       "text": "Bonjour, madame. Je cherche mon sac. Il n’est plus au gymnase.",
-      "von": 2.95,
-      "bis": 8.03
+      "von": 3.26,
+      "bis": 8.34
     },
     {
       "audio": 0,
       "sprecher": "roussel",
       "text": "Tu es en troisième ?",
-      "von": 8.48,
-      "bis": 9.75
+      "von": 9.04,
+      "bis": 10.34
     },
     {
       "audio": 0,
       "sprecher": "rayan",
       "text": "Non, en quatrième B. Je suis nouveau. Je m’appelle Rayan Martin.",
-      "von": 10.2,
-      "bis": 15.92
+      "von": 11.04,
+      "bis": 16.76
     },
     {
       "audio": 0,
       "sprecher": "roussel",
       "text": "Bon, Rayan. Il est comment, ton sac ?",
-      "von": 16.37,
-      "bis": 19.61
+      "von": 17.46,
+      "bis": 20.6
     },
     {
       "audio": 0,
       "sprecher": "rayan",
       "text": "C’est un sac noir et orange. Et sur le sac, il y a un petit masque de chat.",
-      "von": 20.06,
-      "bis": 24.82
+      "von": 21.3,
+      "bis": 26.06
     },
     {
       "audio": 0,
       "sprecher": "roussel",
       "text": "Et qu’est-ce qu’il y a dans le sac ?",
-      "von": 25.27,
-      "bis": 27.03
+      "von": 26.76,
+      "bis": 28.27
     },
     {
       "audio": 0,
       "sprecher": "rayan",
       "text": "Mes livres de maths et d’anglais, mon carnet de correspondance, un pull gris… et mes lunettes !",
-      "von": 27.48,
-      "bis": 33.28
+      "von": 28.97,
+      "bis": 34.77
     },
     {
       "audio": 0,
       "sprecher": "roussel",
       "text": "Tes lunettes ? Mais tu portes des lunettes !",
-      "von": 33.73,
-      "bis": 36.42
+      "von": 35.47,
+      "bis": 38.14
     },
     {
       "audio": 0,
       "sprecher": "rayan",
       "text": "Oui, mais dans le sac, ce sont mes lunettes de soleil.",
-      "von": 36.87,
-      "bis": 40.11
+      "von": 38.84,
+      "bis": 42.08
     },
     {
       "audio": 0,
       "sprecher": "roussel",
       "text": "Bon. Ici, j’ai trois sacs noirs. Regarde. C’est le grand sac, là ?",
-      "von": 40.56,
-      "bis": 45.86
+      "von": 42.78,
+      "bis": 48.22
     },
     {
       "audio": 0,
       "sprecher": "rayan",
       "text": "Non, mon sac est petit.",
-      "von": 46.31,
-      "bis": 48.51
+      "von": 48.92,
+      "bis": 51.12
     },
     {
       "audio": 0,
       "sprecher": "roussel",
       "text": "Et le petit sac, là, avec le masque de chat ?",
-      "von": 48.96,
-      "bis": 51.96
+      "von": 51.82,
+      "bis": 54.79
     },
     {
       "audio": 0,
       "sprecher": "rayan",
       "text": "Oui ! C’est mon sac ! Merci, madame !",
-      "von": 52.41,
-      "bis": 56.37
+      "von": 55.49,
+      "bis": 59.45
     },
     {
       "audio": 0,
       "sprecher": "roussel",
       "text": "Regarde d’abord dans le sac. Tes affaires sont là ?",
-      "von": 56.82,
-      "bis": 59.77
+      "von": 60.15,
+      "bis": 63.09
     },
     {
       "audio": 0,
       "sprecher": "rayan",
       "text": "Les livres… le pull… le carnet… Oh non, mes lunettes de soleil ne sont pas là !",
-      "von": 60.22,
-      "bis": 67.86
+      "von": 63.79,
+      "bis": 71.43
     },
     {
       "audio": 0,
       "sprecher": "roussel",
       "text": "Pas de problème. Écoute l’annonce à la récré. Tes lunettes sont peut-être au bureau !",
-      "von": 68.31,
-      "bis": 72.79
+      "von": 72.13,
+      "bis": 76.68
     },
     {
       "audio": 1,
       "sprecher": "roussel",
       "text": "Attention, s’il vous plaît. Ici madame Roussel, de la vie scolaire. Au bureau, il y a beaucoup d’objets.",
       "von": 0.6,
-      "bis": 6.89
+      "bis": 6.9
     },
     {
       "audio": 1,
       "sprecher": "roussel",
       "text": "Au gymnase, il y a une veste rouge et des chaussures de sport, taille trente-huit.",
-      "von": 7.19,
-      "bis": 11.64
+      "von": 7.35,
+      "bis": 11.93
     },
     {
       "audio": 1,
       "sprecher": "roussel",
       "text": "À la cantine, il y a un portable bleu. Dans la salle quatorze, il y a des lunettes de soleil. Et dans la cour, il y a une casquette verte.",
-      "von": 11.94,
-      "bis": 19.75
+      "von": 12.38,
+      "bis": 20.35
     },
     {
       "audio": 1,
       "sprecher": "roussel",
       "text": "Vous pouvez chercher vos affaires au bureau, à la récré ou à midi. C’est du lundi au vendredi.",
-      "von": 20.05,
-      "bis": 25.25
+      "von": 20.8,
+      "bis": 25.89
     },
     {
       "audio": 1,
       "sprecher": "roussel",
       "text": "Et le vendredi soir, nous donnons les vêtements à la Croix-Rouge. Merci !",
-      "von": 25.55,
-      "bis": 29.57
+      "von": 26.34,
+      "bis": 30.35
     },
     {
       "audio": 1,
       "sprecher": "rayan",
       "text": "Des lunettes de soleil dans la salle quatorze ? C’est ma salle d’anglais ! Ce sont mes lunettes !",
-      "von": 30.02,
-      "bis": 35.82
+      "von": 31.05,
+      "bis": 36.85
     }
   ],
   "items": [
@@ -224,8 +224,8 @@
         1
       ],
       "stelle": [
-        2.95,
-        8.03
+        3.26,
+        8.34
       ]
     },
     {
@@ -242,8 +242,8 @@
         3
       ],
       "stelle": [
-        10.2,
-        15.92
+        11.04,
+        16.76
       ]
     },
     {
@@ -260,8 +260,8 @@
         5
       ],
       "stelle": [
-        20.06,
-        24.82
+        21.3,
+        26.06
       ]
     },
     {
@@ -271,27 +271,27 @@
       "optionen": [
         "un nom.",
         "un masque de chat.",
-        "une photo."
+        "une photo de foot."
       ],
       "loesung": 1,
       "zeilen": [
         5
       ],
       "stelle": [
-        20.06,
-        24.82
+        21.3,
+        26.06
       ]
     },
     {
       "id": "i5",
       "typ": "qcm_multi",
-      "frage": "Qu’est-ce qu’il y a dans le sac ? Cochez les bonnes réponses.",
+      "frage": "Qu’est-ce qu’il y a dans le sac ? Cochez les trois bonnes réponses.",
       "optionen": [
         "des livres",
         "un pull gris",
-        "un portable",
-        "le carnet de correspondance",
-        "une veste"
+        "un portable bleu",
+        "son carnet",
+        "une veste rouge"
       ],
       "loesung": [
         0,
@@ -302,8 +302,8 @@
         7
       ],
       "stelle": [
-        27.48,
-        33.28
+        28.97,
+        34.77
       ]
     },
     {
@@ -315,8 +315,8 @@
         8
       ],
       "stelle": [
-        33.73,
-        36.42
+        35.47,
+        38.14
       ]
     },
     {
@@ -328,8 +328,8 @@
         15
       ],
       "stelle": [
-        60.22,
-        67.86
+        63.79,
+        71.43
       ]
     },
     {
@@ -354,8 +354,8 @@
         18
       ],
       "stelle": [
-        7.19,
-        11.64
+        7.35,
+        11.93
       ]
     },
     {
@@ -371,8 +371,8 @@
         18
       ],
       "stelle": [
-        7.19,
-        11.64
+        7.35,
+        11.93
       ]
     },
     {
@@ -391,8 +391,8 @@
         19
       ],
       "stelle": [
-        11.94,
-        19.75
+        12.38,
+        20.35
       ]
     },
     {
@@ -409,8 +409,8 @@
         20
       ],
       "stelle": [
-        20.05,
-        25.25
+        20.8,
+        25.89
       ]
     },
     {
@@ -427,8 +427,8 @@
         21
       ],
       "stelle": [
-        25.55,
-        29.57
+        26.34,
+        30.35
       ]
     }
   ]

@@ -15,7 +15,26 @@ interface Props {
   abschnitt?: string
 }
 
-const URTEIL_TEXT = { richtig: 'Richtig', fast: 'Fast richtig', falsch: 'Leider falsch', leer: 'Keine Antwort' }
+const URTEIL_TEXT = {
+  richtig: 'Richtig',
+  schreibweise: 'Richtig verstanden – achte auf die Schreibweise',
+  fast: 'Fast richtig',
+  falsch: 'Leider falsch',
+  leer: 'Keine Antwort',
+}
+
+/** Stabile Mischung je Item (gleiche Reihenfolge bei jedem Öffnen), damit die Lösung nicht an ihrer Position erkennbar ist. */
+export function reihenfolge(schluessel: string, n: number): number[] {
+  let h = 2166136261
+  for (let i = 0; i < schluessel.length; i++) h = Math.imul(h ^ schluessel.charCodeAt(i), 16777619)
+  const r = Array.from({ length: n }, (_, i) => i)
+  for (let i = n - 1; i > 0; i--) {
+    h = Math.imul(h ^ (h >>> 15), 2246822507) >>> 0
+    const j = h % (i + 1)
+    ;[r[i], r[j]] = [r[j], r[i]]
+  }
+  return r
+}
 
 function Luecke({ satz, fuellung }: { satz: string; fuellung: React.ReactNode }) {
   const [vor, nach] = satz.split('___')
@@ -61,9 +80,9 @@ export function ItemAnsicht({ aufgabe, item, nr, antwort, setze, ergebnis, gespe
       inhalt = (
         <>
           <p className="frage">{it.frage}</p>
-          {multi && <p className="hinweis">Mehrere Antworten möglich</p>}
+          {multi && <p className="hinweis">Plusieurs réponses possibles</p>}
           <div className={it.bilder ? 'optionen bilder' : 'optionen'} role={multi ? 'group' : 'radiogroup'}>
-            {it.optionen.map((o, k) => (
+            {reihenfolge(aufgabe.id + item.id, it.optionen.length).map((k, pos) => [it.optionen[k], k, pos] as const).map(([o, k, pos]) => (
               <button
                 key={k}
                 type="button"
@@ -74,7 +93,7 @@ export function ItemAnsicht({ aufgabe, item, nr, antwort, setze, ergebnis, gespe
                   setze(multi ? (gew.includes(k) ? gew.filter((x) => x !== k) : [...gew, k].sort()) : k)
                 }
               >
-                <span className="marke">{multi ? (gew.includes(k) ? '☑' : '☐') : String.fromCharCode(65 + k)}</span>
+                <span className="marke">{multi ? (gew.includes(k) ? '☑' : '☐') : String.fromCharCode(65 + pos)}</span>
                 <OptionInhalt text={o} bild={it.bilder?.[k]} />
               </button>
             ))}
@@ -127,7 +146,7 @@ export function ItemAnsicht({ aufgabe, item, nr, antwort, setze, ergebnis, gespe
         <>
           <Luecke satz={it.satz} fuellung={gew ?? '…'} />
           <div className={it.bilder ? 'optionen bilder' : 'optionen reihe'}>
-            {it.optionen.map((o, k) => (
+            {reihenfolge(aufgabe.id + item.id, it.optionen.length).map((k) => [it.optionen[k], k] as const).map(([o, k]) => (
               <button key={k} type="button" disabled={aus} aria-pressed={antwort === k}
                 className={klasse(it.loesung === k, antwort === k)} onClick={() => setze(k)}>
                 <OptionInhalt text={o} bild={it.bilder?.[k]} />

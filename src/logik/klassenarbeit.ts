@@ -1,7 +1,8 @@
 /**
  * Ablauf im Modus «Wie in der Klassenarbeit»:
- * Lesezeit → 1. Durchgang → Pause → 2. Durchgang → fertig (Audio gesperrt).
- * Kein Anhalten, kein Spulen. Ein Durchgang spielt alle Tracks der Aufgabe nacheinander.
+ * Lesezeit → Dokument 1 hören → Pause → Dokument 1 noch einmal → Pause → Dokument 2 … → fertig (Audio gesperrt).
+ * Wie im DELF und im Lehrwerk wird jedes Dokument zweimal gehört, bevor das nächste kommt.
+ * Kein Anhalten, kein Spulen.
  *
  * Reiner Reducer: Die Oberfläche meldet Zeit und Track-Ende, der Zustand sagt,
  * ob Audio laufen darf. So ist die Logik ohne Browser testbar.
@@ -18,7 +19,8 @@ export type KaZustand =
   | { phase: 'bereit' }
   | { phase: 'lesezeit'; restMs: number }
   | { phase: 'hoeren'; durchgang: number; track: number }
-  | { phase: 'pause'; nachDurchgang: number; restMs: number }
+  /** Pause vor dem nächsten Hören (gleiches Dokument noch einmal oder nächstes Dokument) */
+  | { phase: 'pause'; durchgang: number; track: number; restMs: number }
   | { phase: 'fertig' }
 
 export type KaEreignis =
@@ -35,14 +37,19 @@ export type KaEreignis =
 
 export const KA_START: KaZustand = { phase: 'bereit' }
 
-function durchgangBeginnen(durchgang: number): KaZustand {
-  return { phase: 'hoeren', durchgang, track: 0 }
+function hoeren(durchgang: number, track: number): KaZustand {
+  return { phase: 'hoeren', durchgang, track }
 }
 
-function nachDurchgang(durchgang: number, e: KaEinstellungen): KaZustand {
-  if (durchgang >= e.durchgaenge) return { phase: 'fertig' }
-  if (e.pause_s <= 0) return durchgangBeginnen(durchgang + 1)
-  return { phase: 'pause', nachDurchgang: durchgang, restMs: e.pause_s * 1000 }
+/** Nach einem Hören: dasselbe Dokument noch einmal, sonst das nächste; dazwischen die Pause. */
+function nachHoeren(durchgang: number, track: number, e: KaEinstellungen): KaZustand {
+  const naechstes =
+    durchgang < e.durchgaenge ? { durchgang: durchgang + 1, track }
+      : track + 1 < e.anzahlTracks ? { durchgang: 1, track: track + 1 }
+        : null
+  if (!naechstes) return { phase: 'fertig' }
+  if (e.pause_s <= 0) return hoeren(naechstes.durchgang, naechstes.track)
+  return { phase: 'pause', ...naechstes, restMs: e.pause_s * 1000 }
 }
 
 export function kaSchritt(z: KaZustand, ev: KaEreignis, e: KaEinstellungen): KaZustand {
@@ -51,21 +58,20 @@ export function kaSchritt(z: KaZustand, ev: KaEreignis, e: KaEinstellungen): KaZ
   switch (z.phase) {
     case 'bereit':
       if (ev.typ !== 'start') return z
-      return e.lesezeit_s > 0 ? { phase: 'lesezeit', restMs: e.lesezeit_s * 1000 } : durchgangBeginnen(1)
+      return e.lesezeit_s > 0 ? { phase: 'lesezeit', restMs: e.lesezeit_s * 1000 } : hoeren(1, 0)
 
     case 'lesezeit':
-      if (ev.typ === 'lesenFertig') return durchgangBeginnen(1)
+      if (ev.typ === 'lesenFertig') return hoeren(1, 0)
       if (ev.typ !== 'zeit') return z
-      return z.restMs - ev.ms > 0 ? { ...z, restMs: z.restMs - ev.ms } : durchgangBeginnen(1)
+      return z.restMs - ev.ms > 0 ? { ...z, restMs: z.restMs - ev.ms } : hoeren(1, 0)
 
     case 'hoeren':
       if (ev.typ !== 'trackEnde') return z
-      if (z.track + 1 < e.anzahlTracks) return { ...z, track: z.track + 1 }
-      return nachDurchgang(z.durchgang, e)
+      return nachHoeren(z.durchgang, z.track, e)
 
     case 'pause':
       if (ev.typ !== 'zeit') return z
-      return z.restMs - ev.ms > 0 ? { ...z, restMs: z.restMs - ev.ms } : durchgangBeginnen(z.nachDurchgang + 1)
+      return z.restMs - ev.ms > 0 ? { ...z, restMs: z.restMs - ev.ms } : hoeren(z.durchgang, z.track)
 
     case 'fertig':
       return z

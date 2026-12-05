@@ -37,147 +37,147 @@
       "sprecher": "lea",
       "text": "Malo ! Attends ! On doit parler.",
       "von": 0.6,
-      "bis": 3.22
+      "bis": 3.14
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Salut, Léa. Qu’est-ce qu’il y a ? Tu as l’air énervée.",
-      "von": 3.67,
-      "bis": 8.35
+      "von": 3.84,
+      "bis": 8.52
     },
     {
       "audio": 0,
       "sprecher": "lea",
       "text": "Énervée ? Je suis furieuse ! Ce matin, Hugo m’a demandé si c’est vrai que je veux quitter l’équipe de basket. Comment est-ce qu’il sait ça ?",
-      "von": 8.8,
-      "bis": 16.54
+      "von": 9.22,
+      "bis": 17.09
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Euh… je ne sais pas…",
-      "von": 16.99,
-      "bis": 19.43
+      "von": 17.79,
+      "bis": 20.23
     },
     {
       "audio": 0,
       "sprecher": "lea",
       "text": "Malo ! Je t’ai raconté ça samedi. Seulement à toi ! Et je t’ai dit : c’est un secret.",
-      "von": 19.88,
-      "bis": 25.69
+      "von": 20.93,
+      "bis": 26.66
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Bon, d’accord. J’ai parlé de ça à Hugo. Mais juste à lui ! Il est dans l’équipe, et je pensais qu’il pouvait t’aider.",
-      "von": 26.14,
-      "bis": 34.1
+      "von": 27.36,
+      "bis": 35.32
     },
     {
       "audio": 0,
       "sprecher": "lea",
       "text": "M’aider ? Maintenant, toute l’équipe le sait ! Et l’entraîneuse aussi. Elle veut me voir demain, après l’entraînement. Moi, je voulais d’abord parler de ça à mes parents.",
-      "von": 34.55,
-      "bis": 43.95
+      "von": 36.02,
+      "bis": 45.09
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Je suis désolé, Léa. Je ne voulais pas te faire de mal.",
-      "von": 44.4,
-      "bis": 48.76
+      "von": 45.79,
+      "bis": 50.15
     },
     {
       "audio": 0,
       "sprecher": "lea",
       "text": "Tu dis toujours ça. La semaine dernière, tu as oublié notre rendez-vous au cinéma. Et maintenant, ça. Tu sais quoi ? Je n’ai plus envie de te parler. Laisse-moi !",
-      "von": 49.21,
-      "bis": 59.38
+      "von": 50.85,
+      "bis": 60.95
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Léa, attends ! … Léa !",
-      "von": 59.83,
-      "bis": 61.71
+      "von": 61.65,
+      "bis": 63.53
     },
     {
       "audio": 1,
       "sprecher": "lea",
       "text": "Allô ?",
       "von": 0.6,
-      "bis": 1.33
+      "bis": 1.37
     },
     {
       "audio": 1,
       "sprecher": "malo",
       "text": "Léa ? C’est Malo. S’il te plaît, attends !",
-      "von": 1.78,
-      "bis": 4.86
+      "von": 2.07,
+      "bis": 5.15
     },
     {
       "audio": 1,
       "sprecher": "lea",
       "text": "… Bon. Je t’écoute. Deux minutes.",
-      "von": 5.31,
-      "bis": 7.9
+      "von": 5.85,
+      "bis": 8.42
     },
     {
       "audio": 1,
       "sprecher": "malo",
       "text": "J’ai beaucoup réfléchi. Tu as raison : c’était ton secret, pas mon secret. Je n’avais pas le droit de parler de ça. Pardon.",
-      "von": 8.35,
-      "bis": 16.47
+      "von": 9.12,
+      "bis": 17.24
     },
     {
       "audio": 1,
       "sprecher": "lea",
       "text": "Merci de le dire. Mais pourquoi est-ce que tu as fait ça ?",
-      "von": 16.92,
-      "bis": 20.16
+      "von": 17.94,
+      "bis": 21.23
     },
     {
       "audio": 1,
       "sprecher": "malo",
       "text": "Hugo m’a dit que tu avais l’air triste à l’entraînement. Je voulais t’aider. C’était nul, je sais.",
-      "von": 20.61,
-      "bis": 26.33
+      "von": 21.93,
+      "bis": 27.65
     },
     {
       "audio": 1,
       "sprecher": "lea",
       "text": "En fait, j’ai parlé à mes parents ce soir. Ils disent que c’est ma décision. J’arrête le basket après le grand match de décembre. Je veux faire du théâtre.",
-      "von": 26.78,
-      "bis": 35.64
+      "von": 28.35,
+      "bis": 37.18
     },
     {
       "audio": 1,
       "sprecher": "malo",
       "text": "Du théâtre ? Super ! Tu vas être géniale. Écoute, pour dire pardon, je t’invite au cinéma samedi. Et cette fois, je n’oublie pas : je mets trois alarmes sur mon portable !",
-      "von": 36.09,
-      "bis": 47.33
+      "von": 37.88,
+      "bis": 49.12
     },
     {
       "audio": 1,
       "sprecher": "lea",
       "text": "Trois alarmes ? D’accord. Mais je choisis le film !",
-      "von": 47.78,
-      "bis": 51.3
+      "von": 49.82,
+      "bis": 53.35
     },
     {
       "audio": 1,
       "sprecher": "malo",
       "text": "D’accord. Et Léa… je ne répète plus jamais rien. Plus jamais !",
-      "von": 51.75,
-      "bis": 56.91
+      "von": 54.05,
+      "bis": 59.21
     },
     {
       "audio": 1,
       "sprecher": "lea",
       "text": "J’espère bien ! Bon, à demain, Malo.",
-      "von": 57.36,
-      "bis": 59.98
+      "von": 59.91,
+      "bis": 62.54
     }
   ],
   "items": [
@@ -198,8 +198,8 @@
         5
       ],
       "stelle": [
-        8.8,
-        34.1
+        9.22,
+        35.32
       ]
     },
     {
@@ -208,8 +208,8 @@
       "frage": "Quel est le secret de Léa ?",
       "optionen": [
         "Elle est amoureuse d’Hugo.",
-        "Elle veut quitter l’équipe de basket.",
-        "Elle va déménager.",
+        "Elle veut arrêter le basket.",
+        "Elle va bientôt déménager.",
         "Elle a eu une mauvaise note."
       ],
       "loesung": 1,
@@ -217,8 +217,8 @@
         2
       ],
       "stelle": [
-        8.8,
-        16.54
+        9.22,
+        17.09
       ]
     },
     {
@@ -230,8 +230,8 @@
         4
       ],
       "stelle": [
-        19.88,
-        25.69
+        20.93,
+        26.66
       ]
     },
     {
@@ -247,8 +247,8 @@
         5
       ],
       "stelle": [
-        26.14,
-        34.1
+        27.36,
+        35.32
       ]
     },
     {
@@ -269,8 +269,8 @@
         6
       ],
       "stelle": [
-        34.55,
-        43.95
+        36.02,
+        45.09
       ]
     },
     {
@@ -282,8 +282,8 @@
         8
       ],
       "stelle": [
-        49.21,
-        59.38
+        50.85,
+        60.95
       ]
     },
     {
@@ -292,30 +292,30 @@
       "abschnitt": "Document 2 : Au téléphone, le soir",
       "frage": "Au début, au téléphone, Léa …",
       "optionen": [
-        "ne veut pas parler.",
-        "accepte d’écouter Malo.",
-        "est très contente."
+        "ne veut pas parler à Malo.",
+        "donne deux minutes à Malo.",
+        "invite Malo au cinéma."
       ],
       "loesung": 1,
       "zeilen": [
         12
       ],
       "stelle": [
-        5.31,
-        7.9
+        5.85,
+        8.42
       ]
     },
     {
       "id": "i8",
       "typ": "vrai_faux",
-      "aussage": "Malo pense que Léa a raison.",
-      "loesung": "vrai",
+      "aussage": "Malo pense qu’il n’a rien fait de mal.",
+      "loesung": "faux",
       "zeilen": [
         13
       ],
       "stelle": [
-        8.35,
-        16.47
+        9.12,
+        17.24
       ]
     },
     {
@@ -323,17 +323,17 @@
       "typ": "qcm",
       "frage": "Pourquoi est-ce que Malo a parlé à Hugo ?",
       "optionen": [
-        "Il voulait aider Léa.",
-        "Il voulait se moquer de Léa.",
-        "Hugo lui a posé beaucoup de questions."
+        "Hugo a dit que Léa était triste.",
+        "Hugo voulait aussi quitter l’équipe.",
+        "Il voulait se moquer de Léa."
       ],
       "loesung": 0,
       "zeilen": [
         15
       ],
       "stelle": [
-        20.61,
-        26.33
+        21.93,
+        27.65
       ]
     },
     {
@@ -347,8 +347,8 @@
         16
       ],
       "stelle": [
-        26.78,
-        35.64
+        28.35,
+        37.18
       ]
     },
     {
@@ -364,8 +364,8 @@
         16
       ],
       "stelle": [
-        26.78,
-        35.64
+        28.35,
+        37.18
       ]
     },
     {
@@ -376,8 +376,8 @@
         "Il invite Léa au cinéma.",
         "Il met des alarmes sur son portable.",
         "Il ne répète plus de secrets.",
-        "Il choisit le film.",
-        "Il arrête le basket."
+        "Il choisit le film de samedi.",
+        "Il arrête le basket avec Léa."
       ],
       "loesung": [
         0,
@@ -389,8 +389,8 @@
         19
       ],
       "stelle": [
-        36.09,
-        56.91
+        37.88,
+        59.21
       ]
     }
   ]

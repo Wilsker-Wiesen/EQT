@@ -43,70 +43,70 @@
       "sprecher": "julie",
       "text": "Oh, c’est cool, ici ! Il y a un ordinateur, une télé… et une guitare !",
       "von": 0.6,
-      "bis": 4.94
+      "bis": 4.92
     },
     {
       "audio": 0,
       "sprecher": "sami",
-      "text": "Oui, et voilà Caramel, le lapin.",
-      "von": 5.39,
-      "bis": 8.63
+      "text": "Oui, et voilà Noisette, le lapin.",
+      "von": 5.62,
+      "bis": 8.94
     },
     {
       "audio": 0,
       "sprecher": "julie",
       "text": "Il est super ! Et là, avec le casque, tu écoutes quoi ?",
-      "von": 9.08,
-      "bis": 12.96
+      "von": 9.64,
+      "bis": 13.52
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "Le rap ! J’adore le rap ! Et toi, tu aimes le rap ?",
-      "von": 13.41,
-      "bis": 18.01
+      "von": 14.22,
+      "bis": 18.82
     },
     {
       "audio": 0,
       "sprecher": "julie",
       "text": "Le rap ? Euh… Moi, j’écoute la musique classique. Et la pop, aussi.",
-      "von": 18.46,
-      "bis": 22.94
+      "von": 19.52,
+      "bis": 24.18
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "La musique classique ? Ah bon ? Alors… on joue ensemble ? Un jeu vidéo ?",
-      "von": 23.39,
-      "bis": 28.71
+      "von": 24.88,
+      "bis": 30.2
     },
     {
       "audio": 0,
       "sprecher": "julie",
       "text": "Les jeux vidéo ? Je déteste ça ! Moi, j’aime les livres et les BD.",
-      "von": 29.16,
-      "bis": 34.34
+      "von": 30.9,
+      "bis": 36.05
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "D’accord, d’accord… Alors, on regarde la télé ?",
-      "von": 34.79,
-      "bis": 39.07
+      "von": 36.75,
+      "bis": 41.03
     },
     {
       "audio": 0,
       "sprecher": "julie",
-      "text": "La télé ? Pourquoi pas… Mais regarde, Caramel cherche quelque chose !",
-      "von": 39.52,
-      "bis": 43.69
+      "text": "La télé ? Pourquoi pas… Mais regarde, Noisette cherche quelque chose !",
+      "von": 41.73,
+      "bis": 45.69
     },
     {
       "audio": 0,
       "sprecher": "sami",
-      "text": "Ah, Caramel ! Il cherche, il cherche… là, dans le sac !",
-      "von": 44.14,
-      "bis": 50.02
+      "text": "Ah, Noisette ! Il cherche, il cherche… là, dans le sac !",
+      "von": 46.39,
+      "bis": 52.27
     },
     {
       "audio": 1,
@@ -119,64 +119,64 @@
       "audio": 1,
       "sprecher": "sami",
       "text": "Salut, Adam ! Ça va ?",
-      "von": 3.97,
-      "bis": 6.25
+      "von": 4.22,
+      "bis": 6.5
     },
     {
       "audio": 1,
       "sprecher": "adam",
       "text": "Oui, ça va. Alors, il y a un match de foot dans le parc, avec les copains. Tu arrives ?",
-      "von": 6.7,
-      "bis": 12.1
+      "von": 7.2,
+      "bis": 12.6
     },
     {
       "audio": 1,
       "sprecher": "sami",
       "text": "Euh… Je suis avec Julie. Julie, tu aimes le foot ?",
-      "von": 12.55,
-      "bis": 17.31
+      "von": 13.3,
+      "bis": 18.06
     },
     {
       "audio": 1,
       "sprecher": "julie",
       "text": "Le foot ? Oui, j’adore le foot ! Allez, on arrive !",
-      "von": 17.76,
-      "bis": 21.88
+      "von": 18.76,
+      "bis": 23.08
     },
     {
       "audio": 1,
       "sprecher": "adam",
       "text": "Super ! Et Sami, le ballon, s’il te plaît ! Il est dans la chambre.",
-      "von": 22.33,
-      "bis": 27.81
+      "von": 23.78,
+      "bis": 29.26
     },
     {
       "audio": 1,
       "sprecher": "sami",
       "text": "Le ballon… Il est où ? Ah, voilà ! D’accord, Adam !",
-      "von": 28.26,
-      "bis": 32.94
+      "von": 29.96,
+      "bis": 34.64
     },
     {
       "audio": 1,
       "sprecher": "sami",
       "text": "Euh… Julie, on arrive comment ? À vélo ?",
-      "von": 33.24,
-      "bis": 37.68
+      "von": 35.09,
+      "bis": 39.53
     },
     {
       "audio": 1,
       "sprecher": "julie",
       "text": "Non ! Regarde, il y a les rollers, là ! Allez, on arrive en roller !",
-      "von": 38.13,
-      "bis": 43.26
+      "von": 40.23,
+      "bis": 45.41
     },
     {
       "audio": 1,
       "sprecher": "adam",
       "text": "Cool ! Alors, à plus ! Et Sami… le ballon !",
-      "von": 43.71,
-      "bis": 48.79
+      "von": 46.11,
+      "bis": 51.19
     }
   ],
   "items": [
@@ -207,13 +207,13 @@
       ],
       "stelle": [
         0.6,
-        4.94
+        4.92
       ]
     },
     {
       "id": "i2",
       "typ": "qcm",
-      "frage": "Caramel, c’est …",
+      "frage": "Noisette, c’est …",
       "optionen": [
         "un chat.",
         "un lapin.",
@@ -229,8 +229,8 @@
         1
       ],
       "stelle": [
-        5.39,
-        8.63
+        5.62,
+        8.94
       ]
     },
     {
@@ -244,8 +244,8 @@
         2
       ],
       "stelle": [
-        9.08,
-        12.96
+        9.64,
+        13.52
       ]
     },
     {
@@ -262,8 +262,8 @@
         3
       ],
       "stelle": [
-        13.41,
-        18.01
+        14.22,
+        18.82
       ]
     },
     {
@@ -284,21 +284,8 @@
         4
       ],
       "stelle": [
-        18.46,
-        22.94
-      ]
-    },
-    {
-      "id": "i6",
-      "typ": "vrai_faux",
-      "aussage": "Julie adore les jeux vidéo.",
-      "loesung": "faux",
-      "zeilen": [
-        6
-      ],
-      "stelle": [
-        29.16,
-        34.34
+        19.52,
+        24.18
       ]
     },
     {
@@ -315,23 +302,10 @@
         12
       ],
       "stelle": [
-        6.7,
-        12.1
+        7.2,
+        12.6
       ],
       "abschnitt": "Document 2 : Adam"
-    },
-    {
-      "id": "i9",
-      "typ": "vrai_faux",
-      "aussage": "Julie aime le foot.",
-      "loesung": "vrai",
-      "zeilen": [
-        14
-      ],
-      "stelle": [
-        17.76,
-        21.88
-      ]
     },
     {
       "id": "i10",
@@ -345,8 +319,8 @@
         16
       ],
       "stelle": [
-        22.33,
-        32.94
+        23.78,
+        34.64
       ]
     },
     {
@@ -368,8 +342,8 @@
         18
       ],
       "stelle": [
-        38.13,
-        43.26
+        40.23,
+        45.41
       ]
     }
   ]
