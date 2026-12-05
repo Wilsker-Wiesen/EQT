@@ -1,0 +1,340 @@
+{
+  "id": "b2-u5-classe-de-decouvertes",
+  "lernjahr": 2,
+  "einheit": "u5",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Une semaine en classe de découvertes",
+  "situation": "La classe de Noé passe une semaine dans un centre de vacances au bord de la mer, près de Saint-Malo. Le premier soir, Clémence, qui travaille au centre, présente le programme. Puis Noé appelle sa mère.",
+  "consigne": "Écoutez les deux documents. Répondez aux questions.",
+  "audio": [
+    {
+      "pfad": "audio/band-2/b2-u5-classe-de-decouvertes-1.mp3",
+      "titel": "Document 1 : Le programme de la semaine"
+    },
+    {
+      "pfad": "audio/band-2/b2-u5-classe-de-decouvertes-2.mp3",
+      "titel": "Document 2 : Noé appelle sa mère"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "noe",
+      "name": "Noé",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "anim",
+      "name": "Clémence",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "maman",
+      "name": "La mère de Noé",
+      "stimme": "fr_FR-siwis-medium"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Bonsoir tout le monde, et bienvenue au centre ! Je suis Clémence, et je suis avec vous toute la semaine. D’abord, quelques informations : le petit-déjeuner est à huit heures, et le soir, à dix heures, tout le monde est dans sa chambre.",
+      "von": 0.6,
+      "bis": 13.96
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Maintenant, le programme. Demain, lundi, on va à Saint-Malo. On visite la ville à pied, et on va voir la mer et les îles.",
+      "von": 14.26,
+      "bis": 22.06
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Mardi, c’est la journée sport : le matin, char à voile, et l’après-midi, kayak. Attention : pour le kayak, il faut savoir nager. Qui ne sait pas nager ? Personne ? Parfait !",
+      "von": 22.36,
+      "bis": 33.14
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Mercredi matin, la marée est très basse. Alors, on fait de la pêche à pied avec un pêcheur du village. Il va vous montrer les animaux et les plantes de la mer. L’après-midi, vous êtes libres.",
+      "von": 33.44,
+      "bis": 44.43
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Jeudi, on prend le bateau pour aller sur une île. Et vendredi soir, c’est la grande fête, avec des galettes et de la musique bretonne !",
+      "von": 44.73,
+      "bis": 51.91
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Une dernière chose : les portables. Vous pouvez appeler vos parents le soir, entre sept et huit heures. Après, je les ramasse !",
+      "von": 52.21,
+      "bis": 59.81
+    },
+    {
+      "audio": 1,
+      "sprecher": "maman",
+      "text": "Allô, Noé ? Alors, ça va ? Et le voyage en car ?",
+      "von": 0.6,
+      "bis": 4.35
+    },
+    {
+      "audio": 1,
+      "sprecher": "noe",
+      "text": "Ça va. Mais il a été très long : sept heures ! Et Lucas a été malade dans le car.",
+      "von": 4.8,
+      "bis": 11.32
+    },
+    {
+      "audio": 1,
+      "sprecher": "maman",
+      "text": "Oh non ! Et ta chambre, elle est comment ?",
+      "von": 11.77,
+      "bis": 14.52
+    },
+    {
+      "audio": 1,
+      "sprecher": "noe",
+      "text": "Elle est petite, mais on voit la mer. Je suis avec Hugo et Sacha. Ils sont sympas.",
+      "von": 14.97,
+      "bis": 21.01
+    },
+    {
+      "audio": 1,
+      "sprecher": "maman",
+      "text": "Et le programme ?",
+      "von": 21.46,
+      "bis": 22.66
+    },
+    {
+      "audio": 1,
+      "sprecher": "noe",
+      "text": "Il est génial ! Mardi, on fait du char à voile et du kayak. Mais mercredi, on va faire de la pêche à pied, et ça, je ne sais pas… J’ai un peu peur des animaux de la mer !",
+      "von": 23.11,
+      "bis": 34.27
+    },
+    {
+      "audio": 1,
+      "sprecher": "maman",
+      "text": "Tu vas voir, ça va être sympa. Et vendredi ?",
+      "von": 34.72,
+      "bis": 38.0
+    },
+    {
+      "audio": 1,
+      "sprecher": "noe",
+      "text": "Vendredi, il y a une fête. Maman, tu peux m’aider ? J’ai oublié mon pull bleu à la maison, et il fait froid le soir. Tu peux l’envoyer ici ?",
+      "von": 38.45,
+      "bis": 47.85
+    },
+    {
+      "audio": 1,
+      "sprecher": "maman",
+      "text": "Ton pull ? Mais vous rentrez samedi ! Prends le pull de Hugo ! Bon, il est presque huit heures. Bisous, mon chéri !",
+      "von": 48.3,
+      "bis": 55.06
+    }
+  ],
+  "items": [
+    {
+      "id": "g1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : Le programme de la semaine",
+      "frage": "Le soir, les élèves doivent être dans leur chambre à …",
+      "optionen": [
+        "huit heures.",
+        "neuf heures.",
+        "dix heures."
+      ],
+      "loesung": 2,
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        13.96
+      ]
+    },
+    {
+      "id": "g2",
+      "typ": "qcm",
+      "frage": "Lundi, la classe va …",
+      "optionen": [
+        "sur une île.",
+        "à Saint-Malo.",
+        "à la plage."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        14.26,
+        22.06
+      ]
+    },
+    {
+      "id": "g3",
+      "typ": "qcm",
+      "frage": "Mardi, qu’est-ce que les élèves font ?",
+      "optionen": [
+        "du char à voile et du kayak",
+        "du surf et de la voile",
+        "de la pêche à pied et du vélo"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        22.36,
+        33.14
+      ]
+    },
+    {
+      "id": "g4",
+      "typ": "vrai_faux",
+      "aussage": "Pour faire du kayak, il faut savoir nager.",
+      "loesung": "vrai",
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        22.36,
+        33.14
+      ]
+    },
+    {
+      "id": "g5",
+      "typ": "stichwort",
+      "frage": "Mercredi matin, avec qui est-ce que les élèves font de la pêche à pied ?",
+      "loesungen": [
+        "avec un pêcheur",
+        "un pêcheur",
+        "un pecheur",
+        "avec un pêcheur du village",
+        "un pêcheur du village"
+      ],
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        33.44,
+        44.43
+      ]
+    },
+    {
+      "id": "g6",
+      "typ": "qcm",
+      "frage": "Quand est-ce que les élèves peuvent appeler leurs parents ?",
+      "optionen": [
+        "le matin, après le petit-déjeuner",
+        "à midi",
+        "le soir, entre sept et huit heures"
+      ],
+      "loesung": 2,
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        52.21,
+        59.81
+      ]
+    },
+    {
+      "id": "g7",
+      "typ": "stichwort",
+      "abschnitt": "Document 2 : Noé appelle sa mère",
+      "frage": "Le voyage en car : combien d’heures ?",
+      "loesungen": [
+        "7",
+        "sept",
+        "7 heures",
+        "sept heures"
+      ],
+      "art": "zahl",
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        4.8,
+        11.32
+      ]
+    },
+    {
+      "id": "g8",
+      "typ": "qcm",
+      "frage": "De la chambre de Noé, on voit …",
+      "optionen": [
+        "la mer.",
+        "la forêt.",
+        "le port."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        14.97,
+        21.01
+      ]
+    },
+    {
+      "id": "g9",
+      "typ": "vrai_faux",
+      "aussage": "Noé a très envie de faire de la pêche à pied.",
+      "loesung": "faux",
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        23.11,
+        34.27
+      ]
+    },
+    {
+      "id": "g10",
+      "typ": "qcm",
+      "frage": "Qu’est-ce que Noé a oublié à la maison ?",
+      "optionen": [
+        "sa veste",
+        "son pull",
+        "son portable"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        13
+      ],
+      "stelle": [
+        38.45,
+        47.85
+      ]
+    },
+    {
+      "id": "g11",
+      "typ": "qcm",
+      "frage": "Qu’est-ce que la mère de Noé répond ?",
+      "optionen": [
+        "Elle va envoyer le pull demain.",
+        "Noé peut prendre le pull de Hugo.",
+        "Noé peut acheter un pull à Saint-Malo."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        14
+      ],
+      "stelle": [
+        48.3,
+        55.06
+      ]
+    }
+  ]
+}

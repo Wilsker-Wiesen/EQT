@@ -1,0 +1,210 @@
+{
+  "id": "b2-u5-stichwort",
+  "lernjahr": 2,
+  "einheit": "u5",
+  "niveau": "A2",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "stichwort",
+  "titel": "La météo de la mer",
+  "situation": "C’est l’été, en Bretagne. Erwan et sa sœur veulent faire du kayak demain. Le soir, ils écoutent la météo de la mer à la radio.",
+  "consigne": "Écoutez la météo. Répondez aux questions.",
+  "audio": [
+    {
+      "pfad": "audio/band-2/b2-u5-stichwort.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "radio",
+      "name": "La présentatrice",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "erwan",
+      "name": "Erwan",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "worthilfen": [
+    {
+      "fr": "le côté",
+      "de": "die Seite, die Richtung"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "radio",
+      "text": "Bonsoir à tous ! Voici la météo de la mer pour demain, mercredi, sur la côte nord de la Bretagne.",
+      "von": 0.6,
+      "bis": 6.52
+    },
+    {
+      "audio": 0,
+      "sprecher": "radio",
+      "text": "Le matin, le ciel est bleu et il fait beau. Il y a seulement un peu de vent. C’est le bon moment pour faire du kayak ou de la voile !",
+      "von": 6.82,
+      "bis": 13.62
+    },
+    {
+      "audio": 0,
+      "sprecher": "radio",
+      "text": "Attention : l’après-midi, les nuages arrivent de l’ouest. Vers seize heures, il pleut, et il y a peut-être un orage.",
+      "von": 13.92,
+      "bis": 20.75
+    },
+    {
+      "audio": 0,
+      "sprecher": "radio",
+      "text": "Le soir, le vent est fort. Alors, restez au port et soyez prudents !",
+      "von": 21.05,
+      "bis": 25.67
+    },
+    {
+      "audio": 0,
+      "sprecher": "radio",
+      "text": "Et maintenant, les marées. Demain, la marée haute est à neuf heures quinze, et la marée basse à quinze heures trente. C’est un bon jour pour la pêche à pied !",
+      "von": 25.97,
+      "bis": 34.81
+    },
+    {
+      "audio": 0,
+      "sprecher": "radio",
+      "text": "Dans l’eau, il fait dix-huit degrés. Et l’après-midi, il va faire vingt-deux degrés.",
+      "von": 35.11,
+      "bis": 39.68
+    },
+    {
+      "audio": 0,
+      "sprecher": "radio",
+      "text": "Bonne soirée, et à demain, même heure, sur Radio Côte Nord !",
+      "von": 39.98,
+      "bis": 44.0
+    },
+    {
+      "audio": 0,
+      "sprecher": "erwan",
+      "text": "Tu as entendu ? Demain matin, c’est parfait pour le kayak. Mais à seize heures, on rentre !",
+      "von": 44.45,
+      "bis": 50.73
+    }
+  ],
+  "items": [
+    {
+      "id": "s1",
+      "frage": "Demain matin, le ciel est de quelle couleur ?",
+      "loesungen": [
+        "bleu"
+      ],
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        6.82,
+        13.62
+      ]
+    },
+    {
+      "id": "s2",
+      "frage": "Les nuages arrivent de quel côté ?",
+      "loesungen": [
+        "de l’ouest",
+        "l’ouest",
+        "ouest"
+      ],
+      "art": "ort",
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        13.92,
+        20.75
+      ]
+    },
+    {
+      "id": "s3",
+      "frage": "Vers quelle heure est-ce qu’il pleut ?",
+      "loesungen": [
+        "16h00",
+        "16 h 00",
+        "16:00",
+        "16h0",
+        "16.00",
+        "seize heures",
+        "16h",
+        "16 h",
+        "16",
+        "vers 16h"
+      ],
+      "art": "uhrzeit",
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        13.92,
+        20.75
+      ]
+    },
+    {
+      "id": "s4",
+      "frage": "La marée haute est à …",
+      "loesungen": [
+        "9h15",
+        "9 h 15",
+        "9:15",
+        "9h15",
+        "9.15",
+        "neuf heures quinze"
+      ],
+      "art": "uhrzeit",
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        25.97,
+        34.81
+      ]
+    },
+    {
+      "id": "s5",
+      "frage": "La marée basse est à …",
+      "loesungen": [
+        "15h30",
+        "15 h 30",
+        "15:30",
+        "15h30",
+        "15.30",
+        "quinze heures trente",
+        "15h30 ",
+        "trois heures et demie"
+      ],
+      "art": "uhrzeit",
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        25.97,
+        34.81
+      ]
+    },
+    {
+      "id": "s6",
+      "frage": "Dans l’eau, il fait combien de degrés ?",
+      "loesungen": [
+        "18",
+        "dix-huit",
+        "18 degrés",
+        "18°"
+      ],
+      "art": "zahl",
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        35.11,
+        39.68
+      ]
+    }
+  ]
+}

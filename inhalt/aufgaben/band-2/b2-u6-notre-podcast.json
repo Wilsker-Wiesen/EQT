@@ -1,0 +1,407 @@
+{
+  "id": "b2-u6-notre-podcast",
+  "lernjahr": 2,
+  "einheit": "u6",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "On crée notre podcast !",
+  "situation": "Clara, Sami et Enzo veulent créer un podcast pour leur collège. D’abord, ils préparent le projet. Deux semaines plus tard, voilà le premier épisode.",
+  "consigne": "Écoutez les deux documents. Répondez aux questions.",
+  "audio": [
+    {
+      "pfad": "audio/band-2/b2-u6-notre-podcast-1.mp3",
+      "titel": "Document 1 : On prépare le projet"
+    },
+    {
+      "pfad": "audio/band-2/b2-u6-notre-podcast-2.mp3",
+      "titel": "Document 2 : Le premier épisode"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "clara",
+      "name": "Clara",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "sami",
+      "name": "Sami",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "enzo",
+      "name": "Enzo",
+      "stimme": "pocket:cml4937"
+    },
+    {
+      "id": "yanis",
+      "name": "Yanis",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "worthilfen": [
+    {
+      "fr": "le montage",
+      "de": "der Schnitt"
+    },
+    {
+      "fr": "le son",
+      "de": "der Ton"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "Bon, on commence ? D’abord, on cherche un nom pour notre podcast. Vous avez des idées ?",
+      "von": 0.6,
+      "bis": 6.37
+    },
+    {
+      "audio": 0,
+      "sprecher": "sami",
+      "text": "« La voix du collège » ?",
+      "von": 6.82,
+      "bis": 8.78
+    },
+    {
+      "audio": 0,
+      "sprecher": "enzo",
+      "text": "Bof… C’est un peu triste. Pourquoi pas « Les Oreilles de Jean-Moulin » ?",
+      "von": 9.23,
+      "bis": 13.59
+    },
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "C’est drôle ! J’aime bien. Qui est d’accord ? … Super, alors on choisit « Les Oreilles de Jean-Moulin ».",
+      "von": 14.04,
+      "bis": 19.96
+    },
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "Maintenant, les sujets. Moi, je propose trois parties : les nouvelles du collège, une interview, et à la fin, une chanson ou un poème d’un élève.",
+      "von": 20.26,
+      "bis": 29.39
+    },
+    {
+      "audio": 0,
+      "sprecher": "sami",
+      "text": "Pour l’interview, on peut inviter madame Petit, de la cantine. Tout le monde lui pose toujours la même question : pourquoi il y a toujours du poisson le vendredi ?",
+      "von": 29.84,
+      "bis": 40.04
+    },
+    {
+      "audio": 0,
+      "sprecher": "enzo",
+      "text": "Non, pour le premier épisode, il faut quelqu’un de connu. Pourquoi pas Yanis, de troisième ? Il a gagné la course de dix kilomètres de la ville !",
+      "von": 40.49,
+      "bis": 49.41
+    },
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "Bonne idée, Enzo. Tu lui écris ? Et qui fait quoi ? Sami, tu as un bon ordinateur. Tu fais le son et le montage ?",
+      "von": 49.86,
+      "bis": 57.77
+    },
+    {
+      "audio": 0,
+      "sprecher": "sami",
+      "text": "D’accord. Et Clara, tu présentes. Tu as une super voix.",
+      "von": 58.22,
+      "bis": 63.86
+    },
+    {
+      "audio": 0,
+      "sprecher": "enzo",
+      "text": "Et moi, je fais l’interview. On poste l’épisode sur le site du collège dans deux semaines, le vendredi ?",
+      "von": 64.31,
+      "bis": 71.39
+    },
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "Parfait !",
+      "von": 71.84,
+      "bis": 72.62
+    },
+    {
+      "audio": 1,
+      "sprecher": "clara",
+      "text": "Bonjour à tous et bienvenue dans le premier épisode des « Oreilles de Jean-Moulin » ! D’abord, les nouvelles du collège. Le voyage à Londres pour les élèves de cinquième est en mai. Et bonne nouvelle : à la cantine, il y a maintenant un menu végétarien, chaque jeudi.",
+      "von": 0.6,
+      "bis": 14.59
+    },
+    {
+      "audio": 1,
+      "sprecher": "clara",
+      "text": "Et maintenant, l’interview. Enzo, à toi !",
+      "von": 14.89,
+      "bis": 18.23
+    },
+    {
+      "audio": 1,
+      "sprecher": "enzo",
+      "text": "Merci, Clara. Notre invité, c’est Yanis, quatorze ans, élève de troisième. Yanis, tu as gagné la course de la ville. Tu as couru les dix kilomètres en combien de temps ?",
+      "von": 18.68,
+      "bis": 30.72
+    },
+    {
+      "audio": 1,
+      "sprecher": "yanis",
+      "text": "En quarante-deux minutes. J’ai été très content !",
+      "von": 31.17,
+      "bis": 35.05
+    },
+    {
+      "audio": 1,
+      "sprecher": "enzo",
+      "text": "Tu fais beaucoup d’entraînement ?",
+      "von": 35.5,
+      "bis": 37.7
+    },
+    {
+      "audio": 1,
+      "sprecher": "yanis",
+      "text": "Trois fois par semaine, avec un club d’athlétisme. Et le dimanche, je cours avec ma mère. Ma mère m’a donné la passion de la course.",
+      "von": 38.15,
+      "bis": 47.71
+    },
+    {
+      "audio": 1,
+      "sprecher": "enzo",
+      "text": "Et après ?",
+      "von": 48.16,
+      "bis": 49.8
+    },
+    {
+      "audio": 1,
+      "sprecher": "yanis",
+      "text": "La course de la région, en septembre. J’ai envie de gagner, bien sûr !",
+      "von": 50.25,
+      "bis": 55.65
+    },
+    {
+      "audio": 1,
+      "sprecher": "clara",
+      "text": "Et pour finir, la chanson d’un élève : voici Lucas, de quatrième B, avec sa guitare !",
+      "von": 56.1,
+      "bis": 61.57
+    }
+  ],
+  "items": [
+    {
+      "id": "n1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : On prépare le projet",
+      "frage": "Le nom du podcast, c’est …",
+      "optionen": [
+        "« La voix du collège ».",
+        "« Les Oreilles de Jean-Moulin ».",
+        "« Actu Collège »."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        14.04,
+        19.96
+      ]
+    },
+    {
+      "id": "n2",
+      "typ": "qcm_multi",
+      "frage": "Le podcast a trois parties. Cochez les trois bonnes réponses.",
+      "optionen": [
+        "les nouvelles du collège",
+        "une interview",
+        "la météo",
+        "une chanson ou un poème"
+      ],
+      "loesung": [
+        0,
+        1,
+        3
+      ],
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        20.26,
+        29.39
+      ]
+    },
+    {
+      "id": "n3",
+      "typ": "vrai_faux",
+      "aussage": "Pour le premier épisode, Enzo veut inviter madame Petit, de la cantine.",
+      "loesung": "faux",
+      "zeilen": [
+        5,
+        6
+      ],
+      "stelle": [
+        29.84,
+        49.41
+      ]
+    },
+    {
+      "id": "n4",
+      "typ": "qcm",
+      "frage": "Qui fait le son et le montage ?",
+      "optionen": [
+        "Clara",
+        "Sami",
+        "Enzo"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        49.86,
+        57.77
+      ]
+    },
+    {
+      "id": "n5",
+      "typ": "qcm",
+      "frage": "Qui présente le podcast ?",
+      "optionen": [
+        "Clara",
+        "Sami",
+        "Enzo"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        58.22,
+        63.86
+      ]
+    },
+    {
+      "id": "n6",
+      "typ": "stichwort",
+      "frage": "Où est-ce qu’ils postent l’épisode ?",
+      "loesungen": [
+        "sur le site du collège",
+        "le site du collège",
+        "site du collège",
+        "sur le site internet du collège",
+        "site du college"
+      ],
+      "art": "ort",
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        64.31,
+        71.39
+      ]
+    },
+    {
+      "id": "n7",
+      "typ": "qcm",
+      "abschnitt": "Document 2 : Le premier épisode",
+      "frage": "Qu’est-ce qu’il y a de nouveau à la cantine ?",
+      "optionen": [
+        "un menu végétarien le jeudi",
+        "du poisson le vendredi",
+        "de la pizza le mercredi"
+      ],
+      "bilder": [
+        "bilder/twemoji/salade.svg",
+        "bilder/twemoji/poisson.svg",
+        "bilder/twemoji/pizza.svg"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        0.6,
+        14.59
+      ]
+    },
+    {
+      "id": "n8",
+      "typ": "stichwort",
+      "frage": "Yanis a couru dix kilomètres en combien de minutes ?",
+      "loesungen": [
+        "42",
+        "quarante-deux",
+        "42 minutes",
+        "quarante deux"
+      ],
+      "art": "zahl",
+      "zeilen": [
+        14
+      ],
+      "stelle": [
+        31.17,
+        35.05
+      ]
+    },
+    {
+      "id": "n9",
+      "typ": "qcm",
+      "frage": "Le dimanche, Yanis court avec …",
+      "optionen": [
+        "son club.",
+        "sa mère.",
+        "son frère."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        16
+      ],
+      "stelle": [
+        38.15,
+        47.71
+      ]
+    },
+    {
+      "id": "n10",
+      "typ": "vrai_faux",
+      "aussage": "Yanis a envie de gagner la course de la région.",
+      "loesung": "vrai",
+      "zeilen": [
+        18
+      ],
+      "stelle": [
+        50.25,
+        55.65
+      ]
+    },
+    {
+      "id": "n11",
+      "typ": "qcm",
+      "frage": "À la fin de l’épisode, Lucas …",
+      "optionen": [
+        "lit un poème.",
+        "chante une chanson avec sa guitare.",
+        "parle du voyage à Londres."
+      ],
+      "bilder": [
+        "bilder/twemoji/livre.svg",
+        "bilder/twemoji/guitare.svg",
+        "bilder/twemoji/pont.svg"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        19
+      ],
+      "stelle": [
+        56.1,
+        61.57
+      ]
+    }
+  ]
+}

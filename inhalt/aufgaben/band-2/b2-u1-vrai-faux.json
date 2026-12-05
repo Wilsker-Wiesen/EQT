@@ -1,0 +1,228 @@
+{
+  "id": "b2-u1-vrai-faux",
+  "lernjahr": 2,
+  "einheit": "u1",
+  "niveau": "A1+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "vrai_faux",
+  "titel": "Vite, on va être en retard !",
+  "situation": "C’est le premier jour après les vacances. Théo n’est pas prêt pour le collège.",
+  "consigne": "Lisez les phrases. Puis écoutez le dialogue. Vrai, faux ou on ne sait pas ?",
+  "audio": [
+    {
+      "pfad": "audio/band-2/b2-u1-vrai-faux.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "mere",
+      "name": "La mère",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "theo",
+      "name": "Théo",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "mit_on_ne_sait_pas": true,
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "mere",
+      "text": "Théo ! Il est sept heures et demie ! Tu es prêt ?",
+      "von": 0.6,
+      "bis": 3.5
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Non, maman, pas encore ! Je ne trouve pas mon jean !",
+      "von": 3.95,
+      "bis": 8.15
+    },
+    {
+      "audio": 0,
+      "sprecher": "mere",
+      "text": "Ton jean ? Il est dans ta chambre, sur le lit.",
+      "von": 8.6,
+      "bis": 11.35
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Ah oui, merci ! Et mon pull bleu ? Je veux porter mon pull bleu.",
+      "von": 11.8,
+      "bis": 16.64
+    },
+    {
+      "audio": 0,
+      "sprecher": "mere",
+      "text": "Ton pull bleu est trop petit maintenant. Porte la chemise blanche, elle est très chic.",
+      "von": 17.09,
+      "bis": 22.01
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "La chemise ? Non… Avec une chemise, je n’ai pas l’air cool.",
+      "von": 22.46,
+      "bis": 28.18
+    },
+    {
+      "audio": 0,
+      "sprecher": "mere",
+      "text": "Théo, tu vas au collège, pas à une fête !",
+      "von": 28.63,
+      "bis": 31.48
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Bon, d’accord… Et mon sac ? Où est mon sac ?",
+      "von": 31.93,
+      "bis": 36.53
+    },
+    {
+      "audio": 0,
+      "sprecher": "mere",
+      "text": "Dans l’entrée. Et ton emploi du temps est sur la table. Tu as quoi, ce matin ?",
+      "von": 36.98,
+      "bis": 42.09
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "D’abord deux heures de maths, et après, E.P.S. au gymnase. Oh non ! Mes baskets !",
+      "von": 42.54,
+      "bis": 50.9
+    },
+    {
+      "audio": 0,
+      "sprecher": "mere",
+      "text": "Elles sont dans l’entrée, à côté de ton sac. Et tu ne manges pas ?",
+      "von": 51.35,
+      "bis": 54.95
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Pas le temps, maman ! Je mange à la récré.",
+      "von": 55.4,
+      "bis": 59.2
+    },
+    {
+      "audio": 0,
+      "sprecher": "mere",
+      "text": "Théo ! Ton carnet de correspondance ! Il est encore ici, sur la table.",
+      "von": 59.65,
+      "bis": 64.34
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Ah, merci ! Bon. Salut, maman ! À ce soir !",
+      "von": 64.79,
+      "bis": 69.39
+    },
+    {
+      "audio": 0,
+      "sprecher": "mere",
+      "text": "Théo… Il est sept heures et demie. Aujourd’hui, le collège commence à neuf heures !",
+      "von": 69.84,
+      "bis": 74.0
+    }
+  ],
+  "items": [
+    {
+      "id": "v1",
+      "aussage": "Théo ne trouve pas son jean.",
+      "loesung": "vrai",
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        3.95,
+        8.15
+      ]
+    },
+    {
+      "id": "v2",
+      "aussage": "Le jean de Théo est dans la cuisine.",
+      "loesung": "faux",
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        8.6,
+        11.35
+      ]
+    },
+    {
+      "id": "v3",
+      "aussage": "Pour la mère de Théo, la chemise blanche est très chic.",
+      "loesung": "vrai",
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        17.09,
+        22.01
+      ]
+    },
+    {
+      "id": "v4",
+      "aussage": "Le matin, Théo a d’abord un cours d’anglais.",
+      "loesung": "faux",
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        42.54,
+        50.9
+      ]
+    },
+    {
+      "id": "v5",
+      "aussage": "Théo a E.P.S. au gymnase.",
+      "loesung": "vrai",
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        42.54,
+        50.9
+      ]
+    },
+    {
+      "id": "v6",
+      "aussage": "Théo mange à la maison.",
+      "loesung": "faux",
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        55.4,
+        59.2
+      ]
+    },
+    {
+      "id": "v7",
+      "aussage": "La sœur de Théo est déjà au collège.",
+      "loesung": "on_ne_sait_pas"
+    },
+    {
+      "id": "v8",
+      "aussage": "Aujourd’hui, le collège commence à huit heures.",
+      "loesung": "faux",
+      "zeilen": [
+        14
+      ],
+      "stelle": [
+        69.84,
+        74.0
+      ]
+    }
+  ]
+}

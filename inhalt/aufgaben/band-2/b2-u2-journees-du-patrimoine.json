@@ -1,0 +1,415 @@
+{
+  "id": "b2-u2-journees-du-patrimoine",
+  "lernjahr": 2,
+  "einheit": "u2",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Les journées du patrimoine",
+  "situation": "Samedi et dimanche, ce sont les journées du patrimoine. À la radio, on présente le programme à Paris. Après, Louise et Samir préparent leur week-end.",
+  "consigne": "Écoutez les deux documents et répondez aux questions.",
+  "audio": [
+    {
+      "pfad": "audio/band-2/b2-u2-journees-du-patrimoine-1.mp3",
+      "titel": "Document 1 : À la radio"
+    },
+    {
+      "pfad": "audio/band-2/b2-u2-journees-du-patrimoine-2.mp3",
+      "titel": "Document 2 : Louise et Samir"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "anim",
+      "name": "L’animatrice",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "paul",
+      "name": "Paul",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "louise",
+      "name": "Louise",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "samir",
+      "name": "Samir",
+      "stimme": "pocket:cml4937"
+    }
+  ],
+  "worthilfen": [
+    {
+      "fr": "les égouts (m.)",
+      "de": "die Kanalisation"
+    },
+    {
+      "fr": "un atelier",
+      "de": "eine Werkstatt"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Bonjour ! Samedi et dimanche, ce sont les journées du patrimoine. Partout en France, on peut visiter des endroits qui sont souvent fermés. Et souvent, c’est gratuit ! Paul, qu’est-ce qu’il y a à Paris ?",
+      "von": 0.6,
+      "bis": 12.4
+    },
+    {
+      "audio": 0,
+      "sprecher": "paul",
+      "text": "Beaucoup de choses ! Pour les fans d’histoire, il y a l’Assemblée nationale. Mais attention : là-bas, il y a toujours beaucoup de monde. Arrivez le matin !",
+      "von": 12.85,
+      "bis": 22.01
+    },
+    {
+      "audio": 0,
+      "sprecher": "paul",
+      "text": "Pour les jeunes, il y a un super programme : on peut visiter un atelier du métro et regarder les rames de près.",
+      "von": 22.31,
+      "bis": 27.87
+    },
+    {
+      "audio": 0,
+      "sprecher": "paul",
+      "text": "Et pour les courageux : les égouts de Paris ! Ce sont des tunnels sous la ville, avec beaucoup d’eau… et beaucoup de rats !",
+      "von": 28.17,
+      "bis": 35.49
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Et pour les fans d’art ?",
+      "von": 35.94,
+      "bis": 37.19
+    },
+    {
+      "audio": 0,
+      "sprecher": "paul",
+      "text": "Dans le treizième arrondissement, des artistes montrent leur travail. Et dimanche après-midi, il y a une visite street art avec un guide, de quatorze heures à seize heures.",
+      "von": 37.64,
+      "bis": 48.48
+    },
+    {
+      "audio": 0,
+      "sprecher": "paul",
+      "text": "Le rendez-vous est devant la station de métro Place d’Italie.",
+      "von": 48.78,
+      "bis": 52.42
+    },
+    {
+      "audio": 1,
+      "sprecher": "louise",
+      "text": "Samir, tu as entendu la radio ? On fait quoi samedi ?",
+      "von": 0.6,
+      "bis": 4.06
+    },
+    {
+      "audio": 1,
+      "sprecher": "samir",
+      "text": "Oui ! Moi, je veux visiter l’atelier du métro. J’adore les rames !",
+      "von": 4.51,
+      "bis": 10.15
+    },
+    {
+      "audio": 1,
+      "sprecher": "louise",
+      "text": "Bof, les métros… Et les égouts ?",
+      "von": 10.6,
+      "bis": 12.63
+    },
+    {
+      "audio": 1,
+      "sprecher": "samir",
+      "text": "Les égouts ? Beurk ! Il y a des rats partout !",
+      "von": 13.08,
+      "bis": 16.88
+    },
+    {
+      "audio": 1,
+      "sprecher": "louise",
+      "text": "Ha ha, tu as peur des rats ! Bon, d’accord : samedi matin, l’atelier du métro. Mais dimanche, on fait la visite street art.",
+      "von": 17.33,
+      "bis": 25.11
+    },
+    {
+      "audio": 1,
+      "sprecher": "samir",
+      "text": "D’accord. Et l’Assemblée nationale ?",
+      "von": 25.56,
+      "bis": 28.72
+    },
+    {
+      "audio": 1,
+      "sprecher": "louise",
+      "text": "Non. J’ai regardé en ligne : on attend deux heures !",
+      "von": 29.17,
+      "bis": 32.57
+    },
+    {
+      "audio": 1,
+      "sprecher": "samir",
+      "text": "Bon. Samedi, rendez-vous à quelle heure ?",
+      "von": 33.02,
+      "bis": 36.02
+    },
+    {
+      "audio": 1,
+      "sprecher": "louise",
+      "text": "À neuf heures et quart, devant chez moi, au douze, rue Daguerre. On prend la ligne quatre.",
+      "von": 36.47,
+      "bis": 41.94
+    },
+    {
+      "audio": 1,
+      "sprecher": "samir",
+      "text": "Neuf heures et quart, un samedi ? Oh là là… Et je prends quoi ?",
+      "von": 42.39,
+      "bis": 47.71
+    },
+    {
+      "audio": 1,
+      "sprecher": "louise",
+      "text": "Ton portable pour les photos, ta carte de métro et un sandwich.",
+      "von": 48.16,
+      "bis": 52.04
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : À la radio",
+      "frage": "Pendant les journées du patrimoine, on peut …",
+      "optionen": [
+        "visiter des endroits qui sont souvent fermés.",
+        "acheter des livres d’histoire.",
+        "regarder des films au cinéma."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        12.4
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "qcm",
+      "frage": "À l’Assemblée nationale, …",
+      "optionen": [
+        "il y a beaucoup de monde.",
+        "c’est fermé le dimanche.",
+        "il n’y a pas de visite pour les jeunes."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        12.85,
+        22.01
+      ]
+    },
+    {
+      "id": "i3",
+      "typ": "qcm",
+      "frage": "À l’atelier du métro, on peut regarder …",
+      "optionen": [
+        "des rames de métro.",
+        "des bus.",
+        "des bateaux.",
+        "des vélos."
+      ],
+      "bilder": [
+        "bilder/twemoji/metro.svg",
+        "bilder/twemoji/bus.svg",
+        "bilder/twemoji/bateau.svg",
+        "bilder/twemoji/velo.svg"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        22.31,
+        27.87
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "vrai_faux",
+      "aussage": "Pour Paul, les égouts, c’est pour les courageux.",
+      "loesung": "vrai",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        28.17,
+        35.49
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "stichwort",
+      "frage": "Dimanche, la visite street art commence à quelle heure ?",
+      "loesungen": [
+        "14 h",
+        "14h",
+        "14 heures",
+        "quatorze heures",
+        "2 h",
+        "deux heures"
+      ],
+      "art": "uhrzeit",
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        37.64,
+        48.48
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "luecke_eingabe",
+      "satz": "Le rendez-vous pour la visite street art est devant la station de métro ___.",
+      "loesungen": [
+        "Place d’Italie",
+        "Place d'Italie",
+        "place d’Italie",
+        "Italie"
+      ],
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        48.78,
+        52.42
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "qcm",
+      "abschnitt": "Document 2 : Louise et Samir",
+      "frage": "Samedi matin, Louise et Samir vont …",
+      "optionen": [
+        "à l’atelier du métro.",
+        "dans les égouts.",
+        "à l’Assemblée nationale."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        4.51,
+        10.15
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "qcm",
+      "frage": "Samir ne veut pas aller dans les égouts. Pourquoi ?",
+      "optionen": [
+        "Il a peur des rats.",
+        "Il est malade.",
+        "Il n’a pas le temps."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        10
+      ],
+      "stelle": [
+        13.08,
+        16.88
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "qcm",
+      "frage": "Pourquoi est-ce qu’ils ne vont pas à l’Assemblée nationale ?",
+      "optionen": [
+        "On attend deux heures.",
+        "C’est trop loin.",
+        "C’est fermé."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        13
+      ],
+      "stelle": [
+        29.17,
+        32.57
+      ]
+    },
+    {
+      "id": "i10",
+      "typ": "stichwort",
+      "frage": "Samedi, le rendez-vous est à quelle heure ?",
+      "loesungen": [
+        "9 h 15",
+        "9h15",
+        "neuf heures et quart",
+        "neuf heures quinze",
+        "9 h 15 min"
+      ],
+      "art": "uhrzeit",
+      "zeilen": [
+        15
+      ],
+      "stelle": [
+        36.47,
+        41.94
+      ]
+    },
+    {
+      "id": "i11",
+      "typ": "stichwort",
+      "frage": "Louise habite rue Daguerre, au numéro …",
+      "loesungen": [
+        "12",
+        "douze",
+        "au 12",
+        "au douze"
+      ],
+      "art": "zahl",
+      "zeilen": [
+        15
+      ],
+      "stelle": [
+        36.47,
+        41.94
+      ]
+    },
+    {
+      "id": "i12",
+      "typ": "qcm_multi",
+      "frage": "Qu’est-ce que Samir prend ? Cochez les bonnes réponses.",
+      "optionen": [
+        "son portable",
+        "sa carte de métro",
+        "un sandwich",
+        "une lampe"
+      ],
+      "loesung": [
+        0,
+        1,
+        2
+      ],
+      "zeilen": [
+        17
+      ],
+      "stelle": [
+        48.16,
+        52.04
+      ]
+    }
+  ]
+}

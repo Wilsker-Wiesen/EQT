@@ -1,0 +1,313 @@
+{
+  "id": "b4-u2-qcm-multi",
+  "lernjahr": 4,
+  "einheit": "u2",
+  "niveau": "B1",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "qcm_multi",
+  "titel": "Le grand quiz de l’Europe",
+  "situation": "Le 9 mai, c’est la Journée de l’Europe. Pour l’occasion, une radio organise un quiz avec des lycéens. Aujourd’hui, Élise joue contre la montre.",
+  "consigne": "Écoutez le quiz. Cochez la ou les bonnes réponses.",
+  "audio": [
+    {
+      "pfad": "audio/band-4/b4-u2-qcm-multi.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "anim",
+      "name": "L’animateur",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "elise",
+      "name": "Élise",
+      "stimme": "fr_FR-siwis-medium"
+    }
+  ],
+  "worthilfen": [
+    {
+      "fr": "un député / une députée",
+      "de": "ein:e Abgeordnete:r"
+    },
+    {
+      "fr": "une étoile",
+      "de": "ein Stern"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Bonjour Élise ! Tu as deux minutes pour répondre à mes questions sur l’Union européenne. Prête ? Première question : combien de pays font partie de l’Union européenne aujourd’hui ?",
+      "von": 0.6,
+      "bis": 12.08
+    },
+    {
+      "audio": 0,
+      "sprecher": "elise",
+      "text": "Vingt-huit !",
+      "von": 12.53,
+      "bis": 13.59
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Non, c’était vrai avant, mais depuis 2020, le Royaume-Uni n’est plus membre. Il y a vingt-sept pays. Question suivante : quel est le pays le plus peuplé ?",
+      "von": 14.04,
+      "bis": 24.4
+    },
+    {
+      "audio": 0,
+      "sprecher": "elise",
+      "text": "L’Allemagne, avec plus de quatre-vingts millions d’habitants.",
+      "von": 24.85,
+      "bis": 27.92
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Bravo ! Et le pays qui a la plus grande superficie ?",
+      "von": 28.37,
+      "bis": 32.09
+    },
+    {
+      "audio": 0,
+      "sprecher": "elise",
+      "text": "Euh… L’Espagne ?",
+      "von": 32.54,
+      "bis": 33.62
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Presque ! C’est la France. L’Espagne est deuxième. Et le plus petit pays ?",
+      "von": 34.07,
+      "bis": 40.35
+    },
+    {
+      "audio": 0,
+      "sprecher": "elise",
+      "text": "Malte ! J’y suis allée en vacances, on fait le tour de l’île en une journée.",
+      "von": 40.8,
+      "bis": 45.16
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Exact ! Malte, c’est plus petit que beaucoup de villes françaises ! Question suivante, un peu plus difficile : en quelle année est-ce que le programme d’échange Erasmus a été créé ?",
+      "von": 45.61,
+      "bis": 56.77
+    },
+    {
+      "audio": 0,
+      "sprecher": "elise",
+      "text": "Ça, je le sais, ma tante a fait partie des premiers étudiants Erasmus : en 1987 !",
+      "von": 57.22,
+      "bis": 62.49
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Bravo ! Depuis, des millions de jeunes sont partis étudier dans un autre pays. Combien de langues officielles y a-t-il dans l’Union européenne ?",
+      "von": 62.94,
+      "bis": 71.86
+    },
+    {
+      "audio": 0,
+      "sprecher": "elise",
+      "text": "Je crois qu’il y en a vingt-quatre.",
+      "von": 72.31,
+      "bis": 74.15
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "C’est juste ! Au Parlement européen, chaque député peut parler sa propre langue, et des interprètes traduisent tout. Le Parlement se réunit à Bruxelles, mais aussi en France. Dans quelle ville ?",
+      "von": 74.6,
+      "bis": 86.64
+    },
+    {
+      "audio": 0,
+      "sprecher": "elise",
+      "text": "À Strasbourg, bien sûr ! J’habite à côté.",
+      "von": 87.09,
+      "bis": 90.0
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Bravo. Il reste trente secondes. Combien d’étoiles y a-t-il sur le drapeau européen ?",
+      "von": 90.45,
+      "bis": 96.57
+    },
+    {
+      "audio": 0,
+      "sprecher": "elise",
+      "text": "Une étoile par pays, donc vingt-sept ?",
+      "von": 97.02,
+      "bis": 99.3
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Non ! Il y en a douze, et ce nombre ne change jamais. Le cercle de douze étoiles est un symbole d’unité. Dernière question : pourquoi est-ce qu’on fête l’Europe le 9 mai ?",
+      "von": 99.75,
+      "bis": 111.31
+    },
+    {
+      "audio": 0,
+      "sprecher": "elise",
+      "text": "Parce que le 9 mai 1950, un ministre français, Robert Schuman, a proposé aux pays européens de travailler ensemble après la Seconde Guerre mondiale. C’était le début de la paix entre la France et l’Allemagne.",
+      "von": 111.76,
+      "bis": 123.45
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Parfait ! Et c’est fini ! Élise, tu as six bonnes réponses sur neuf. Bravo ! Tu gagnes un sac à dos et un week-end à Bruxelles pour deux personnes.",
+      "von": 123.9,
+      "bis": 134.26
+    },
+    {
+      "audio": 0,
+      "sprecher": "elise",
+      "text": "Génial ! Je vais emmener ma tante, la spécialiste d’Erasmus !",
+      "von": 134.71,
+      "bis": 139.06
+    }
+  ],
+  "items": [
+    {
+      "id": "m1",
+      "frage": "Quelles phrases sont vraies ?",
+      "optionen": [
+        "L’Union européenne compte vingt-sept pays.",
+        "Le Royaume-Uni n’est plus membre de l’Union européenne.",
+        "L’Union européenne compte vingt-huit pays.",
+        "Le Royaume-Uni est entré dans l’Union européenne en 2020."
+      ],
+      "loesung": [
+        0,
+        1
+      ],
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        14.04,
+        24.4
+      ]
+    },
+    {
+      "id": "m2",
+      "frage": "Quelles réponses d’Élise sont justes ?",
+      "optionen": [
+        "le pays le plus peuplé",
+        "le pays qui a la plus grande superficie",
+        "le plus petit pays",
+        "le nombre d’étoiles sur le drapeau"
+      ],
+      "loesung": [
+        0,
+        2
+      ],
+      "zeilen": [
+        4,
+        6,
+        7,
+        16
+      ],
+      "stelle": [
+        28.37,
+        111.31
+      ]
+    },
+    {
+      "id": "m3",
+      "frage": "Qu’est-ce qu’on apprend sur Erasmus ?",
+      "optionen": [
+        "Le programme a été créé en 1987.",
+        "La tante d’Élise a fait Erasmus.",
+        "Erasmus est seulement pour les lycéens.",
+        "Élise a déjà fait Erasmus."
+      ],
+      "loesung": [
+        0,
+        1
+      ],
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        57.22,
+        62.49
+      ]
+    },
+    {
+      "id": "m4",
+      "frage": "Qu’est-ce qu’on apprend sur le Parlement européen ?",
+      "optionen": [
+        "Les députés peuvent parler leur propre langue.",
+        "Tous les députés doivent parler anglais.",
+        "Les députés se retrouvent à Bruxelles et à Strasbourg.",
+        "Les députés se retrouvent seulement à Paris."
+      ],
+      "loesung": [
+        0,
+        2
+      ],
+      "zeilen": [
+        12,
+        14
+      ],
+      "stelle": [
+        74.6,
+        96.57
+      ]
+    },
+    {
+      "id": "m5",
+      "frage": "Qu’est-ce qui est vrai pour le drapeau européen ?",
+      "optionen": [
+        "Il y a douze étoiles.",
+        "Il y a une étoile par pays.",
+        "Le nombre d’étoiles ne change pas.",
+        "Les étoiles forment un cercle."
+      ],
+      "loesung": [
+        0,
+        2,
+        3
+      ],
+      "zeilen": [
+        16
+      ],
+      "stelle": [
+        99.75,
+        111.31
+      ]
+    },
+    {
+      "id": "m6",
+      "frage": "Qu’est-ce qui s’est passé le 9 mai 1950 ?",
+      "optionen": [
+        "Un ministre français a proposé aux pays européens de travailler ensemble.",
+        "La Seconde Guerre mondiale a commencé.",
+        "C’est le début de la paix entre la France et l’Allemagne."
+      ],
+      "loesung": [
+        0,
+        2
+      ],
+      "zeilen": [
+        17
+      ],
+      "stelle": [
+        111.76,
+        123.45
+      ]
+    }
+  ]
+}

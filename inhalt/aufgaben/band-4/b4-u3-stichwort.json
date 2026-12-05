@@ -1,0 +1,291 @@
+{
+  "id": "b4-u3-stichwort",
+  "lernjahr": 4,
+  "einheit": "u3",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "stichwort",
+  "titel": "Les conseils d’Amaia",
+  "situation": "Jonas, un élève allemand, va bientôt passer deux semaines chez sa correspondante Amaia, à Bayonne. Une semaine avant le départ, Amaia l’appelle.",
+  "consigne": "Écoutez la conversation et prenez des notes. Répondez avec un ou quelques mots.",
+  "audio": [
+    {
+      "pfad": "audio/band-4/b4-u3-stichwort.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "amaia",
+      "name": "Amaia",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "jonas",
+      "name": "Jonas",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "amaia",
+      "text": "Allô, Jonas ? C’est Amaia ! Tu as deux minutes ? Je voulais te donner quelques conseils avant ton voyage.",
+      "von": 0.6,
+      "bis": 7.15
+    },
+    {
+      "audio": 0,
+      "sprecher": "jonas",
+      "text": "Salut, Amaia ! Oui, vas-y, je prends des notes.",
+      "von": 7.6,
+      "bis": 11.88
+    },
+    {
+      "audio": 0,
+      "sprecher": "amaia",
+      "text": "Alors, d’abord, le train. Tu arrives à la gare de Bayonne samedi, à seize heures quarante-cinq, c’est ça ? Ma mère et moi, on viendra te chercher. Attends-nous devant la gare, à côté des taxis.",
+      "von": 12.33,
+      "bis": 23.14
+    },
+    {
+      "audio": 0,
+      "sprecher": "jonas",
+      "text": "D’accord. Et qu’est-ce que je dois mettre dans mon sac ? Il fait chaud chez vous ?",
+      "von": 23.59,
+      "bis": 28.91
+    },
+    {
+      "audio": 0,
+      "sprecher": "amaia",
+      "text": "Ici, le temps change très vite. Le matin, il fait beau, et l’après-midi, il pleut. Alors prends un pull et une veste de pluie. Et surtout, n’oublie pas ton maillot de bain : dimanche, on ira faire du surf à Biarritz.",
+      "von": 29.36,
+      "bis": 42.3
+    },
+    {
+      "audio": 0,
+      "sprecher": "jonas",
+      "text": "Du surf ? Mais je n’en ai jamais fait !",
+      "von": 42.75,
+      "bis": 46.15
+    },
+    {
+      "audio": 0,
+      "sprecher": "amaia",
+      "text": "Ne t’inquiète pas, mon cousin est moniteur. Il a une planche et une combinaison pour toi. Tu n’as pas besoin d’en acheter.",
+      "von": 46.6,
+      "bis": 53.34
+    },
+    {
+      "audio": 0,
+      "sprecher": "jonas",
+      "text": "Super. Ah, et ma mère m’a demandé si je devais apporter un cadeau pour ta famille.",
+      "von": 53.79,
+      "bis": 59.67
+    },
+    {
+      "audio": 0,
+      "sprecher": "amaia",
+      "text": "Ce n’est pas obligatoire. Mais mes parents adorent les spécialités. Mon père, par exemple, adore le chocolat allemand. Si tu en trouves un bon, apporte-le-lui, il sera content !",
+      "von": 60.12,
+      "bis": 70.55
+    },
+    {
+      "audio": 0,
+      "sprecher": "jonas",
+      "text": "Et pour l’argent ? J’ai besoin de combien ?",
+      "von": 71.0,
+      "bis": 74.56
+    },
+    {
+      "audio": 0,
+      "sprecher": "amaia",
+      "text": "Pas beaucoup. Le collège paie les sorties. Prends peut-être trente euros, pour les glaces et les souvenirs.",
+      "von": 75.01,
+      "bis": 80.88
+    },
+    {
+      "audio": 0,
+      "sprecher": "jonas",
+      "text": "D’accord. Et le collège, ça commence à quelle heure ?",
+      "von": 81.33,
+      "bis": 85.21
+    },
+    {
+      "audio": 0,
+      "sprecher": "amaia",
+      "text": "À huit heures et quart. Mais le lundi, on commence à dix heures, parce que le prof d’histoire n’est pas là. On pourra dormir un peu plus longtemps !",
+      "von": 85.66,
+      "bis": 93.2
+    },
+    {
+      "audio": 0,
+      "sprecher": "jonas",
+      "text": "Génial ! Merci pour tous ces conseils, Amaia.",
+      "von": 93.65,
+      "bis": 97.85
+    },
+    {
+      "audio": 0,
+      "sprecher": "amaia",
+      "text": "De rien ! Et si tu as encore une question, écris-moi, d’accord ? Je te réponds tout de suite. À samedi !",
+      "von": 98.3,
+      "bis": 104.8
+    }
+  ],
+  "items": [
+    {
+      "id": "s1",
+      "frage": "Quel jour est-ce que Jonas arrive à Bayonne ?",
+      "art": "text",
+      "loesungen": [
+        "samedi",
+        "le samedi",
+        "ce samedi"
+      ],
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        12.33,
+        23.14
+      ]
+    },
+    {
+      "id": "s2",
+      "frage": "À quelle heure est-ce que son train arrive ?",
+      "art": "uhrzeit",
+      "loesungen": [
+        "16 h 45",
+        "16h45",
+        "16:45",
+        "seize heures quarante-cinq",
+        "4 h 45"
+      ],
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        12.33,
+        23.14
+      ]
+    },
+    {
+      "id": "s3",
+      "frage": "Où est-ce que Jonas doit attendre Amaia ?",
+      "art": "ort",
+      "loesungen": [
+        "devant la gare",
+        "à côté des taxis",
+        "devant la gare, à côté des taxis",
+        "devant la gare à côté des taxis",
+        "à la gare"
+      ],
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        12.33,
+        23.14
+      ]
+    },
+    {
+      "id": "s4",
+      "frage": "Qu’est-ce que Jonas ne doit surtout pas oublier ?",
+      "art": "text",
+      "loesungen": [
+        "son maillot de bain",
+        "un maillot de bain",
+        "le maillot de bain",
+        "maillot de bain",
+        "son maillot",
+        "un maillot"
+      ],
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        29.36,
+        42.3
+      ]
+    },
+    {
+      "id": "s5",
+      "frage": "Qui a une planche de surf pour Jonas ?",
+      "art": "text",
+      "loesungen": [
+        "le cousin d’Amaia",
+        "son cousin",
+        "le cousin",
+        "un cousin d’Amaia",
+        "le cousin de Amaia",
+        "son cousin moniteur"
+      ],
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        46.6,
+        53.34
+      ]
+    },
+    {
+      "id": "s6",
+      "frage": "Qu’est-ce que le père d’Amaia adore ?",
+      "art": "text",
+      "loesungen": [
+        "le chocolat allemand",
+        "le chocolat",
+        "du chocolat",
+        "chocolat",
+        "du chocolat allemand",
+        "chocolat allemand"
+      ],
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        60.12,
+        70.55
+      ]
+    },
+    {
+      "id": "s7",
+      "frage": "Combien d’argent est-ce que Jonas doit prendre ?",
+      "art": "zahl",
+      "loesungen": [
+        "30",
+        "30 euros",
+        "30 €",
+        "trente",
+        "trente euros"
+      ],
+      "zeilen": [
+        10
+      ],
+      "stelle": [
+        75.01,
+        80.88
+      ]
+    },
+    {
+      "id": "s8",
+      "frage": "À quelle heure est-ce que les cours commencent le lundi ?",
+      "art": "uhrzeit",
+      "loesungen": [
+        "10 h",
+        "10h",
+        "10:00",
+        "10 heures",
+        "dix heures"
+      ],
+      "zeilen": [
+        12
+      ],
+      "stelle": [
+        85.66,
+        93.2
+      ]
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "id": "b4-u4-fete-de-la-musique",
+  "lernjahr": 4,
+  "einheit": "u4",
+  "niveau": "B1",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "stichwort",
+  "titel": "La Fête de la musique",
+  "situation": "Module « En avant, la musique ! » · C’est le 21 juin. À la radio, une journaliste parle avec Julien, qui organise la Fête de la musique à Rennes.",
+  "consigne": "Écoutez l’interview et prenez des notes. Répondez avec un ou quelques mots.",
+  "audio": [
+    {
+      "pfad": "audio/band-4/b4-u4-fete-de-la-musique.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "journaliste",
+      "name": "La journaliste",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "julien",
+      "name": "Julien",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "worthilfen": [
+    {
+      "fr": "une chorale",
+      "de": "ein Chor"
+    },
+    {
+      "fr": "s’inscrire",
+      "de": "sich anmelden"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "journaliste",
+      "text": "Ce soir, c’est le vingt et un juin : c’est la Fête de la musique ! Nous en parlons avec Julien, qui organise la fête à Rennes. Julien, d’où vient cette fête ?",
+      "von": 0.6,
+      "bis": 9.84
+    },
+    {
+      "audio": 0,
+      "sprecher": "julien",
+      "text": "Elle a été créée en 1982 par le ministère de la Culture. L’idée était simple : tout le monde peut jouer de la musique dans la rue, les professionnels comme les amateurs. Le vingt et un juin a été choisi parce que c’est le jour le plus long de l’année, le premier jour de l’été.",
+      "von": 10.29,
+      "bis": 27.21
+    },
+    {
+      "audio": 0,
+      "sprecher": "journaliste",
+      "text": "Et aujourd’hui ?",
+      "von": 27.66,
+      "bis": 28.65
+    },
+    {
+      "audio": 0,
+      "sprecher": "julien",
+      "text": "Aujourd’hui, la fête est organisée dans plus de cent vingt pays ! Et partout, les concerts sont gratuits : c’est la règle.",
+      "von": 29.1,
+      "bis": 37.3
+    },
+    {
+      "audio": 0,
+      "sprecher": "journaliste",
+      "text": "Qu’est-ce qu’il y aura à Rennes, cette année ?",
+      "von": 37.75,
+      "bis": 39.97
+    },
+    {
+      "audio": 0,
+      "sprecher": "julien",
+      "text": "Cette année, cent cinquante concerts ont été organisés dans toute la ville. La grande scène a été installée place de la Mairie. Le premier concert commence à dix-huit heures, et le dernier finit à une heure du matin. Il y aura du rock, du rap et du jazz, mais aussi une chorale de deux cents enfants des écoles de la ville.",
+      "von": 40.42,
+      "bis": 58.62
+    },
+    {
+      "audio": 0,
+      "sprecher": "journaliste",
+      "text": "Et si on veut jouer soi-même ?",
+      "von": 59.07,
+      "bis": 60.63
+    },
+    {
+      "audio": 0,
+      "sprecher": "julien",
+      "text": "Pas de problème ! Mais pour des raisons de sécurité, les groupes doivent s’inscrire à la mairie avant le quinze juin. Cette année, plus de quatre cents musiciens se sont inscrits.",
+      "von": 61.08,
+      "bis": 72.16
+    },
+    {
+      "audio": 0,
+      "sprecher": "journaliste",
+      "text": "Et pour les jeunes groupes ?",
+      "von": 72.61,
+      "bis": 73.95
+    },
+    {
+      "audio": 0,
+      "sprecher": "julien",
+      "text": "Cette année, une scène spéciale a été installée devant la gare pour les musiciens de moins de dix-huit ans. Un jury va les écouter toute la soirée, et les trois meilleurs groupes seront invités à jouer sur la grande scène l’année prochaine.",
+      "von": 74.4,
+      "bis": 87.24
+    },
+    {
+      "audio": 0,
+      "sprecher": "journaliste",
+      "text": "Un conseil pour ce soir ?",
+      "von": 87.69,
+      "bis": 89.22
+    },
+    {
+      "audio": 0,
+      "sprecher": "julien",
+      "text": "Oui : les bus et le métro seront gratuits toute la nuit. Alors laissez votre voiture à la maison !",
+      "von": 89.67,
+      "bis": 96.11
+    }
+  ],
+  "items": [
+    {
+      "id": "s1",
+      "frage": "En quelle année est-ce que la Fête de la musique a été créée ?",
+      "art": "zahl",
+      "loesungen": [
+        "1982",
+        "en 1982"
+      ],
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        10.29,
+        27.21
+      ]
+    },
+    {
+      "id": "s2",
+      "frage": "Pourquoi est-ce que le 21 juin a été choisi ?",
+      "art": "text",
+      "loesungen": [
+        "c’est le jour le plus long",
+        "le jour le plus long",
+        "jour le plus long",
+        "le jour le plus long de l’année",
+        "c’est le premier jour de l’été",
+        "le premier jour de l’été",
+        "premier jour de l’été"
+      ],
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        10.29,
+        27.21
+      ]
+    },
+    {
+      "id": "s3",
+      "frage": "Dans combien de pays est-ce que la fête est organisée aujourd’hui ?",
+      "art": "zahl",
+      "loesungen": [
+        "120",
+        "plus de 120",
+        "cent vingt",
+        "plus de cent vingt"
+      ],
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        29.1,
+        37.3
+      ]
+    },
+    {
+      "id": "s4",
+      "frage": "Combien de concerts ont été organisés à Rennes cette année ?",
+      "art": "zahl",
+      "loesungen": [
+        "150",
+        "cent cinquante"
+      ],
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        40.42,
+        58.62
+      ]
+    },
+    {
+      "id": "s5",
+      "frage": "Où est-ce que la grande scène a été installée ?",
+      "art": "ort",
+      "loesungen": [
+        "place de la Mairie",
+        "sur la place de la Mairie",
+        "la place de la Mairie"
+      ],
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        40.42,
+        58.62
+      ]
+    },
+    {
+      "id": "s6",
+      "frage": "À quelle heure est-ce que le premier concert commence ?",
+      "art": "uhrzeit",
+      "loesungen": [
+        "18 h",
+        "18h",
+        "18:00",
+        "dix-huit heures",
+        "6 h",
+        "18 heures"
+      ],
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        40.42,
+        58.62
+      ]
+    },
+    {
+      "id": "s7",
+      "frage": "Avant quelle date est-ce que les groupes doivent s’inscrire ?",
+      "art": "text",
+      "loesungen": [
+        "le 15 juin",
+        "15 juin",
+        "avant le 15 juin",
+        "le quinze juin",
+        "quinze juin"
+      ],
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        61.08,
+        72.16
+      ]
+    },
+    {
+      "id": "s7b",
+      "frage": "Où se trouve la scène des musiciens de moins de dix-huit ans ?",
+      "art": "ort",
+      "loesungen": [
+        "devant la gare",
+        "à la gare",
+        "près de la gare"
+      ],
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        74.4,
+        87.24
+      ]
+    },
+    {
+      "id": "s8",
+      "frage": "Qu’est-ce qui est gratuit toute la nuit, à part les concerts ?",
+      "art": "text",
+      "loesungen": [
+        "les bus et le métro",
+        "le bus et le métro",
+        "bus et métro",
+        "les transports",
+        "les transports en commun"
+      ],
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        89.67,
+        96.11
+      ]
+    }
+  ]
+}

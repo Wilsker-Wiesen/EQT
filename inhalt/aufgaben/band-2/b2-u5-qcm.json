@@ -1,0 +1,224 @@
+{
+  "id": "b2-u5-qcm",
+  "lernjahr": 2,
+  "einheit": "u5",
+  "niveau": "A2",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "qcm",
+  "titel": "Un orage pendant le kayak",
+  "situation": "Yannick et sa cousine Gwen font du kayak près d’une petite île. Le temps change très vite.",
+  "consigne": "Lisez d’abord les questions. Écoutez, puis cochez la bonne réponse.",
+  "audio": [
+    {
+      "pfad": "audio/band-2/b2-u5-qcm.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "gwen",
+      "name": "Gwen",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "yannick",
+      "name": "Yannick",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "pecheur",
+      "name": "Le pêcheur",
+      "stimme": "pocket:cml4937"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "gwen",
+      "text": "Yannick, regarde le ciel ! Il y a de gros nuages noirs à l’ouest.",
+      "von": 0.6,
+      "bis": 5.15
+    },
+    {
+      "audio": 0,
+      "sprecher": "yannick",
+      "text": "Oh là là… Et le vent est de plus en plus fort. On rentre au port ?",
+      "von": 5.6,
+      "bis": 11.08
+    },
+    {
+      "audio": 0,
+      "sprecher": "gwen",
+      "text": "Non, c’est trop loin ! Il faut au moins une heure. Regarde, là-bas, il y a l’île. On peut y aller en dix minutes.",
+      "von": 11.53,
+      "bis": 18.94
+    },
+    {
+      "audio": 0,
+      "sprecher": "yannick",
+      "text": "D’accord. Vite !",
+      "von": 19.39,
+      "bis": 21.91
+    },
+    {
+      "audio": 0,
+      "sprecher": "gwen",
+      "text": "Ouf, on est arrivés. Mets le kayak sur la plage, là, près des rochers.",
+      "von": 22.36,
+      "bis": 27.22
+    },
+    {
+      "audio": 0,
+      "sprecher": "yannick",
+      "text": "Et maintenant ? Il pleut et je n’ai pas de veste…",
+      "von": 27.67,
+      "bis": 31.47
+    },
+    {
+      "audio": 0,
+      "sprecher": "gwen",
+      "text": "Il y a une petite maison de pêcheur, là-haut. On va voir ?",
+      "von": 31.92,
+      "bis": 35.39
+    },
+    {
+      "audio": 0,
+      "sprecher": "pecheur",
+      "text": "Eh, les jeunes ! Venez ici, vite ! Entrez !",
+      "von": 35.84,
+      "bis": 40.28
+    },
+    {
+      "audio": 0,
+      "sprecher": "yannick",
+      "text": "Merci, monsieur ! On a fait du kayak et l’orage est arrivé.",
+      "von": 40.73,
+      "bis": 45.01
+    },
+    {
+      "audio": 0,
+      "sprecher": "pecheur",
+      "text": "Vous avez bien fait. Ici, en été, les orages arrivent souvent l’après-midi. Il faut toujours écouter la météo de la mer avant de partir !",
+      "von": 45.46,
+      "bis": 54.78
+    },
+    {
+      "audio": 0,
+      "sprecher": "gwen",
+      "text": "Oui, je sais… Je peux appeler ma mère ? Mon portable n’a plus de batterie.",
+      "von": 55.23,
+      "bis": 59.12
+    },
+    {
+      "audio": 0,
+      "sprecher": "pecheur",
+      "text": "Bien sûr. Tiens, voilà mon téléphone. Et après l’orage, vous rentrez au port avec moi, dans mon bateau.",
+      "von": 59.57,
+      "bis": 66.89
+    }
+  ],
+  "items": [
+    {
+      "id": "q1",
+      "frage": "Au début, Yannick et Gwen voient …",
+      "optionen": [
+        "un bateau de pêcheur.",
+        "de gros nuages noirs.",
+        "un orage sur le port."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        5.6,
+        11.08
+      ]
+    },
+    {
+      "id": "q2",
+      "frage": "Ils vont sur l’île parce que …",
+      "optionen": [
+        "le port est trop loin.",
+        "ils veulent pique-niquer.",
+        "le pêcheur les appelle."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        11.53,
+        18.94
+      ]
+    },
+    {
+      "id": "q3",
+      "frage": "Sur l’île, …",
+      "optionen": [
+        "il neige.",
+        "il pleut.",
+        "il fait très chaud."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        27.67,
+        31.47
+      ]
+    },
+    {
+      "id": "q4",
+      "frage": "Le pêcheur dit qu’en été, les orages arrivent souvent …",
+      "optionen": [
+        "le matin.",
+        "l’après-midi.",
+        "le soir."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        45.46,
+        54.78
+      ]
+    },
+    {
+      "id": "q5",
+      "frage": "Gwen ne peut pas appeler avec son portable parce que …",
+      "optionen": [
+        "il est dans le kayak.",
+        "il n’a plus de batterie.",
+        "il n’y a pas de réseau sur l’île."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        10
+      ],
+      "stelle": [
+        55.23,
+        59.12
+      ]
+    },
+    {
+      "id": "q6",
+      "frage": "Après l’orage, Yannick et Gwen vont rentrer …",
+      "optionen": [
+        "en kayak.",
+        "à pied, à marée basse.",
+        "avec le bateau du pêcheur."
+      ],
+      "loesung": 2,
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        59.57,
+        66.89
+      ]
+    }
+  ]
+}

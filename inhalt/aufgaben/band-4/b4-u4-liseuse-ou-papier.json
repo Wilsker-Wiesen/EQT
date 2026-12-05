@@ -1,0 +1,400 @@
+{
+  "id": "b4-u4-liseuse-ou-papier",
+  "lernjahr": 4,
+  "einheit": "u4",
+  "niveau": "B1+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Liseuse ou livre papier ?",
+  "situation": "Module « Coups de cœur de lecture » · Document 1 : au CDI d’un lycée, le club de lecture parle du livre du mois. Document 2 : à la radio, une libraire répond aux questions d’un journaliste.",
+  "consigne": "Lisez d’abord les questions. Écoutez les deux documents, puis répondez.",
+  "audio": [
+    {
+      "pfad": "audio/band-4/b4-u4-liseuse-ou-papier-1.mp3",
+      "titel": "Document 1 : Le club de lecture"
+    },
+    {
+      "pfad": "audio/band-4/b4-u4-liseuse-ou-papier-2.mp3",
+      "titel": "Document 2 : Une libraire à la radio"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "duval",
+      "name": "Mme Duval",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "thomas",
+      "name": "Thomas",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "nils",
+      "name": "Nils",
+      "stimme": "pocket:cml4937"
+    },
+    {
+      "id": "animateur",
+      "name": "Le journaliste",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "helene",
+      "name": "Hélène Marchand",
+      "stimme": "fr_FR-siwis-medium"
+    }
+  ],
+  "worthilfen": [
+    {
+      "fr": "une liseuse",
+      "de": "ein E-Book-Reader"
+    },
+    {
+      "fr": "un / une libraire",
+      "de": "ein Buchhändler / eine Buchhändlerin"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "duval",
+      "text": "Bonjour à tous, et bienvenue au club de lecture ! Ce mois-ci, nous avons lu « L’Île aux secrets ». Alors, qui veut commencer ? Thomas ?",
+      "von": 0.6,
+      "bis": 8.73
+    },
+    {
+      "audio": 0,
+      "sprecher": "thomas",
+      "text": "Moi, j’ai adoré. Elsa part chercher son père, qui a disparu sur une petite île en Bretagne. C’est passionnant ! En lisant les premières pages, j’ai cru que c’était un livre pour enfants. Mais pas du tout : c’est plein de suspense.",
+      "von": 9.18,
+      "bis": 23.3
+    },
+    {
+      "audio": 0,
+      "sprecher": "nils",
+      "text": "Moi, j’ai moins aimé. Le début est trop long : il ne se passe rien pendant cent pages ! Et la fin, je l’avais devinée dès le chapitre six.",
+      "von": 23.75,
+      "bis": 32.83
+    },
+    {
+      "audio": 0,
+      "sprecher": "duval",
+      "text": "Tu n’as rien aimé, Nils ?",
+      "von": 33.28,
+      "bis": 34.83
+    },
+    {
+      "audio": 0,
+      "sprecher": "nils",
+      "text": "Si, les descriptions de l’île. En les lisant, on entend presque la mer. Et le vieux pêcheur, il est génial.",
+      "von": 35.28,
+      "bis": 42.52
+    },
+    {
+      "audio": 0,
+      "sprecher": "duval",
+      "text": "Merci pour vos avis. Maintenant, j’ai une nouvelle : le CDI a acheté dix liseuses ! Vous pourrez les prendre pour deux semaines, comme les livres. Il y a déjà deux cents romans sur ces liseuses.",
+      "von": 42.97,
+      "bis": 53.61
+    },
+    {
+      "audio": 0,
+      "sprecher": "thomas",
+      "text": "Génial ! Comme ça, je n’aurai plus besoin de porter trois livres dans mon sac.",
+      "von": 54.06,
+      "bis": 59.22
+    },
+    {
+      "audio": 0,
+      "sprecher": "nils",
+      "text": "Moi, je préfère le papier. J’aime l’odeur des livres, et puis, je passe déjà assez de temps devant les écrans.",
+      "von": 59.67,
+      "bis": 66.35
+    },
+    {
+      "audio": 0,
+      "sprecher": "duval",
+      "text": "Les deux sont possibles, Nils ! Le prochain livre du club existera dans les deux versions. On se retrouve le trois mai, à midi et demi.",
+      "von": 66.8,
+      "bis": 74.3
+    },
+    {
+      "audio": 1,
+      "sprecher": "animateur",
+      "text": "Bonjour à tous ! Aujourd’hui, une question qui divise : est-ce que le livre papier a encore un avenir ? Mon invitée, Hélène Marchand, est libraire à Toulouse depuis vingt-cinq ans. Hélène, est-ce que les liseuses vont remplacer les livres ?",
+      "von": 0.6,
+      "bis": 14.96
+    },
+    {
+      "audio": 1,
+      "sprecher": "helene",
+      "text": "Je ne crois pas. On disait la même chose il y a quinze ans, quand les premières liseuses sont arrivées. Mais aujourd’hui, les gens achètent toujours beaucoup plus de livres papier que de livres numériques.",
+      "von": 15.41,
+      "bis": 24.88
+    },
+    {
+      "audio": 1,
+      "sprecher": "animateur",
+      "text": "Mais les liseuses ont des avantages, non ?",
+      "von": 25.33,
+      "bis": 28.01
+    },
+    {
+      "audio": 1,
+      "sprecher": "helene",
+      "text": "Bien sûr ! On peut emporter beaucoup de livres en voyage, et on peut faire les lettres plus grandes. C’est pratique pour les personnes qui voient mal. Moi-même, j’en utilise une en vacances.",
+      "von": 28.46,
+      "bis": 39.08
+    },
+    {
+      "audio": 1,
+      "sprecher": "animateur",
+      "text": "Alors, pourquoi est-ce que le papier résiste ?",
+      "von": 39.53,
+      "bis": 42.37
+    },
+    {
+      "audio": 1,
+      "sprecher": "helene",
+      "text": "Pour plusieurs raisons. D’abord, un livre, c’est un objet : on le touche, on l’offre, on le prête à un ami. Ensuite, beaucoup de lecteurs disent qu’ils se souviennent mieux de ce qu’ils ont lu sur papier. Et puis, en lisant un livre papier, on ne reçoit pas de messages ! On est seul avec l’histoire.",
+      "von": 42.82,
+      "bis": 59.12
+    },
+    {
+      "audio": 1,
+      "sprecher": "animateur",
+      "text": "Et les jeunes, ils lisent encore ?",
+      "von": 59.57,
+      "bis": 62.81
+    },
+    {
+      "audio": 1,
+      "sprecher": "helene",
+      "text": "Oui, plus qu’on le croit ! Grâce aux réseaux sociaux, beaucoup d’ados découvrent des romans et viennent les acheter chez nous. Le samedi, ma librairie est pleine de lycéens. Ce qui est triste, ce n’est pas la liseuse. C’est quand on ne lit plus du tout.",
+      "von": 63.26,
+      "bis": 76.31
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : Le club de lecture",
+      "frage": "Où se passe l’histoire de « L’Île aux secrets » ?",
+      "optionen": [
+        "sur une île en Bretagne",
+        "à Paris",
+        "sur un bateau"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        9.18,
+        23.3
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "qcm",
+      "frage": "Qui est-ce qu’Elsa cherche ?",
+      "optionen": [
+        "sa mère",
+        "son père",
+        "sa sœur"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        9.18,
+        23.3
+      ]
+    },
+    {
+      "id": "i3",
+      "typ": "qcm_multi",
+      "frage": "Qu’est-ce que Nils critique ? Cochez les bonnes réponses.",
+      "optionen": [
+        "Le début est trop long.",
+        "Les personnages sont ennuyeux.",
+        "Il avait deviné la fin.",
+        "Le livre est trop cher."
+      ],
+      "loesung": [
+        0,
+        2
+      ],
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        23.75,
+        32.83
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "qcm",
+      "frage": "Qu’est-ce que Nils a aimé ?",
+      "optionen": [
+        "les dialogues",
+        "les descriptions de l’île",
+        "la fin"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        35.28,
+        42.52
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "stichwort",
+      "frage": "Combien de liseuses est-ce que le CDI a achetées ?",
+      "art": "zahl",
+      "loesungen": [
+        "10",
+        "dix"
+      ],
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        42.97,
+        53.61
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "vrai_faux",
+      "aussage": "Nils préfère lire sur une liseuse.",
+      "loesung": "faux",
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        59.67,
+        66.35
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "stichwort",
+      "frage": "Quel jour est-ce que le club se retrouve la prochaine fois ?",
+      "art": "text",
+      "loesungen": [
+        "le 3 mai",
+        "3 mai",
+        "le trois mai",
+        "trois mai",
+        "le 3 mai à midi et demi"
+      ],
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        66.8,
+        74.3
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "stichwort",
+      "abschnitt": "Document 2 : Une libraire à la radio",
+      "frage": "Depuis combien d’années est-ce qu’Hélène est libraire ?",
+      "art": "zahl",
+      "loesungen": [
+        "25",
+        "vingt-cinq",
+        "25 ans",
+        "vingt-cinq ans"
+      ],
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        0.6,
+        14.96
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "vrai_faux",
+      "aussage": "Selon Hélène, aujourd’hui, les gens achètent plus de livres numériques que de livres papier.",
+      "loesung": "faux",
+      "zeilen": [
+        10
+      ],
+      "stelle": [
+        15.41,
+        24.88
+      ]
+    },
+    {
+      "id": "i10",
+      "typ": "qcm_multi",
+      "frage": "Quels avantages de la liseuse est-ce qu’Hélène donne ? Cochez les bonnes réponses.",
+      "optionen": [
+        "On peut emporter beaucoup de livres en voyage.",
+        "Les livres sont gratuits.",
+        "On peut faire les lettres plus grandes.",
+        "On peut lire sans lumière."
+      ],
+      "loesung": [
+        0,
+        2
+      ],
+      "zeilen": [
+        12
+      ],
+      "stelle": [
+        28.46,
+        39.08
+      ]
+    },
+    {
+      "id": "i11",
+      "typ": "qcm",
+      "frage": "Selon Hélène, pourquoi est-ce que le livre papier résiste ?",
+      "optionen": [
+        "parce que les livres papier sont moins chers",
+        "parce qu’un livre est un objet qu’on peut offrir et prêter",
+        "parce que les liseuses sont difficiles à utiliser"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        14
+      ],
+      "stelle": [
+        42.82,
+        59.12
+      ]
+    },
+    {
+      "id": "i12",
+      "typ": "qcm",
+      "frage": "Qu’est-ce qui est triste, selon Hélène ?",
+      "optionen": [
+        "les liseuses",
+        "les réseaux sociaux",
+        "quand on ne lit plus du tout"
+      ],
+      "loesung": 2,
+      "zeilen": [
+        16
+      ],
+      "stelle": [
+        63.26,
+        76.31
+      ]
+    }
+  ]
+}

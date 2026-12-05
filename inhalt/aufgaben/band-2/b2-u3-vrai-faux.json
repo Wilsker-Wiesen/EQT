@@ -1,0 +1,172 @@
+{
+  "id": "b2-u3-vrai-faux",
+  "lernjahr": 2,
+  "einheit": "u3",
+  "niveau": "A2",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "vrai_faux",
+  "titel": "Un message pour mamie",
+  "situation": "Théo passe le week-end à Grenoble avec ses parents. Le soir, il téléphone à sa grand-mère. Elle n’est pas là, alors Théo enregistre un message.",
+  "consigne": "Lisez d’abord les phrases. Écoutez, puis cochez : vrai, faux ou on ne sait pas ?",
+  "audio": [
+    {
+      "pfad": "audio/band-2/b2-u3-vrai-faux.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "mamie",
+      "name": "Mamie",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "theo",
+      "name": "Théo",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "mit_on_ne_sait_pas": true,
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "mamie",
+      "text": "Bonjour, vous êtes bien chez Jacqueline Morel. Je ne suis pas là. Vous pouvez parler après le bip !",
+      "von": 0.6,
+      "bis": 5.87
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Salut mamie, c’est Théo ! On est à Grenoble depuis hier, et c’est super !",
+      "von": 6.32,
+      "bis": 11.72
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Aujourd’hui, on est partis tôt de l’hôtel. D’abord, on a pris le téléphérique pour monter au fort de la Bastille. Les cabines sont rondes : à Grenoble, on dit « les bulles ».",
+      "von": 12.02,
+      "bis": 22.86
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Papa n’a pas aimé, il a peur dans le téléphérique ! Moi, j’ai adoré. En haut, on a vu toute la ville et les montagnes. Elles sont encore blanches à cause de la neige.",
+      "von": 23.16,
+      "bis": 34.16
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Ensuite, on est descendus à pied. On a marché une heure, et maman a eu mal aux pieds.",
+      "von": 34.46,
+      "bis": 39.54
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "À midi, on a mangé dans un petit restaurant. J’ai pris la spécialité de la région. C’était génial !",
+      "von": 39.84,
+      "bis": 46.76
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "L’après-midi, on a visité un musée. Le musée ? Ennuyeux ! Mais demain, on va faire une via ferrata avec un guide. J’ai un peu peur ! Je vais tout raconter dimanche. Gros bisous, mamie !",
+      "von": 47.06,
+      "bis": 60.54
+    }
+  ],
+  "items": [
+    {
+      "id": "v1",
+      "aussage": "Théo est arrivé à Grenoble hier.",
+      "loesung": "vrai",
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        6.32,
+        11.72
+      ]
+    },
+    {
+      "id": "v2",
+      "aussage": "Théo et ses parents ont pris le téléphérique.",
+      "loesung": "vrai",
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        12.02,
+        22.86
+      ]
+    },
+    {
+      "id": "v3",
+      "aussage": "Le père de Théo a adoré le téléphérique.",
+      "loesung": "faux",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        23.16,
+        34.16
+      ]
+    },
+    {
+      "id": "v4",
+      "aussage": "Au fort de la Bastille, il fait très froid.",
+      "loesung": "on_ne_sait_pas"
+    },
+    {
+      "id": "v5",
+      "aussage": "La famille est descendue à pied.",
+      "loesung": "vrai",
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        34.46,
+        39.54
+      ]
+    },
+    {
+      "id": "v6",
+      "aussage": "À midi, Théo a mangé une pizza.",
+      "loesung": "faux",
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        39.84,
+        46.76
+      ]
+    },
+    {
+      "id": "v7",
+      "aussage": "Théo a trouvé le musée passionnant.",
+      "loesung": "faux",
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        47.06,
+        60.54
+      ]
+    },
+    {
+      "id": "v8",
+      "aussage": "Demain, Théo va faire une via ferrata.",
+      "loesung": "vrai",
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        47.06,
+        60.54
+      ]
+    }
+  ]
+}

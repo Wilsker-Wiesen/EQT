@@ -1,0 +1,408 @@
+{
+  "id": "b4-u4-une-annee-pour-les-autres",
+  "lernjahr": 4,
+  "einheit": "u4",
+  "niveau": "B1+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Une année pour les autres",
+  "situation": "Document 1 : dans l’émission « Après le bac », Margaux, vingt ans, parle de son service civique. Document 2 : son cousin Gabriel parle à ses parents d’un projet pour l’année après le bac.",
+  "consigne": "Lisez d’abord les questions. Écoutez les deux documents, puis répondez.",
+  "audio": [
+    {
+      "pfad": "audio/band-4/b4-u4-une-annee-pour-les-autres-1.mp3",
+      "titel": "Document 1 : Le service civique"
+    },
+    {
+      "pfad": "audio/band-4/b4-u4-une-annee-pour-les-autres-2.mp3",
+      "titel": "Document 2 : Le projet de Gabriel"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "animateur",
+      "name": "L’animateur",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "margaux",
+      "name": "Margaux",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "gabriel",
+      "name": "Gabriel",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "mere",
+      "name": "La mère",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "pere",
+      "name": "Le père",
+      "stimme": "pocket:cml4937"
+    }
+  ],
+  "worthilfen": [
+    {
+      "fr": "le service civique",
+      "de": "Freiwilligendienst in Frankreich"
+    },
+    {
+      "fr": "une infirmière",
+      "de": "eine Krankenpflegerin"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "animateur",
+      "text": "Bonsoir à tous et bienvenue dans « Après le bac ». Ce soir, on parle d’une possibilité que beaucoup de jeunes ne connaissent pas : le service civique. Avec moi, il y a Margaux, vingt ans. Margaux, qu’est-ce que c’est, exactement, le service civique ?",
+      "von": 0.6,
+      "bis": 15.6
+    },
+    {
+      "audio": 0,
+      "sprecher": "margaux",
+      "text": "C’est une mission pour aider les autres, pour les jeunes de seize à vingt-cinq ans. On travaille entre six et douze mois dans une association, une école, un hôpital… On n’a pas besoin de diplôme : ce qui compte, c’est la motivation. Et on reçoit à peu près six cents euros par mois.",
+      "von": 16.05,
+      "bis": 29.77
+    },
+    {
+      "audio": 0,
+      "sprecher": "animateur",
+      "text": "Et toi, qu’est-ce que tu fais ?",
+      "von": 30.22,
+      "bis": 32.34
+    },
+    {
+      "audio": 0,
+      "sprecher": "margaux",
+      "text": "Je travaille depuis huit mois dans une association, à Marseille, qui aide les personnes âgées. Beaucoup d’entre elles vivent seules et ne voient presque personne. Je leur rends visite, je les accompagne chez le médecin, et le jeudi, j’organise un après-midi jeux. Il y a une dame de quatre-vingt-dix ans qui gagne toujours contre moi aux cartes !",
+      "von": 32.79,
+      "bis": 49.56
+    },
+    {
+      "audio": 0,
+      "sprecher": "animateur",
+      "text": "Pourquoi est-ce que tu as choisi de faire ça ?",
+      "von": 50.01,
+      "bis": 52.53
+    },
+    {
+      "audio": 0,
+      "sprecher": "margaux",
+      "text": "Après le bac, je ne savais pas du tout quoi faire. J’avais commencé des études à l’université, mais au bout de deux mois, j’ai arrêté : ce n’était pas pour moi. Mes parents avaient peur que je perde mon temps. Mais au contraire, cette année m’a beaucoup appris. Aujourd’hui, je sais ce que je veux faire : je vais devenir infirmière.",
+      "von": 52.98,
+      "bis": 70.31
+    },
+    {
+      "audio": 0,
+      "sprecher": "animateur",
+      "text": "Un conseil pour les jeunes qui nous écoutent ?",
+      "von": 70.76,
+      "bis": 73.68
+    },
+    {
+      "audio": 0,
+      "sprecher": "margaux",
+      "text": "Oui : n’ayez pas peur de prendre du temps pour vous. Mais il faut que vous choisissiez une mission qui vous intéresse vraiment. Sinon, dix mois, c’est long !",
+      "von": 74.13,
+      "bis": 82.42
+    },
+    {
+      "audio": 1,
+      "sprecher": "gabriel",
+      "text": "Papa, maman, je peux vous parler ? J’ai pris une décision. Après le bac, je ne veux pas commencer mes études tout de suite. Je voudrais partir un an au Portugal, avec le Corps européen de solidarité.",
+      "von": 0.6,
+      "bis": 13.12
+    },
+    {
+      "audio": 1,
+      "sprecher": "pere",
+      "text": "Le Corps européen de quoi ?",
+      "von": 13.57,
+      "bis": 15.85
+    },
+    {
+      "audio": 1,
+      "sprecher": "gabriel",
+      "text": "De solidarité ! C’est un programme de l’Union européenne pour les jeunes de dix-huit à trente ans. On part comme volontaire dans un autre pays, pour aider une association. J’ai trouvé un projet à Porto : on y protège les plages, et on organise des activités pour les enfants.",
+      "von": 16.3,
+      "bis": 32.9
+    },
+    {
+      "audio": 1,
+      "sprecher": "mere",
+      "text": "Et qui paie tout ça ? Le voyage, le logement…",
+      "von": 33.35,
+      "bis": 36.44
+    },
+    {
+      "audio": 1,
+      "sprecher": "gabriel",
+      "text": "C’est ça qui est génial : l’Europe paie le voyage, le logement et la nourriture. Et on reçoit même un peu d’argent de poche chaque mois.",
+      "von": 36.89,
+      "bis": 44.53
+    },
+    {
+      "audio": 1,
+      "sprecher": "pere",
+      "text": "Hmm. Je ne suis pas sûr que ce soit une bonne idée. Tu vas perdre une année ! Tes copains seront déjà en deuxième année d’études quand toi, tu commenceras.",
+      "von": 44.98,
+      "bis": 53.58
+    },
+    {
+      "audio": 1,
+      "sprecher": "gabriel",
+      "text": "Je ne vais rien perdre, papa ! Je vais apprendre le portugais, je vais rencontrer des gens de toute l’Europe… Et puis, je ne sais pas encore quelles études je veux faire. Je préfère prendre un an pour réfléchir que commencer des études que je vais arrêter après trois mois.",
+      "von": 54.03,
+      "bis": 69.03
+    },
+    {
+      "audio": 1,
+      "sprecher": "mere",
+      "text": "Il a raison, tu sais. Margaux, sa cousine, a fait un service civique, et maintenant, elle sait ce qu’elle veut. Mais Gabriel, j’ai deux conditions. D’abord, il faut que tu aies ton bac, bien sûr. Et ensuite, je veux que tu nous appelles au moins une fois par semaine. Pas seulement des messages : un vrai coup de téléphone !",
+      "von": 69.48,
+      "bis": 88.15
+    },
+    {
+      "audio": 1,
+      "sprecher": "gabriel",
+      "text": "Promis ! Alors c’est oui ?",
+      "von": 88.6,
+      "bis": 90.72
+    },
+    {
+      "audio": 1,
+      "sprecher": "pere",
+      "text": "Bon… C’est d’accord. Mais moi aussi, j’ai une condition : tu nous invites à Porto pendant les vacances !",
+      "von": 91.17,
+      "bis": 97.53
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : Le service civique",
+      "frage": "Le service civique, c’est pour les jeunes de …",
+      "optionen": [
+        "quatorze à dix-huit ans.",
+        "seize à vingt-cinq ans.",
+        "dix-huit à trente ans."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        16.05,
+        29.77
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "qcm",
+      "frage": "Qu’est-ce qui est nécessaire pour faire un service civique ?",
+      "optionen": [
+        "un diplôme",
+        "la motivation",
+        "de l’expérience"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        16.05,
+        29.77
+      ]
+    },
+    {
+      "id": "i3",
+      "typ": "stichwort",
+      "frage": "Combien d’argent est-ce qu’on reçoit à peu près par mois ?",
+      "art": "zahl",
+      "loesungen": [
+        "600",
+        "600 euros",
+        "600 €",
+        "six cents",
+        "six cents euros"
+      ],
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        16.05,
+        29.77
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "qcm_multi",
+      "frage": "Que fait Margaux dans son association ? Cochez les bonnes réponses.",
+      "optionen": [
+        "Elle rend visite à des personnes âgées.",
+        "Elle fait la cuisine pour l’association.",
+        "Elle accompagne des personnes chez le médecin.",
+        "Elle organise un après-midi jeux."
+      ],
+      "loesung": [
+        0,
+        2,
+        3
+      ],
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        32.79,
+        49.56
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "vrai_faux",
+      "aussage": "Au début, les parents de Margaux étaient contents de son choix.",
+      "loesung": "faux",
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        52.98,
+        70.31
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "qcm",
+      "frage": "Quel métier est-ce que Margaux veut faire plus tard ?",
+      "optionen": [
+        "médecin",
+        "infirmière",
+        "professeure"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        52.98,
+        70.31
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "qcm",
+      "abschnitt": "Document 2 : Le projet de Gabriel",
+      "frage": "Dans quel pays est-ce que Gabriel veut partir ?",
+      "optionen": [
+        "en Espagne",
+        "au Portugal",
+        "en Italie"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        0.6,
+        13.12
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "qcm",
+      "frage": "Que fait l’association de Porto ?",
+      "optionen": [
+        "Elle protège les plages et organise des activités pour les enfants.",
+        "Elle aide les personnes âgées.",
+        "Elle construit des maisons."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        10
+      ],
+      "stelle": [
+        16.3,
+        32.9
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "vrai_faux",
+      "aussage": "Gabriel doit payer lui-même son voyage et son logement.",
+      "loesung": "faux",
+      "zeilen": [
+        12
+      ],
+      "stelle": [
+        36.89,
+        44.53
+      ]
+    },
+    {
+      "id": "i10",
+      "typ": "qcm",
+      "frage": "Pourquoi est-ce que le père de Gabriel n’est pas sûr ?",
+      "optionen": [
+        "Il pense que Gabriel va perdre une année.",
+        "Il pense que c’est trop cher.",
+        "Il pense que c’est dangereux."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        13
+      ],
+      "stelle": [
+        44.98,
+        53.58
+      ]
+    },
+    {
+      "id": "i11",
+      "typ": "qcm_multi",
+      "frage": "Quelles sont les conditions de la mère ? Cochez les bonnes réponses.",
+      "optionen": [
+        "Gabriel doit avoir son bac.",
+        "Gabriel doit apprendre le portugais avant de partir.",
+        "Gabriel doit appeler ses parents une fois par semaine.",
+        "Gabriel doit rentrer pour Noël."
+      ],
+      "loesung": [
+        0,
+        2
+      ],
+      "zeilen": [
+        15
+      ],
+      "stelle": [
+        69.48,
+        88.15
+      ]
+    },
+    {
+      "id": "i12",
+      "typ": "qcm",
+      "frage": "Quelle est la condition du père ?",
+      "optionen": [
+        "Gabriel doit trouver un travail.",
+        "Gabriel doit inviter ses parents à Porto.",
+        "Gabriel doit partir seulement six mois."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        17
+      ],
+      "stelle": [
+        91.17,
+        97.53
+      ]
+    }
+  ]
+}

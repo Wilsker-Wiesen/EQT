@@ -1,0 +1,154 @@
+{
+  "id": "b4-u3-zuordnung",
+  "lernjahr": 4,
+  "einheit": "u3",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "zuordnung",
+  "titel": "Une minute pour ma région",
+  "situation": "Dans un collège de Bayonne, les élèves de troisième font un « monologue minute » : chacun parle pendant une minute d’un aspect de sa région.",
+  "consigne": "Écoutez les quatre élèves. De quel thème parle chaque élève ? Attention : il y a un thème de trop.",
+  "audio": [
+    {
+      "pfad": "audio/band-4/b4-u3-zuordnung-1.mp3",
+      "titel": "Élève 1"
+    },
+    {
+      "pfad": "audio/band-4/b4-u3-zuordnung-2.mp3",
+      "titel": "Élève 2"
+    },
+    {
+      "pfad": "audio/band-4/b4-u3-zuordnung-3.mp3",
+      "titel": "Élève 3"
+    },
+    {
+      "pfad": "audio/band-4/b4-u3-zuordnung-4.mp3",
+      "titel": "Élève 4"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "ainhoa",
+      "name": "Ainhoa",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "peio",
+      "name": "Peio",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "clemence",
+      "name": "Clémence",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "ximun",
+      "name": "Ximun",
+      "stimme": "pocket:cml4937"
+    }
+  ],
+  "ziele": [
+    {
+      "id": "langue",
+      "text": "une langue de la région"
+    },
+    {
+      "id": "sport",
+      "text": "un sport traditionnel"
+    },
+    {
+      "id": "produit",
+      "text": "un produit connu de la région"
+    },
+    {
+      "id": "fete",
+      "text": "une grande fête"
+    },
+    {
+      "id": "surf",
+      "text": "le surf et l’océan"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "ainhoa",
+      "text": "Moi, je vais vous parler de l’euskara, c’est-à-dire de la langue basque. Chez moi, je parle basque avec mes grands-parents et français avec mon père, parce qu’il vient de Bordeaux. L’euskara est une langue très ancienne. Personne ne sait vraiment d’où elle vient, et elle ne ressemble pas aux autres langues d’Europe. Quand j’étais petite, je suis allée dans une ikastola, une école où tous les cours sont en basque. Aujourd’hui, je parle trois langues, parce qu’avec l’espagnol, ça fait trois ! Et vous savez comment on dit « merci » en basque ? On dit « eskerrik asko ».",
+      "von": 0.6,
+      "bis": 29.52
+    },
+    {
+      "audio": 1,
+      "sprecher": "peio",
+      "text": "Mon sujet, c’est un sport : la pelote basque. Dans chaque village du Pays basque, il y a un fronton. C’est un grand mur, souvent à côté de l’église. Un joueur envoie la balle contre ce mur, et l’autre joueur doit l’envoyer à son tour. On peut jouer à main nue, avec une raquette en bois ou avec une chistera, un long panier qu’on porte à la main. Avec la chistera, la balle peut aller à plus de deux cents kilomètres à l’heure ! Moi, je joue depuis l’âge de huit ans dans le club de mon village. Le dimanche, toute ma famille vient me regarder.",
+      "von": 0.6,
+      "bis": 33.76
+    },
+    {
+      "audio": 2,
+      "sprecher": "clemence",
+      "text": "Moi, je vais vous parler d’Espelette, un petit village à vingt kilomètres de Bayonne. Il est connu dans toute la France pour son piment. En automne, on voit des piments rouges sur les murs blancs des maisons. C’est vraiment joli ! Le piment d’Espelette n’est pas très fort. On le met presque partout : dans les sauces, sur les œufs et même dans le chocolat. Chaque année, à la fin du mois d’octobre, il y a une grande fête du piment, avec de la musique et un marché. Ma grand-mère en prépare chaque année pour toute la famille.",
+      "von": 0.6,
+      "bis": 26.48
+    },
+    {
+      "audio": 3,
+      "sprecher": "ximun",
+      "text": "Mon thème, ce sont les fêtes de Bayonne. Elles ont lieu chaque été, à la fin du mois de juillet, pendant cinq jours. Pendant les fêtes, tout le monde s’habille en blanc, avec un foulard rouge. Il y a des concerts, des défilés, de la musique dans les rues et une journée spéciale pour les enfants. Chaque année, plus d’un million de personnes viennent à Bayonne ! Pour les habitants, c’est un peu fatigant, parce qu’il y a du bruit jour et nuit. Mais moi, j’adore cette ambiance. Pour moi, ce sont les cinq plus beaux jours de l’année.",
+      "von": 0.6,
+      "bis": 31.84
+    }
+  ],
+  "items": [
+    {
+      "id": "a1",
+      "frage": "Élève 1 : Ainhoa",
+      "loesung": "langue",
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        29.52
+      ]
+    },
+    {
+      "id": "a2",
+      "frage": "Élève 2 : Peio",
+      "loesung": "sport",
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        0.6,
+        33.76
+      ]
+    },
+    {
+      "id": "a3",
+      "frage": "Élève 3 : Clémence",
+      "loesung": "produit",
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        0.6,
+        26.48
+      ]
+    },
+    {
+      "id": "a4",
+      "frage": "Élève 4 : Ximun",
+      "loesung": "fete",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        0.6,
+        31.84
+      ]
+    }
+  ]
+}

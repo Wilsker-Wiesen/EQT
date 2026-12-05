@@ -1,0 +1,221 @@
+{
+  "id": "b4-u2-vrai-faux",
+  "lernjahr": 4,
+  "einheit": "u2",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "vrai_faux",
+  "titel": "Mon année au pair à Vienne",
+  "situation": "Après son bac, Chiara est partie un an en Autriche comme jeune fille au pair. Son cousin Antoine, qui pense faire la même chose, l’appelle.",
+  "consigne": "Écoutez la conversation. Vrai, faux ou on ne sait pas ?",
+  "audio": [
+    {
+      "pfad": "audio/band-4/b4-u2-vrai-faux.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "chiara",
+      "name": "Chiara",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "antoine",
+      "name": "Antoine",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "mit_on_ne_sait_pas": true,
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "antoine",
+      "text": "Salut Chiara ! Ça fait six mois que tu es à Vienne. Alors, raconte : tu es contente ?",
+      "von": 0.6,
+      "bis": 7.12
+    },
+    {
+      "audio": 0,
+      "sprecher": "chiara",
+      "text": "Pas du tout ! Au début, c’était dur, je l’avoue. Je ne comprenais presque rien quand les gens parlaient, parce qu’ici, on parle allemand avec un accent autrichien. Mais maintenant, ça va beaucoup mieux.",
+      "von": 7.57,
+      "bis": 17.71
+    },
+    {
+      "audio": 0,
+      "sprecher": "antoine",
+      "text": "Tu t’occupes de combien d’enfants ?",
+      "von": 18.16,
+      "bis": 20.52
+    },
+    {
+      "audio": 0,
+      "sprecher": "chiara",
+      "text": "De deux garçons, Leo et Max, cinq et huit ans. Je les emmène à l’école le matin, je vais les chercher l’après-midi, et je les aide pour les devoirs. Avec moi, ils parlent français : c’est pour ça que leurs parents m’ont choisie.",
+      "von": 20.97,
+      "bis": 33.35
+    },
+    {
+      "audio": 0,
+      "sprecher": "antoine",
+      "text": "Et tu travailles combien d’heures ?",
+      "von": 33.8,
+      "bis": 36.24
+    },
+    {
+      "audio": 0,
+      "sprecher": "chiara",
+      "text": "Environ trente heures par semaine. En échange, j’ai une chambre chez la famille, je mange avec eux, et je reçois un peu d’argent de poche. Ce n’est pas beaucoup, mais je n’ai pas de chambre à payer.",
+      "von": 36.69,
+      "bis": 47.2
+    },
+    {
+      "audio": 0,
+      "sprecher": "antoine",
+      "text": "Et le soir, tu fais quoi ?",
+      "von": 47.65,
+      "bis": 49.77
+    },
+    {
+      "audio": 0,
+      "sprecher": "chiara",
+      "text": "Deux fois par semaine, je vais à un cours d’allemand avec d’autres jeunes au pair. Il y a une Espagnole, un Brésilien, une Japonaise… On est devenus une vraie bande. Le week-end, on visite la ville, ou on prend le train pour aller à Salzbourg ou à Budapest.",
+      "von": 50.22,
+      "bis": 63.58
+    },
+    {
+      "audio": 0,
+      "sprecher": "antoine",
+      "text": "Et ça te coûte cher, ces voyages ?",
+      "von": 64.03,
+      "bis": 66.87
+    },
+    {
+      "audio": 0,
+      "sprecher": "chiara",
+      "text": "Pas trop. On prend des trains de nuit ou des bus, c’est beaucoup moins cher. Et on dort dans des auberges de jeunesse. Le mois dernier, on a passé un week-end à Budapest pour moins de cent euros, transport compris !",
+      "von": 67.32,
+      "bis": 79.66
+    },
+    {
+      "audio": 0,
+      "sprecher": "antoine",
+      "text": "Et la famille, elle est sympa ?",
+      "von": 80.11,
+      "bis": 82.31
+    },
+    {
+      "audio": 0,
+      "sprecher": "chiara",
+      "text": "Très ! Mais il faut accepter leurs règles. Par exemple, je ne peux pas inviter d’amis dans ma chambre. Au début, ça ne me plaisait pas. Maintenant, je comprends : c’est leur maison. Et ils m’ont aussi beaucoup apporté. Pour mon anniversaire, ils m’ont organisé une fête surprise avec un gâteau autrichien. J’étais super contente !",
+      "von": 82.76,
+      "bis": 101.76
+    },
+    {
+      "audio": 0,
+      "sprecher": "antoine",
+      "text": "Alors, à ton avis, je dois partir ?",
+      "von": 102.21,
+      "bis": 104.57
+    },
+    {
+      "audio": 0,
+      "sprecher": "chiara",
+      "text": "Oui, mais seulement si tu aimes vraiment les enfants. Si c’est juste pour voyager, ce n’est pas une bonne idée. Et si j’étais toi, je partirais dans un pays dont tu connais un peu la langue. Ça aide beaucoup !",
+      "von": 105.02,
+      "bis": 116.37
+    }
+  ],
+  "items": [
+    {
+      "id": "v1",
+      "aussage": "Au début, Chiara avait du mal à comprendre les gens.",
+      "loesung": "vrai",
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        7.57,
+        17.71
+      ]
+    },
+    {
+      "id": "v2",
+      "aussage": "La famille a choisi Chiara parce qu’elle parle français.",
+      "loesung": "vrai",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        20.97,
+        33.35
+      ]
+    },
+    {
+      "id": "v3",
+      "aussage": "Chiara paie sa chambre à la famille.",
+      "loesung": "faux",
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        36.69,
+        47.2
+      ]
+    },
+    {
+      "id": "v4",
+      "aussage": "Chiara suit un cours d’allemand tous les soirs.",
+      "loesung": "faux",
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        50.22,
+        63.58
+      ]
+    },
+    {
+      "id": "v5",
+      "aussage": "Chiara a déjà visité Prague.",
+      "loesung": "on_ne_sait_pas"
+    },
+    {
+      "id": "v6",
+      "aussage": "Chiara a passé un week-end à Budapest pour moins de cent euros.",
+      "loesung": "vrai",
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        67.32,
+        79.66
+      ]
+    },
+    {
+      "id": "v7",
+      "aussage": "Chiara a le droit d’inviter des amis dans sa chambre.",
+      "loesung": "faux",
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        82.76,
+        101.76
+      ]
+    },
+    {
+      "id": "v8",
+      "aussage": "Pour Chiara, il faut aimer les enfants pour être au pair.",
+      "loesung": "vrai",
+      "zeilen": [
+        13
+      ],
+      "stelle": [
+        105.02,
+        116.37
+      ]
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "id": "b2-u6-qcm-multi",
+  "lernjahr": 2,
+  "einheit": "u6",
+  "niveau": "A2",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "qcm_multi",
+  "titel": "« Actu Collège » : où est-ce que tu trouves l’actualité ?",
+  "situation": "Pour l’émission « Actu Collège », la radio du collège, Théo fait une interview avec deux élèves de quatrième, Bastien et Lina.",
+  "consigne": "Écoutez l’interview. Cochez les bonnes réponses. Attention : parfois, il y a deux bonnes réponses !",
+  "audio": [
+    {
+      "pfad": "audio/band-2/b2-u6-qcm-multi.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "theo",
+      "name": "Théo",
+      "stimme": "pocket:cml4937"
+    },
+    {
+      "id": "bastien",
+      "name": "Bastien",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "lina",
+      "name": "Lina",
+      "stimme": "fr_FR-siwis-medium"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Bonjour et bienvenue dans « Actu Collège » ! Aujourd’hui, notre sujet, c’est l’actualité. Où est-ce que les jeunes trouvent les nouvelles ? Avec moi, il y a Bastien et Lina. Bastien, où est-ce que tu trouves l’actualité ?",
+      "von": 0.6,
+      "bis": 14.48
+    },
+    {
+      "audio": 0,
+      "sprecher": "bastien",
+      "text": "Moi, je regarde surtout des vidéos sur les réseaux sociaux. Il y a des comptes de journalistes qui expliquent l’actualité en une minute. C’est rapide et c’est facile à comprendre.",
+      "von": 14.93,
+      "bis": 24.49
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Et tu lis aussi le journal ?",
+      "von": 24.94,
+      "bis": 27.14
+    },
+    {
+      "audio": 0,
+      "sprecher": "bastien",
+      "text": "Non, jamais ! Mais le soir, je regarde parfois les nouvelles à la télévision avec mes parents, pendant le dîner.",
+      "von": 27.59,
+      "bis": 34.27
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Et toi, Lina ?",
+      "von": 34.72,
+      "bis": 36.44
+    },
+    {
+      "audio": 0,
+      "sprecher": "lina",
+      "text": "Moi, je n’ai pas de compte sur les réseaux sociaux. Mes parents ne veulent pas. Alors, le matin, dans le bus, j’écoute un podcast de nouvelles pour les jeunes. Il est court, seulement dix minutes. C’est parfait pour le bus.",
+      "von": 36.89,
+      "bis": 49.01
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Et à la maison ?",
+      "von": 49.46,
+      "bis": 51.02
+    },
+    {
+      "audio": 0,
+      "sprecher": "lina",
+      "text": "Mon grand-père achète un magazine pour les ados. Il me donne le magazine chaque semaine. J’adore les pages sur les sciences et sur la planète.",
+      "von": 51.47,
+      "bis": 59.17
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Et tout ce que vous voyez sur Internet, c’est vrai ?",
+      "von": 59.62,
+      "bis": 62.7
+    },
+    {
+      "audio": 0,
+      "sprecher": "bastien",
+      "text": "Non. Parfois, il y a des fausses nouvelles. Alors, je vérifie sur un deuxième site.",
+      "von": 63.15,
+      "bis": 68.47
+    },
+    {
+      "audio": 0,
+      "sprecher": "lina",
+      "text": "Et moi, je demande à mon prof d’histoire. Il nous aide toujours !",
+      "von": 68.92,
+      "bis": 72.88
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Merci à vous deux ! Et vous, écrivez à la radio avec vos idées pour la prochaine émission !",
+      "von": 73.33,
+      "bis": 79.21
+    }
+  ],
+  "items": [
+    {
+      "id": "m1",
+      "frage": "Bastien trouve l’actualité …",
+      "optionen": [
+        "dans des vidéos sur les réseaux sociaux.",
+        "dans le journal.",
+        "à la télévision, le soir.",
+        "à la radio, le matin."
+      ],
+      "loesung": [
+        0,
+        2
+      ],
+      "zeilen": [
+        1,
+        3
+      ],
+      "stelle": [
+        14.93,
+        34.27
+      ]
+    },
+    {
+      "id": "m2",
+      "frage": "Bastien aime les vidéos des journalistes parce qu’elles sont …",
+      "optionen": [
+        "drôles.",
+        "rapides.",
+        "faciles à comprendre.",
+        "longues."
+      ],
+      "loesung": [
+        1,
+        2
+      ],
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        14.93,
+        24.49
+      ]
+    },
+    {
+      "id": "m3",
+      "frage": "Lina n’a pas de compte sur les réseaux sociaux parce que …",
+      "optionen": [
+        "elle n’aime pas les écrans.",
+        "ses parents ne veulent pas.",
+        "elle n’a pas de smartphone."
+      ],
+      "loesung": [
+        1
+      ],
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        36.89,
+        49.01
+      ]
+    },
+    {
+      "id": "m4",
+      "frage": "Le matin, dans le bus, Lina …",
+      "optionen": [
+        "regarde des séries.",
+        "écoute un podcast.",
+        "lit un magazine.",
+        "écoute de la musique."
+      ],
+      "loesung": [
+        1
+      ],
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        36.89,
+        49.01
+      ]
+    },
+    {
+      "id": "m5",
+      "frage": "Dans le magazine de son grand-père, Lina aime les pages sur …",
+      "optionen": [
+        "le sport.",
+        "les sciences.",
+        "la mode.",
+        "la planète."
+      ],
+      "loesung": [
+        1,
+        3
+      ],
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        51.47,
+        59.17
+      ]
+    },
+    {
+      "id": "m6",
+      "frage": "Quand une nouvelle est peut-être fausse, …",
+      "optionen": [
+        "Bastien vérifie sur un deuxième site.",
+        "Bastien demande à ses parents.",
+        "Lina demande à son prof d’histoire.",
+        "Lina regarde la télévision."
+      ],
+      "loesung": [
+        0,
+        2
+      ],
+      "zeilen": [
+        9,
+        10
+      ],
+      "stelle": [
+        63.15,
+        72.88
+      ]
+    }
+  ]
+}

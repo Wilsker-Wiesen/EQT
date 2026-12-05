@@ -1,0 +1,209 @@
+{
+  "id": "b2-u3-stichwort",
+  "lernjahr": 2,
+  "einheit": "u3",
+  "niveau": "A2",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "stichwort",
+  "titel": "Quatre messages",
+  "situation": "Samedi soir, la famille Morel rentre à la maison. Sur le téléphone, il y a quatre messages.",
+  "consigne": "Lisez d’abord les questions. Écoutez les messages et notez les informations.",
+  "audio": [
+    {
+      "pfad": "audio/band-2/b2-u3-stichwort-1.mp3",
+      "titel": "Message 1"
+    },
+    {
+      "pfad": "audio/band-2/b2-u3-stichwort-2.mp3",
+      "titel": "Message 2"
+    },
+    {
+      "pfad": "audio/band-2/b2-u3-stichwort-3.mp3",
+      "titel": "Message 3"
+    },
+    {
+      "pfad": "audio/band-2/b2-u3-stichwort-4.mp3",
+      "titel": "Message 4"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "petit",
+      "name": "Madame Petit",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "paul",
+      "name": "Oncle Paul",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "jade",
+      "name": "Jade",
+      "stimme": "fr_FR-siwis-medium"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "petit",
+      "text": "Bonjour, c’est madame Petit, la voisine du troisième. Je pars demain pour une semaine chez ma fille, à Lyon. Est-ce que vous pouvez donner à manger à mon chat ? La clé est chez la voisine du premier. Merci beaucoup !",
+      "von": 0.6,
+      "bis": 12.23
+    },
+    {
+      "audio": 1,
+      "sprecher": "lucas",
+      "text": "Salut Théo, c’est Lucas. Attention, le match de foot de dimanche, c’est à dix heures et demie, pas à onze heures. Rendez-vous devant le gymnase à dix heures. Et n’oublie pas tes chaussures !",
+      "von": 0.6,
+      "bis": 12.0
+    },
+    {
+      "audio": 2,
+      "sprecher": "paul",
+      "text": "Bonjour, c’est Paul. Nous sommes en retard : le TGV a une heure de retard. Nous arrivons à la gare de Grenoble à vingt heures quinze. Est-ce que quelqu’un peut venir à la gare ? Merci !",
+      "von": 0.6,
+      "bis": 13.44
+    },
+    {
+      "audio": 3,
+      "sprecher": "jade",
+      "text": "Coucou Clara, c’est Jade ! Pour les devoirs d’histoire-géo, on travaille ensemble chez moi, lundi après les cours ? Mon adresse, c’est le douze, rue Lesdiguières. Réponds vite !",
+      "von": 0.6,
+      "bis": 11.18
+    }
+  ],
+  "items": [
+    {
+      "id": "s1",
+      "abschnitt": "Message 1",
+      "frage": "Madame Petit part pour combien de temps ?",
+      "art": "text",
+      "loesungen": [
+        "une semaine",
+        "1 semaine",
+        "pour une semaine"
+      ],
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        12.23
+      ]
+    },
+    {
+      "id": "s2",
+      "frage": "Madame Petit va où ?",
+      "art": "ort",
+      "loesungen": [
+        "Lyon",
+        "à Lyon"
+      ],
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        12.23
+      ]
+    },
+    {
+      "id": "s3",
+      "abschnitt": "Message 2",
+      "frage": "Le match de foot commence à quelle heure ?",
+      "art": "uhrzeit",
+      "loesungen": [
+        "10h30",
+        "10 h 30",
+        "dix heures et demie",
+        "dix heures trente"
+      ],
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        0.6,
+        12.0
+      ]
+    },
+    {
+      "id": "s4",
+      "abschnitt": "Message 3",
+      "frage": "Le TGV arrive à quelle heure ?",
+      "art": "uhrzeit",
+      "loesungen": [
+        "20h15",
+        "20 h 15",
+        "vingt heures quinze",
+        "8h15",
+        "8 h 15"
+      ],
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        0.6,
+        13.44
+      ]
+    },
+    {
+      "id": "s5",
+      "frage": "Le TGV a combien de retard ?",
+      "art": "text",
+      "loesungen": [
+        "une heure",
+        "1 heure",
+        "1 h",
+        "1h"
+      ],
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        0.6,
+        13.44
+      ]
+    },
+    {
+      "id": "s6",
+      "abschnitt": "Message 4",
+      "frage": "Jade et Clara travaillent ensemble quand ?",
+      "art": "text",
+      "loesungen": [
+        "lundi",
+        "le lundi",
+        "lundi après les cours"
+      ],
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        0.6,
+        11.18
+      ]
+    },
+    {
+      "id": "s7",
+      "frage": "Jade habite au numéro…",
+      "art": "zahl",
+      "loesungen": [
+        "12",
+        "douze"
+      ],
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        0.6,
+        11.18
+      ]
+    }
+  ]
+}

@@ -1,0 +1,408 @@
+{
+  "id": "b2-u3-nouvelle-famille",
+  "lernjahr": 2,
+  "einheit": "u3",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Nouvelle ville, nouvelle famille",
+  "situation": "Lina a quatorze ans. Depuis septembre, elle habite à Grenoble. Dans le document 1, elle parle à la radio. Dans le document 2, son père téléphone de Paris.",
+  "consigne": "Lisez d’abord les questions. Écoutez les deux documents, puis répondez aux questions.",
+  "audio": [
+    {
+      "pfad": "audio/band-2/b2-u3-nouvelle-famille-1.mp3",
+      "titel": "Document 1 : À la radio"
+    },
+    {
+      "pfad": "audio/band-2/b2-u3-nouvelle-famille-2.mp3",
+      "titel": "Document 2 : Le coup de téléphone"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "lina",
+      "name": "Lina",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "anim",
+      "name": "L’animateur",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "papa",
+      "name": "Le père de Lina",
+      "stimme": "pocket:cml4937"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Bonjour à tous et bienvenue dans « Les ados parlent » ! Aujourd’hui, nous sommes avec Lina. Lina, tu es arrivée de Paris en septembre, c’est ça ?",
+      "von": 0.6,
+      "bis": 9.12
+    },
+    {
+      "audio": 0,
+      "sprecher": "lina",
+      "text": "Oui. Mes parents ne sont plus ensemble depuis trois ans. D’abord, j’ai habité avec ma mère à Paris. Et puis ma mère a rencontré Karim. Il est ingénieur, et il travaille à Grenoble. Alors, en été, on est partis à Grenoble.",
+      "von": 9.57,
+      "bis": 23.66
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Et Karim a des enfants ?",
+      "von": 24.11,
+      "bis": 26.15
+    },
+    {
+      "audio": 0,
+      "sprecher": "lina",
+      "text": "Oui, un fils, Noé. Il a douze ans. Maintenant, c’est un peu mon petit frère.",
+      "von": 26.6,
+      "bis": 31.95
+    },
+    {
+      "audio": 0,
+      "sprecher": "lina",
+      "text": "Au début, ça n’a pas été facile ! On a dû partager la salle de bains, et Noé est entré dans ma chambre sans demander.",
+      "von": 32.25,
+      "bis": 38.62
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Et maintenant ?",
+      "von": 39.07,
+      "bis": 40.71
+    },
+    {
+      "audio": 0,
+      "sprecher": "lina",
+      "text": "Maintenant, ça va bien. On joue souvent aux jeux vidéo ensemble. Et Noé est super fort en maths : il fait mes devoirs de maths avec moi !",
+      "von": 41.16,
+      "bis": 48.98
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Et tes amis de Paris ?",
+      "von": 49.43,
+      "bis": 51.31
+    },
+    {
+      "audio": 0,
+      "sprecher": "lina",
+      "text": "Je pense souvent à eux. On parle tous les soirs sur Internet. Mais à Grenoble, j’ai aussi une nouvelle copine, Maëlle. Et ici, il y a les montagnes ! En janvier, j’ai appris à faire du ski.",
+      "von": 51.76,
+      "bis": 62.64
+    },
+    {
+      "audio": 0,
+      "sprecher": "anim",
+      "text": "Et ton père ?",
+      "von": 63.09,
+      "bis": 64.81
+    },
+    {
+      "audio": 0,
+      "sprecher": "lina",
+      "text": "Il habite toujours à Paris. Je vais chez lui pendant les vacances, et un week-end par mois. En TGV, Paris, c’est à trois heures.",
+      "von": 65.26,
+      "bis": 72.93
+    },
+    {
+      "audio": 1,
+      "sprecher": "papa",
+      "text": "Allô, Lina ? C’est papa. Tu vas bien ?",
+      "von": 0.6,
+      "bis": 3.6
+    },
+    {
+      "audio": 1,
+      "sprecher": "lina",
+      "text": "Salut papa ! Oui, ça va. Et toi ?",
+      "von": 4.05,
+      "bis": 7.24
+    },
+    {
+      "audio": 1,
+      "sprecher": "papa",
+      "text": "Très bien. Écoute, pour les prochaines vacances, j’ai une idée. On peut partir une semaine en Bretagne, tous les deux, au bord de la mer. Tu es d’accord ?",
+      "von": 7.69,
+      "bis": 17.89
+    },
+    {
+      "audio": 1,
+      "sprecher": "lina",
+      "text": "En Bretagne ? Super ! Mais… je peux venir avec Noé ? Il n’est pas encore allé à la mer.",
+      "von": 18.34,
+      "bis": 23.75
+    },
+    {
+      "audio": 1,
+      "sprecher": "papa",
+      "text": "Avec Noé ? Hmm… Je dois d’abord parler avec ta mère et Karim. Mais pourquoi pas !",
+      "von": 24.2,
+      "bis": 30.48
+    },
+    {
+      "audio": 1,
+      "sprecher": "lina",
+      "text": "Merci, papa ! Et on prend le train ?",
+      "von": 30.93,
+      "bis": 33.48
+    },
+    {
+      "audio": 1,
+      "sprecher": "papa",
+      "text": "Non, je viens vous chercher en voiture. J’arrive à Grenoble le vendredi soir, et on part samedi matin, très tôt.",
+      "von": 33.93,
+      "bis": 41.01
+    },
+    {
+      "audio": 1,
+      "sprecher": "lina",
+      "text": "Et on dort où ?",
+      "von": 41.46,
+      "bis": 42.48
+    },
+    {
+      "audio": 1,
+      "sprecher": "papa",
+      "text": "Dans un petit hôtel à Saint-Malo, à côté de la plage.",
+      "von": 42.93,
+      "bis": 46.97
+    },
+    {
+      "audio": 1,
+      "sprecher": "lina",
+      "text": "Génial ! Ah, papa, une chose : Noé a peur des chiens. Et toi, tu as Max…",
+      "von": 47.42,
+      "bis": 53.07
+    },
+    {
+      "audio": 1,
+      "sprecher": "papa",
+      "text": "Pas de problème. Pendant les vacances, Max va rester chez ma voisine.",
+      "von": 53.52,
+      "bis": 57.8
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : À la radio",
+      "frage": "Lina habite à Grenoble depuis…",
+      "optionen": [
+        "septembre.",
+        "trois ans.",
+        "janvier."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        9.12
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "qcm",
+      "frage": "Karim, c’est…",
+      "optionen": [
+        "le père de Lina.",
+        "le copain de la mère de Lina.",
+        "l’oncle de Lina."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        9.57,
+        23.66
+      ]
+    },
+    {
+      "id": "i3",
+      "typ": "stichwort",
+      "frage": "Noé a quel âge ?",
+      "art": "zahl",
+      "loesungen": [
+        "12",
+        "douze",
+        "12 ans",
+        "douze ans"
+      ],
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        26.6,
+        31.95
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "vrai_faux",
+      "aussage": "Au début, avec Noé, tout a été facile.",
+      "loesung": "faux",
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        32.25,
+        38.62
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "qcm_multi",
+      "frage": "Qu’est-ce que Lina et Noé font ensemble ? Cochez les deux bonnes réponses.",
+      "optionen": [
+        "Ils jouent aux jeux vidéo.",
+        "Ils font les devoirs de maths.",
+        "Ils font du ski.",
+        "Ils font de la musique."
+      ],
+      "loesung": [
+        0,
+        1
+      ],
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        41.16,
+        48.98
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "vrai_faux",
+      "aussage": "Lina parle tous les soirs avec ses amis de Paris.",
+      "loesung": "vrai",
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        51.76,
+        62.64
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "luecke_eingabe",
+      "satz": "En janvier, Lina a appris à faire du ___.",
+      "loesungen": [
+        "ski"
+      ],
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        51.76,
+        62.64
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "stichwort",
+      "frage": "En TGV, Paris est à combien d’heures de Grenoble ?",
+      "art": "zahl",
+      "loesungen": [
+        "3",
+        "trois",
+        "3 heures",
+        "trois heures"
+      ],
+      "zeilen": [
+        10
+      ],
+      "stelle": [
+        65.26,
+        72.93
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "qcm",
+      "abschnitt": "Document 2 : Le coup de téléphone",
+      "frage": "Pendant les prochaines vacances, le père veut aller…",
+      "optionen": [
+        "à la montagne.",
+        "à la mer.",
+        "en ville."
+      ],
+      "bilder": [
+        "bilder/twemoji/montagne.svg",
+        "bilder/twemoji/plage.svg",
+        "bilder/twemoji/ville.svg"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        13
+      ],
+      "stelle": [
+        7.69,
+        17.89
+      ]
+    },
+    {
+      "id": "i10",
+      "typ": "vrai_faux",
+      "aussage": "Noé est déjà allé à la mer.",
+      "loesung": "faux",
+      "zeilen": [
+        14
+      ],
+      "stelle": [
+        18.34,
+        23.75
+      ]
+    },
+    {
+      "id": "i11",
+      "typ": "qcm",
+      "frage": "Le père va venir à Grenoble…",
+      "optionen": [
+        "en train.",
+        "en voiture.",
+        "en bus."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        17
+      ],
+      "stelle": [
+        33.93,
+        41.01
+      ]
+    },
+    {
+      "id": "i12",
+      "typ": "qcm",
+      "frage": "Pendant les vacances, le chien Max va…",
+      "optionen": [
+        "venir avec eux.",
+        "rester chez une voisine.",
+        "rester chez Lina."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        21
+      ],
+      "stelle": [
+        53.52,
+        57.8
+      ]
+    }
+  ]
+}

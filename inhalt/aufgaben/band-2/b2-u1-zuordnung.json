@@ -1,0 +1,214 @@
+{
+  "id": "b2-u1-zuordnung",
+  "lernjahr": 2,
+  "einheit": "u1",
+  "niveau": "A1+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "zuordnung",
+  "titel": "On parle de quoi ?",
+  "situation": "C’est la rentrée au collège Jean-Jaurès, à Lyon. Dans la cour, les élèves parlent.",
+  "consigne": "Écoutez les quatre scènes. Quel titre va avec quelle scène ? Attention, il y a un titre de trop.",
+  "audio": [
+    {
+      "pfad": "audio/band-2/b2-u1-zuordnung-1.mp3",
+      "titel": "Scène 1"
+    },
+    {
+      "pfad": "audio/band-2/b2-u1-zuordnung-2.mp3",
+      "titel": "Scène 2"
+    },
+    {
+      "pfad": "audio/band-2/b2-u1-zuordnung-3.mp3",
+      "titel": "Scène 3"
+    },
+    {
+      "pfad": "audio/band-2/b2-u1-zuordnung-4.mp3",
+      "titel": "Scène 4"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "emma",
+      "name": "Emma",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "hugo",
+      "name": "Hugo",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "ziele": [
+    {
+      "id": "prof",
+      "text": "Un nouveau prof de maths"
+    },
+    {
+      "id": "vacances",
+      "text": "Les vacances sont finies !"
+    },
+    {
+      "id": "retard",
+      "text": "Une élève arrive en retard"
+    },
+    {
+      "id": "emploi",
+      "text": "Le nouvel emploi du temps"
+    },
+    {
+      "id": "look",
+      "text": "Un nouveau look"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "emma",
+      "text": "Salut, Hugo ! Oh là là, tu as un nouveau look ! Les cheveux courts, les lunettes… C’est top !",
+      "von": 0.6,
+      "bis": 6.49
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Merci ! Et regarde mes nouvelles chaussures. Elles sont stylées, non ?",
+      "von": 6.94,
+      "bis": 11.7
+    },
+    {
+      "audio": 0,
+      "sprecher": "emma",
+      "text": "Oui… mais avec le pantalon orange… euh… c’est très… orange !",
+      "von": 12.15,
+      "bis": 15.4
+    },
+    {
+      "audio": 1,
+      "sprecher": "hugo",
+      "text": "Regarde l’emploi du temps ! Le lundi, on a deux heures de maths, et après, une heure d’histoire-géo.",
+      "von": 0.6,
+      "bis": 7.28
+    },
+    {
+      "audio": 1,
+      "sprecher": "emma",
+      "text": "Et l’E.P.S., c’est quand ?",
+      "von": 7.73,
+      "bis": 9.01
+    },
+    {
+      "audio": 1,
+      "sprecher": "hugo",
+      "text": "Le jeudi, au gymnase. Et le mercredi après-midi, on n’a pas cours.",
+      "von": 9.46,
+      "bis": 14.86
+    },
+    {
+      "audio": 1,
+      "sprecher": "emma",
+      "text": "Super ! Le mercredi, c’est mon jour préféré !",
+      "von": 15.31,
+      "bis": 18.7
+    },
+    {
+      "audio": 2,
+      "sprecher": "emma",
+      "text": "Hugo, qui est l’homme avec la veste marron, là-bas ?",
+      "von": 0.6,
+      "bis": 3.42
+    },
+    {
+      "audio": 2,
+      "sprecher": "hugo",
+      "text": "C’est monsieur Petit, le nouveau prof de maths. Il est jeune, non ?",
+      "von": 3.87,
+      "bis": 8.55
+    },
+    {
+      "audio": 2,
+      "sprecher": "emma",
+      "text": "Oui, et il a l’air sympa. Il porte un jean et des baskets !",
+      "von": 9.0,
+      "bis": 12.66
+    },
+    {
+      "audio": 2,
+      "sprecher": "hugo",
+      "text": "Moi, j’espère surtout qu’il ne donne pas beaucoup de devoirs !",
+      "von": 13.11,
+      "bis": 16.91
+    },
+    {
+      "audio": 3,
+      "sprecher": "hugo",
+      "text": "Ah, les vacances… Je pense encore à la plage et au surf.",
+      "von": 0.6,
+      "bis": 5.44
+    },
+    {
+      "audio": 3,
+      "sprecher": "emma",
+      "text": "Moi aussi. Les vacances sont finies, c’est triste. Et demain, on a déjà un test d’anglais !",
+      "von": 5.89,
+      "bis": 11.6
+    },
+    {
+      "audio": 3,
+      "sprecher": "hugo",
+      "text": "Un test ? Demain ? Oh non, je ne suis pas prêt…",
+      "von": 12.05,
+      "bis": 15.85
+    }
+  ],
+  "items": [
+    {
+      "id": "a1",
+      "frage": "Scène 1",
+      "loesung": "look",
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        6.49
+      ]
+    },
+    {
+      "id": "a2",
+      "frage": "Scène 2",
+      "loesung": "emploi",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        0.6,
+        7.28
+      ]
+    },
+    {
+      "id": "a3",
+      "frage": "Scène 3",
+      "loesung": "prof",
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        0.6,
+        3.42
+      ]
+    },
+    {
+      "id": "a4",
+      "frage": "Scène 4",
+      "loesung": "vacances",
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        0.6,
+        5.44
+      ]
+    }
+  ]
+}

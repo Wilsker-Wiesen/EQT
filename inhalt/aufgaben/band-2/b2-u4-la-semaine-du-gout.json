@@ -1,0 +1,399 @@
+{
+  "id": "b2-u4-la-semaine-du-gout",
+  "lernjahr": 2,
+  "einheit": "u4",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "La semaine du goût",
+  "situation": "Un journaliste de la radio est au collège Champollion, à Grenoble. Dans le document 1, il parle avec un chef de cuisine. Dans le document 2, il parle avec deux élèves, Léonie et Rayan.",
+  "consigne": "Lisez d’abord les questions. Écoutez les deux documents, puis répondez aux questions.",
+  "audio": [
+    {
+      "pfad": "audio/band-2/b2-u4-la-semaine-du-gout-1.mp3",
+      "titel": "Document 1 : Le chef"
+    },
+    {
+      "pfad": "audio/band-2/b2-u4-la-semaine-du-gout-2.mp3",
+      "titel": "Document 2 : Deux élèves"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "journ",
+      "name": "Le journaliste",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "chef",
+      "name": "Le chef Antoine",
+      "stimme": "pocket:cml4937"
+    },
+    {
+      "id": "leonie",
+      "name": "Léonie",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "rayan",
+      "name": "Rayan",
+      "stimme": "pocket:cml4937"
+    }
+  ],
+  "worthilfen": [
+    {
+      "fr": "le goût",
+      "de": "der Geschmack"
+    },
+    {
+      "fr": "un chef (de cuisine)",
+      "de": "ein Koch"
+    },
+    {
+      "fr": "sucré",
+      "de": "süß"
+    },
+    {
+      "fr": "salé",
+      "de": "salzig"
+    },
+    {
+      "fr": "amer",
+      "de": "bitter"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "journ",
+      "text": "Bonjour à tous ! Nous sommes en octobre, et en octobre, en France, c’est la semaine du goût. Dans beaucoup d’écoles, des chefs de cuisine viennent présenter des produits aux élèves. Ici, au collège Champollion, c’est le chef Antoine. Chef, qu’est-ce que vous faites avec les élèves ?",
+      "von": 0.6,
+      "bis": 17.2
+    },
+    {
+      "audio": 0,
+      "sprecher": "chef",
+      "text": "Aujourd’hui, on fait un jeu. Les élèves ont les yeux fermés, et ils goûtent des aliments. Ensuite, ils doivent dire : c’est sucré, salé, acide ou amer ?",
+      "von": 17.65,
+      "bis": 27.93
+    },
+    {
+      "audio": 0,
+      "sprecher": "journ",
+      "text": "Et c’est facile ?",
+      "von": 28.38,
+      "bis": 30.18
+    },
+    {
+      "audio": 0,
+      "sprecher": "chef",
+      "text": "Pas du tout ! Par exemple, le chocolat noir : beaucoup d’élèves disent « sucré », mais il est surtout amer. Et le citron, il est acide, bien sûr !",
+      "von": 30.63,
+      "bis": 39.79
+    },
+    {
+      "audio": 0,
+      "sprecher": "journ",
+      "text": "Et après le jeu ?",
+      "von": 40.24,
+      "bis": 41.88
+    },
+    {
+      "audio": 0,
+      "sprecher": "chef",
+      "text": "Après, on fait la cuisine ensemble : une soupe de légumes et une tarte aux pommes. Tout est bio, et tout vient des fermes de la région.",
+      "von": 42.33,
+      "bis": 50.37
+    },
+    {
+      "audio": 0,
+      "sprecher": "journ",
+      "text": "Pourquoi est-ce que la semaine du goût est importante ?",
+      "von": 50.82,
+      "bis": 54.06
+    },
+    {
+      "audio": 0,
+      "sprecher": "chef",
+      "text": "Aujourd’hui, les jeunes mangent souvent vite, devant leur téléphone. Moi, je veux donner envie aux jeunes de découvrir de nouveaux goûts et de faire la cuisine à la maison.",
+      "von": 54.51,
+      "bis": 64.23
+    },
+    {
+      "audio": 1,
+      "sprecher": "journ",
+      "text": "Léonie, tu as aimé le jeu ?",
+      "von": 0.6,
+      "bis": 3.28
+    },
+    {
+      "audio": 1,
+      "sprecher": "leonie",
+      "text": "Oui, j’ai adoré ! Mais j’ai fait trois fautes. Le pamplemousse, j’ai dit « sucré », mais il est amer !",
+      "von": 3.73,
+      "bis": 9.69
+    },
+    {
+      "audio": 1,
+      "sprecher": "journ",
+      "text": "Et à la maison, tu fais la cuisine ?",
+      "von": 10.14,
+      "bis": 12.66
+    },
+    {
+      "audio": 1,
+      "sprecher": "leonie",
+      "text": "Oui, le week-end, avec mon père. Le dimanche, on fait souvent une quiche ou des crêpes. Mais pendant la semaine, on n’a pas le temps.",
+      "von": 13.11,
+      "bis": 21.31
+    },
+    {
+      "audio": 1,
+      "sprecher": "journ",
+      "text": "Rayan, et toi ?",
+      "von": 21.76,
+      "bis": 24.04
+    },
+    {
+      "audio": 1,
+      "sprecher": "rayan",
+      "text": "Moi, je ne fais jamais la cuisine. Mais je suis végétarien depuis un an. Je ne mange pas de viande et pas de poisson.",
+      "von": 24.49,
+      "bis": 31.73
+    },
+    {
+      "audio": 1,
+      "sprecher": "journ",
+      "text": "Pourquoi ?",
+      "von": 32.18,
+      "bis": 33.66
+    },
+    {
+      "audio": 1,
+      "sprecher": "rayan",
+      "text": "Pour les animaux et pour l’environnement. À la cantine, il y a un menu végétarien une fois par semaine, le lundi. Les autres jours, je mange seulement les légumes et le fromage.",
+      "von": 34.11,
+      "bis": 45.83
+    },
+    {
+      "audio": 1,
+      "sprecher": "journ",
+      "text": "Et le matin, qu’est-ce que vous mangez ?",
+      "von": 46.28,
+      "bis": 48.64
+    },
+    {
+      "audio": 1,
+      "sprecher": "rayan",
+      "text": "Moi, un grand chocolat chaud et du pain avec du beurre.",
+      "von": 49.09,
+      "bis": 53.13
+    },
+    {
+      "audio": 1,
+      "sprecher": "leonie",
+      "text": "Moi, le matin, je n’ai pas faim. Je mange seulement un yaourt.",
+      "von": 53.58,
+      "bis": 57.32
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : Le chef",
+      "frage": "En France, la semaine du goût, c’est…",
+      "optionen": [
+        "en septembre.",
+        "en octobre.",
+        "en décembre."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        17.2
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "qcm",
+      "frage": "Le chef Antoine…",
+      "optionen": [
+        "travaille à la cantine du collège.",
+        "est venu pour la semaine du goût.",
+        "est le père d’un élève."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        17.2
+      ]
+    },
+    {
+      "id": "i3",
+      "typ": "vrai_faux",
+      "aussage": "Pendant le jeu, les élèves ont les yeux fermés.",
+      "loesung": "vrai",
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        17.65,
+        27.93
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "qcm",
+      "frage": "Le chocolat noir est surtout…",
+      "optionen": [
+        "sucré.",
+        "salé.",
+        "amer."
+      ],
+      "loesung": 2,
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        30.63,
+        39.79
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "qcm_multi",
+      "frage": "Qu’est-ce que le chef prépare avec les élèves ? Cochez les deux bonnes réponses.",
+      "optionen": [
+        "une soupe de légumes",
+        "une tarte aux pommes",
+        "une pizza",
+        "des crêpes"
+      ],
+      "bilder": [
+        "bilder/twemoji/soupe.svg",
+        "bilder/twemoji/quiche.svg",
+        "bilder/twemoji/pizza.svg",
+        "bilder/twemoji/crepe.svg"
+      ],
+      "loesung": [
+        0,
+        1
+      ],
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        42.33,
+        50.37
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "qcm",
+      "frage": "Le chef veut donner envie aux jeunes…",
+      "optionen": [
+        "de manger vite.",
+        "de faire la cuisine à la maison.",
+        "de manger à la cantine."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        54.51,
+        64.23
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "stichwort",
+      "abschnitt": "Document 2 : Deux élèves",
+      "frage": "Léonie a fait combien de fautes ?",
+      "art": "zahl",
+      "loesungen": [
+        "3",
+        "trois"
+      ],
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        3.73,
+        9.69
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "qcm",
+      "frage": "Léonie fait la cuisine…",
+      "optionen": [
+        "tous les jours.",
+        "le week-end, avec son père.",
+        "le mercredi, avec sa mère."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        13.11,
+        21.31
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "vrai_faux",
+      "aussage": "Rayan mange du poisson.",
+      "loesung": "faux",
+      "zeilen": [
+        13
+      ],
+      "stelle": [
+        24.49,
+        31.73
+      ]
+    },
+    {
+      "id": "i10",
+      "typ": "luecke_eingabe",
+      "satz": "À la cantine, le menu végétarien, c’est le ___.",
+      "loesungen": [
+        "lundi"
+      ],
+      "zeilen": [
+        15
+      ],
+      "stelle": [
+        34.11,
+        45.83
+      ]
+    },
+    {
+      "id": "i11",
+      "typ": "qcm",
+      "frage": "Le matin, Léonie mange…",
+      "optionen": [
+        "un yaourt.",
+        "du pain avec du beurre.",
+        "des céréales."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        18
+      ],
+      "stelle": [
+        53.58,
+        57.32
+      ]
+    }
+  ]
+}

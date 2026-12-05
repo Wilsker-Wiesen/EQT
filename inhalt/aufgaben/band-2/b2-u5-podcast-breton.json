@@ -1,0 +1,345 @@
+{
+  "id": "b2-u5-podcast-breton",
+  "lernjahr": 2,
+  "einheit": "u5",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "« Breizh, c’est nous ! » – un podcast",
+  "situation": "Sur Internet, tu trouves « Breizh, c’est nous ! », le podcast de Maëlys, quinze ans. Elle habite près de Brest. Aujourd’hui, elle parle de la langue bretonne, puis elle fait une interview.",
+  "consigne": "Écoutez les deux parties du podcast. Répondez aux questions.",
+  "audio": [
+    {
+      "pfad": "audio/band-2/b2-u5-podcast-breton-1.mp3",
+      "titel": "Partie 1 : La langue bretonne"
+    },
+    {
+      "pfad": "audio/band-2/b2-u5-podcast-breton-2.mp3",
+      "titel": "Partie 2 : L’interview de Ronan"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "maelys",
+      "name": "Maëlys",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "ronan",
+      "name": "Ronan",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "worthilfen": [
+    {
+      "fr": "la peau",
+      "de": "die Haut"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "maelys",
+      "text": "Demat ! Ça veut dire « bonjour » en breton. Bienvenue dans « Breizh, c’est nous ! », le podcast pour découvrir la Bretagne. Moi, c’est Maëlys, j’ai quinze ans et j’habite à côté de Brest, tout à l’ouest de la France.",
+      "von": 0.6,
+      "bis": 13.67
+    },
+    {
+      "audio": 0,
+      "sprecher": "maelys",
+      "text": "Aujourd’hui, je vous parle de notre langue : le breton. Le breton, ce n’est pas du français avec un accent ! C’est une vraie langue, une langue celte, comme la langue du pays de Galles, en Grande-Bretagne.",
+      "von": 13.97,
+      "bis": 25.48
+    },
+    {
+      "audio": 0,
+      "sprecher": "maelys",
+      "text": "Quand vous venez en Bretagne, vous voyez le breton partout : le nom des villes est en français et en breton. Par exemple, Quimper, en breton, c’est Kemper.",
+      "von": 25.78,
+      "bis": 34.57
+    },
+    {
+      "audio": 0,
+      "sprecher": "maelys",
+      "text": "Aujourd’hui, beaucoup de personnes qui parlent breton sont des grands-parents. Mais il y a des écoles où les enfants apprennent tout en breton : les maths, l’histoire, la musique… Ce sont les écoles Diwan.",
+      "von": 34.87,
+      "bis": 45.49
+    },
+    {
+      "audio": 0,
+      "sprecher": "maelys",
+      "text": "Et moi ? Ma grand-mère me parle souvent en breton. Je comprends beaucoup, mais je parle seulement un peu. Trois mots pour vous : « Breizh », c’est la Bretagne, « trugarez », c’est merci, et « kenavo », c’est au revoir !",
+      "von": 45.79,
+      "bis": 57.68
+    },
+    {
+      "audio": 1,
+      "sprecher": "maelys",
+      "text": "Pour la deuxième partie, j’ai invité Ronan. Il a seize ans et il fait un travail intéressant pendant les vacances. Ronan, tu nous expliques ?",
+      "von": 0.6,
+      "bis": 8.72
+    },
+    {
+      "audio": 1,
+      "sprecher": "ronan",
+      "text": "Salut ! L’été, je travaille avec mon oncle. Il est pêcheur, mais il ne pêche pas de poissons : il ramasse des algues !",
+      "von": 9.17,
+      "bis": 16.73
+    },
+    {
+      "audio": 1,
+      "sprecher": "maelys",
+      "text": "Des algues ? Mais pourquoi ?",
+      "von": 17.18,
+      "bis": 19.43
+    },
+    {
+      "audio": 1,
+      "sprecher": "ronan",
+      "text": "Avec les algues, on fait des produits pour la cuisine, des crèmes pour la peau, et même des médicaments.",
+      "von": 19.88,
+      "bis": 26.24
+    },
+    {
+      "audio": 1,
+      "sprecher": "maelys",
+      "text": "Et ta journée, elle commence quand ?",
+      "von": 26.69,
+      "bis": 28.95
+    },
+    {
+      "audio": 1,
+      "sprecher": "ronan",
+      "text": "Ça change avec la marée. On travaille toujours à marée basse. Parfois, je commence à quatre heures du matin !",
+      "von": 29.4,
+      "bis": 36.08
+    },
+    {
+      "audio": 1,
+      "sprecher": "maelys",
+      "text": "Aïe ! Et qu’est-ce que tu aimes dans ce travail ?",
+      "von": 36.53,
+      "bis": 39.35
+    },
+    {
+      "audio": 1,
+      "sprecher": "ronan",
+      "text": "La mer, le ciel, les oiseaux… Et c’est un vrai travail : je gagne de l’argent pour acheter une planche de surf. Mais c’est difficile. Le soir, je suis très fatigué !",
+      "von": 39.8,
+      "bis": 50.72
+    },
+    {
+      "audio": 1,
+      "sprecher": "maelys",
+      "text": "Merci, Ronan ! Et vous, à la semaine prochaine. Kenavo !",
+      "von": 51.17,
+      "bis": 55.58
+    }
+  ],
+  "items": [
+    {
+      "id": "p1",
+      "typ": "qcm",
+      "abschnitt": "Partie 1 : La langue bretonne",
+      "frage": "Maëlys habite …",
+      "optionen": [
+        "à Quimper.",
+        "près de Brest.",
+        "à Rennes."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        13.67
+      ]
+    },
+    {
+      "id": "p2",
+      "typ": "vrai_faux",
+      "aussage": "D’après Maëlys, le breton, c’est du français avec un accent.",
+      "loesung": "faux",
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        13.97,
+        25.48
+      ]
+    },
+    {
+      "id": "p3",
+      "typ": "qcm",
+      "frage": "En Bretagne, le nom des villes est …",
+      "optionen": [
+        "seulement en français.",
+        "seulement en breton.",
+        "en français et en breton."
+      ],
+      "loesung": 2,
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        25.78,
+        34.57
+      ]
+    },
+    {
+      "id": "p4",
+      "typ": "stichwort",
+      "frage": "Comment est-ce qu’on dit « Quimper » en breton ?",
+      "loesungen": [
+        "Kemper",
+        "kemper"
+      ],
+      "art": "name",
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        25.78,
+        34.57
+      ]
+    },
+    {
+      "id": "p5",
+      "typ": "qcm",
+      "frage": "Dans les écoles Diwan, les enfants …",
+      "optionen": [
+        "apprennent le breton une heure par semaine.",
+        "apprennent tout en breton.",
+        "parlent seulement français."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        34.87,
+        45.49
+      ]
+    },
+    {
+      "id": "p6",
+      "typ": "luecke_eingabe",
+      "satz": "En breton, « merci », c’est « ___ ».",
+      "loesungen": [
+        "trugarez"
+      ],
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        45.79,
+        57.68
+      ]
+    },
+    {
+      "id": "p7",
+      "typ": "qcm",
+      "abschnitt": "Partie 2 : L’interview de Ronan",
+      "frage": "Pendant les vacances, Ronan travaille avec …",
+      "optionen": [
+        "son père.",
+        "son oncle.",
+        "sa grand-mère."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        9.17,
+        16.73
+      ]
+    },
+    {
+      "id": "p8",
+      "typ": "qcm_multi",
+      "frage": "Avec les algues, on fait … (deux ou trois réponses)",
+      "optionen": [
+        "des produits pour la cuisine",
+        "des vêtements",
+        "des crèmes pour la peau",
+        "des médicaments"
+      ],
+      "loesung": [
+        0,
+        2,
+        3
+      ],
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        19.88,
+        26.24
+      ]
+    },
+    {
+      "id": "p9",
+      "typ": "vrai_faux",
+      "aussage": "Ronan et son oncle travaillent toujours à marée basse.",
+      "loesung": "vrai",
+      "zeilen": [
+        10
+      ],
+      "stelle": [
+        29.4,
+        36.08
+      ]
+    },
+    {
+      "id": "p10",
+      "typ": "stichwort",
+      "frage": "Parfois, Ronan commence à travailler à quelle heure ?",
+      "loesungen": [
+        "4h00",
+        "4 h 00",
+        "4:00",
+        "4h0",
+        "4.00",
+        "quatre heures",
+        "4h",
+        "4 h",
+        "4",
+        "quatre heures du matin"
+      ],
+      "art": "uhrzeit",
+      "zeilen": [
+        10
+      ],
+      "stelle": [
+        29.4,
+        36.08
+      ]
+    },
+    {
+      "id": "p11",
+      "typ": "qcm",
+      "frage": "Avec l’argent, Ronan veut acheter …",
+      "optionen": [
+        "une planche de surf.",
+        "un kayak.",
+        "un smartphone."
+      ],
+      "bilder": [
+        "bilder/twemoji/surf.svg",
+        "bilder/twemoji/kayak.svg",
+        "bilder/twemoji/portable.svg"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        12
+      ],
+      "stelle": [
+        39.8,
+        50.72
+      ]
+    }
+  ]
+}

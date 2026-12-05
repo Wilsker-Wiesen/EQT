@@ -1,0 +1,420 @@
+{
+  "id": "b2-u2-les-murs-parlent",
+  "lernjahr": 2,
+  "einheit": "u2",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Les murs parlent",
+  "situation": "À la radio, on parle du street art à Paris : d’abord, il y a un reportage dans la rue, puis une interview avec une jeune artiste.",
+  "consigne": "Écoutez les deux documents et répondez aux questions.",
+  "audio": [
+    {
+      "pfad": "audio/band-2/b2-u2-les-murs-parlent-1.mp3",
+      "titel": "Document 1 : Dans la rue"
+    },
+    {
+      "pfad": "audio/band-2/b2-u2-les-murs-parlent-2.mp3",
+      "titel": "Document 2 : L’interview"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "journaliste",
+      "name": "La journaliste",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "monsieur",
+      "name": "Un habitant",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "nina",
+      "name": "Nina",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "anim",
+      "name": "L’animateur",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "worthilfen": [
+    {
+      "fr": "géant / géante",
+      "de": "riesig"
+    },
+    {
+      "fr": "dessiner",
+      "de": "zeichnen"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "journaliste",
+      "text": "Je suis dans le treizième arrondissement de Paris, sur le boulevard Vincent-Auriol. Ici, sur les murs des grands immeubles, il y a des œuvres de street art géantes. Le week-end, il y a beaucoup de touristes.",
+      "von": 0.6,
+      "bis": 12.02
+    },
+    {
+      "audio": 0,
+      "sprecher": "journaliste",
+      "text": "Monsieur, bonjour ! Vous habitez ici ?",
+      "von": 12.32,
+      "bis": 15.33
+    },
+    {
+      "audio": 0,
+      "sprecher": "monsieur",
+      "text": "Oui, depuis trente ans.",
+      "von": 15.78,
+      "bis": 18.22
+    },
+    {
+      "audio": 0,
+      "sprecher": "journaliste",
+      "text": "Et vous aimez les œuvres sur les murs ?",
+      "von": 18.67,
+      "bis": 20.59
+    },
+    {
+      "audio": 0,
+      "sprecher": "monsieur",
+      "text": "J’adore ! Les murs gris, c’est triste. Avec les couleurs, le quartier a l’air content !",
+      "von": 21.04,
+      "bis": 27.72
+    },
+    {
+      "audio": 0,
+      "sprecher": "journaliste",
+      "text": "Et les touristes ?",
+      "von": 28.17,
+      "bis": 29.36
+    },
+    {
+      "audio": 0,
+      "sprecher": "monsieur",
+      "text": "Ils marchent avec un plan et ils prennent des photos. Pour moi, c’est sympa.",
+      "von": 29.81,
+      "bis": 34.57
+    },
+    {
+      "audio": 0,
+      "sprecher": "journaliste",
+      "text": "Et les tags sur les portes et dans le métro, vous aimez aussi ?",
+      "von": 35.02,
+      "bis": 38.06
+    },
+    {
+      "audio": 0,
+      "sprecher": "monsieur",
+      "text": "Ah non ! Les tags sur les portes, je n’aime pas du tout. C’est horrible !",
+      "von": 38.51,
+      "bis": 44.07
+    },
+    {
+      "audio": 1,
+      "sprecher": "anim",
+      "text": "Aujourd’hui, nous parlons avec Nina, une jeune artiste de street art. Nina, tu as quel âge ?",
+      "von": 0.6,
+      "bis": 7.36
+    },
+    {
+      "audio": 1,
+      "sprecher": "nina",
+      "text": "J’ai vingt-deux ans. Mais je dessine depuis l’âge de dix ans. D’abord, j’ai dessiné des BD : des petites vignettes avec des animaux.",
+      "von": 7.81,
+      "bis": 15.4
+    },
+    {
+      "audio": 1,
+      "sprecher": "anim",
+      "text": "Et le street art ?",
+      "von": 15.85,
+      "bis": 17.73
+    },
+    {
+      "audio": 1,
+      "sprecher": "nina",
+      "text": "À quatorze ans, avec un copain, j’ai tagué mon nom sur un mur du collège. Un agent a arrêté mon copain et moi. Mes parents… pas contents du tout !",
+      "von": 18.18,
+      "bis": 26.17
+    },
+    {
+      "audio": 1,
+      "sprecher": "anim",
+      "text": "Et aujourd’hui ?",
+      "von": 26.62,
+      "bis": 28.5
+    },
+    {
+      "audio": 1,
+      "sprecher": "nina",
+      "text": "Aujourd’hui, je demande toujours d’abord au propriétaire du mur. S’il répond non, je ne dessine pas.",
+      "von": 28.95,
+      "bis": 34.72
+    },
+    {
+      "audio": 1,
+      "sprecher": "anim",
+      "text": "Ta dernière œuvre, c’est quoi ?",
+      "von": 35.17,
+      "bis": 37.29
+    },
+    {
+      "audio": 1,
+      "sprecher": "nina",
+      "text": "C’est un grand chat orange avec des lunettes. Il lit un livre dans un parc.",
+      "von": 37.74,
+      "bis": 42.0
+    },
+    {
+      "audio": 1,
+      "sprecher": "anim",
+      "text": "Pourquoi un chat ?",
+      "von": 42.45,
+      "bis": 44.33
+    },
+    {
+      "audio": 1,
+      "sprecher": "nina",
+      "text": "Le chat, c’est mon personnage. Il est curieux, comme moi. Et il lit, parce que pour moi, les livres, c’est important. C’est mon message pour les jeunes !",
+      "von": 44.78,
+      "bis": 53.76
+    },
+    {
+      "audio": 1,
+      "sprecher": "anim",
+      "text": "Le street art, c’est ton travail ?",
+      "von": 54.21,
+      "bis": 56.81
+    },
+    {
+      "audio": 1,
+      "sprecher": "nina",
+      "text": "Pas encore. Le matin, je travaille dans un magasin de vêtements. L’après-midi, je dessine. Mais en mars, j’ai un grand projet : une œuvre géante pour une école, à Lyon !",
+      "von": 57.26,
+      "bis": 67.87
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : Dans la rue",
+      "frage": "Le reportage est …",
+      "optionen": [
+        "dans le treizième arrondissement.",
+        "à Montmartre.",
+        "dans les catacombes."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        12.02
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "qcm",
+      "frage": "Sur les grands murs, il y a …",
+      "optionen": [
+        "des tags.",
+        "des œuvres géantes.",
+        "des photos."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        12.02
+      ]
+    },
+    {
+      "id": "i3",
+      "typ": "vrai_faux",
+      "aussage": "Le monsieur habite dans le quartier depuis trente ans.",
+      "loesung": "vrai",
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        15.78,
+        18.22
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "qcm",
+      "frage": "Pour le monsieur, avec les couleurs, le quartier …",
+      "optionen": [
+        "a l’air content.",
+        "a trop de touristes.",
+        "est triste."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        21.04,
+        27.72
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "vrai_faux",
+      "aussage": "Le monsieur aime aussi les tags sur les portes.",
+      "loesung": "faux",
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        38.51,
+        44.07
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "stichwort",
+      "abschnitt": "Document 2 : L’interview",
+      "frage": "Nina a quel âge ?",
+      "loesungen": [
+        "22",
+        "vingt-deux",
+        "22 ans",
+        "vingt-deux ans"
+      ],
+      "art": "zahl",
+      "zeilen": [
+        10
+      ],
+      "stelle": [
+        7.81,
+        15.4
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "qcm",
+      "frage": "D’abord, Nina a dessiné …",
+      "optionen": [
+        "des tags.",
+        "des BD.",
+        "des œuvres géantes."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        10
+      ],
+      "stelle": [
+        7.81,
+        15.4
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "qcm",
+      "frage": "À quatorze ans, …",
+      "optionen": [
+        "un agent a arrêté Nina et son copain.",
+        "Nina a gagné un concours.",
+        "Nina a visité Lyon."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        12
+      ],
+      "stelle": [
+        18.18,
+        26.17
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "qcm",
+      "frage": "Aujourd’hui, Nina demande toujours d’abord …",
+      "optionen": [
+        "à ses parents.",
+        "au propriétaire du mur.",
+        "à un agent."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        14
+      ],
+      "stelle": [
+        28.95,
+        34.72
+      ]
+    },
+    {
+      "id": "i10",
+      "typ": "qcm",
+      "frage": "La dernière œuvre de Nina, c’est …",
+      "optionen": [
+        "un chat.",
+        "un chien.",
+        "un oiseau.",
+        "un rat."
+      ],
+      "bilder": [
+        "bilder/twemoji/chat.svg",
+        "bilder/twemoji/chien.svg",
+        "bilder/twemoji/oiseau.svg",
+        "bilder/twemoji/rat.svg"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        16
+      ],
+      "stelle": [
+        37.74,
+        42.0
+      ]
+    },
+    {
+      "id": "i11",
+      "typ": "qcm",
+      "frage": "Le matin, Nina travaille …",
+      "optionen": [
+        "dans une école.",
+        "dans un café.",
+        "dans un magasin de vêtements."
+      ],
+      "loesung": 2,
+      "zeilen": [
+        20
+      ],
+      "stelle": [
+        57.26,
+        67.87
+      ]
+    },
+    {
+      "id": "i12",
+      "typ": "stichwort",
+      "frage": "En mars, Nina va faire une œuvre géante pour une école. Où ?",
+      "loesungen": [
+        "Lyon",
+        "à Lyon"
+      ],
+      "art": "ort",
+      "zeilen": [
+        20
+      ],
+      "stelle": [
+        57.26,
+        67.87
+      ]
+    }
+  ]
+}

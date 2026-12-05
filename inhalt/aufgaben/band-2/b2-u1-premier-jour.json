@@ -1,0 +1,444 @@
+{
+  "id": "b2-u1-premier-jour",
+  "lernjahr": 2,
+  "einheit": "u1",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Premier jour à Lyon",
+  "situation": "Maëlle est de Guadeloupe. Aujourd’hui, c’est son premier jour dans un collège de Lyon. À midi, elle est à la cantine. Le soir, elle téléphone à son grand-père.",
+  "consigne": "Écoutez les deux documents et répondez aux questions.",
+  "audio": [
+    {
+      "pfad": "audio/band-2/b2-u1-premier-jour-1.mp3",
+      "titel": "Document 1 : À la cantine"
+    },
+    {
+      "pfad": "audio/band-2/b2-u1-premier-jour-2.mp3",
+      "titel": "Document 2 : Au téléphone avec Papi"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "maelle",
+      "name": "Maëlle",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "noe",
+      "name": "Noé",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "papi",
+      "name": "Papi",
+      "stimme": "pocket:cml4937"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "noe",
+      "text": "Salut ! Je peux manger avec toi ? Moi, c’est Noé.",
+      "von": 0.6,
+      "bis": 4.64
+    },
+    {
+      "audio": 0,
+      "sprecher": "maelle",
+      "text": "Oui, bien sûr ! Je m’appelle Maëlle. Je suis nouvelle.",
+      "von": 5.09,
+      "bis": 8.98
+    },
+    {
+      "audio": 0,
+      "sprecher": "noe",
+      "text": "Tu es d’où ? Tu n’es pas de Lyon, non ?",
+      "von": 9.43,
+      "bis": 12.35
+    },
+    {
+      "audio": 0,
+      "sprecher": "maelle",
+      "text": "Non, je suis de Guadeloupe, aux Antilles. Ma famille et moi, nous sommes à Lyon pour deux ans.",
+      "von": 12.8,
+      "bis": 18.21
+    },
+    {
+      "audio": 0,
+      "sprecher": "noe",
+      "text": "La Guadeloupe ! Les plages, le soleil… Et pourquoi Lyon ?",
+      "von": 18.66,
+      "bis": 23.98
+    },
+    {
+      "audio": 0,
+      "sprecher": "maelle",
+      "text": "Mon père est ingénieur du son. Il a un nouveau travail ici, dans un grand studio de musique.",
+      "von": 24.43,
+      "bis": 29.9
+    },
+    {
+      "audio": 0,
+      "sprecher": "noe",
+      "text": "Cool ! Et alors, le collège, tu trouves ça comment ?",
+      "von": 30.35,
+      "bis": 33.75
+    },
+    {
+      "audio": 0,
+      "sprecher": "maelle",
+      "text": "Il est très grand ! Je ne trouve pas les salles de cours. Et l’emploi du temps est horrible : le mardi, on a cours de huit heures à cinq heures et demie !",
+      "von": 34.2,
+      "bis": 42.26
+    },
+    {
+      "audio": 0,
+      "sprecher": "noe",
+      "text": "Oui, le mardi, c’est long. Mais le jeudi, on a deux heures d’E.P.S. au gymnase. Tu aimes le sport ?",
+      "von": 42.71,
+      "bis": 51.47
+    },
+    {
+      "audio": 0,
+      "sprecher": "maelle",
+      "text": "J’adore ! Chez moi, je fais du surf le samedi et le dimanche.",
+      "von": 51.92,
+      "bis": 55.86
+    },
+    {
+      "audio": 0,
+      "sprecher": "noe",
+      "text": "Du surf ? Ici, à Lyon, il n’y a pas la mer… Mais il y a un club d’escalade au collège !",
+      "von": 56.31,
+      "bis": 62.75
+    },
+    {
+      "audio": 0,
+      "sprecher": "maelle",
+      "text": "Pourquoi pas ! Et le repas, ici, il est bon ?",
+      "von": 63.2,
+      "bis": 66.35
+    },
+    {
+      "audio": 0,
+      "sprecher": "noe",
+      "text": "Bof. Le lundi, c’est poisson. Moi, je préfère le vendredi : c’est le jour des pizzas !",
+      "von": 66.8,
+      "bis": 72.36
+    },
+    {
+      "audio": 0,
+      "sprecher": "maelle",
+      "text": "Moi, je ne mange pas de viande, alors…",
+      "von": 72.81,
+      "bis": 74.61
+    },
+    {
+      "audio": 0,
+      "sprecher": "noe",
+      "text": "Pas de problème. Il y a toujours un repas sans viande.",
+      "von": 75.06,
+      "bis": 78.7
+    },
+    {
+      "audio": 1,
+      "sprecher": "papi",
+      "text": "Allô, Maëlle ? C’est Papi ! Alors, ton premier jour au collège ?",
+      "von": 0.6,
+      "bis": 5.2
+    },
+    {
+      "audio": 1,
+      "sprecher": "maelle",
+      "text": "Bonjour, Papi ! Ça va. Le collège est très grand, mais les profs ont l’air sympa. Surtout la prof d’anglais : elle est très drôle.",
+      "von": 5.65,
+      "bis": 14.35
+    },
+    {
+      "audio": 1,
+      "sprecher": "papi",
+      "text": "Et les élèves ?",
+      "von": 14.8,
+      "bis": 16.68
+    },
+    {
+      "audio": 1,
+      "sprecher": "maelle",
+      "text": "J’ai déjà un ami. Il s’appelle Noé. Il est grand, il a les cheveux bruns et courts, et il porte des lunettes. Il est très sympa.",
+      "von": 17.13,
+      "bis": 24.61
+    },
+    {
+      "audio": 1,
+      "sprecher": "papi",
+      "text": "Super ! Et tu n’as pas froid, à Lyon ?",
+      "von": 25.06,
+      "bis": 28.78
+    },
+    {
+      "audio": 1,
+      "sprecher": "maelle",
+      "text": "Si ! Aujourd’hui, il fait très froid ! Demain, je vais porter mon nouvel anorak.",
+      "von": 29.23,
+      "bis": 34.24
+    },
+    {
+      "audio": 1,
+      "sprecher": "papi",
+      "text": "Ici, à Pointe-à-Pitre, il fait très chaud. Je pense à toi, ma grande. Tu es triste ?",
+      "von": 34.69,
+      "bis": 40.73
+    },
+    {
+      "audio": 1,
+      "sprecher": "maelle",
+      "text": "Un peu… Je pense beaucoup à la mer, à la plage… et à toi !",
+      "von": 41.18,
+      "bis": 44.25
+    },
+    {
+      "audio": 1,
+      "sprecher": "papi",
+      "text": "Moi aussi. Écoute : à Noël, Mamie et moi, nous allons à Lyon !",
+      "von": 44.7,
+      "bis": 50.02
+    },
+    {
+      "audio": 1,
+      "sprecher": "maelle",
+      "text": "C’est vrai ? Génial ! Merci, Papi !",
+      "von": 50.47,
+      "bis": 53.63
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : À la cantine",
+      "frage": "Maëlle est de …",
+      "optionen": [
+        "Lyon.",
+        "Guadeloupe.",
+        "Martinique."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        12.8,
+        18.21
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "qcm",
+      "frage": "Pourquoi est-ce que la famille de Maëlle est à Lyon ?",
+      "optionen": [
+        "Le père de Maëlle a un nouveau travail.",
+        "Le grand-père de Maëlle habite à Lyon.",
+        "Maëlle veut apprendre l’escalade."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        24.43,
+        29.9
+      ]
+    },
+    {
+      "id": "i3",
+      "typ": "luecke_eingabe",
+      "satz": "Le père de Maëlle est ingénieur du ___.",
+      "loesungen": [
+        "son"
+      ],
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        24.43,
+        29.9
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "stichwort",
+      "frage": "Le mardi, Maëlle a cours de huit heures à quelle heure ?",
+      "loesungen": [
+        "17 h 30",
+        "17h30",
+        "5 h 30",
+        "5h30",
+        "cinq heures et demie",
+        "dix-sept heures trente"
+      ],
+      "art": "uhrzeit",
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        34.2,
+        42.26
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "qcm",
+      "frage": "Le jeudi, il y a …",
+      "optionen": [
+        "deux heures d’E.P.S.",
+        "deux heures de maths.",
+        "le club d’escalade."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        42.71,
+        51.47
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "qcm_multi",
+      "frage": "Qu’est-ce qui est vrai pour Maëlle ? Cochez les bonnes réponses.",
+      "optionen": [
+        "Elle fait du surf.",
+        "Elle ne mange pas de viande.",
+        "Elle adore le poisson.",
+        "Elle n’aime pas le sport."
+      ],
+      "loesung": [
+        0,
+        1
+      ],
+      "zeilen": [
+        9,
+        13
+      ],
+      "stelle": [
+        51.92,
+        74.61
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "qcm",
+      "abschnitt": "Document 2 : Au téléphone avec Papi",
+      "frage": "Pour Maëlle, la prof d’anglais est …",
+      "optionen": [
+        "très drôle.",
+        "horrible.",
+        "triste."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        16
+      ],
+      "stelle": [
+        5.65,
+        14.35
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "qcm",
+      "frage": "Noé porte …",
+      "optionen": [
+        "des lunettes.",
+        "une casquette.",
+        "un masque."
+      ],
+      "bilder": [
+        "bilder/twemoji/lunettes.svg",
+        "bilder/twemoji/casquette.svg",
+        "bilder/twemoji/masque.svg"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        18
+      ],
+      "stelle": [
+        17.13,
+        24.61
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "luecke_eingabe",
+      "satz": "Noé a les cheveux ___ et courts.",
+      "loesungen": [
+        "bruns",
+        "brun"
+      ],
+      "zeilen": [
+        18
+      ],
+      "stelle": [
+        17.13,
+        24.61
+      ]
+    },
+    {
+      "id": "i10",
+      "typ": "qcm",
+      "frage": "Demain, Maëlle va porter …",
+      "optionen": [
+        "un anorak.",
+        "une robe.",
+        "un maillot de bain."
+      ],
+      "bilder": [
+        "bilder/twemoji/veste.svg",
+        "bilder/twemoji/robe.svg",
+        "bilder/twemoji/maillot.svg"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        20
+      ],
+      "stelle": [
+        29.23,
+        34.24
+      ]
+    },
+    {
+      "id": "i11",
+      "typ": "vrai_faux",
+      "aussage": "À Pointe-à-Pitre, il fait froid.",
+      "loesung": "faux",
+      "zeilen": [
+        21
+      ],
+      "stelle": [
+        34.69,
+        40.73
+      ]
+    },
+    {
+      "id": "i12",
+      "typ": "qcm",
+      "frage": "À Noël, …",
+      "optionen": [
+        "Maëlle va en Guadeloupe.",
+        "Mamie et Papi vont à Lyon.",
+        "Noé va en Guadeloupe."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        23
+      ],
+      "stelle": [
+        44.7,
+        50.02
+      ]
+    }
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "id": "b2-u2-vrai-faux",
+  "lernjahr": 2,
+  "einheit": "u2",
+  "niveau": "A2",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "vrai_faux",
+  "titel": "Une nuit bizarre",
+  "situation": "Lundi matin, dans la cour du collège. Gabriel raconte son week-end à Louise.",
+  "consigne": "Lisez les phrases. Puis écoutez le dialogue. Vrai, faux ou on ne sait pas ?",
+  "audio": [
+    {
+      "pfad": "audio/band-2/b2-u2-vrai-faux.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "louise",
+      "name": "Louise",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "gabriel",
+      "name": "Gabriel",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "mit_on_ne_sait_pas": true,
+  "worthilfen": [
+    {
+      "fr": "une casserole",
+      "de": "ein Kochtopf"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "louise",
+      "text": "Salut, Gabriel ! Tu as l’air fatigué. Ça va ?",
+      "von": 0.6,
+      "bis": 4.29
+    },
+    {
+      "audio": 0,
+      "sprecher": "gabriel",
+      "text": "Bof. Samedi soir, j’ai regardé un film d’horreur à la télé. Seul. Mauvaise idée !",
+      "von": 4.74,
+      "bis": 11.82
+    },
+    {
+      "audio": 0,
+      "sprecher": "louise",
+      "text": "C’est quoi, le film ?",
+      "von": 12.27,
+      "bis": 14.06
+    },
+    {
+      "audio": 0,
+      "sprecher": "gabriel",
+      "text": "« La maison du fantôme ». C’est l’histoire d’une famille qui habite dans une maison mystérieuse, avec des souterrains.",
+      "von": 14.51,
+      "bis": 21.91
+    },
+    {
+      "audio": 0,
+      "sprecher": "louise",
+      "text": "Et alors ?",
+      "von": 22.36,
+      "bis": 23.27
+    },
+    {
+      "audio": 0,
+      "sprecher": "gabriel",
+      "text": "Alors, après le film, à minuit, j’ai entendu un bruit. Toc, toc, toc… à la porte du jardin !",
+      "von": 23.72,
+      "bis": 31.44
+    },
+    {
+      "audio": 0,
+      "sprecher": "louise",
+      "text": "Oh là là ! Et tes parents ?",
+      "von": 31.89,
+      "bis": 33.71
+    },
+    {
+      "audio": 0,
+      "sprecher": "gabriel",
+      "text": "Ils sont chez des amis, et ils rentrent à une heure. J’ai allumé la lumière de la cuisine. J’ai appelé mon père, mais il n’a pas répondu.",
+      "von": 34.16,
+      "bis": 42.68
+    },
+    {
+      "audio": 0,
+      "sprecher": "louise",
+      "text": "Et la porte ?",
+      "von": 43.13,
+      "bis": 44.17
+    },
+    {
+      "audio": 0,
+      "sprecher": "gabriel",
+      "text": "J’ai attendu dix minutes, avec ma lampe… et une casserole !",
+      "von": 44.62,
+      "bis": 50.02
+    },
+    {
+      "audio": 0,
+      "sprecher": "louise",
+      "text": "Une casserole ? Ha ha !",
+      "von": 50.47,
+      "bis": 52.35
+    },
+    {
+      "audio": 0,
+      "sprecher": "gabriel",
+      "text": "Et après, j’ai entendu « miaou ». C’est Pacha, le chat des voisins ! Il cherche toujours à manger chez nous.",
+      "von": 52.8,
+      "bis": 59.48
+    },
+    {
+      "audio": 0,
+      "sprecher": "louise",
+      "text": "Alors ton fantôme, c’est un chat !",
+      "von": 59.93,
+      "bis": 62.15
+    },
+    {
+      "audio": 0,
+      "sprecher": "gabriel",
+      "text": "Oui… Mais dimanche, j’ai décidé : plus de films d’horreur ! Ce soir, je lis une BD !",
+      "von": 62.6,
+      "bis": 69.52
+    }
+  ],
+  "items": [
+    {
+      "id": "v1",
+      "aussage": "Samedi soir, Gabriel a regardé un film d’horreur.",
+      "loesung": "vrai",
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        4.74,
+        11.82
+      ]
+    },
+    {
+      "id": "v2",
+      "aussage": "Gabriel a regardé le film avec sa sœur.",
+      "loesung": "faux",
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        4.74,
+        11.82
+      ]
+    },
+    {
+      "id": "v3",
+      "aussage": "Gabriel a entendu un bruit à la porte du jardin.",
+      "loesung": "vrai",
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        23.72,
+        31.44
+      ]
+    },
+    {
+      "id": "v4",
+      "aussage": "Le père de Gabriel a répondu au téléphone.",
+      "loesung": "faux",
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        34.16,
+        42.68
+      ]
+    },
+    {
+      "id": "v5",
+      "aussage": "Gabriel a attendu dix minutes.",
+      "loesung": "vrai",
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        44.62,
+        50.02
+      ]
+    },
+    {
+      "id": "v6",
+      "aussage": "Pacha, c’est le chat de Gabriel.",
+      "loesung": "faux",
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        52.8,
+        59.48
+      ]
+    },
+    {
+      "id": "v7",
+      "aussage": "Le film passe à la télé le samedi soir.",
+      "loesung": "on_ne_sait_pas"
+    },
+    {
+      "id": "v8",
+      "aussage": "Ce soir, Gabriel va regarder un autre film d’horreur.",
+      "loesung": "faux",
+      "zeilen": [
+        13
+      ],
+      "stelle": [
+        62.6,
+        69.52
+      ]
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "id": "b4-u1-luecke-eingabe",
+  "lernjahr": 4,
+  "einheit": "u1",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "luecke_eingabe",
+  "titel": "Le temps des sucres",
+  "situation": "Une émission de radio pour les jeunes visite une cabane à sucre près de Québec. La journaliste parle avec Marc, le propriétaire.",
+  "consigne": "Écoutez le reportage, puis complétez les phrases. Écrivez un mot ou un nombre.",
+  "audio": [
+    {
+      "pfad": "audio/band-4/b4-u1-luecke-eingabe.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "journaliste",
+      "name": "La journaliste",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "marc",
+      "name": "Marc",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "journaliste",
+      "text": "Nous sommes à la cabane à sucre de Marc, au milieu de la forêt. Il y a encore de la neige partout, mais le soleil est chaud. Marc, c’est le bon moment pour faire du sirop d’érable ?",
+      "von": 0.6,
+      "bis": 9.81
+    },
+    {
+      "audio": 0,
+      "sprecher": "marc",
+      "text": "Oui ! Le temps des sucres, c’est au printemps, en mars et en avril. Il faut des nuits froides, sous zéro, et des journées où il fait plus chaud. Alors, l’eau d’érable commence à sortir des arbres.",
+      "von": 10.26,
+      "bis": 22.94
+    },
+    {
+      "audio": 0,
+      "sprecher": "journaliste",
+      "text": "L’eau d’érable ? Ce n’est pas encore du sirop ?",
+      "von": 23.39,
+      "bis": 26.14
+    },
+    {
+      "audio": 0,
+      "sprecher": "marc",
+      "text": "Non, pas du tout ! L’eau d’érable ressemble à de l’eau normale, elle a juste un peu le goût du sucre. On la met sur le feu pendant des heures. L’eau part, et à la fin, il reste le sirop. Pour un litre de sirop, il faut à peu près quarante litres d’eau d’érable.",
+      "von": 26.59,
+      "bis": 43.35
+    },
+    {
+      "audio": 0,
+      "sprecher": "journaliste",
+      "text": "Quarante litres ! C’est beaucoup ! Vous avez combien d’arbres ?",
+      "von": 43.8,
+      "bis": 47.47
+    },
+    {
+      "audio": 0,
+      "sprecher": "marc",
+      "text": "Environ trois mille érables. Avant, on allait chercher l’eau avec des chevaux. Aujourd’hui, des tuyaux bleus vont de chaque arbre jusqu’à la cabane.",
+      "von": 47.92,
+      "bis": 57.64
+    },
+    {
+      "audio": 0,
+      "sprecher": "journaliste",
+      "text": "Qui a eu l’idée de faire du sirop avec ces arbres ?",
+      "von": 58.09,
+      "bis": 60.53
+    },
+    {
+      "audio": 0,
+      "sprecher": "marc",
+      "text": "Ce ne sont pas les Européens ! Les peuples autochtones connaissaient l’eau d’érable bien avant l’arrivée des colons. Ce sont eux qui ont montré aux Français comment la prendre dans les arbres. Les colons ont ensuite fabriqué du sucre et du sirop.",
+      "von": 60.98,
+      "bis": 74.86
+    },
+    {
+      "audio": 0,
+      "sprecher": "journaliste",
+      "text": "Et le Québec produit beaucoup de sirop ?",
+      "von": 75.31,
+      "bis": 77.38
+    },
+    {
+      "audio": 0,
+      "sprecher": "marc",
+      "text": "Beaucoup ! Environ soixante-dix pour cent du sirop d’érable du monde vient du Québec. On en envoie même au Japon et en Allemagne.",
+      "von": 77.83,
+      "bis": 86.03
+    },
+    {
+      "audio": 0,
+      "sprecher": "journaliste",
+      "text": "Mais une cabane à sucre, ce n’est pas seulement pour travailler…",
+      "von": 86.48,
+      "bis": 89.62
+    },
+    {
+      "audio": 0,
+      "sprecher": "marc",
+      "text": "Non, c’est aussi une fête ! Le week-end, des familles viennent manger chez nous : des œufs, du jambon, des fèves au lard, et du sirop sur tout ! Et pour finir, il y a la tire.",
+      "von": 90.07,
+      "bis": 100.67
+    },
+    {
+      "audio": 0,
+      "sprecher": "journaliste",
+      "text": "La tire, c’est quoi exactement ?",
+      "von": 101.12,
+      "bis": 103.28
+    },
+    {
+      "audio": 0,
+      "sprecher": "marc",
+      "text": "On met le sirop sur le feu, puis on le verse sur la neige. Il devient dur, et on le prend avec un petit bâton en bois. Les enfants adorent, et les grands aussi !",
+      "von": 103.73,
+      "bis": 114.09
+    },
+    {
+      "audio": 0,
+      "sprecher": "journaliste",
+      "text": "Je vais goûter… Mmm ! Ça colle aux dents, mais c’est trop bon ! Merci, Marc ! Et vous qui nous écoutez : si vous passez par le Québec au printemps, n’oubliez pas de visiter une cabane à sucre !",
+      "von": 114.54,
+      "bis": 124.87
+    }
+  ],
+  "items": [
+    {
+      "id": "l1",
+      "satz": "Le temps des sucres, c’est au ___.",
+      "loesungen": [
+        "printemps"
+      ],
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        10.26,
+        22.94
+      ]
+    },
+    {
+      "id": "l2",
+      "satz": "La nuit, il faut des températures sous ___.",
+      "loesungen": [
+        "zéro",
+        "0"
+      ],
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        10.26,
+        22.94
+      ]
+    },
+    {
+      "id": "l3",
+      "satz": "Pour un litre de sirop, il faut environ ___ litres d’eau d’érable.",
+      "loesungen": [
+        "quarante",
+        "40"
+      ],
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        26.59,
+        43.35
+      ]
+    },
+    {
+      "id": "l4",
+      "satz": "Aujourd’hui, l’eau d’érable arrive à la cabane dans des tuyaux ___.",
+      "loesungen": [
+        "bleus"
+      ],
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        47.92,
+        57.64
+      ]
+    },
+    {
+      "id": "l5",
+      "satz": "Ce sont les peuples ___ qui ont montré aux Français comment prendre l’eau d’érable dans les arbres.",
+      "loesungen": [
+        "autochtones"
+      ],
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        60.98,
+        74.86
+      ]
+    },
+    {
+      "id": "l6",
+      "satz": "Environ ___ % du sirop d’érable du monde vient du Québec.",
+      "loesungen": [
+        "soixante-dix",
+        "70",
+        "soixante dix"
+      ],
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        77.83,
+        86.03
+      ]
+    },
+    {
+      "id": "l7",
+      "satz": "Pour faire la tire, on verse le sirop chaud sur la ___.",
+      "loesungen": [
+        "neige"
+      ],
+      "zeilen": [
+        13
+      ],
+      "stelle": [
+        103.73,
+        114.09
+      ]
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "id": "b2-u2-delf",
+  "lernjahr": 2,
+  "einheit": "u2",
+  "niveau": "A2",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "qcm",
+  "titel": "Entraînement DELF : un message",
+  "situation": "Vous passez une semaine à Paris. Sur votre portable, il y a un message d’Antoine, un ami de Paris.",
+  "consigne": "Lisez d’abord les questions. Puis écoutez le message deux fois. Cochez la bonne réponse.",
+  "audio": [
+    {
+      "pfad": "audio/band-2/b2-u2-delf.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "messagerie",
+      "name": "La messagerie",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "antoine",
+      "name": "Antoine",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "worthilfen": [
+    {
+      "fr": "une chasse au trésor",
+      "de": "eine Schatzsuche"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "messagerie",
+      "text": "Vous avez un nouveau message. Samedi, dix heures douze.",
+      "von": 0.6,
+      "bis": 4.26
+    },
+    {
+      "audio": 0,
+      "sprecher": "antoine",
+      "text": "Salut, c’est Antoine ! Tu es où ? J’ai appelé chez toi, et ta mère a répondu : « Il est à la piscine ! »",
+      "von": 4.71,
+      "bis": 12.27
+    },
+    {
+      "audio": 0,
+      "sprecher": "antoine",
+      "text": "Bon, écoute : demain, dimanche, il y a la chasse au trésor du quartier, pour les journées du patrimoine ! Avec Chloé, on a décidé de participer. Tu participes avec nous ?",
+      "von": 12.57,
+      "bis": 23.49
+    },
+    {
+      "audio": 0,
+      "sprecher": "antoine",
+      "text": "Le rendez-vous, c’est à dix heures moins le quart, devant le collège. Le jeu commence à dix heures, et ça dure trois heures. On marche beaucoup, alors porte tes baskets !",
+      "von": 23.79,
+      "bis": 33.59
+    },
+    {
+      "audio": 0,
+      "sprecher": "antoine",
+      "text": "Prends aussi une lampe : on va visiter un souterrain sous l’église !",
+      "von": 33.89,
+      "bis": 38.41
+    },
+    {
+      "audio": 0,
+      "sprecher": "antoine",
+      "text": "Le jeu coûte deux euros par personne. Et à la fin, il y a un prix pour le premier groupe : des places de cinéma !",
+      "von": 38.71,
+      "bis": 45.31
+    },
+    {
+      "audio": 0,
+      "sprecher": "antoine",
+      "text": "Ah, et ma mère prépare un pique-nique pour nous. Tu achètes les boissons ?",
+      "von": 45.61,
+      "bis": 50.45
+    },
+    {
+      "audio": 0,
+      "sprecher": "antoine",
+      "text": "Appelle vite ! Salut !",
+      "von": 50.75,
+      "bis": 53.19
+    }
+  ],
+  "items": [
+    {
+      "id": "q1",
+      "frage": "Où est-ce que tu es ?",
+      "optionen": [
+        "à la piscine",
+        "au cinéma",
+        "à l’église"
+      ],
+      "bilder": [
+        "bilder/twemoji/natation.svg",
+        "bilder/twemoji/cinema.svg",
+        "bilder/twemoji/eglise.svg"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        4.71,
+        12.27
+      ]
+    },
+    {
+      "id": "q2",
+      "frage": "Dimanche, il y a …",
+      "optionen": [
+        "une chasse au trésor.",
+        "un concours de photos.",
+        "un match de foot."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        12.57,
+        23.49
+      ]
+    },
+    {
+      "id": "q3",
+      "frage": "Le rendez-vous est à …",
+      "optionen": [
+        "9 h 15.",
+        "9 h 45.",
+        "10 h."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        23.79,
+        33.59
+      ]
+    },
+    {
+      "id": "q4",
+      "frage": "Pourquoi est-ce qu’Antoine parle d’une lampe ?",
+      "optionen": [
+        "pour visiter un souterrain",
+        "pour lire le plan",
+        "pour rentrer le soir"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        33.89,
+        38.41
+      ]
+    },
+    {
+      "id": "q5",
+      "frage": "Le jeu coûte …",
+      "optionen": [
+        "2 euros.",
+        "12 euros.",
+        "20 euros."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        38.71,
+        45.31
+      ]
+    },
+    {
+      "id": "q6",
+      "frage": "Le premier groupe gagne …",
+      "optionen": [
+        "une BD.",
+        "des places de cinéma.",
+        "un appareil photo."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        38.71,
+        45.31
+      ]
+    },
+    {
+      "id": "q7",
+      "frage": "Qu’est-ce que tu achètes ?",
+      "optionen": [
+        "les boissons",
+        "le pique-nique",
+        "les sandwichs"
+      ],
+      "bilder": [
+        "bilder/twemoji/coca.svg",
+        "bilder/twemoji/panier.svg",
+        "bilder/twemoji/sandwich.svg"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        45.61,
+        50.45
+      ]
+    }
+  ]
+}

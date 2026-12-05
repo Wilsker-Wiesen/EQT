@@ -1,0 +1,268 @@
+{
+  "id": "b4-u3-luecke-eingabe",
+  "lernjahr": 4,
+  "einheit": "u3",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "luecke_eingabe",
+  "titel": "Le petit train de la Rhune",
+  "situation": "Pendant les vacances, Elsa et son père veulent monter sur la Rhune, une montagne du Pays basque. Avant de prendre le petit train, ils posent des questions.",
+  "consigne": "Écoutez le dialogue et complétez les phrases avec un mot ou un nombre.",
+  "audio": [
+    {
+      "pfad": "audio/band-4/b4-u3-luecke-eingabe.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "employe",
+      "name": "L’employé",
+      "stimme": "pocket:cml4937"
+    },
+    {
+      "id": "pere",
+      "name": "Le père",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "elsa",
+      "name": "Elsa",
+      "stimme": "fr_FR-siwis-medium"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "employe",
+      "text": "Bonjour, monsieur. Vous désirez ?",
+      "von": 0.6,
+      "bis": 3.12
+    },
+    {
+      "audio": 0,
+      "sprecher": "pere",
+      "text": "Bonjour. Deux billets pour le petit train, s’il vous plaît : un adulte et un enfant. Ma fille a douze ans.",
+      "von": 3.57,
+      "bis": 10.33
+    },
+    {
+      "audio": 0,
+      "sprecher": "employe",
+      "text": "Très bien. Le prochain train part à onze heures dix. Vous avez de la chance, il reste encore des places. En été, il faut souvent réserver sur Internet.",
+      "von": 10.78,
+      "bis": 20.5
+    },
+    {
+      "audio": 0,
+      "sprecher": "pere",
+      "text": "Et la montée dure combien de temps ?",
+      "von": 20.95,
+      "bis": 23.55
+    },
+    {
+      "audio": 0,
+      "sprecher": "employe",
+      "text": "Trente-cinq minutes. Le train ne va pas vite : à peu près huit kilomètres à l’heure ! C’est un très vieux train. Il existe depuis 1924, et les wagons sont encore en bois.",
+      "von": 24.0,
+      "bis": 36.04
+    },
+    {
+      "audio": 0,
+      "sprecher": "elsa",
+      "text": "Et en haut, qu’est-ce qu’on peut voir ?",
+      "von": 36.49,
+      "bis": 38.5
+    },
+    {
+      "audio": 0,
+      "sprecher": "employe",
+      "text": "La Rhune fait 905 mètres. Quand il fait beau, on voit tout : l’océan, la côte jusqu’à Biarritz, l’Espagne et les Pyrénées. Mais aujourd’hui, il y a des nuages, alors vous ne verrez peut-être pas grand-chose !",
+      "von": 38.95,
+      "bis": 53.63
+    },
+    {
+      "audio": 0,
+      "sprecher": "elsa",
+      "text": "Il y a des animaux là-haut ?",
+      "von": 54.08,
+      "bis": 55.45
+    },
+    {
+      "audio": 0,
+      "sprecher": "employe",
+      "text": "Oui, beaucoup ! Pendant la montée, regardez bien par la fenêtre : vous verrez des moutons et des pottoks. Ce sont des petits chevaux sauvages du Pays basque. Mais attention : ne leur donnez pas à manger. C’est interdit, et c’est mauvais pour eux.",
+      "von": 55.9,
+      "bis": 71.86
+    },
+    {
+      "audio": 0,
+      "sprecher": "elsa",
+      "text": "Il fait chaud là-haut ?",
+      "von": 72.31,
+      "bis": 73.49
+    },
+    {
+      "audio": 0,
+      "sprecher": "employe",
+      "text": "Non, pas du tout ! En haut, il fait souvent plus froid qu’en bas, et il y a souvent du vent. Prenez un pull, même en été !",
+      "von": 73.94,
+      "bis": 81.74
+    },
+    {
+      "audio": 0,
+      "sprecher": "pere",
+      "text": "Et pour le retour ?",
+      "von": 82.19,
+      "bis": 84.07
+    },
+    {
+      "audio": 0,
+      "sprecher": "employe",
+      "text": "Le dernier train part d’en haut à dix-sept heures trente. Soyez à l’heure ! Sinon, il faut rentrer à pied, et ça prend presque deux heures.",
+      "von": 84.52,
+      "bis": 91.92
+    },
+    {
+      "audio": 0,
+      "sprecher": "pere",
+      "text": "Merci. Ah, et on peut manger en haut ?",
+      "von": 92.37,
+      "bis": 95.45
+    },
+    {
+      "audio": 0,
+      "sprecher": "employe",
+      "text": "Oui, il y a des petits restaurants. Goûtez le gâteau basque, il est délicieux. Voilà vos billets. Bonne visite !",
+      "von": 95.9,
+      "bis": 103.46
+    }
+  ],
+  "items": [
+    {
+      "id": "l1",
+      "satz": "Le prochain train part à ___.",
+      "loesungen": [
+        "11 h 10",
+        "11h10",
+        "11:10",
+        "onze heures dix"
+      ],
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        10.78,
+        20.5
+      ]
+    },
+    {
+      "id": "l2",
+      "satz": "La montée dure ___ minutes.",
+      "loesungen": [
+        "35",
+        "trente-cinq",
+        "trente cinq"
+      ],
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        24.0,
+        36.04
+      ]
+    },
+    {
+      "id": "l3",
+      "satz": "Le petit train existe depuis ___.",
+      "loesungen": [
+        "1924",
+        "mille neuf cent vingt-quatre"
+      ],
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        24.0,
+        36.04
+      ]
+    },
+    {
+      "id": "l4",
+      "satz": "En haut de la Rhune, on est à ___ mètres.",
+      "loesungen": [
+        "905",
+        "neuf cent cinq"
+      ],
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        38.95,
+        53.63
+      ]
+    },
+    {
+      "id": "l5",
+      "satz": "Les pottoks sont des petits ___ sauvages.",
+      "loesungen": [
+        "chevaux",
+        "cheval"
+      ],
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        55.9,
+        71.86
+      ]
+    },
+    {
+      "id": "l5b",
+      "satz": "En haut, il fait souvent plus ___ qu’en bas.",
+      "loesungen": [
+        "froid"
+      ],
+      "zeilen": [
+        10
+      ],
+      "stelle": [
+        73.94,
+        81.74
+      ]
+    },
+    {
+      "id": "l6",
+      "satz": "Le dernier train part d’en haut à ___.",
+      "loesungen": [
+        "17 h 30",
+        "17h30",
+        "17:30",
+        "dix-sept heures trente",
+        "5 h 30"
+      ],
+      "zeilen": [
+        12
+      ],
+      "stelle": [
+        84.52,
+        91.92
+      ]
+    },
+    {
+      "id": "l7",
+      "satz": "En haut, on peut goûter un délicieux ___ basque.",
+      "loesungen": [
+        "gâteau",
+        "gateau"
+      ],
+      "zeilen": [
+        14
+      ],
+      "stelle": [
+        95.9,
+        103.46
+      ]
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "id": "b4-u1-zuordnung",
+  "lernjahr": 4,
+  "einheit": "u1",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "zuordnung",
+  "titel": "Au musée de l’histoire du Québec",
+  "situation": "Pendant un échange à Québec, vous visitez un musée d’histoire. Dans chaque salle, l’audioguide présente une date importante.",
+  "consigne": "Écoutez l’audioguide. Quelle image va avec quelle date ? Attention : il y a une image en trop.",
+  "audio": [
+    {
+      "pfad": "audio/band-4/b4-u1-zuordnung-1.mp3",
+      "titel": "Salle 1"
+    },
+    {
+      "pfad": "audio/band-4/b4-u1-zuordnung-2.mp3",
+      "titel": "Salle 2"
+    },
+    {
+      "pfad": "audio/band-4/b4-u1-zuordnung-3.mp3",
+      "titel": "Salle 3"
+    },
+    {
+      "pfad": "audio/band-4/b4-u1-zuordnung-4.mp3",
+      "titel": "Salle 4"
+    },
+    {
+      "pfad": "audio/band-4/b4-u1-zuordnung-5.mp3",
+      "titel": "Salle 5"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "guide",
+      "name": "L’audioguide",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "historien",
+      "name": "L’historien",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "ziele": [
+    {
+      "id": "explorateur",
+      "text": "un explorateur arrive en bateau",
+      "bild": "bilder/twemoji/bateau.svg"
+    },
+    {
+      "id": "ville",
+      "text": "une nouvelle ville",
+      "bild": "bilder/twemoji/ville.svg"
+    },
+    {
+      "id": "bataille",
+      "text": "une bataille",
+      "bild": "bilder/twemoji/epees.svg"
+    },
+    {
+      "id": "pays",
+      "text": "un nouveau pays",
+      "bild": "bilder/twemoji/drapeau-canada.svg"
+    },
+    {
+      "id": "loi",
+      "text": "une loi pour la langue française",
+      "bild": "bilder/twemoji/lettres.svg"
+    },
+    {
+      "id": "vote",
+      "text": "les Québécois votent sur leur indépendance",
+      "bild": "bilder/twemoji/urne.svg"
+    }
+  ],
+  "worthilfen": [
+    {
+      "fr": "une bataille",
+      "de": "eine Schlacht"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "guide",
+      "text": "Bienvenue au musée ! Cet audioguide vous accompagne à travers quatre siècles d’histoire. Dans chaque salle, vous découvrez une date qui a changé la vie des gens d’ici. Notre historien vous donne aussi quelques explications. Bonne visite !",
+      "von": 0.6,
+      "bis": 12.83
+    },
+    {
+      "audio": 0,
+      "sprecher": "guide",
+      "text": "Salle numéro un. Nous sommes en 1534. L’explorateur Jacques Cartier quitte Saint-Malo, en Bretagne, avec deux bateaux. Il cherche un chemin vers l’Asie. Après quelques semaines en mer, il arrive en Gaspésie. Là, il plante une grande croix au nom du roi de France.",
+      "von": 13.13,
+      "bis": 29.22
+    },
+    {
+      "audio": 0,
+      "sprecher": "historien",
+      "text": "Mais attention : ce territoire n’était pas vide ! Les peuples autochtones y vivaient depuis des milliers d’années. Pour eux, l’arrivée des Européens a été le début d’une histoire souvent difficile.",
+      "von": 29.67,
+      "bis": 41.95
+    },
+    {
+      "audio": 1,
+      "sprecher": "guide",
+      "text": "Salle numéro deux. En 1608, Samuel de Champlain crée une ville au bord du fleuve Saint-Laurent, à un endroit où le fleuve devient étroit. Son nom, Québec, vient d’ailleurs d’un mot autochtone qui veut dire exactement ça.",
+      "von": 0.6,
+      "bis": 13.67
+    },
+    {
+      "audio": 1,
+      "sprecher": "historien",
+      "text": "Autour de cette petite ville, la Nouvelle-France grandit. Les Français font des échanges avec les Premières Nations.",
+      "von": 14.12,
+      "bis": 21.76
+    },
+    {
+      "audio": 2,
+      "sprecher": "guide",
+      "text": "Salle numéro trois. En 1759, la France et la Grande-Bretagne sont en guerre. Devant la ville de Québec, sur les plaines d’Abraham, les Britanniques gagnent contre les Français. La bataille dure moins d’une heure, et les deux généraux y meurent.",
+      "von": 0.6,
+      "bis": 14.52
+    },
+    {
+      "audio": 2,
+      "sprecher": "historien",
+      "text": "Quatre ans plus tard, la France perd la Nouvelle-France. Mais les colons restent, avec leur langue et leur religion. C’est pour ça qu’on parle encore français ici aujourd’hui.",
+      "von": 14.97,
+      "bis": 25.57
+    },
+    {
+      "audio": 3,
+      "sprecher": "guide",
+      "text": "Salle numéro quatre. Le premier juillet 1867, on crée un nouveau pays : le Canada. Au début, il a seulement quatre provinces, et le Québec est l’une d’entre elles.",
+      "von": 0.6,
+      "bis": 11.03
+    },
+    {
+      "audio": 3,
+      "sprecher": "historien",
+      "text": "Aujourd’hui, le Canada compte dix provinces et trois territoires. Et chaque année, le premier juillet, les Canadiens fêtent l’anniversaire de leur pays.",
+      "von": 11.48,
+      "bis": 20.96
+    },
+    {
+      "audio": 4,
+      "sprecher": "guide",
+      "text": "Salle numéro cinq. En 1977, le Québec vote une loi très importante : la Charte de la langue française, qu’on appelle souvent la « loi 101 ». Le français devient la langue du travail, des magasins et de l’école.",
+      "von": 0.6,
+      "bis": 13.32
+    },
+    {
+      "audio": 4,
+      "sprecher": "historien",
+      "text": "Depuis, les enfants des familles qui arrivent d’autres pays vont en général à l’école en français. Pour beaucoup de Québécois, cette loi protège leur culture au milieu d’un continent où presque tout le monde parle anglais.",
+      "von": 13.77,
+      "bis": 25.81
+    },
+    {
+      "audio": 4,
+      "sprecher": "guide",
+      "text": "Votre visite est terminée. Avant de partir, n’oubliez pas la boutique du musée, et rendez l’audioguide à l’accueil. Merci de votre visite !",
+      "von": 26.26,
+      "bis": 34.03
+    }
+  ],
+  "items": [
+    {
+      "id": "a1",
+      "frage": "1534",
+      "loesung": "explorateur",
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        13.13,
+        29.22
+      ]
+    },
+    {
+      "id": "a2",
+      "frage": "1608",
+      "loesung": "ville",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        0.6,
+        13.67
+      ]
+    },
+    {
+      "id": "a3",
+      "frage": "1759",
+      "loesung": "bataille",
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        0.6,
+        14.52
+      ]
+    },
+    {
+      "id": "a4",
+      "frage": "1867",
+      "loesung": "pays",
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        0.6,
+        11.03
+      ]
+    },
+    {
+      "id": "a5",
+      "frage": "1977",
+      "loesung": "loi",
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        0.6,
+        13.32
+      ]
+    }
+  ]
+}

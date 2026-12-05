@@ -1,0 +1,159 @@
+{
+  "id": "b2-u3-zuordnung",
+  "lernjahr": 2,
+  "einheit": "u3",
+  "niveau": "A1+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "zuordnung",
+  "titel": "Messages de vacances",
+  "situation": "Pendant les vacances de février, quatre élèves de la 4e B envoient un message à leur classe.",
+  "consigne": "Écoutez les messages. Trouvez la bonne image pour chaque message. Attention : il y a une image de trop !",
+  "audio": [
+    {
+      "pfad": "audio/band-2/b2-u3-zuordnung-1.mp3",
+      "titel": "Message 1"
+    },
+    {
+      "pfad": "audio/band-2/b2-u3-zuordnung-2.mp3",
+      "titel": "Message 2"
+    },
+    {
+      "pfad": "audio/band-2/b2-u3-zuordnung-3.mp3",
+      "titel": "Message 3"
+    },
+    {
+      "pfad": "audio/band-2/b2-u3-zuordnung-4.mp3",
+      "titel": "Message 4"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "lea",
+      "name": "Léa",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "yanis",
+      "name": "Yanis",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "chloe",
+      "name": "Chloé",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "adam",
+      "name": "Adam",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "ziele": [
+    {
+      "id": "ski",
+      "text": "à la montagne",
+      "bild": "bilder/twemoji/ski.svg"
+    },
+    {
+      "id": "plage",
+      "text": "à la plage",
+      "bild": "bilder/twemoji/plage.svg"
+    },
+    {
+      "id": "ville",
+      "text": "en ville",
+      "bild": "bilder/twemoji/metro.svg"
+    },
+    {
+      "id": "camping",
+      "text": "au camping",
+      "bild": "bilder/twemoji/tente.svg"
+    },
+    {
+      "id": "velo",
+      "text": "à vélo",
+      "bild": "bilder/twemoji/velo.svg"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "lea",
+      "text": "Salut tout le monde ! Ici, c’est Léa. Je suis dans les Alpes avec ma famille. On a un petit appartement à la montagne, et tous les jours, on fait du ski. Hier, beaucoup de neige est tombée, alors aujourd’hui, tout est blanc ! Moi, je suis tombée trois fois, mais ça va ! Bisous !",
+      "von": 0.6,
+      "bis": 17.34
+    },
+    {
+      "audio": 1,
+      "sprecher": "yanis",
+      "text": "Coucou, c’est Yanis ! Je suis aux Antilles, en Guadeloupe, chez mon oncle. Ici, il fait très chaud, même en février ! Je vais à la plage tous les jours, et je fais du surf avec mon cousin. Le soir, on regarde la mer. C’est trop beau ! Allez, à bientôt !",
+      "von": 0.6,
+      "bis": 16.4
+    },
+    {
+      "audio": 2,
+      "sprecher": "chloe",
+      "text": "Bonjour à tous, c’est Chloé. Moi, je suis à Paris, chez ma tante. Il fait froid, mais ça va ! On prend le métro tous les jours. Hier, on a visité un musée, et on est montées à la tour Eiffel. Demain, on va voir un spectacle. Salut !",
+      "von": 0.6,
+      "bis": 15.34
+    },
+    {
+      "audio": 3,
+      "sprecher": "adam",
+      "text": "Salut, c’est Adam ! Je suis en Provence avec mes cousins. On dort sur un camping. Oui, en février ! Le soir, il fait froid, mais on a des vêtements très chauds. Le jour, on fait de longues promenades à pied. Super !",
+      "von": 0.6,
+      "bis": 15.12
+    }
+  ],
+  "items": [
+    {
+      "id": "a1",
+      "frage": "Message 1 : Léa",
+      "loesung": "ski",
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        17.34
+      ]
+    },
+    {
+      "id": "a2",
+      "frage": "Message 2 : Yanis",
+      "loesung": "plage",
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        0.6,
+        16.4
+      ]
+    },
+    {
+      "id": "a3",
+      "frage": "Message 3 : Chloé",
+      "loesung": "ville",
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        0.6,
+        15.34
+      ]
+    },
+    {
+      "id": "a4",
+      "frage": "Message 4 : Adam",
+      "loesung": "camping",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        0.6,
+        15.12
+      ]
+    }
+  ]
+}

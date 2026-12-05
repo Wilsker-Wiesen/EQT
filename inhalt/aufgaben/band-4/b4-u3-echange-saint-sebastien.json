@@ -1,0 +1,411 @@
+{
+  "id": "b4-u3-echange-saint-sebastien",
+  "lernjahr": 4,
+  "einheit": "u3",
+  "niveau": "B1+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Un échange avec Saint-Sébastien",
+  "situation": "Le collège de Lucas, à Biarritz, prépare un échange avec un collège de Saint-Sébastien, en Espagne. Document 1 : la professeure présente le projet. Document 2 : le soir, Lucas raconte tout à sa mère.",
+  "consigne": "Lisez d’abord les questions. Écoutez les deux documents, puis répondez.",
+  "audio": [
+    {
+      "pfad": "audio/band-4/b4-u3-echange-saint-sebastien-1.mp3",
+      "titel": "Document 1 : La présentation du projet"
+    },
+    {
+      "pfad": "audio/band-4/b4-u3-echange-saint-sebastien-2.mp3",
+      "titel": "Document 2 : Le soir, à la maison"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "prof",
+      "name": "Mme Irigoyen",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "theo",
+      "name": "Théo",
+      "stimme": "pocket:cml4937"
+    },
+    {
+      "id": "mere",
+      "name": "La mère de Lucas",
+      "stimme": "fr_FR-siwis-medium"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "prof",
+      "text": "Bonjour à tous. Je vous ai demandé de venir parce que j’ai une bonne nouvelle : l’échange avec notre collège partenaire de Saint-Sébastien aura lieu, c’est sûr ! C’est la première fois que notre collège fait un échange avec l’Espagne.",
+      "von": 0.6,
+      "bis": 12.78
+    },
+    {
+      "audio": 0,
+      "sprecher": "prof",
+      "text": "Voilà le programme. Les élèves espagnols arriveront chez nous le lundi quinze mars, et ils resteront une semaine. Pendant ce temps, chacun d’entre vous recevra un correspondant dans sa famille. Ensuite, du dix au dix-sept mai, c’est vous qui partirez à Saint-Sébastien.",
+      "von": 13.08,
+      "bis": 27.27
+    },
+    {
+      "audio": 0,
+      "sprecher": "lucas",
+      "text": "Madame, on ira comment là-bas ? En bus ?",
+      "von": 27.72,
+      "bis": 30.8
+    },
+    {
+      "audio": 0,
+      "sprecher": "prof",
+      "text": "Non, en train. On prendra le train jusqu’à Hendaye, et là, on changera pour le petit train basque qui va jusqu’à Saint-Sébastien. C’est rapide, et ce n’est pas cher.",
+      "von": 31.25,
+      "bis": 40.92
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Et on parlera quelle langue avec les correspondants ?",
+      "von": 41.37,
+      "bis": 44.69
+    },
+    {
+      "audio": 0,
+      "sprecher": "prof",
+      "text": "Celle que vous voulez ! Les élèves espagnols apprennent le français depuis trois ans, et vous, vous faites de l’espagnol depuis la cinquième. Et beaucoup de vos correspondants parlent basque à la maison. Ceux d’entre vous qui parlent basque pourront donc aussi le parler.",
+      "von": 45.14,
+      "bis": 58.11
+    },
+    {
+      "audio": 0,
+      "sprecher": "prof",
+      "text": "Pendant l’échange, vous réaliserez un projet ensemble : un petit film sur le Pays basque des deux côtés de la frontière. Vous travaillerez en groupes de quatre, deux Français et deux Espagnols. On présentera les meilleurs films à la fête du collège, en juin.",
+      "von": 58.41,
+      "bis": 73.1
+    },
+    {
+      "audio": 0,
+      "sprecher": "prof",
+      "text": "Maintenant, les choses pratiques. Le voyage coûte cent vingt euros par élève. Le collège paie le train, mais vous devrez payer les sorties sur place. Vous devez me rendre l’autorisation de vos parents avant vendredi prochain, sans faute. Et n’oubliez pas : il faut une carte d’identité valable.",
+      "von": 73.4,
+      "bis": 90.16
+    },
+    {
+      "audio": 0,
+      "sprecher": "prof",
+      "text": "Dernière chose : pendant les visites, les portables restent dans le sac. Je ne veux voir personne devant son écran à côté de la cathédrale !",
+      "von": 90.46,
+      "bis": 97.96
+    },
+    {
+      "audio": 1,
+      "sprecher": "mere",
+      "text": "Alors, Lucas, cette présentation ? Ça s’est bien passé ?",
+      "von": 0.6,
+      "bis": 4.12
+    },
+    {
+      "audio": 1,
+      "sprecher": "lucas",
+      "text": "Oui, super ! La prof a dit que l’échange aurait lieu, c’est sûr. Elle a dit que les Espagnols arriveraient le quinze mars et qu’ils resteraient une semaine.",
+      "von": 4.57,
+      "bis": 14.69
+    },
+    {
+      "audio": 1,
+      "sprecher": "mere",
+      "text": "Le quinze mars ? Mais c’est la semaine de l’anniversaire de mamie ! On aura une personne de plus à table…",
+      "von": 15.14,
+      "bis": 20.72
+    },
+    {
+      "audio": 1,
+      "sprecher": "lucas",
+      "text": "Ce n’est pas grave, maman. Mon correspondant s’appelle Iker. Il a quinze ans, et la prof m’a dit qu’il adorait le foot. Il s’entendra bien avec papa !",
+      "von": 21.17,
+      "bis": 31.45
+    },
+    {
+      "audio": 1,
+      "sprecher": "mere",
+      "text": "Et ça coûte combien, tout ça ?",
+      "von": 31.9,
+      "bis": 33.9
+    },
+    {
+      "audio": 1,
+      "sprecher": "lucas",
+      "text": "Elle a dit que le voyage coûterait cent vingt euros. Mais le collège paie le train.",
+      "von": 34.35,
+      "bis": 39.51
+    },
+    {
+      "audio": 1,
+      "sprecher": "mere",
+      "text": "Et nous, les parents, qu’est-ce qu’on doit faire ?",
+      "von": 39.96,
+      "bis": 42.7
+    },
+    {
+      "audio": 1,
+      "sprecher": "lucas",
+      "text": "Euh… Je crois qu’elle a parlé d’un papier à signer… Ah oui, l’autorisation ! Elle a dit qu’il fallait la rendre avant… Je ne sais plus quand.",
+      "von": 43.15,
+      "bis": 53.03
+    },
+    {
+      "audio": 1,
+      "sprecher": "mere",
+      "text": "Lucas ! Tu oublies toujours tout. Bon, je vais écrire à ta prof pour lui demander.",
+      "von": 53.48,
+      "bis": 58.51
+    },
+    {
+      "audio": 1,
+      "sprecher": "lucas",
+      "text": "Non, attends, ça y est, je sais : avant vendredi prochain. Et elle a demandé si tout le monde avait une carte d’identité valable.",
+      "von": 58.96,
+      "bis": 66.36
+    },
+    {
+      "audio": 1,
+      "sprecher": "mere",
+      "text": "La tienne n’est plus valable depuis janvier ! Alors on doit aller à la mairie cette semaine.",
+      "von": 66.81,
+      "bis": 71.73
+    },
+    {
+      "audio": 1,
+      "sprecher": "lucas",
+      "text": "Ah… D’accord. Et elle a aussi dit qu’on ferait un film avec les correspondants. Moi, je voudrais filmer un match de pelote à Saint-Sébastien !",
+      "von": 72.18,
+      "bis": 81.34
+    },
+    {
+      "audio": 1,
+      "sprecher": "mere",
+      "text": "Bonne idée. Mais d’abord, la carte d’identité !",
+      "von": 81.79,
+      "bis": 85.45
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : La présentation du projet",
+      "frage": "Qu’est-ce qui est nouveau pour le collège ?",
+      "optionen": [
+        "C’est son premier échange avec l’Espagne.",
+        "C’est son premier voyage en train.",
+        "C’est son premier projet de film."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        12.78
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "stichwort",
+      "frage": "Quel jour est-ce que les élèves espagnols arriveront ?",
+      "art": "text",
+      "loesungen": [
+        "le 15 mars",
+        "15 mars",
+        "le lundi 15 mars",
+        "lundi 15 mars",
+        "le quinze mars",
+        "quinze mars"
+      ],
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        13.08,
+        27.27
+      ]
+    },
+    {
+      "id": "i3",
+      "typ": "qcm",
+      "frage": "Comment est-ce que les élèves français iront à Saint-Sébastien ?",
+      "optionen": [
+        "en bus",
+        "en train",
+        "en voiture"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        31.25,
+        40.92
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "qcm_multi",
+      "frage": "Quelles langues est-ce que les élèves pourront parler ensemble ? Cochez les bonnes réponses.",
+      "optionen": [
+        "le français",
+        "l’anglais",
+        "l’espagnol",
+        "le basque"
+      ],
+      "loesung": [
+        0,
+        2,
+        3
+      ],
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        45.14,
+        58.11
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "qcm",
+      "frage": "Qu’est-ce que les élèves vont réaliser pendant l’échange ?",
+      "optionen": [
+        "un journal du collège",
+        "un petit film sur le Pays basque",
+        "une exposition de photos"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        58.41,
+        73.1
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "vrai_faux",
+      "aussage": "Le collège paie tout, même les sorties sur place.",
+      "loesung": "faux",
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        73.4,
+        90.16
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "vrai_faux",
+      "aussage": "Pendant les visites, les élèves peuvent utiliser leur portable.",
+      "loesung": "faux",
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        90.46,
+        97.96
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "qcm",
+      "abschnitt": "Document 2 : Le soir, à la maison",
+      "frage": "Pourquoi est-ce que la date pose un petit problème à la mère de Lucas ?",
+      "optionen": [
+        "C’est pendant les vacances.",
+        "C’est la semaine de l’anniversaire de la grand-mère.",
+        "Le père de Lucas n’est pas là cette semaine-là."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        15.14,
+        20.72
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "stichwort",
+      "frage": "Comment s’appelle le correspondant de Lucas ?",
+      "art": "name",
+      "loesungen": [
+        "Iker"
+      ],
+      "zeilen": [
+        12
+      ],
+      "stelle": [
+        21.17,
+        31.45
+      ]
+    },
+    {
+      "id": "i10",
+      "typ": "vrai_faux",
+      "aussage": "Lucas sait tout de suite pour quand il faut rendre l’autorisation.",
+      "loesung": "faux",
+      "zeilen": [
+        16
+      ],
+      "stelle": [
+        43.15,
+        53.03
+      ]
+    },
+    {
+      "id": "i11",
+      "typ": "qcm",
+      "frage": "Quel problème est-ce que la mère de Lucas voit ?",
+      "optionen": [
+        "La carte d’identité de Lucas n’est plus valable.",
+        "Lucas n’a pas de passeport.",
+        "Lucas a perdu l’autorisation."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        19
+      ],
+      "stelle": [
+        66.81,
+        71.73
+      ]
+    },
+    {
+      "id": "i12",
+      "typ": "qcm",
+      "frage": "Qu’est-ce que Lucas voudrait filmer ?",
+      "optionen": [
+        "la plage de Saint-Sébastien",
+        "un match de pelote",
+        "la cathédrale"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        20
+      ],
+      "stelle": [
+        72.18,
+        81.34
+      ]
+    }
+  ]
+}

@@ -1,0 +1,356 @@
+{
+  "id": "b4-u3-un-ete-a-sare",
+  "lernjahr": 4,
+  "einheit": "u3",
+  "niveau": "B1+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Un été à Sare",
+  "situation": "Hugo, seize ans, habite à Lyon. Dans son podcast « Racines », il raconte l’été qu’il a passé chez ses grands-parents, au Pays basque. À la fin, il fait écouter une histoire que sa grand-mère lui a racontée.",
+  "consigne": "Lisez d’abord les questions. Écoutez les deux documents, puis répondez.",
+  "audio": [
+    {
+      "pfad": "audio/band-4/b4-u3-un-ete-a-sare-1.mp3",
+      "titel": "Document 1 : Le podcast de Hugo"
+    },
+    {
+      "pfad": "audio/band-4/b4-u3-un-ete-a-sare-2.mp3",
+      "titel": "Document 2 : L’histoire de la grand-mère"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "hugo",
+      "name": "Hugo",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "amatxi",
+      "name": "La grand-mère",
+      "stimme": "fr_FR-siwis-medium"
+    }
+  ],
+  "worthilfen": [
+    {
+      "fr": "une légende",
+      "de": "eine Sage"
+    },
+    {
+      "fr": "un coq",
+      "de": "ein Hahn"
+    },
+    {
+      "fr": "une pierre",
+      "de": "ein Stein"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Salut à tous et bienvenue dans « Racines », le podcast où des jeunes parlent de l’endroit d’où vient leur famille. Je m’appelle Hugo, j’ai seize ans et j’habite à Lyon. Mais cet été, j’ai passé six semaines chez mes grands-parents, à Sare. C’est un petit village du Pays basque, au pied de la Rhune.",
+      "von": 0.6,
+      "bis": 18.8
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Mon grand-père est né à Sare, et ma grand-mère aussi. Mon père, lui, est parti à Lyon pour ses études, et il n’est jamais revenu. Alors moi, je ne connaissais pas bien la région. Avant cet été, j’y étais allé seulement deux fois, quand j’étais petit.",
+      "von": 19.1,
+      "bis": 33.62
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Au début, ce n’était pas très drôle. Pas de cinéma, un seul bus par jour, et le réseau ne marchait pas bien dans la maison ! Mais après quelques jours, j’ai commencé à jouer à la pelote avec les jeunes du village. Il y a un fronton, un grand mur pour jouer à la pelote, juste à côté de l’église, et le soir, tout le monde se retrouve là. Les autres jouaient beaucoup mieux que moi, mais ils m’ont tout expliqué. À la fin de l’été, j’avais fait de vrais progrès !",
+      "von": 33.92,
+      "bis": 60.44
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "J’ai aussi appris quelques mots de basque. Par exemple, « kaixo », ça veut dire « salut », et « eskerrik asko », c’est « merci beaucoup ». Mon grand-père était très fier quand je lui ai dit bonjour en basque pour la première fois. Il m’a dit qu’il n’avait jamais pensé entendre un jour son petit-fils parler sa langue.",
+      "von": 60.74,
+      "bis": 77.9
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Et puis, il y a la cuisine de ma grand-mère ! Tous les dimanches, elle faisait un gâteau basque, à la crème ou à la confiture de cerises noires. Elle m’a montré comment le faire, mais le sien est toujours meilleur que le mien.",
+      "von": 78.2,
+      "bis": 90.24
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Ma grand-mère connaît aussi plein de vieilles histoires. Un soir, je l’ai enregistrée avec mon téléphone. Écoutez !",
+      "von": 90.54,
+      "bis": 97.54
+    },
+    {
+      "audio": 1,
+      "sprecher": "amatxi",
+      "text": "Tu veux une histoire, Hugo ? Bon. Je vais te raconter celle des laminak. Mon grand-père me la racontait quand j’avais ton âge.",
+      "von": 0.6,
+      "bis": 7.88
+    },
+    {
+      "audio": 1,
+      "sprecher": "amatxi",
+      "text": "Les laminak, ce sont des petits êtres qui vivaient il y a très longtemps dans les montagnes et dans les rivières. On ne les voyait presque jamais, parce qu’ils sortaient seulement la nuit. Mais ils étaient très forts, et ils savaient construire des maisons, des églises et des ponts.",
+      "von": 8.18,
+      "bis": 21.18
+    },
+    {
+      "audio": 1,
+      "sprecher": "amatxi",
+      "text": "Il y a très longtemps, les habitants d’un village voulurent construire un pont sur la rivière. Mais le travail était trop difficile pour eux. Alors un jeune homme alla voir les laminak et leur demanda de l’aide. Les laminak acceptèrent, mais à une condition : ils devaient finir le pont en une seule nuit, avant le premier chant du coq. Sinon, le jeune homme devrait partir avec eux pour toujours.",
+      "von": 21.48,
+      "bis": 41.45
+    },
+    {
+      "audio": 1,
+      "sprecher": "amatxi",
+      "text": "La nuit arriva, et les laminak se mirent au travail. Ils portaient des pierres énormes et travaillaient très vite. Vers trois heures du matin, il ne manquait plus qu’une pierre. Le jeune homme eut très peur. Mais sa mère eut une idée. Elle prit une lampe et alla voir les poules. Quand le coq vit la lumière, il pensa que le jour se levait, et il se mit à chanter.",
+      "von": 41.75,
+      "bis": 61.23
+    },
+    {
+      "audio": 1,
+      "sprecher": "amatxi",
+      "text": "Les laminak entendirent le coq. Ils laissèrent tout tomber et disparurent dans la montagne. Le jeune homme était sauvé ! Et on raconte que depuis ce jour, il manque toujours une pierre à ce pont. Personne n’a jamais réussi à la mettre.",
+      "von": 61.53,
+      "bis": 74.16
+    },
+    {
+      "audio": 1,
+      "sprecher": "hugo",
+      "text": "Merci, amatxi ! Et toi, tu y crois, aux laminak ?",
+      "von": 74.61,
+      "bis": 79.05
+    },
+    {
+      "audio": 1,
+      "sprecher": "amatxi",
+      "text": "Moi ? Je ne sais pas. Mais quand je passe sur un vieux pont, la nuit, je fais toujours attention !",
+      "von": 79.5,
+      "bis": 85.03
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : Le podcast de Hugo",
+      "frage": "Qu’est-ce que « Racines » ?",
+      "optionen": [
+        "un podcast où des jeunes parlent de l’origine de leur famille",
+        "une émission de musique basque",
+        "un club de pelote à Lyon"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        18.8
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "stichwort",
+      "frage": "Combien de semaines est-ce que Hugo a passées à Sare ?",
+      "art": "zahl",
+      "loesungen": [
+        "6",
+        "six",
+        "6 semaines",
+        "six semaines"
+      ],
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        18.8
+      ]
+    },
+    {
+      "id": "i3",
+      "typ": "vrai_faux",
+      "aussage": "Avant cet été, Hugo connaissait déjà bien le Pays basque.",
+      "loesung": "faux",
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        19.1,
+        33.62
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "qcm_multi",
+      "frage": "Pourquoi est-ce que Hugo n’était pas content au début ? Cochez les bonnes réponses.",
+      "optionen": [
+        "Il n’y avait pas de cinéma.",
+        "Il pleuvait tous les jours.",
+        "Il y avait un seul bus par jour.",
+        "Le réseau ne marchait pas bien."
+      ],
+      "loesung": [
+        0,
+        2,
+        3
+      ],
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        33.92,
+        60.44
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "qcm",
+      "frage": "Où est-ce que les jeunes du village jouent à la pelote ?",
+      "optionen": [
+        "sur la plage",
+        "à côté de l’église",
+        "dans la cour de l’école"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        33.92,
+        60.44
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "luecke_eingabe",
+      "satz": "En basque, « kaixo » veut dire « ___ ».",
+      "loesungen": [
+        "salut"
+      ],
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        60.74,
+        77.9
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "qcm",
+      "frage": "Pourquoi est-ce que le grand-père de Hugo était fier ?",
+      "optionen": [
+        "Hugo avait gagné un match de pelote.",
+        "Hugo lui avait dit bonjour en basque.",
+        "Hugo avait fait un gâteau basque."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        60.74,
+        77.9
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "qcm",
+      "abschnitt": "Document 2 : L’histoire de la grand-mère",
+      "frage": "Quand est-ce que les laminak sortaient ?",
+      "optionen": [
+        "le matin",
+        "seulement la nuit",
+        "le dimanche"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        8.18,
+        21.18
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "qcm",
+      "frage": "Qu’est-ce que les habitants du village voulaient construire ?",
+      "optionen": [
+        "une église",
+        "un pont",
+        "une maison"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        21.48,
+        41.45
+      ]
+    },
+    {
+      "id": "i10",
+      "typ": "vrai_faux",
+      "aussage": "Les laminak devaient finir leur travail avant le premier chant du coq.",
+      "loesung": "vrai",
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        21.48,
+        41.45
+      ]
+    },
+    {
+      "id": "i11",
+      "typ": "qcm",
+      "frage": "Qui a eu l’idée de réveiller le coq ?",
+      "optionen": [
+        "le jeune homme",
+        "la mère du jeune homme",
+        "le grand-père de Hugo"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        41.75,
+        61.23
+      ]
+    },
+    {
+      "id": "i12",
+      "typ": "stichwort",
+      "frage": "Selon la légende, qu’est-ce qui manque toujours au pont ?",
+      "art": "text",
+      "loesungen": [
+        "une pierre",
+        "la dernière pierre",
+        "une seule pierre",
+        "pierre",
+        "la pierre"
+      ],
+      "zeilen": [
+        10
+      ],
+      "stelle": [
+        61.53,
+        74.16
+      ]
+    }
+  ]
+}

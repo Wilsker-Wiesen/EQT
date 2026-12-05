@@ -1,0 +1,468 @@
+{
+  "id": "b4-u1-montreal",
+  "lernjahr": 4,
+  "einheit": "u1",
+  "niveau": "B1",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Montréal, ville de contrastes",
+  "situation": "Léonie, une élève allemande, passe un semestre dans un lycée de Montréal. Avant son départ, elle a écouté un balado – c’est le mot québécois pour « podcast ». Là-bas, elle prépare son samedi avec son ami Félix.",
+  "consigne": "Écoutez les deux documents et répondez aux questions.",
+  "audio": [
+    {
+      "pfad": "audio/band-4/b4-u1-montreal-1.mp3",
+      "titel": "Document 1 : Le balado « Montréal pour les nuls »"
+    },
+    {
+      "pfad": "audio/band-4/b4-u1-montreal-2.mp3",
+      "titel": "Document 2 : Un samedi en hiver"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "rosalie",
+      "name": "Rosalie",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "felix",
+      "name": "Félix",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "leonie",
+      "name": "Léonie",
+      "stimme": "fr_FR-siwis-medium"
+    }
+  ],
+  "worthilfen": [
+    {
+      "fr": "louer qc",
+      "de": "etw. mieten, ausleihen"
+    },
+    {
+      "fr": "une peinture",
+      "de": "ein Bild, ein Gemälde"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "rosalie",
+      "text": "Salut tout le monde, ici Rosalie !",
+      "von": 0.6,
+      "bis": 2.77
+    },
+    {
+      "audio": 0,
+      "sprecher": "felix",
+      "text": "Et Félix ! Bienvenue dans « Montréal pour les nuls », le balado pour les jeunes qui viennent vivre quelques mois chez nous.",
+      "von": 3.22,
+      "bis": 10.86
+    },
+    {
+      "audio": 0,
+      "sprecher": "rosalie",
+      "text": "Première chose à savoir : Montréal est une île, au milieu du fleuve Saint-Laurent. Et au centre de l’île, il y a une petite montagne : le mont Royal. C’est d’ailleurs elle qui a donné son nom à la ville.",
+      "von": 11.31,
+      "bis": 22.56
+    },
+    {
+      "audio": 0,
+      "sprecher": "felix",
+      "text": "Deuxième chose : ici, tu entends du français, de l’anglais, et beaucoup d’autres langues. Dans la rue, les gens passent souvent d’une langue à l’autre au milieu d’une phrase. Montréal, c’est vraiment une ville cosmopolite.",
+      "von": 23.01,
+      "bis": 36.49
+    },
+    {
+      "audio": 0,
+      "sprecher": "rosalie",
+      "text": "Et attention : même si tout le monde comprend l’anglais, la langue officielle du Québec, c’est le français. Dans les rues, dans les magasins, sur les menus : tout est d’abord en français. Alors, si tu parles français, n’aie pas peur de l’utiliser, les gens vont aimer ça.",
+      "von": 36.94,
+      "bis": 51.99
+    },
+    {
+      "audio": 0,
+      "sprecher": "felix",
+      "text": "Ça, c’est vrai. Et si tu commences en anglais, beaucoup de Montréalais vont quand même te répondre en français !",
+      "von": 52.44,
+      "bis": 57.92
+    },
+    {
+      "audio": 0,
+      "sprecher": "rosalie",
+      "text": "Troisième chose : l’hiver. Il peut faire moins vingt-cinq, parfois moins trente avec le vent. Mais pas de stress ! Sous le centre-ville, il y a la ville souterraine : plus de trente kilomètres de couloirs avec des boutiques, des restaurants et des stations de métro. Tu peux aller à l’école sans sortir.",
+      "von": 58.37,
+      "bis": 74.77
+    },
+    {
+      "audio": 0,
+      "sprecher": "felix",
+      "text": "Et pour aller partout, il y a le métro. Il existe depuis 1966. Pour le prendre, il te faut une carte de transport. Avec ta carte d’élève, tu paies beaucoup moins cher, alors demande vite cette carte à ton école.",
+      "von": 75.22,
+      "bis": 88.7
+    },
+    {
+      "audio": 0,
+      "sprecher": "rosalie",
+      "text": "En été, va sur le boulevard Saint-Laurent. Chaque année, en juin, il y a un festival d’art de rue, et des artistes font d’immenses peintures sur les murs des maisons. On les appelle des murales.",
+      "von": 89.15,
+      "bis": 99.39
+    },
+    {
+      "audio": 0,
+      "sprecher": "felix",
+      "text": "Et enfin, la chose la plus importante : le hockey ! Les Canadiens de Montréal ont gagné la coupe Stanley vingt-quatre fois. C’est un record. Si tu veux te faire des amis ici, apprends les noms des joueurs !",
+      "von": 99.84,
+      "bis": 111.96
+    },
+    {
+      "audio": 0,
+      "sprecher": "rosalie",
+      "text": "Ou alors, mange une poutine avec eux : des frites, du fromage en grains et une sauce brune. Ce n’est pas léger, mais c’est trop bon !",
+      "von": 112.41,
+      "bis": 119.8
+    },
+    {
+      "audio": 1,
+      "sprecher": "felix",
+      "text": "Léonie ! Alors, qu’est-ce que tu veux faire samedi ?",
+      "von": 0.6,
+      "bis": 3.92
+    },
+    {
+      "audio": 1,
+      "sprecher": "leonie",
+      "text": "J’ai envie de faire du patin à glace. Mes parents m’ont dit qu’on pouvait patiner sur un lac en pleine ville. C’est vrai ?",
+      "von": 4.37,
+      "bis": 10.66
+    },
+    {
+      "audio": 1,
+      "sprecher": "felix",
+      "text": "Oui, sur le lac aux Castors, sur le mont Royal. Tu as des patins ?",
+      "von": 11.11,
+      "bis": 15.79
+    },
+    {
+      "audio": 1,
+      "sprecher": "leonie",
+      "text": "Non… Je n’en ai pas apporté. Il n’y avait plus de place dans mon sac !",
+      "von": 16.24,
+      "bis": 19.69
+    },
+    {
+      "audio": 1,
+      "sprecher": "felix",
+      "text": "Pas grave, on peut en louer sur place. Ça coûte environ dix dollars. Mais il faut bien s’habiller : samedi, la météo annonce moins vingt et un, et avec le vent, ça va être pire.",
+      "von": 20.14,
+      "bis": 31.46
+    },
+    {
+      "audio": 1,
+      "sprecher": "leonie",
+      "text": "Moins vingt et un ! Je n’ai jamais eu aussi froid de ma vie. Je vais mettre deux pulls sous mon manteau.",
+      "von": 31.91,
+      "bis": 37.12
+    },
+    {
+      "audio": 1,
+      "sprecher": "felix",
+      "text": "Et une tuque, c’est-à-dire un bonnet, comme vous dites en France. Après, on va manger une poutine ?",
+      "von": 37.57,
+      "bis": 43.29
+    },
+    {
+      "audio": 1,
+      "sprecher": "leonie",
+      "text": "Ah non, j’en ai mangé une hier soir avec ta sœur. Je veux plutôt goûter un bagel de Montréal. On dit qu’ils sont différents de ceux de New York.",
+      "von": 43.74,
+      "bis": 51.22
+    },
+    {
+      "audio": 1,
+      "sprecher": "felix",
+      "text": "Bonne idée ! Je connais une boulangerie où ils les font au feu de bois depuis les années cinquante.",
+      "von": 51.67,
+      "bis": 57.55
+    },
+    {
+      "audio": 1,
+      "sprecher": "leonie",
+      "text": "Et on se retrouve où ?",
+      "von": 58.0,
+      "bis": 59.21
+    },
+    {
+      "audio": 1,
+      "sprecher": "felix",
+      "text": "À dix heures, à la station de métro Mont-Royal. De là, on monte à pied jusqu’au lac. Ça prend une demi-heure, mais la vue sur la ville est magnifique.",
+      "von": 59.66,
+      "bis": 68.58
+    },
+    {
+      "audio": 1,
+      "sprecher": "leonie",
+      "text": "Dix heures, station Mont-Royal. C’est noté. Au fait, tu sais comment on m’appelle au lycée ? « La Française » ! Ils pensent tous que je viens de Paris parce que je parle français.",
+      "von": 69.03,
+      "bis": 79.14
+    },
+    {
+      "audio": 1,
+      "sprecher": "felix",
+      "text": "C’est normal, ici, on rencontre plus de Français que d’Allemands. Tu n’as qu’à leur apprendre quelques mots d’allemand !",
+      "von": 79.59,
+      "bis": 86.03
+    },
+    {
+      "audio": 1,
+      "sprecher": "leonie",
+      "text": "Et le soir ? Il y a un match de hockey, non ?",
+      "von": 86.48,
+      "bis": 89.38
+    },
+    {
+      "audio": 1,
+      "sprecher": "felix",
+      "text": "Oui, mais les billets coûtent au moins cent dollars. C’est trop cher pour nous. On peut le regarder à la télé chez moi, avec ma famille. Mon père va crier très fort à chaque but, attention !",
+      "von": 89.83,
+      "bis": 100.75
+    },
+    {
+      "audio": 1,
+      "sprecher": "leonie",
+      "text": "Parfait. Comme ça, j’apprends les noms des joueurs. Rosalie dit que c’est le meilleur moyen de se faire des amis ici !",
+      "von": 101.2,
+      "bis": 107.26
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : Le balado « Montréal pour les nuls »",
+      "frage": "D’où vient le nom de Montréal ?",
+      "optionen": [
+        "d’un roi de France",
+        "d’une petite montagne au centre de l’île",
+        "d’un explorateur",
+        "du fleuve Saint-Laurent"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        11.31,
+        22.56
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "vrai_faux",
+      "aussage": "À Montréal, on entend seulement le français et l’anglais.",
+      "loesung": "faux",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        23.01,
+        36.49
+      ]
+    },
+    {
+      "id": "i3",
+      "typ": "vrai_faux",
+      "aussage": "Selon Rosalie, à Montréal, c’est bien de parler français quand on peut.",
+      "loesung": "vrai",
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        36.94,
+        51.99
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "qcm",
+      "frage": "Pourquoi est-ce que la ville souterraine est pratique ?",
+      "optionen": [
+        "On peut y faire du patin à glace.",
+        "On peut se déplacer sans sortir dans le froid.",
+        "Les boutiques y sont moins chères."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        58.37,
+        74.77
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "qcm",
+      "frage": "Qu’est-ce qu’on voit sur le boulevard Saint-Laurent en juin ?",
+      "optionen": [
+        "des peintures sur les murs",
+        "un match de hockey",
+        "une cabane à sucre"
+      ],
+      "bilder": [
+        "bilder/twemoji/peinture.svg",
+        "bilder/twemoji/hockey.svg",
+        "bilder/twemoji/erable.svg"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        89.15,
+        99.39
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "luecke_eingabe",
+      "satz": "Les Canadiens de Montréal ont gagné la coupe Stanley ___ fois.",
+      "loesungen": [
+        "24",
+        "vingt-quatre",
+        "vingt quatre"
+      ],
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        99.84,
+        111.96
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "qcm_multi",
+      "abschnitt": "Document 2 : Un samedi en hiver",
+      "frage": "Qu’est-ce que Léonie et Félix vont faire samedi ? Cochez les trois bonnes réponses.",
+      "optionen": [
+        "faire du patin à glace sur un lac",
+        "manger une poutine",
+        "manger un bagel",
+        "aller voir un match au stade",
+        "regarder un match à la télé"
+      ],
+      "loesung": [
+        0,
+        2,
+        4
+      ],
+      "zeilen": [
+        12,
+        19,
+        25
+      ],
+      "stelle": [
+        4.37,
+        100.75
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "qcm",
+      "frage": "Comment est-ce que Léonie va avoir des patins ?",
+      "optionen": [
+        "Elle les a apportés d’Allemagne.",
+        "Félix lui prête ses patins.",
+        "Elle va les louer sur place."
+      ],
+      "loesung": 2,
+      "zeilen": [
+        15
+      ],
+      "stelle": [
+        20.14,
+        31.46
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "stichwort",
+      "frage": "Quelle température est-ce que la météo annonce pour samedi ? (en degrés)",
+      "art": "zahl",
+      "loesungen": [
+        "-21",
+        "moins 21",
+        "moins vingt et un",
+        "-21 degrés",
+        "− 21"
+      ],
+      "zeilen": [
+        15
+      ],
+      "stelle": [
+        20.14,
+        31.46
+      ]
+    },
+    {
+      "id": "i10",
+      "typ": "stichwort",
+      "frage": "Combien est-ce que ça coûte d’avoir des patins sur place ? (environ … dollars)",
+      "art": "zahl",
+      "loesungen": [
+        "10",
+        "dix",
+        "10 dollars",
+        "dix dollars"
+      ],
+      "zeilen": [
+        15
+      ],
+      "stelle": [
+        20.14,
+        31.46
+      ]
+    },
+    {
+      "id": "i11",
+      "typ": "stichwort",
+      "frage": "Où est-ce que Léonie et Félix se retrouvent samedi ?",
+      "art": "ort",
+      "loesungen": [
+        "à la station Mont-Royal",
+        "station Mont-Royal",
+        "Mont-Royal",
+        "à la station de métro Mont-Royal",
+        "métro Mont-Royal"
+      ],
+      "zeilen": [
+        21
+      ],
+      "stelle": [
+        59.66,
+        68.58
+      ]
+    },
+    {
+      "id": "i12",
+      "typ": "qcm",
+      "frage": "Pourquoi est-ce que Léonie et Félix ne vont pas au match ?",
+      "optionen": [
+        "Les billets sont trop chers.",
+        "Il fait trop froid.",
+        "Il n’y a plus de billets."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        25
+      ],
+      "stelle": [
+        89.83,
+        100.75
+      ]
+    }
+  ]
+}

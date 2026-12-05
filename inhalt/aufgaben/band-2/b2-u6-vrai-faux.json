@@ -1,0 +1,187 @@
+{
+  "id": "b2-u6-vrai-faux",
+  "lernjahr": 2,
+  "einheit": "u6",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "vrai_faux",
+  "titel": "Une photo de trop",
+  "situation": "Dans la cour du collège, Jade est en colère. Elle parle avec son copain Hugo d’une photo sur Internet.",
+  "consigne": "Lisez les phrases, puis écoutez le dialogue. Vrai, faux ou on ne sait pas ?",
+  "audio": [
+    {
+      "pfad": "audio/band-2/b2-u6-vrai-faux.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "jade",
+      "name": "Jade",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "hugo",
+      "name": "Hugo",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "mit_on_ne_sait_pas": true,
+  "worthilfen": [
+    {
+      "fr": "la permission",
+      "de": "die Erlaubnis"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Jade, qu’est-ce qu’il y a ? Tu as l’air triste.",
+      "von": 0.6,
+      "bis": 4.16
+    },
+    {
+      "audio": 0,
+      "sprecher": "jade",
+      "text": "Regarde ça ! C’est Kevin. Il a posté une photo de moi sur son compte. Sur la photo, je mange un énorme sandwich à la cantine, avec de la sauce partout !",
+      "von": 4.61,
+      "bis": 14.29
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Ah oui… Et il y a déjà quarante commentaires. Des commentaires sont drôles, mais d’autres ne sont pas sympas.",
+      "von": 14.74,
+      "bis": 21.5
+    },
+    {
+      "audio": 0,
+      "sprecher": "jade",
+      "text": "Je sais ! Tout le monde parle de moi. Et je ne lui ai pas donné la permission. Il ne m’a même pas demandé !",
+      "von": 21.95,
+      "bis": 28.06
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Tu lui as parlé ?",
+      "von": 28.51,
+      "bis": 30.07
+    },
+    {
+      "audio": 0,
+      "sprecher": "jade",
+      "text": "Oui, ce matin. Il m’a répondu que c’est drôle. Pour lui, ce n’est pas un problème.",
+      "von": 30.52,
+      "bis": 35.65
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Mais si, c’est un problème ! On n’a pas le droit de poster la photo d’une personne sans lui demander. Ça, c’est la loi.",
+      "von": 36.1,
+      "bis": 43.26
+    },
+    {
+      "audio": 0,
+      "sprecher": "jade",
+      "text": "Qu’est-ce que je peux faire ? Je ne veux pas en parler à mes parents. Ils vont être paniqués.",
+      "von": 43.71,
+      "bis": 48.19
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Alors, parle à madame Diallo, la CPE. Elle connaît bien ces problèmes. L’année dernière, elle a aidé ma sœur.",
+      "von": 48.64,
+      "bis": 56.2
+    },
+    {
+      "audio": 0,
+      "sprecher": "jade",
+      "text": "Tu as raison. Je vais la voir à la récré. Tu viens avec moi ?",
+      "von": 56.65,
+      "bis": 60.22
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Bien sûr. Et on demande à Kevin d’effacer la photo, aujourd’hui !",
+      "von": 60.67,
+      "bis": 65.11
+    }
+  ],
+  "items": [
+    {
+      "id": "v1",
+      "aussage": "Kevin a posté une photo de Jade.",
+      "loesung": "vrai",
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        4.61,
+        14.29
+      ]
+    },
+    {
+      "id": "v2",
+      "aussage": "Sur la photo, Jade fait du sport.",
+      "loesung": "faux",
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        4.61,
+        14.29
+      ]
+    },
+    {
+      "id": "v3",
+      "aussage": "Tous les commentaires sont drôles.",
+      "loesung": "faux",
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        14.74,
+        21.5
+      ]
+    },
+    {
+      "id": "v4",
+      "aussage": "Kevin a demandé la permission à Jade.",
+      "loesung": "faux",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        21.95,
+        28.06
+      ]
+    },
+    {
+      "id": "v5",
+      "aussage": "Kevin est dans la classe de Jade.",
+      "loesung": "on_ne_sait_pas"
+    },
+    {
+      "id": "v6",
+      "aussage": "Jade veut parler du problème à ses parents.",
+      "loesung": "faux"
+    },
+    {
+      "id": "v7",
+      "aussage": "Madame Diallo a déjà aidé la sœur de Hugo.",
+      "loesung": "vrai",
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        48.64,
+        56.2
+      ]
+    }
+  ]
+}

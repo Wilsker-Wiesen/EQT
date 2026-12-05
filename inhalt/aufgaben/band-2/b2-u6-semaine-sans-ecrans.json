@@ -1,0 +1,365 @@
+{
+  "id": "b2-u6-semaine-sans-ecrans",
+  "lernjahr": 2,
+  "einheit": "u6",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Une semaine sans écrans",
+  "situation": "Le collège Jean-Moulin fait une semaine sans écrans. D’abord, la CPE présente le défi à la radio du collège. Une semaine plus tard, Léonie et Mathéo racontent leur semaine.",
+  "consigne": "Écoutez les deux documents. Répondez aux questions.",
+  "audio": [
+    {
+      "pfad": "audio/band-2/b2-u6-semaine-sans-ecrans-1.mp3",
+      "titel": "Document 1 : Le défi"
+    },
+    {
+      "pfad": "audio/band-2/b2-u6-semaine-sans-ecrans-2.mp3",
+      "titel": "Document 2 : Après la semaine"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "cpe",
+      "name": "Madame Diallo, la CPE",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "leonie",
+      "name": "Léonie",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "matheo",
+      "name": "Mathéo",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "worthilfen": [
+    {
+      "fr": "un défi",
+      "de": "eine Herausforderung"
+    },
+    {
+      "fr": "les échecs (m.)",
+      "de": "Schach"
+    },
+    {
+      "fr": "le CDI",
+      "de": "die Schulbibliothek"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "cpe",
+      "text": "Bonjour à tous ! Ici madame Diallo. Vous connaissez les résultats de notre sondage : en moyenne, vous passez trois heures par jour devant un écran. Alors, voilà notre défi : du lundi douze au dimanche dix-huit juin, c’est la semaine sans écrans !",
+      "von": 0.6,
+      "bis": 14.81
+    },
+    {
+      "audio": 0,
+      "sprecher": "cpe",
+      "text": "C’est facile. Pendant sept jours, pas de télévision, pas de jeux vidéo, pas de réseaux sociaux. Votre portable, c’est seulement pour appeler vos parents.",
+      "von": 15.11,
+      "bis": 24.2
+    },
+    {
+      "audio": 0,
+      "sprecher": "cpe",
+      "text": "Et l’ordinateur pour les devoirs ? Pas de problème : vous avez le droit de l’utiliser au CDI.",
+      "von": 24.5,
+      "bis": 29.45
+    },
+    {
+      "audio": 0,
+      "sprecher": "cpe",
+      "text": "Pour vous aider, le collège propose des activités : du ping-pong à la récré, un club d’échecs le mardi, et le jeudi soir, une grande soirée jeux au gymnase. Vos parents peuvent venir aussi !",
+      "von": 29.75,
+      "bis": 40.78
+    },
+    {
+      "audio": 0,
+      "sprecher": "cpe",
+      "text": "À la fin, chaque classe qui participe gagne un prix : une sortie à la piscine pour toute la classe. Donnez votre nom à votre professeur principal avant vendredi !",
+      "von": 41.08,
+      "bis": 49.95
+    },
+    {
+      "audio": 1,
+      "sprecher": "leonie",
+      "text": "Alors, Mathéo, ta semaine sans écrans, ça a été ?",
+      "von": 0.6,
+      "bis": 3.92
+    },
+    {
+      "audio": 1,
+      "sprecher": "matheo",
+      "text": "Oh là là, les deux premiers jours, ça a été horrible ! Le soir, je n’ai pas su quoi faire. Et j’ai eu peur de ne pas voir les messages de mes copains.",
+      "von": 4.37,
+      "bis": 12.73
+    },
+    {
+      "audio": 1,
+      "sprecher": "leonie",
+      "text": "Et après ?",
+      "von": 13.18,
+      "bis": 14.04
+    },
+    {
+      "audio": 1,
+      "sprecher": "matheo",
+      "text": "Après, ça a été super. Mercredi, j’ai fait du vélo avec mon père, et jeudi, j’ai gagné trois parties d’échecs à la soirée jeux ! Maintenant, j’adore les échecs !",
+      "von": 14.49,
+      "bis": 24.69
+    },
+    {
+      "audio": 1,
+      "sprecher": "leonie",
+      "text": "Moi, mon grand problème, c’est la musique. D’habitude, j’écoute de la musique en streaming toute la journée. Alors, j’ai pris la radio de ma grand-mère !",
+      "von": 25.14,
+      "bis": 33.99
+    },
+    {
+      "audio": 1,
+      "sprecher": "matheo",
+      "text": "Et tu as fait les sept jours ?",
+      "von": 34.44,
+      "bis": 36.64
+    },
+    {
+      "audio": 1,
+      "sprecher": "leonie",
+      "text": "Oui ! J’ai lu deux romans, et j’ai très bien dormi. Le matin, je ne suis pas fatiguée.",
+      "von": 37.09,
+      "bis": 42.5
+    },
+    {
+      "audio": 1,
+      "sprecher": "matheo",
+      "text": "Et notre classe a gagné la sortie à la piscine ! On y va la semaine prochaine.",
+      "von": 42.95,
+      "bis": 48.11
+    },
+    {
+      "audio": 1,
+      "sprecher": "leonie",
+      "text": "Super ! Mais maintenant, je veux mon portable, hein. J’ai deux cents messages à lire !",
+      "von": 48.56,
+      "bis": 53.77
+    }
+  ],
+  "items": [
+    {
+      "id": "e1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : Le défi",
+      "frage": "La semaine sans écrans est …",
+      "optionen": [
+        "du 2 au 8 juin.",
+        "du 12 au 18 juin.",
+        "du 12 au 18 juillet."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        14.81
+      ]
+    },
+    {
+      "id": "e2",
+      "typ": "qcm_multi",
+      "frage": "Pendant la semaine, qu’est-ce qui est interdit ? (trois réponses)",
+      "optionen": [
+        "la télévision",
+        "les jeux vidéo",
+        "appeler ses parents",
+        "les réseaux sociaux"
+      ],
+      "bilder": [
+        "bilder/twemoji/television.svg",
+        "bilder/twemoji/jeu-video.svg",
+        "bilder/twemoji/portable.svg",
+        "bilder/twemoji/ordinateur.svg"
+      ],
+      "loesung": [
+        0,
+        1,
+        3
+      ],
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        15.11,
+        24.2
+      ]
+    },
+    {
+      "id": "e3",
+      "typ": "stichwort",
+      "frage": "Où est-ce que les élèves peuvent utiliser l’ordinateur pour les devoirs ?",
+      "loesungen": [
+        "au CDI",
+        "CDI",
+        "le CDI",
+        "au cdi"
+      ],
+      "art": "ort",
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        24.5,
+        29.45
+      ]
+    },
+    {
+      "id": "e4",
+      "typ": "qcm",
+      "frage": "Le jeudi soir, il y a …",
+      "optionen": [
+        "du ping-pong.",
+        "un club d’échecs.",
+        "une soirée jeux."
+      ],
+      "loesung": 2,
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        29.75,
+        40.78
+      ]
+    },
+    {
+      "id": "e5",
+      "typ": "qcm",
+      "frage": "Les classes qui participent gagnent …",
+      "optionen": [
+        "une sortie au cinéma.",
+        "une sortie à la piscine.",
+        "un livre pour chaque élève."
+      ],
+      "bilder": [
+        "bilder/twemoji/cinema.svg",
+        "bilder/twemoji/natation.svg",
+        "bilder/twemoji/livre.svg"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        41.08,
+        49.95
+      ]
+    },
+    {
+      "id": "e6",
+      "typ": "vrai_faux",
+      "abschnitt": "Document 2 : Après la semaine",
+      "aussage": "Pour Mathéo, les deux premiers jours ont été difficiles.",
+      "loesung": "vrai",
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        4.37,
+        12.73
+      ]
+    },
+    {
+      "id": "e7",
+      "typ": "qcm",
+      "frage": "Mercredi, Mathéo …",
+      "optionen": [
+        "a fait du vélo avec son père.",
+        "a joué au ping-pong.",
+        "est allé à la piscine."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        14.49,
+        24.69
+      ]
+    },
+    {
+      "id": "e8",
+      "typ": "stichwort",
+      "frage": "Combien de parties d’échecs est-ce que Mathéo a gagnées ?",
+      "loesungen": [
+        "3",
+        "trois"
+      ],
+      "art": "zahl",
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        14.49,
+        24.69
+      ]
+    },
+    {
+      "id": "e9",
+      "typ": "qcm",
+      "frage": "Pour écouter de la musique, Léonie a pris …",
+      "optionen": [
+        "le smartphone de son frère.",
+        "la radio de sa grand-mère.",
+        "l’ordinateur du collège."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        25.14,
+        33.99
+      ]
+    },
+    {
+      "id": "e10",
+      "typ": "qcm_multi",
+      "frage": "Pendant la semaine, Léonie … (deux réponses)",
+      "optionen": [
+        "a lu deux romans.",
+        "a très bien dormi.",
+        "a joué aux échecs.",
+        "a regardé des séries."
+      ],
+      "loesung": [
+        0,
+        1
+      ],
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        37.09,
+        42.5
+      ]
+    },
+    {
+      "id": "e11",
+      "typ": "vrai_faux",
+      "aussage": "La classe de Mathéo et Léonie a gagné le prix.",
+      "loesung": "vrai",
+      "zeilen": [
+        12
+      ],
+      "stelle": [
+        42.95,
+        48.11
+      ]
+    }
+  ]
+}

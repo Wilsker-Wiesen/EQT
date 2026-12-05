@@ -1,0 +1,242 @@
+{
+  "id": "b4-u1-vrai-faux",
+  "lernjahr": 4,
+  "einheit": "u1",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "vrai_faux",
+  "titel": "Tu parles québécois ?",
+  "situation": "Théo, un élève de Lyon, passe trois semaines chez sa correspondante Gabrielle, à Québec. Le premier soir, ils parlent de la langue.",
+  "consigne": "Écoutez la conversation. Vrai, faux ou on ne sait pas ?",
+  "audio": [
+    {
+      "pfad": "audio/band-4/b4-u1-vrai-faux.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "gabrielle",
+      "name": "Gabrielle",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "theo",
+      "name": "Théo",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "mit_on_ne_sait_pas": true,
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Gabrielle, je peux te poser une question ? Ce matin, ta mère m’a dit : « Le souper est à six heures. » C’est quoi, le souper ?",
+      "von": 0.6,
+      "bis": 8.56
+    },
+    {
+      "audio": 0,
+      "sprecher": "gabrielle",
+      "text": "C’est le repas du soir ! Chez nous, le matin, on déjeune, à midi, on dîne, et le soir, on soupe. En France, vous dites petit-déjeuner, déjeuner et dîner, c’est ça ?",
+      "von": 9.01,
+      "bis": 19.92
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Exactement. Ça va être compliqué, ça ! Et ton frère a dit qu’il allait au dépanneur. C’est un garage ?",
+      "von": 20.37,
+      "bis": 26.89
+    },
+    {
+      "audio": 0,
+      "sprecher": "gabrielle",
+      "text": "Mais non ! Un dépanneur, c’est un petit magasin au coin de la rue. On y achète du lait, du pain, des bonbons… Il est ouvert tard le soir.",
+      "von": 27.34,
+      "bis": 34.95
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "D’accord. Et quand ton père dit qu’il prend son char ?",
+      "von": 35.4,
+      "bis": 39.68
+    },
+    {
+      "audio": 0,
+      "sprecher": "gabrielle",
+      "text": "Ha ha ! Le char, c’est la voiture. C’est un mot que les jeunes utilisent moins, mais mon père l’adore.",
+      "von": 40.13,
+      "bis": 45.85
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Autre chose : ici, tout le monde me dit « tu », même la dame de la boulangerie ! En France, on dit « vous » aux gens qu’on ne connaît pas.",
+      "von": 46.3,
+      "bis": 54.42
+    },
+    {
+      "audio": 0,
+      "sprecher": "gabrielle",
+      "text": "C’est vrai, au Québec, on tutoie beaucoup plus vite. Ça ne veut rien dire de mal, c’est juste plus simple. Et quand tu dis « merci », on te répond souvent « bienvenue ». Ça veut dire « de rien ».",
+      "von": 54.87,
+      "bis": 65.74
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Ah, c’est pour ça ! Ce matin, j’ai dit merci au chauffeur de bus et il m’a dit « bienvenue ». J’ai cru qu’il me souhaitait la bienvenue au Québec !",
+      "von": 66.19,
+      "bis": 74.55
+    },
+    {
+      "audio": 0,
+      "sprecher": "gabrielle",
+      "text": "Ha ha, c’est un classique ! Tous les Français font cette erreur.",
+      "von": 75.0,
+      "bis": 78.52
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Et toi, qu’est-ce que tu fais en fin de semaine ?",
+      "von": 78.97,
+      "bis": 81.81
+    },
+    {
+      "audio": 0,
+      "sprecher": "gabrielle",
+      "text": "Tu vois, tu commences à parler comme nous ! « La fin de semaine », c’est le week-end. Ici, on essaie de ne pas utiliser trop de mots anglais. Pour un e-mail, on dit un courriel, et dans la rue, au lieu de « Stop », on lit « Arrêt ».",
+      "von": 82.26,
+      "bis": 95.32
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "C’est drôle, parce qu’en France, on utilise beaucoup de mots anglais.",
+      "von": 95.77,
+      "bis": 99.81
+    },
+    {
+      "audio": 0,
+      "sprecher": "gabrielle",
+      "text": "Je sais. Mais pour nous, c’est différent. On vit au milieu de millions d’anglophones. Si on ne fait pas attention, on peut perdre notre langue.",
+      "von": 100.26,
+      "bis": 108.66
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Je comprends. Et l’accent ? Au début, j’avais du mal à comprendre ton petit frère.",
+      "von": 109.11,
+      "bis": 114.75
+    },
+    {
+      "audio": 0,
+      "sprecher": "gabrielle",
+      "text": "C’est normal ! Mais tu vas voir, dans une semaine, tu vas tout comprendre. Et samedi, on va magasiner au centre-ville. Ça veut dire faire du shopping !",
+      "von": 115.2,
+      "bis": 124.17
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Super, j’ai besoin d’un vrai manteau d’hiver. Il fait déjà moins dix degrés !",
+      "von": 124.62,
+      "bis": 129.94
+    }
+  ],
+  "items": [
+    {
+      "id": "v1",
+      "aussage": "Au Québec, le dîner est le repas du soir.",
+      "loesung": "faux",
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        9.01,
+        19.92
+      ]
+    },
+    {
+      "id": "v2",
+      "aussage": "Un dépanneur est un petit magasin.",
+      "loesung": "vrai",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        27.34,
+        34.95
+      ]
+    },
+    {
+      "id": "v3",
+      "aussage": "Le père de Gabrielle utilise souvent le mot « char ».",
+      "loesung": "vrai",
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        40.13,
+        45.85
+      ]
+    },
+    {
+      "id": "v4",
+      "aussage": "Au Québec, « bienvenue » peut vouloir dire « de rien ».",
+      "loesung": "vrai",
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        54.87,
+        65.74
+      ]
+    },
+    {
+      "id": "v5",
+      "aussage": "Au Québec, on dit « courriel » pour un e-mail.",
+      "loesung": "vrai",
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        82.26,
+        95.32
+      ]
+    },
+    {
+      "id": "v6",
+      "aussage": "Gabrielle pense que les Québécois doivent protéger leur langue.",
+      "loesung": "vrai",
+      "zeilen": [
+        13
+      ],
+      "stelle": [
+        100.26,
+        108.66
+      ]
+    },
+    {
+      "id": "v7",
+      "aussage": "Gabrielle a déjà fait un échange en France.",
+      "loesung": "on_ne_sait_pas"
+    },
+    {
+      "id": "v8",
+      "aussage": "Samedi, Gabrielle et Théo vont faire du shopping.",
+      "loesung": "vrai",
+      "zeilen": [
+        15
+      ],
+      "stelle": [
+        115.2,
+        124.17
+      ]
+    }
+  ]
+}

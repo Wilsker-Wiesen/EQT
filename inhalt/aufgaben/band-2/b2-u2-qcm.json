@@ -1,0 +1,272 @@
+{
+  "id": "b2-u2-qcm",
+  "lernjahr": 2,
+  "einheit": "u2",
+  "niveau": "A2",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "qcm",
+  "titel": "Dans les catacombes",
+  "situation": "La classe de Hugo et Ethan visite les catacombes de Paris avec une guide.",
+  "consigne": "Lisez d’abord les phrases. Puis écoutez le texte et cochez la bonne réponse.",
+  "audio": [
+    {
+      "pfad": "audio/band-2/b2-u2-qcm.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "guide",
+      "name": "La guide",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "ethan",
+      "name": "Ethan",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "hugo",
+      "name": "Hugo",
+      "stimme": "pocket:cml4937"
+    }
+  ],
+  "worthilfen": [
+    {
+      "fr": "un degré",
+      "de": "ein Grad"
+    },
+    {
+      "fr": "un squelette",
+      "de": "ein Skelett"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "guide",
+      "text": "Bonjour et bienvenue aux catacombes de Paris ! Je m’appelle Claire, je suis votre guide. Pendant la visite, nous marchons sous la ville, à vingt mètres sous la terre.",
+      "von": 0.6,
+      "bis": 9.55
+    },
+    {
+      "audio": 0,
+      "sprecher": "ethan",
+      "text": "Vingt mètres ? Et il fait froid, en bas ?",
+      "von": 10.0,
+      "bis": 13.56
+    },
+    {
+      "audio": 0,
+      "sprecher": "guide",
+      "text": "Un peu. Il fait quatorze degrés, en janvier comme en juillet. Vous avez une veste ? Très bien.",
+      "von": 14.01,
+      "bis": 19.8
+    },
+    {
+      "audio": 0,
+      "sprecher": "guide",
+      "text": "Écoutez bien : dans les catacombes, on ne mange pas, on ne joue pas, et on reste toujours avec le groupe.",
+      "von": 20.1,
+      "bis": 26.15
+    },
+    {
+      "audio": 0,
+      "sprecher": "guide",
+      "text": "Sous Paris, il y a un grand réseau de tunnels : environ trois cents kilomètres !",
+      "von": 26.45,
+      "bis": 30.76
+    },
+    {
+      "audio": 0,
+      "sprecher": "ethan",
+      "text": "Trois cents kilomètres ? Et on visite les trois cents kilomètres ?",
+      "von": 31.21,
+      "bis": 35.57
+    },
+    {
+      "audio": 0,
+      "sprecher": "guide",
+      "text": "Non, non ! Nous visitons un kilomètre et demi. Le reste est fermé.",
+      "von": 36.02,
+      "bis": 40.39
+    },
+    {
+      "audio": 0,
+      "sprecher": "ethan",
+      "text": "Et on voit des fantômes ?",
+      "von": 40.84,
+      "bis": 43.04
+    },
+    {
+      "audio": 0,
+      "sprecher": "guide",
+      "text": "Des fantômes ? Non ! Mais ici, il y a les squelettes de six millions de Parisiens morts.",
+      "von": 43.49,
+      "bis": 48.56
+    },
+    {
+      "audio": 0,
+      "sprecher": "ethan",
+      "text": "Beurk… J’ai un peu peur.",
+      "von": 49.01,
+      "bis": 51.85
+    },
+    {
+      "audio": 0,
+      "sprecher": "guide",
+      "text": "Tout va bien. Allumez vos lampes, et par ici, s’il vous plaît !",
+      "von": 52.3,
+      "bis": 55.96
+    },
+    {
+      "audio": 0,
+      "sprecher": "ethan",
+      "text": "Madame ! Hugo n’est plus là !",
+      "von": 56.41,
+      "bis": 59.01
+    },
+    {
+      "audio": 0,
+      "sprecher": "guide",
+      "text": "Quoi ? Hugo ? Hugo !",
+      "von": 59.46,
+      "bis": 61.64
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Je suis là, je suis là ! Pardon, madame… J’ai perdu ma lampe dans le noir.",
+      "von": 62.09,
+      "bis": 67.25
+    },
+    {
+      "audio": 0,
+      "sprecher": "guide",
+      "text": "Bon. Tu restes à côté de moi, d’accord ? Et maintenant, on continue !",
+      "von": 67.7,
+      "bis": 72.53
+    }
+  ],
+  "items": [
+    {
+      "id": "q1",
+      "frage": "Les catacombes sont à …",
+      "optionen": [
+        "dix mètres sous la terre.",
+        "vingt mètres sous la terre.",
+        "cent mètres sous la terre."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        9.55
+      ]
+    },
+    {
+      "id": "q2",
+      "frage": "Dans les catacombes, il fait …",
+      "optionen": [
+        "quatre degrés.",
+        "quatorze degrés.",
+        "vingt-quatre degrés."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        14.01,
+        19.8
+      ]
+    },
+    {
+      "id": "q3",
+      "frage": "Dans les catacombes, on …",
+      "optionen": [
+        "peut manger.",
+        "reste avec le groupe.",
+        "peut jouer."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        20.1,
+        26.15
+      ]
+    },
+    {
+      "id": "q4",
+      "frage": "Sous Paris, il y a …",
+      "optionen": [
+        "trois kilomètres de tunnels.",
+        "trente kilomètres de tunnels.",
+        "trois cents kilomètres de tunnels."
+      ],
+      "loesung": 2,
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        26.45,
+        30.76
+      ]
+    },
+    {
+      "id": "q5",
+      "frage": "Le groupe visite …",
+      "optionen": [
+        "un kilomètre et demi.",
+        "trois cents kilomètres.",
+        "dix kilomètres."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        36.02,
+        40.39
+      ]
+    },
+    {
+      "id": "q6",
+      "frage": "Dans les catacombes, il y a …",
+      "optionen": [
+        "des fantômes.",
+        "des squelettes.",
+        "des trains."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        43.49,
+        48.56
+      ]
+    },
+    {
+      "id": "q7",
+      "frage": "Pourquoi est-ce que Hugo n’est plus avec le groupe ?",
+      "optionen": [
+        "Il a perdu sa lampe.",
+        "Il a peur.",
+        "Il a cherché un fantôme."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        13
+      ],
+      "stelle": [
+        62.09,
+        67.25
+      ]
+    }
+  ]
+}

@@ -1,0 +1,435 @@
+{
+  "id": "b2-u1-objets-trouves",
+  "lernjahr": 2,
+  "einheit": "u1",
+  "niveau": "A2",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Objets trouvés",
+  "situation": "Rayan est nouveau au collège Jean-Jaurès. Après le cours d’E.P.S., il ne trouve plus son sac.",
+  "consigne": "Écoutez les deux documents et répondez aux questions.",
+  "audio": [
+    {
+      "pfad": "audio/band-2/b2-u1-objets-trouves-1.mp3",
+      "titel": "Document 1 : Au bureau de la vie scolaire"
+    },
+    {
+      "pfad": "audio/band-2/b2-u1-objets-trouves-2.mp3",
+      "titel": "Document 2 : L’annonce de la récré"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "roussel",
+      "name": "Mme Roussel",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "rayan",
+      "name": "Rayan",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "worthilfen": [
+    {
+      "fr": "les objets trouvés",
+      "de": "die Fundsachen"
+    },
+    {
+      "fr": "le bureau de la vie scolaire",
+      "de": "das Büro der Schulaufsicht"
+    },
+    {
+      "fr": "la taille",
+      "de": "die Größe"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "roussel",
+      "text": "Bonjour. Je peux t’aider ?",
+      "von": 0.6,
+      "bis": 2.5
+    },
+    {
+      "audio": 0,
+      "sprecher": "rayan",
+      "text": "Bonjour, madame. Je cherche mon sac. Il n’est plus au gymnase.",
+      "von": 2.95,
+      "bis": 8.03
+    },
+    {
+      "audio": 0,
+      "sprecher": "roussel",
+      "text": "Tu es en troisième ?",
+      "von": 8.48,
+      "bis": 9.75
+    },
+    {
+      "audio": 0,
+      "sprecher": "rayan",
+      "text": "Non, en quatrième B. Je suis nouveau. Je m’appelle Rayan Martin.",
+      "von": 10.2,
+      "bis": 15.92
+    },
+    {
+      "audio": 0,
+      "sprecher": "roussel",
+      "text": "Bon, Rayan. Il est comment, ton sac ?",
+      "von": 16.37,
+      "bis": 19.61
+    },
+    {
+      "audio": 0,
+      "sprecher": "rayan",
+      "text": "C’est un sac noir et orange. Et sur le sac, il y a un petit masque de chat.",
+      "von": 20.06,
+      "bis": 24.82
+    },
+    {
+      "audio": 0,
+      "sprecher": "roussel",
+      "text": "Et qu’est-ce qu’il y a dans le sac ?",
+      "von": 25.27,
+      "bis": 27.03
+    },
+    {
+      "audio": 0,
+      "sprecher": "rayan",
+      "text": "Mes livres de maths et d’anglais, mon carnet de correspondance, un pull gris… et mes lunettes !",
+      "von": 27.48,
+      "bis": 33.28
+    },
+    {
+      "audio": 0,
+      "sprecher": "roussel",
+      "text": "Tes lunettes ? Mais tu portes des lunettes !",
+      "von": 33.73,
+      "bis": 36.42
+    },
+    {
+      "audio": 0,
+      "sprecher": "rayan",
+      "text": "Oui, mais dans le sac, ce sont mes lunettes de soleil.",
+      "von": 36.87,
+      "bis": 40.11
+    },
+    {
+      "audio": 0,
+      "sprecher": "roussel",
+      "text": "Bon. Ici, j’ai trois sacs noirs. Regarde. C’est le grand sac, là ?",
+      "von": 40.56,
+      "bis": 45.86
+    },
+    {
+      "audio": 0,
+      "sprecher": "rayan",
+      "text": "Non, mon sac est petit.",
+      "von": 46.31,
+      "bis": 48.51
+    },
+    {
+      "audio": 0,
+      "sprecher": "roussel",
+      "text": "Et le petit sac, là, avec le masque de chat ?",
+      "von": 48.96,
+      "bis": 51.96
+    },
+    {
+      "audio": 0,
+      "sprecher": "rayan",
+      "text": "Oui ! C’est mon sac ! Merci, madame !",
+      "von": 52.41,
+      "bis": 56.37
+    },
+    {
+      "audio": 0,
+      "sprecher": "roussel",
+      "text": "Regarde d’abord dans le sac. Tes affaires sont là ?",
+      "von": 56.82,
+      "bis": 59.77
+    },
+    {
+      "audio": 0,
+      "sprecher": "rayan",
+      "text": "Les livres… le pull… le carnet… Oh non, mes lunettes de soleil ne sont pas là !",
+      "von": 60.22,
+      "bis": 67.86
+    },
+    {
+      "audio": 0,
+      "sprecher": "roussel",
+      "text": "Pas de problème. Écoute l’annonce à la récré. Tes lunettes sont peut-être au bureau !",
+      "von": 68.31,
+      "bis": 72.79
+    },
+    {
+      "audio": 1,
+      "sprecher": "roussel",
+      "text": "Attention, s’il vous plaît. Ici madame Roussel, de la vie scolaire. Au bureau, il y a beaucoup d’objets.",
+      "von": 0.6,
+      "bis": 6.89
+    },
+    {
+      "audio": 1,
+      "sprecher": "roussel",
+      "text": "Au gymnase, il y a une veste rouge et des chaussures de sport, taille trente-huit.",
+      "von": 7.19,
+      "bis": 11.64
+    },
+    {
+      "audio": 1,
+      "sprecher": "roussel",
+      "text": "À la cantine, il y a un portable bleu. Dans la salle quatorze, il y a des lunettes de soleil. Et dans la cour, il y a une casquette verte.",
+      "von": 11.94,
+      "bis": 19.75
+    },
+    {
+      "audio": 1,
+      "sprecher": "roussel",
+      "text": "Vous pouvez chercher vos affaires au bureau, à la récré ou à midi. C’est du lundi au vendredi.",
+      "von": 20.05,
+      "bis": 25.25
+    },
+    {
+      "audio": 1,
+      "sprecher": "roussel",
+      "text": "Et le vendredi soir, nous donnons les vêtements à la Croix-Rouge. Merci !",
+      "von": 25.55,
+      "bis": 29.57
+    },
+    {
+      "audio": 1,
+      "sprecher": "rayan",
+      "text": "Des lunettes de soleil dans la salle quatorze ? C’est ma salle d’anglais ! Ce sont mes lunettes !",
+      "von": 30.02,
+      "bis": 35.82
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : Au bureau de la vie scolaire",
+      "frage": "Rayan cherche son sac. Le sac n’est plus …",
+      "optionen": [
+        "à la cantine.",
+        "au gymnase.",
+        "dans la cour."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        2.95,
+        8.03
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "qcm",
+      "frage": "Rayan est …",
+      "optionen": [
+        "en sixième.",
+        "en quatrième.",
+        "en troisième."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        10.2,
+        15.92
+      ]
+    },
+    {
+      "id": "i3",
+      "typ": "qcm",
+      "frage": "Le sac de Rayan est …",
+      "optionen": [
+        "noir et orange.",
+        "gris et bleu.",
+        "rouge et noir."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        20.06,
+        24.82
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "qcm",
+      "frage": "Sur le sac, il y a …",
+      "optionen": [
+        "un nom.",
+        "un masque de chat.",
+        "une photo."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        20.06,
+        24.82
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "qcm_multi",
+      "frage": "Qu’est-ce qu’il y a dans le sac ? Cochez les bonnes réponses.",
+      "optionen": [
+        "des livres",
+        "un pull gris",
+        "un portable",
+        "le carnet de correspondance",
+        "une veste"
+      ],
+      "loesung": [
+        0,
+        1,
+        3
+      ],
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        27.48,
+        33.28
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "vrai_faux",
+      "aussage": "Rayan porte des lunettes.",
+      "loesung": "vrai",
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        33.73,
+        36.42
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "vrai_faux",
+      "aussage": "Dans le sac, Rayan trouve ses lunettes de soleil.",
+      "loesung": "faux",
+      "zeilen": [
+        15
+      ],
+      "stelle": [
+        60.22,
+        67.86
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "qcm",
+      "abschnitt": "Document 2 : L’annonce de la récré",
+      "frage": "Qu’est-ce qu’il y a au gymnase ?",
+      "optionen": [
+        "une veste",
+        "un portable",
+        "une casquette",
+        "des lunettes"
+      ],
+      "bilder": [
+        "bilder/twemoji/veste.svg",
+        "bilder/twemoji/portable.svg",
+        "bilder/twemoji/casquette.svg",
+        "bilder/twemoji/lunettes.svg"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        18
+      ],
+      "stelle": [
+        7.19,
+        11.64
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "stichwort",
+      "frage": "La taille des chaussures de sport ?",
+      "loesungen": [
+        "38",
+        "trente-huit"
+      ],
+      "art": "zahl",
+      "zeilen": [
+        18
+      ],
+      "stelle": [
+        7.19,
+        11.64
+      ]
+    },
+    {
+      "id": "i10",
+      "typ": "stichwort",
+      "frage": "Les lunettes de soleil sont dans la salle numéro …",
+      "loesungen": [
+        "14",
+        "quatorze",
+        "salle 14",
+        "la salle 14",
+        "salle quatorze"
+      ],
+      "art": "zahl",
+      "zeilen": [
+        19
+      ],
+      "stelle": [
+        11.94,
+        19.75
+      ]
+    },
+    {
+      "id": "i11",
+      "typ": "qcm",
+      "frage": "Les élèves peuvent chercher leurs affaires …",
+      "optionen": [
+        "le matin, avant les cours.",
+        "à la récré ou à midi.",
+        "le samedi."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        20
+      ],
+      "stelle": [
+        20.05,
+        25.25
+      ]
+    },
+    {
+      "id": "i12",
+      "typ": "qcm",
+      "frage": "Le vendredi soir, les vêtements …",
+      "optionen": [
+        "vont à la Croix-Rouge.",
+        "restent au bureau.",
+        "vont à la cantine."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        21
+      ],
+      "stelle": [
+        25.55,
+        29.57
+      ]
+    }
+  ]
+}

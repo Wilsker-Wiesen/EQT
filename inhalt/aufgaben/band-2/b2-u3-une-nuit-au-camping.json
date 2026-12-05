@@ -1,0 +1,443 @@
+{
+  "id": "b2-u3-une-nuit-au-camping",
+  "lernjahr": 2,
+  "einheit": "u3",
+  "niveau": "A2+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Une nuit au camping",
+  "situation": "Camille et son frère Hugo passent le week-end dans un camping du Vercors, une montagne près de Grenoble. Dans le document 1, ils arrivent au camping. Dans le document 2, c’est la première nuit.",
+  "consigne": "Lisez d’abord les questions. Écoutez les deux documents, puis répondez aux questions.",
+  "audio": [
+    {
+      "pfad": "audio/band-2/b2-u3-une-nuit-au-camping-1.mp3",
+      "titel": "Document 1 : On arrive au camping"
+    },
+    {
+      "pfad": "audio/band-2/b2-u3-une-nuit-au-camping-2.mp3",
+      "titel": "Document 2 : La nuit"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "hugo",
+      "name": "Hugo",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "gardien",
+      "name": "Le gardien",
+      "stimme": "pocket:cml4937"
+    }
+  ],
+  "worthilfen": [
+    {
+      "fr": "la nuit",
+      "de": "die Nacht"
+    },
+    {
+      "fr": "une tente",
+      "de": "ein Zelt"
+    },
+    {
+      "fr": "le gardien",
+      "de": "der Platzwart"
+    },
+    {
+      "fr": "un ours",
+      "de": "ein Bär"
+    },
+    {
+      "fr": "un renard",
+      "de": "ein Fuchs"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "gardien",
+      "text": "Bonjour et bienvenue au camping des Trois Sapins ! Vous êtes la famille Rey, c’est ça ?",
+      "von": 0.6,
+      "bis": 5.68
+    },
+    {
+      "audio": 0,
+      "sprecher": "camille",
+      "text": "Oui, c’est ça. Nos parents arrivent dans une heure. Ils sont encore à Grenoble.",
+      "von": 6.13,
+      "bis": 10.75
+    },
+    {
+      "audio": 0,
+      "sprecher": "gardien",
+      "text": "Pas de problème. Votre place, c’est le numéro vingt-trois, là-bas, à côté du grand arbre.",
+      "von": 11.2,
+      "bis": 17.56
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Et le soir, on peut faire un barbecue ?",
+      "von": 18.01,
+      "bis": 20.69
+    },
+    {
+      "audio": 0,
+      "sprecher": "gardien",
+      "text": "Non, désolé, ce n’est pas autorisé. C’est trop dangereux, à cause des arbres.",
+      "von": 21.14,
+      "bis": 26.7
+    },
+    {
+      "audio": 0,
+      "sprecher": "camille",
+      "text": "Et le week-end, il y a des activités ?",
+      "von": 27.15,
+      "bis": 29.79
+    },
+    {
+      "audio": 0,
+      "sprecher": "gardien",
+      "text": "Oui ! Samedi soir, il y a un concert à vingt et une heures, sur la place du camping. Et dimanche matin, il y a une grande promenade dans la montagne, avec un guide. Le départ est à huit heures.",
+      "von": 30.24,
+      "bis": 42.68
+    },
+    {
+      "audio": 0,
+      "sprecher": "gardien",
+      "text": "Ah, et une chose importante : la nuit, les choses à manger restent dans la voiture, pas devant la tente. Il y a des animaux ici !",
+      "von": 42.98,
+      "bis": 51.74
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Des animaux ? Des ours ?",
+      "von": 52.19,
+      "bis": 54.71
+    },
+    {
+      "audio": 0,
+      "sprecher": "gardien",
+      "text": "Non, non, il n’y a pas d’ours dans le Vercors ! Mais il y a des renards, et ils sont très curieux.",
+      "von": 55.16,
+      "bis": 60.8
+    },
+    {
+      "audio": 1,
+      "sprecher": "camille",
+      "text": "Hugo ! Hugo, tu dors ? Tu as entendu ?",
+      "von": 0.6,
+      "bis": 3.56
+    },
+    {
+      "audio": 1,
+      "sprecher": "hugo",
+      "text": "Hein ? Il est tard ?",
+      "von": 4.01,
+      "bis": 6.53
+    },
+    {
+      "audio": 1,
+      "sprecher": "camille",
+      "text": "Il est deux heures du matin. Écoute… Il y a un bruit devant la tente.",
+      "von": 6.98,
+      "bis": 10.56
+    },
+    {
+      "audio": 1,
+      "sprecher": "hugo",
+      "text": "C’est papa, il parle toujours quand il dort.",
+      "von": 11.01,
+      "bis": 14.01
+    },
+    {
+      "audio": 1,
+      "sprecher": "camille",
+      "text": "Mais non, papa et maman dorment dans l’autre tente ! Le bruit est à côté de notre sac.",
+      "von": 14.46,
+      "bis": 19.77
+    },
+    {
+      "audio": 1,
+      "sprecher": "hugo",
+      "text": "Un fantôme, peut-être ? Allume la lampe !",
+      "von": 20.22,
+      "bis": 23.86
+    },
+    {
+      "audio": 1,
+      "sprecher": "camille",
+      "text": "Je n’ai pas la lampe. Elle est dans la voiture…",
+      "von": 24.31,
+      "bis": 27.04
+    },
+    {
+      "audio": 1,
+      "sprecher": "hugo",
+      "text": "Bon, je vais regarder… Camille ! Notre sac est ouvert ! Le pain et les biscuits ne sont plus là !",
+      "von": 27.49,
+      "bis": 35.05
+    },
+    {
+      "audio": 1,
+      "sprecher": "gardien",
+      "text": "Bonjour les jeunes ! Alors, vous avez bien dormi ?",
+      "von": 35.5,
+      "bis": 38.5
+    },
+    {
+      "audio": 1,
+      "sprecher": "camille",
+      "text": "Pas vraiment ! La nuit, quelqu’un a pris notre pain et nos biscuits !",
+      "von": 38.95,
+      "bis": 42.64
+    },
+    {
+      "audio": 1,
+      "sprecher": "gardien",
+      "text": "Ah, je sais qui c’est. Regardez là-bas, sous l’arbre : un renard ! Il vient ici toutes les nuits. Et votre sac, il est resté devant la tente, non ?",
+      "von": 43.09,
+      "bis": 52.89
+    },
+    {
+      "audio": 1,
+      "sprecher": "hugo",
+      "text": "Euh… oui. C’est notre faute.",
+      "von": 53.34,
+      "bis": 56.02
+    },
+    {
+      "audio": 1,
+      "sprecher": "gardien",
+      "text": "Pas de problème. Mais le soir, tout dans la voiture !",
+      "von": 56.47,
+      "bis": 60.11
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : On arrive au camping",
+      "frage": "Les parents de Camille et Hugo sont…",
+      "optionen": [
+        "à Grenoble.",
+        "à la gare.",
+        "déjà au camping."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        6.13,
+        10.75
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "stichwort",
+      "frage": "Leur place au camping a le numéro…",
+      "art": "zahl",
+      "loesungen": [
+        "23",
+        "vingt-trois"
+      ],
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        11.2,
+        17.56
+      ]
+    },
+    {
+      "id": "i3",
+      "typ": "stichwort",
+      "frage": "Samedi soir, le concert commence à quelle heure ?",
+      "art": "uhrzeit",
+      "loesungen": [
+        "21h",
+        "21 h",
+        "vingt et une heures",
+        "21h00",
+        "9h",
+        "9 h"
+      ],
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        30.24,
+        42.68
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "vrai_faux",
+      "aussage": "Au camping, on peut faire un barbecue le soir.",
+      "loesung": "faux",
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        21.14,
+        26.7
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "qcm_multi",
+      "frage": "Qu’est-ce qu’il y a au camping pendant le week-end ? Cochez les deux bonnes réponses.",
+      "optionen": [
+        "un concert samedi soir",
+        "une promenade dans la montagne dimanche",
+        "un match de foot",
+        "un film en plein air"
+      ],
+      "loesung": [
+        0,
+        1
+      ],
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        30.24,
+        42.68
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "stichwort",
+      "frage": "Le départ de la promenade est à quelle heure ?",
+      "art": "uhrzeit",
+      "loesungen": [
+        "8h",
+        "8 h",
+        "huit heures",
+        "8h00"
+      ],
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        30.24,
+        42.68
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "qcm",
+      "frage": "Dans le Vercors, il y a des…",
+      "optionen": [
+        "ours.",
+        "renards.",
+        "serpents."
+      ],
+      "bilder": [
+        "bilder/twemoji/ours.svg",
+        "bilder/twemoji/renard.svg",
+        "bilder/twemoji/serpent.svg"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        55.16,
+        60.8
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "stichwort",
+      "abschnitt": "Document 2 : La nuit",
+      "frage": "Camille entend un bruit à quelle heure ?",
+      "art": "uhrzeit",
+      "loesungen": [
+        "2h",
+        "2 h",
+        "deux heures",
+        "2h00",
+        "deux heures du matin"
+      ],
+      "zeilen": [
+        12
+      ],
+      "stelle": [
+        6.98,
+        10.56
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "vrai_faux",
+      "aussage": "La lampe est dans la tente.",
+      "loesung": "faux",
+      "zeilen": [
+        16
+      ],
+      "stelle": [
+        24.31,
+        27.04
+      ]
+    },
+    {
+      "id": "i10",
+      "typ": "qcm",
+      "frage": "Dans le sac, il n’y a plus…",
+      "optionen": [
+        "le pain et les biscuits.",
+        "les clés de la voiture.",
+        "les vêtements de Hugo."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        17
+      ],
+      "stelle": [
+        27.49,
+        35.05
+      ]
+    },
+    {
+      "id": "i11",
+      "typ": "qcm",
+      "frage": "Qui a pris les choses dans le sac ?",
+      "optionen": [
+        "le gardien",
+        "un renard",
+        "le père de Camille"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        20
+      ],
+      "stelle": [
+        43.09,
+        52.89
+      ]
+    },
+    {
+      "id": "i12",
+      "typ": "vrai_faux",
+      "aussage": "Le gardien est très en colère.",
+      "loesung": "faux",
+      "zeilen": [
+        22
+      ],
+      "stelle": [
+        56.47,
+        60.11
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": "b2-u5-vrai-faux",
+  "lernjahr": 2,
+  "einheit": "u5",
+  "niveau": "A2",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "vrai_faux",
+  "titel": "Ton programme en Bretagne",
+  "situation": "Cet été, tu vas passer une semaine chez ta correspondante Gwenaëlle, à Quimper. Gwenaëlle envoie un message avec le programme. Son frère Tanguy parle aussi.",
+  "consigne": "Lisez les phrases, puis écoutez le message. Vrai, faux ou on ne sait pas ?",
+  "audio": [
+    {
+      "pfad": "audio/band-2/b2-u5-vrai-faux.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "gwenaelle",
+      "name": "Gwenaëlle",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "tanguy",
+      "name": "Tanguy",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "mit_on_ne_sait_pas": true,
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "gwenaelle",
+      "text": "Salut, c’est Gwenaëlle ! Je suis super contente, tu arrives dans deux semaines ! Je te présente notre programme. Mes parents viennent te chercher à la gare de Quimper le samedi soir.",
+      "von": 0.6,
+      "bis": 10.6
+    },
+    {
+      "audio": 0,
+      "sprecher": "gwenaelle",
+      "text": "Dimanche, on va à la plage de Morgat, en Presqu’île de Crozon. On peut faire du kayak, si tu veux. Tu sais nager, hein ?",
+      "von": 10.9,
+      "bis": 18.3
+    },
+    {
+      "audio": 0,
+      "sprecher": "gwenaelle",
+      "text": "Lundi et mardi, mon père ne travaille pas. On va faire un tour en voiture sur la côte, avec un pique-nique. Et mardi soir, il y a un fest-noz dans notre village. C’est une grande fête bretonne avec de la musique et des danses. Tout le monde danse, même les grands-parents !",
+      "von": 18.6,
+      "bis": 33.87
+    },
+    {
+      "audio": 0,
+      "sprecher": "tanguy",
+      "text": "Et mercredi, on fait du surf ensemble ! Je fais du surf depuis trois ans, je vais t’apprendre !",
+      "von": 34.32,
+      "bis": 40.2
+    },
+    {
+      "audio": 0,
+      "sprecher": "gwenaelle",
+      "text": "Tanguy, arrête ! C’est mon message ! … Bon, d’accord, mercredi, c’est surf avec mon frère. Jeudi, on visite Quimper. C’est une jolie ville, avec une grande cathédrale et des petites rues. Et on mange des crêpes, bien sûr !",
+      "von": 40.65,
+      "bis": 54.32
+    },
+    {
+      "audio": 0,
+      "sprecher": "gwenaelle",
+      "text": "Ah, et j’oublie : en Bretagne, même en été, il fait parfois froid et il pleut. Alors, n’oublie pas ta veste de pluie ! Tu me dis vite ce que tu en penses ? Bisous !",
+      "von": 54.62,
+      "bis": 64.47
+    }
+  ],
+  "items": [
+    {
+      "id": "v1",
+      "aussage": "Les parents de Gwenaëlle viennent te chercher à la gare.",
+      "loesung": "vrai",
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        10.6
+      ]
+    },
+    {
+      "id": "v2",
+      "aussage": "Dimanche, vous allez faire du kayak à Quimper.",
+      "loesung": "faux",
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        10.9,
+        18.3
+      ]
+    },
+    {
+      "id": "v3",
+      "aussage": "Le père de Gwenaëlle ne travaille pas lundi et mardi.",
+      "loesung": "vrai",
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        18.6,
+        33.87
+      ]
+    },
+    {
+      "id": "v4",
+      "aussage": "Au fest-noz, il y a seulement des jeunes.",
+      "loesung": "faux",
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        18.6,
+        33.87
+      ]
+    },
+    {
+      "id": "v5",
+      "aussage": "Tanguy fait du surf depuis cinq ans.",
+      "loesung": "faux",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        34.32,
+        40.2
+      ]
+    },
+    {
+      "id": "v6",
+      "aussage": "Tanguy a gagné une compétition de surf.",
+      "loesung": "on_ne_sait_pas"
+    },
+    {
+      "id": "v7",
+      "aussage": "Gwenaëlle te dit de prendre une veste de pluie.",
+      "loesung": "vrai",
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        54.62,
+        64.47
+      ]
+    }
+  ]
+}
