@@ -23,7 +23,7 @@
     {
       "id": "animateur",
       "name": "L’animateur",
-      "stimme": "pocket:cml2114"
+      "stimme": "pocket:cml4937"
     },
     {
       "id": "margaux",
@@ -33,7 +33,7 @@
     {
       "id": "gabriel",
       "name": "Gabriel",
-      "stimme": "pocket:cml2114"
+      "stimme": "pocket:cml4937"
     },
     {
       "id": "mere",
@@ -43,7 +43,7 @@
     {
       "id": "pere",
       "name": "Le père",
-      "stimme": "pocket:cml4937"
+      "stimme": "pocket:cml2114"
     }
   ],
   "worthilfen": [
@@ -69,49 +69,49 @@
       "sprecher": "margaux",
       "text": "C’est une mission pour aider les autres, pour les jeunes de seize à vingt-cinq ans. On travaille entre six et douze mois dans une association, une école, un hôpital… On n’a pas besoin de diplôme : ce qui compte, c’est la motivation. Et on reçoit à peu près six cents euros par mois.",
       "von": 16.05,
-      "bis": 29.77
+      "bis": 29.94
     },
     {
       "audio": 0,
       "sprecher": "animateur",
       "text": "Et toi, qu’est-ce que tu fais ?",
-      "von": 30.22,
-      "bis": 32.34
+      "von": 30.39,
+      "bis": 32.51
     },
     {
       "audio": 0,
       "sprecher": "margaux",
       "text": "Je travaille depuis huit mois dans une association, à Marseille, qui aide les personnes âgées. Beaucoup d’entre elles vivent seules et ne voient presque personne. Je leur rends visite, je les accompagne chez le médecin, et le jeudi, j’organise un après-midi jeux. Il y a une dame de quatre-vingt-dix ans qui gagne toujours contre moi aux cartes !",
-      "von": 32.79,
-      "bis": 49.56
+      "von": 32.96,
+      "bis": 49.66
     },
     {
       "audio": 0,
       "sprecher": "animateur",
       "text": "Pourquoi est-ce que tu as choisi de faire ça ?",
-      "von": 50.01,
-      "bis": 52.53
+      "von": 50.11,
+      "bis": 52.47
     },
     {
       "audio": 0,
       "sprecher": "margaux",
       "text": "Après le bac, je ne savais pas du tout quoi faire. J’avais commencé des études à l’université, mais au bout de deux mois, j’ai arrêté : ce n’était pas pour moi. Mes parents avaient peur que je perde mon temps. Mais au contraire, cette année m’a beaucoup appris. Aujourd’hui, je sais ce que je veux faire : je vais devenir infirmière.",
-      "von": 52.98,
-      "bis": 70.31
+      "von": 52.92,
+      "bis": 70.26
     },
     {
       "audio": 0,
       "sprecher": "animateur",
       "text": "Un conseil pour les jeunes qui nous écoutent ?",
-      "von": 70.76,
-      "bis": 73.68
+      "von": 70.71,
+      "bis": 73.63
     },
     {
       "audio": 0,
       "sprecher": "margaux",
       "text": "Oui : n’ayez pas peur de prendre du temps pour vous. Mais il faut que vous choisissiez une mission qui vous intéresse vraiment. Sinon, dix mois, c’est long !",
-      "von": 74.13,
-      "bis": 82.42
+      "von": 74.08,
+      "bis": 82.4
     },
     {
       "audio": 1,
@@ -125,63 +125,63 @@
       "sprecher": "pere",
       "text": "Le Corps européen de quoi ?",
       "von": 13.57,
-      "bis": 15.85
+      "bis": 15.93
     },
     {
       "audio": 1,
       "sprecher": "gabriel",
       "text": "De solidarité ! C’est un programme de l’Union européenne pour les jeunes de dix-huit à trente ans. On part comme volontaire dans un autre pays, pour aider une association. J’ai trouvé un projet à Porto : on y protège les plages, et on organise des activités pour les enfants.",
-      "von": 16.3,
-      "bis": 32.9
+      "von": 16.38,
+      "bis": 33.22
     },
     {
       "audio": 1,
       "sprecher": "mere",
       "text": "Et qui paie tout ça ? Le voyage, le logement…",
-      "von": 33.35,
-      "bis": 36.44
+      "von": 33.67,
+      "bis": 36.84
     },
     {
       "audio": 1,
       "sprecher": "gabriel",
       "text": "C’est ça qui est génial : l’Europe paie le voyage, le logement et la nourriture. Et on reçoit même un peu d’argent de poche chaque mois.",
-      "von": 36.89,
-      "bis": 44.53
+      "von": 37.29,
+      "bis": 45.49
     },
     {
       "audio": 1,
       "sprecher": "pere",
-      "text": "Hmm. Je ne suis pas sûr que ce soit une bonne idée. Tu vas perdre une année ! Tes copains seront déjà en deuxième année d’études quand toi, tu commenceras.",
-      "von": 44.98,
-      "bis": 53.58
+      "text": "Euh… Je ne suis pas sûr que ce soit une bonne idée. Tu vas perdre une année ! Tes copains seront déjà en deuxième année d’études quand toi, tu commenceras.",
+      "von": 45.94,
+      "bis": 54.78
     },
     {
       "audio": 1,
       "sprecher": "gabriel",
       "text": "Je ne vais rien perdre, papa ! Je vais apprendre le portugais, je vais rencontrer des gens de toute l’Europe… Et puis, je ne sais pas encore quelles études je veux faire. Je préfère prendre un an pour réfléchir que commencer des études que je vais arrêter après trois mois.",
-      "von": 54.03,
-      "bis": 69.03
+      "von": 55.23,
+      "bis": 70.15
     },
     {
       "audio": 1,
       "sprecher": "mere",
       "text": "Il a raison, tu sais. Margaux, sa cousine, a fait un service civique, et maintenant, elle sait ce qu’elle veut. Mais Gabriel, j’ai deux conditions. D’abord, il faut que tu aies ton bac, bien sûr. Et ensuite, je veux que tu nous appelles au moins une fois par semaine. Pas seulement des messages : un vrai coup de téléphone !",
-      "von": 69.48,
-      "bis": 88.15
+      "von": 70.6,
+      "bis": 89.52
     },
     {
       "audio": 1,
       "sprecher": "gabriel",
       "text": "Promis ! Alors c’est oui ?",
-      "von": 88.6,
-      "bis": 90.72
+      "von": 89.97,
+      "bis": 92.33
     },
     {
       "audio": 1,
       "sprecher": "pere",
       "text": "Bon… C’est d’accord. Mais moi aussi, j’ai une condition : tu nous invites à Porto pendant les vacances !",
-      "von": 91.17,
-      "bis": 97.53
+      "von": 92.78,
+      "bis": 99.46
     }
   ],
   "items": [
@@ -201,7 +201,7 @@
       ],
       "stelle": [
         16.05,
-        29.77
+        29.94
       ]
     },
     {
@@ -219,7 +219,7 @@
       ],
       "stelle": [
         16.05,
-        29.77
+        29.94
       ]
     },
     {
@@ -232,6 +232,7 @@
         "600 euros",
         "600 €",
         "six cents",
+        "six-cents",
         "six cents euros"
       ],
       "zeilen": [
@@ -239,7 +240,7 @@
       ],
       "stelle": [
         16.05,
-        29.77
+        29.94
       ]
     },
     {
@@ -261,8 +262,8 @@
         3
       ],
       "stelle": [
-        32.79,
-        49.56
+        32.96,
+        49.66
       ]
     },
     {
@@ -274,8 +275,8 @@
         5
       ],
       "stelle": [
-        52.98,
-        70.31
+        52.92,
+        70.26
       ]
     },
     {
@@ -292,8 +293,8 @@
         5
       ],
       "stelle": [
-        52.98,
-        70.31
+        52.92,
+        70.26
       ]
     },
     {
@@ -329,8 +330,8 @@
         10
       ],
       "stelle": [
-        16.3,
-        32.9
+        16.38,
+        33.22
       ]
     },
     {
@@ -342,8 +343,8 @@
         12
       ],
       "stelle": [
-        36.89,
-        44.53
+        37.29,
+        45.49
       ]
     },
     {
@@ -360,8 +361,8 @@
         13
       ],
       "stelle": [
-        44.98,
-        53.58
+        45.94,
+        54.78
       ]
     },
     {
@@ -382,8 +383,8 @@
         15
       ],
       "stelle": [
-        69.48,
-        88.15
+        70.6,
+        89.52
       ]
     },
     {
@@ -400,8 +401,8 @@
         17
       ],
       "stelle": [
-        91.17,
-        97.53
+        92.78,
+        99.46
       ]
     }
   ]

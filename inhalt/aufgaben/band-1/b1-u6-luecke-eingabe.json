@@ -18,7 +18,7 @@
     {
       "id": "paul",
       "name": "Paul",
-      "stimme": "pocket:cml2114"
+      "stimme": "pocket:cml4937"
     },
     {
       "id": "clara",
@@ -28,7 +28,7 @@
     {
       "id": "theo",
       "name": "Théo",
-      "stimme": "pocket:cml4937"
+      "stimme": "pocket:cml2114"
     }
   ],
   "transkript": [
@@ -37,69 +37,69 @@
       "sprecher": "paul",
       "text": "Il est huit heures, et voilà la météo du week-end, avec Clara. Bonjour Clara !",
       "von": 0.6,
-      "bis": 6.48
+      "bis": 6.8
     },
     {
       "audio": 0,
       "sprecher": "clara",
       "text": "Bonjour Paul ! Alors, vendredi, à Nice, il fait beau. Il y a du soleil toute la journée, et il fait chaud : vingt-huit degrés. C’est un temps génial pour aller à la plage.",
-      "von": 6.93,
-      "bis": 17.12
+      "von": 7.25,
+      "bis": 17.72
     },
     {
       "audio": 0,
       "sprecher": "clara",
       "text": "Samedi, c’est différent. Le matin, il y a du vent sur la mer. Attention si vous faites du bateau ! L’après-midi, il pleut. Et le soir, il y a un orage. Restez à la maison et regardez un film !",
-      "von": 17.42,
-      "bis": 30.0
+      "von": 18.02,
+      "bis": 30.6
     },
     {
       "audio": 0,
       "sprecher": "clara",
       "text": "Dimanche matin, il fait encore mauvais, et il fait froid pour Nice : seize degrés. Mais l’après-midi, le soleil est là, et il fait vingt-cinq degrés. Alors, allez à la plage !",
-      "von": 30.3,
-      "bis": 40.58
+      "von": 30.9,
+      "bis": 41.18
     },
     {
       "audio": 0,
       "sprecher": "paul",
       "text": "Merci, Clara ! Et maintenant, nous avons Théo au téléphone. Bonjour Théo !",
-      "von": 41.03,
-      "bis": 47.23
+      "von": 41.63,
+      "bis": 46.87
     },
     {
       "audio": 0,
       "sprecher": "theo",
       "text": "Bonjour ! J’ai une question pour Clara. Samedi, je vais faire un tour à vélo avec mon club. C’est une bonne idée ?",
-      "von": 47.68,
-      "bis": 55.08
+      "von": 47.32,
+      "bis": 54.72
     },
     {
       "audio": 0,
       "sprecher": "clara",
       "text": "Samedi matin, oui. Mais rentrez avant midi ! L’après-midi, il pleut. Prenez votre vélo vendredi !",
-      "von": 55.53,
-      "bis": 61.93
+      "von": 55.17,
+      "bis": 61.51
     },
     {
       "audio": 0,
       "sprecher": "theo",
       "text": "D’accord. Merci, Clara !",
-      "von": 62.38,
-      "bis": 65.06
+      "von": 61.96,
+      "bis": 65.28
     },
     {
       "audio": 0,
       "sprecher": "paul",
       "text": "Bon week-end à tous !",
-      "von": 65.51,
-      "bis": 67.47
+      "von": 65.73,
+      "bis": 67.61
     }
   ],
   "items": [
     {
       "id": "l1",
-      "satz": "Vendredi, à Nice, il fait ___ .",
+      "satz": "Vendredi, à Nice, il fait ___.",
       "loesungen": [
         "beau",
         "chaud"
@@ -108,8 +108,8 @@
         1
       ],
       "stelle": [
-        6.93,
-        17.12
+        7.25,
+        17.72
       ]
     },
     {
@@ -124,8 +124,8 @@
         1
       ],
       "stelle": [
-        6.93,
-        17.12
+        7.25,
+        17.72
       ]
     },
     {
@@ -138,13 +138,13 @@
         2
       ],
       "stelle": [
-        17.42,
-        30.0
+        18.02,
+        30.6
       ]
     },
     {
       "id": "l4",
-      "satz": "Samedi après-midi, il ___ .",
+      "satz": "Samedi après-midi, il ___.",
       "loesungen": [
         "pleut"
       ],
@@ -152,13 +152,13 @@
         2
       ],
       "stelle": [
-        17.42,
-        30.0
+        18.02,
+        30.6
       ]
     },
     {
       "id": "l5",
-      "satz": "Samedi soir, il y a un ___ .",
+      "satz": "Samedi soir, il y a un ___.",
       "loesungen": [
         "orage"
       ],
@@ -166,8 +166,8 @@
         2
       ],
       "stelle": [
-        17.42,
-        30.0
+        18.02,
+        30.6
       ]
     },
     {
@@ -181,13 +181,13 @@
         3
       ],
       "stelle": [
-        30.3,
-        40.58
+        30.9,
+        41.18
       ]
     },
     {
       "id": "l7",
-      "satz": "Dimanche après-midi, on peut aller à la ___ .",
+      "satz": "Dimanche après-midi, on peut aller à la ___.",
       "loesungen": [
         "plage"
       ],
@@ -195,13 +195,13 @@
         3
       ],
       "stelle": [
-        30.3,
-        40.58
+        30.9,
+        41.18
       ]
     },
     {
       "id": "l8",
-      "satz": "Clara propose à Théo de faire du vélo ___ .",
+      "satz": "Clara propose à Théo de faire du vélo ___.",
       "loesungen": [
         "vendredi",
         "samedi matin",
@@ -211,8 +211,8 @@
         6
       ],
       "stelle": [
-        55.53,
-        61.93
+        55.17,
+        61.51
       ]
     }
   ]

@@ -59,28 +59,28 @@
       "sprecher": "lina",
       "text": "Ce matin, on visite la vieille ville. Les rues sont petites et très jolies, et les maisons sont jaunes et rouges. Il y a un marché avec des fleurs et des fruits.",
       "von": 9.89,
-      "bis": 18.62
+      "bis": 18.35
     },
     {
       "audio": 0,
       "sprecher": "lina",
       "text": "Mon père achète de la socca. C’est une spécialité de Nice. C’est chaud, et j’adore ! Adam trouve ça nul. Il adore les glaces.",
-      "von": 18.92,
-      "bis": 27.13
+      "von": 18.65,
+      "bis": 26.72
     },
     {
       "audio": 0,
       "sprecher": "lina",
-      "text": "L’après-midi, on va à la plage. Adam va nager, et moi, je vais lire sous un palmier. J’ai ma BD de Paris avec moi.",
-      "von": 27.43,
-      "bis": 34.86
+      "text": "L’après-midi, on va à la plage. Adam va nager, et moi, je vais lire sous un palmier. J’ai ma bande dessinée de Paris avec moi.",
+      "von": 27.02,
+      "bis": 34.87
     },
     {
       "audio": 0,
       "sprecher": "lina",
       "text": "Demain, on va faire un tour à vélo sur la promenade des Anglais. Ma mère adore le vélo. Et dimanche, on va prendre un bateau pour voir les dauphins ! Je vais faire des photos pour toi. Bisous, à lundi !",
-      "von": 35.16,
-      "bis": 46.25
+      "von": 35.17,
+      "bis": 46.36
     },
     {
       "audio": 1,
@@ -101,77 +101,77 @@
       "sprecher": "lina",
       "text": "Monsieur, est-ce qu’on va voir des dauphins ?",
       "von": 13.03,
-      "bis": 15.19
+      "bis": 15.18
     },
     {
       "audio": 1,
       "sprecher": "guide",
-      "text": "Peut-être ! Les dauphins sont parfois là le matin. Mais ils sont libres, ce n’est pas un spectacle ! Regardez à gauche : c’est la colline du Château. Et là-bas, à droite, c’est Monaco.",
-      "von": 15.64,
-      "bis": 27.36
+      "text": "Peut-être ! Les dauphins sont parfois là le matin. Mais ils sont libres, ce n’est pas un spectacle ! Regardez à gauche : c’est la colline du Château.",
+      "von": 15.63,
+      "bis": 24.87
     },
     {
       "audio": 1,
       "sprecher": "adam",
       "text": "Il fait froid sur la mer !",
-      "von": 27.81,
-      "bis": 29.93
+      "von": 25.32,
+      "bis": 27.44
     },
     {
       "audio": 1,
       "sprecher": "guide",
       "text": "Oui, sur la mer, il y a toujours du vent. Vous avez une veste ?",
-      "von": 30.38,
-      "bis": 35.14
+      "von": 27.89,
+      "bis": 32.65
     },
     {
       "audio": 1,
       "sprecher": "adam",
       "text": "Non… Lina, tu as un pull dans ton sac ?",
-      "von": 35.59,
-      "bis": 39.63
+      "von": 33.1,
+      "bis": 37.14
     },
     {
       "audio": 1,
       "sprecher": "lina",
       "text": "Oui, voilà. Mais c’est mon pull rose !",
-      "von": 40.08,
-      "bis": 42.76
+      "von": 37.59,
+      "bis": 40.22
     },
     {
       "audio": 1,
       "sprecher": "adam",
       "text": "Ce n’est pas un problème ! J’ai froid !",
-      "von": 43.21,
-      "bis": 46.69
+      "von": 40.67,
+      "bis": 44.15
     },
     {
       "audio": 1,
       "sprecher": "lina",
       "text": "Regardez ! Là, devant le bateau ! Un dauphin !",
-      "von": 47.14,
-      "bis": 50.73
+      "von": 44.6,
+      "bis": 48.34
     },
     {
       "audio": 1,
       "sprecher": "guide",
       "text": "Oh, il y a trois dauphins ! Vous avez de la chance ! Ne parlez pas trop fort, s’il vous plaît.",
-      "von": 51.18,
-      "bis": 57.3
+      "von": 48.79,
+      "bis": 54.91
     },
     {
       "audio": 1,
       "sprecher": "adam",
       "text": "C’est génial ! Je vais faire une vidéo pour mes copains. Ils vont adorer !",
-      "von": 57.75,
-      "bis": 62.51
+      "von": 55.36,
+      "bis": 60.12
     },
     {
       "audio": 1,
       "sprecher": "lina",
       "text": "Et moi, je vais faire des photos pour Emma !",
-      "von": 62.96,
-      "bis": 65.34
+      "von": 60.57,
+      "bis": 62.86
     }
   ],
   "items": [
@@ -179,7 +179,7 @@
       "id": "i1",
       "typ": "qcm",
       "abschnitt": "Document 1 : Le message de Lina",
-      "frage": "Lina est à Nice pour…",
+      "frage": "Lina est à Nice pour …",
       "optionen": [
         "deux jours.",
         "trois jours.",
@@ -219,7 +219,7 @@
       ],
       "stelle": [
         9.89,
-        18.62
+        18.35
       ]
     },
     {
@@ -231,14 +231,14 @@
         2
       ],
       "stelle": [
-        18.92,
-        27.13
+        18.65,
+        26.72
       ]
     },
     {
       "id": "i4",
       "typ": "qcm",
-      "frage": "L’après-midi, Lina va…",
+      "frage": "L’après-midi, Lina va …",
       "optionen": [
         "nager.",
         "faire du vélo.",
@@ -249,14 +249,14 @@
         3
       ],
       "stelle": [
-        27.43,
-        34.86
+        27.02,
+        34.87
       ]
     },
     {
       "id": "i5",
       "typ": "qcm",
-      "frage": "Demain, la famille va faire un tour… Cochez la bonne image.",
+      "frage": "Demain, la famille va faire un tour … Cochez la bonne image.",
       "optionen": [
         "en bateau.",
         "à vélo.",
@@ -272,8 +272,8 @@
         4
       ],
       "stelle": [
-        35.16,
-        46.25
+        35.17,
+        46.36
       ]
     },
     {
@@ -314,7 +314,7 @@
     {
       "id": "i8",
       "typ": "qcm",
-      "frage": "Adam a froid. Il prend…",
+      "frage": "Adam a froid. Il prend …",
       "optionen": [
         "la veste de Marco.",
         "le pull de Lina.",
@@ -322,11 +322,12 @@
       ],
       "loesung": 1,
       "zeilen": [
-        13
+        11,
+        12
       ],
       "stelle": [
-        43.21,
-        46.69
+        33.1,
+        40.22
       ]
     },
     {
@@ -342,14 +343,14 @@
         15
       ],
       "stelle": [
-        51.18,
-        57.3
+        48.79,
+        54.91
       ]
     },
     {
       "id": "i10",
       "typ": "qcm",
-      "frage": "Adam va faire…",
+      "frage": "Adam va faire …",
       "optionen": [
         "un dessin.",
         "une vidéo.",
@@ -360,8 +361,8 @@
         16
       ],
       "stelle": [
-        57.75,
-        62.51
+        55.36,
+        60.12
       ]
     }
   ]

@@ -8,7 +8,7 @@
   "format": "gemischt",
   "titel": "« Breizh, c’est nous ! » – un podcast",
   "situation": "Sur Internet, tu trouves « Breizh, c’est nous ! », le podcast de Maëlys, quinze ans. Elle habite près de Brest. Aujourd’hui, elle parle de la langue bretonne, puis elle fait une interview.",
-  "consigne": "Écoutez les deux parties du podcast. Répondez aux questions.",
+  "consigne": "Lisez d’abord les questions. Écoutez les deux parties du podcast, puis répondez aux questions.",
   "audio": [
     {
       "pfad": "audio/band-2/b2-u5-podcast-breton-1.mp3",
@@ -28,7 +28,7 @@
     {
       "id": "ronan",
       "name": "Ronan",
-      "stimme": "pocket:cml2114"
+      "stimme": "pocket:cml4937"
     }
   ],
   "worthilfen": [
@@ -43,98 +43,98 @@
       "sprecher": "maelys",
       "text": "Demat ! Ça veut dire « bonjour » en breton. Bienvenue dans « Breizh, c’est nous ! », le podcast pour découvrir la Bretagne. Moi, c’est Maëlys, j’ai quinze ans et j’habite à côté de Brest, tout à l’ouest de la France.",
       "von": 0.6,
-      "bis": 13.67
+      "bis": 13.71
     },
     {
       "audio": 0,
       "sprecher": "maelys",
       "text": "Aujourd’hui, je vous parle de notre langue : le breton. Le breton, ce n’est pas du français avec un accent ! C’est une vraie langue, une langue celte, comme la langue du pays de Galles, en Grande-Bretagne.",
-      "von": 13.97,
-      "bis": 25.48
+      "von": 14.01,
+      "bis": 25.33
     },
     {
       "audio": 0,
       "sprecher": "maelys",
       "text": "Quand vous venez en Bretagne, vous voyez le breton partout : le nom des villes est en français et en breton. Par exemple, Quimper, en breton, c’est Kemper.",
-      "von": 25.78,
-      "bis": 34.57
+      "von": 25.63,
+      "bis": 34.33
     },
     {
       "audio": 0,
       "sprecher": "maelys",
       "text": "Aujourd’hui, beaucoup de personnes qui parlent breton sont des grands-parents. Mais il y a des écoles où les enfants apprennent tout en breton : les maths, l’histoire, la musique… Ce sont les écoles Diwan.",
-      "von": 34.87,
-      "bis": 45.49
+      "von": 34.63,
+      "bis": 45.17
     },
     {
       "audio": 0,
       "sprecher": "maelys",
       "text": "Et moi ? Ma grand-mère me parle souvent en breton. Je comprends beaucoup, mais je parle seulement un peu. Trois mots pour vous : « Breizh », c’est la Bretagne, « trugarez », c’est merci, et « kenavo », c’est au revoir !",
-      "von": 45.79,
-      "bis": 57.68
+      "von": 45.47,
+      "bis": 57.47
     },
     {
       "audio": 1,
       "sprecher": "maelys",
       "text": "Pour la deuxième partie, j’ai invité Ronan. Il a seize ans et il fait un travail intéressant pendant les vacances. Ronan, tu nous expliques ?",
       "von": 0.6,
-      "bis": 8.72
+      "bis": 9.06
     },
     {
       "audio": 1,
       "sprecher": "ronan",
       "text": "Salut ! L’été, je travaille avec mon oncle. Il est pêcheur, mais il ne pêche pas de poissons : il ramasse des algues !",
-      "von": 9.17,
-      "bis": 16.73
+      "von": 9.51,
+      "bis": 17.79
     },
     {
       "audio": 1,
       "sprecher": "maelys",
       "text": "Des algues ? Mais pourquoi ?",
-      "von": 17.18,
-      "bis": 19.43
+      "von": 18.24,
+      "bis": 20.38
     },
     {
       "audio": 1,
       "sprecher": "ronan",
       "text": "Avec les algues, on fait des produits pour la cuisine, des crèmes pour la peau, et même des médicaments.",
-      "von": 19.88,
-      "bis": 26.24
+      "von": 20.83,
+      "bis": 27.35
     },
     {
       "audio": 1,
       "sprecher": "maelys",
       "text": "Et ta journée, elle commence quand ?",
-      "von": 26.69,
-      "bis": 28.95
+      "von": 27.8,
+      "bis": 30.11
     },
     {
       "audio": 1,
       "sprecher": "ronan",
       "text": "Ça change avec la marée. On travaille toujours à marée basse. Parfois, je commence à quatre heures du matin !",
-      "von": 29.4,
-      "bis": 36.08
+      "von": 30.56,
+      "bis": 37.08
     },
     {
       "audio": 1,
       "sprecher": "maelys",
       "text": "Aïe ! Et qu’est-ce que tu aimes dans ce travail ?",
-      "von": 36.53,
-      "bis": 39.35
+      "von": 37.53,
+      "bis": 40.22
     },
     {
       "audio": 1,
       "sprecher": "ronan",
       "text": "La mer, le ciel, les oiseaux… Et c’est un vrai travail : je gagne de l’argent pour acheter une planche de surf. Mais c’est difficile. Le soir, je suis très fatigué !",
-      "von": 39.8,
-      "bis": 50.72
+      "von": 40.67,
+      "bis": 51.35
     },
     {
       "audio": 1,
       "sprecher": "maelys",
       "text": "Merci, Ronan ! Et vous, à la semaine prochaine. Kenavo !",
-      "von": 51.17,
-      "bis": 55.58
+      "von": 51.8,
+      "bis": 56.37
     }
   ],
   "items": [
@@ -154,7 +154,7 @@
       ],
       "stelle": [
         0.6,
-        13.67
+        13.71
       ]
     },
     {
@@ -166,8 +166,8 @@
         1
       ],
       "stelle": [
-        13.97,
-        25.48
+        14.01,
+        25.33
       ]
     },
     {
@@ -184,25 +184,26 @@
         2
       ],
       "stelle": [
-        25.78,
-        34.57
+        25.63,
+        34.33
       ]
     },
     {
       "id": "p4",
-      "typ": "stichwort",
-      "frage": "Comment est-ce qu’on dit « Quimper » en breton ?",
-      "loesungen": [
-        "Kemper",
-        "kemper"
+      "typ": "qcm",
+      "frage": "« Quimper », en breton, c’est …",
+      "optionen": [
+        "Kenavo.",
+        "Kemper.",
+        "Diwan."
       ],
-      "art": "name",
+      "loesung": 1,
       "zeilen": [
         2
       ],
       "stelle": [
-        25.78,
-        34.57
+        25.63,
+        34.33
       ]
     },
     {
@@ -219,23 +220,26 @@
         3
       ],
       "stelle": [
-        34.87,
-        45.49
+        34.63,
+        45.17
       ]
     },
     {
       "id": "p6",
-      "typ": "luecke_eingabe",
+      "typ": "luecke_auswahl",
       "satz": "En breton, « merci », c’est « ___ ».",
-      "loesungen": [
-        "trugarez"
+      "optionen": [
+        "demat",
+        "trugarez",
+        "kenavo"
       ],
+      "loesung": 1,
       "zeilen": [
         4
       ],
       "stelle": [
-        45.79,
-        57.68
+        45.47,
+        57.47
       ]
     },
     {
@@ -253,8 +257,8 @@
         6
       ],
       "stelle": [
-        9.17,
-        16.73
+        9.51,
+        17.79
       ]
     },
     {
@@ -276,8 +280,8 @@
         8
       ],
       "stelle": [
-        19.88,
-        26.24
+        20.83,
+        27.35
       ]
     },
     {
@@ -289,8 +293,8 @@
         10
       ],
       "stelle": [
-        29.4,
-        36.08
+        30.56,
+        37.08
       ]
     },
     {
@@ -314,8 +318,8 @@
         10
       ],
       "stelle": [
-        29.4,
-        36.08
+        30.56,
+        37.08
       ]
     },
     {
@@ -337,8 +341,8 @@
         12
       ],
       "stelle": [
-        39.8,
-        50.72
+        40.67,
+        51.35
       ]
     }
   ]

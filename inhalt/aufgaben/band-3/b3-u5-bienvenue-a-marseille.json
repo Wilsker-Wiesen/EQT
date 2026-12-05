@@ -8,7 +8,7 @@
   "format": "gemischt",
   "titel": "Bienvenue à Marseille",
   "situation": "La classe d’Inès arrive à Marseille. Elle fait une visite guidée en bus. Pendant la pause, Inès et Karim se promènent sur le Vieux-Port.",
-  "consigne": "Écoute les deux documents et réponds aux questions.",
+  "consigne": "Écoutez les deux documents et répondez aux questions.",
   "audio": [
     {
       "pfad": "audio/band-3/b3-u5-bienvenue-a-marseille-1.mp3",
@@ -47,30 +47,30 @@
     {
       "audio": 0,
       "sprecher": "guide",
-      "text": "Nous commençons par la Corniche. Regardez à gauche : la mer ! Ces petites îles là-bas, ce sont les îles du Frioul. Et la petite île avec le vieux bâtiment, c’est le château d’If. C’était une prison. Dans le roman d’Alexandre Dumas, le comte de Monte-Cristo y est prisonnier pendant quatorze ans.",
+      "text": "Nous commençons par la Corniche. Regardez à gauche : la mer ! Ces petites îles là-bas, ce sont les îles du Frioul. Et la petite île avec le vieux bâtiment, c’est le château d’If. C’était une prison. Dans le roman d’Alexandre Dumas « Le Comte de Monte-Cristo », le héros y est prisonnier pendant quatorze ans.",
       "von": 11.82,
-      "bis": 29.7
+      "bis": 30.34
     },
     {
       "audio": 0,
       "sprecher": "guide",
       "text": "Ensuite, nous monterons à Notre-Dame de la Garde. Là-haut, il y a souvent beaucoup de vent, alors prenez vos vestes.",
-      "von": 30.0,
-      "bis": 37.8
+      "von": 30.64,
+      "bis": 38.44
     },
     {
       "audio": 0,
       "sprecher": "guide",
       "text": "À midi, nous arriverons au Vieux-Port. Vous aurez une heure et demie de pause pour manger. Goûtez la vraie spécialité de Marseille : la bouillabaisse, une soupe de poissons. Mais attention, elle coûte cher : environ soixante euros !",
-      "von": 38.1,
-      "bis": 51.98
+      "von": 38.74,
+      "bis": 52.62
     },
     {
       "audio": 0,
       "sprecher": "guide",
       "text": "Le bus part à treize heures trente, devant l’office de tourisme. Si vous n’êtes pas là, le bus partira sans vous !",
-      "von": 52.28,
-      "bis": 59.92
+      "von": 52.92,
+      "bis": 60.56
     },
     {
       "audio": 1,
@@ -84,63 +84,63 @@
       "sprecher": "ines",
       "text": "Ou on achète des sandwichs et on mange au bord de l’eau ? C’est plus sympa. Et après, je veux une glace !",
       "von": 5.97,
-      "bis": 12.44
+      "bis": 12.41
     },
     {
       "audio": 1,
       "sprecher": "karim",
       "text": "D’accord. Tiens, regarde ce bateau là-bas. Il va au château d’If, non ?",
-      "von": 12.89,
-      "bis": 17.73
+      "von": 12.86,
+      "bis": 17.7
     },
     {
       "audio": 1,
       "sprecher": "ines",
       "text": "Oui, mais on n’a pas le temps. Il faut au moins deux heures pour aller là-bas et revenir. Une autre fois !",
-      "von": 18.18,
-      "bis": 24.04
+      "von": 18.15,
+      "bis": 24.02
     },
     {
       "audio": 1,
       "sprecher": "karim",
       "text": "Inès… Je ne trouve plus mon portefeuille ! Il était dans ma poche !",
-      "von": 24.49,
-      "bis": 30.05
+      "von": 24.47,
+      "bis": 30.03
     },
     {
       "audio": 1,
       "sprecher": "ines",
       "text": "Calme-toi. Tu l’as eu quand, la dernière fois ?",
-      "von": 30.5,
-      "bis": 33.46
+      "von": 30.48,
+      "bis": 33.52
     },
     {
       "audio": 1,
       "sprecher": "karim",
-      "text": "Au marché aux poissons… J’ai fait une photo, et j’ai mis mon portable dans ma poche. Peut-être qu’il est tombé à ce moment-là.",
-      "von": 33.91,
-      "bis": 42.35
+      "text": "Au marché aux poissons… J’ai pris une photo, et j’ai mis mon portable dans ma poche. Peut-être que mon portefeuille est tombé à ce moment-là.",
+      "von": 33.97,
+      "bis": 42.97
     },
     {
       "audio": 1,
       "sprecher": "ines",
       "text": "Alors on retourne au marché. Vite !",
-      "von": 42.8,
-      "bis": 45.23
+      "von": 43.42,
+      "bis": 45.88
     },
     {
       "audio": 1,
       "sprecher": "karim",
       "text": "Regarde, la dame aux poissons fait des signes ! Elle a mon portefeuille ! Merci, madame, merci beaucoup !",
-      "von": 45.68,
-      "bis": 53.4
+      "von": 46.33,
+      "bis": 54.05
     },
     {
       "audio": 1,
       "sprecher": "ines",
       "text": "Tu as eu de la chance. Bon, il est treize heures vingt. Il faut courir, sinon le bus part sans nous !",
-      "von": 53.85,
-      "bis": 59.83
+      "von": 54.5,
+      "bis": 60.47
     }
   ],
   "items": [
@@ -178,13 +178,13 @@
       ],
       "stelle": [
         11.82,
-        29.7
+        30.34
       ]
     },
     {
       "id": "i3",
       "typ": "stichwort",
-      "frage": "Pendant combien d’années est-ce que le comte de Monte-Cristo est prisonnier dans le roman ?",
+      "frage": "Dans le roman, pendant combien d’années est-ce que le héros est prisonnier au château d’If ?",
       "art": "zahl",
       "loesungen": [
         "14",
@@ -195,7 +195,7 @@
       ],
       "stelle": [
         11.82,
-        29.7
+        30.34
       ]
     },
     {
@@ -219,8 +219,8 @@
         2
       ],
       "stelle": [
-        30.0,
-        37.8
+        30.64,
+        38.44
       ]
     },
     {
@@ -244,8 +244,8 @@
         3
       ],
       "stelle": [
-        38.1,
-        51.98
+        38.74,
+        52.62
       ]
     },
     {
@@ -263,8 +263,8 @@
         4
       ],
       "stelle": [
-        52.28,
-        59.92
+        52.92,
+        60.56
       ]
     },
     {
@@ -278,15 +278,15 @@
         4
       ],
       "stelle": [
-        52.28,
-        59.92
+        52.92,
+        60.56
       ]
     },
     {
       "id": "i8",
       "typ": "qcm_multi",
       "abschnitt": "Document 2 : La pause sur le Vieux-Port",
-      "frage": "Qu’est-ce qu’Inès propose ? Coche les bonnes réponses.",
+      "frage": "Qu’est-ce qu’Inès propose ? Cochez les bonnes réponses.",
       "optionen": [
         "acheter des sandwichs",
         "manger au bord de l’eau",
@@ -303,7 +303,7 @@
       ],
       "stelle": [
         5.97,
-        12.44
+        12.41
       ]
     },
     {
@@ -315,8 +315,8 @@
         8
       ],
       "stelle": [
-        18.18,
-        24.04
+        18.15,
+        24.02
       ]
     },
     {
@@ -333,8 +333,8 @@
         9
       ],
       "stelle": [
-        24.49,
-        30.05
+        24.47,
+        30.03
       ]
     },
     {
@@ -351,8 +351,8 @@
         13
       ],
       "stelle": [
-        45.68,
-        53.4
+        46.33,
+        54.05
       ]
     },
     {
@@ -369,8 +369,8 @@
         14
       ],
       "stelle": [
-        53.85,
-        59.83
+        54.5,
+        60.47
       ]
     }
   ]

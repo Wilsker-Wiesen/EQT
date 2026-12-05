@@ -8,7 +8,7 @@
   "format": "gemischt",
   "titel": "Rien ne va plus",
   "situation": "Léa et Malo sont les meilleurs amis du monde. Mais aujourd’hui, rien ne va plus.",
-  "consigne": "Écoute les deux documents et réponds aux questions.",
+  "consigne": "Écoutez les deux documents et répondez aux questions.",
   "audio": [
     {
       "pfad": "audio/band-3/b3-u2-rien-ne-va-plus-1.mp3",
@@ -28,7 +28,7 @@
     {
       "id": "malo",
       "name": "Malo",
-      "stimme": "pocket:cml2114"
+      "stimme": "pocket:cml4937"
     }
   ],
   "transkript": [
@@ -37,147 +37,147 @@
       "sprecher": "lea",
       "text": "Malo ! Attends ! On doit parler.",
       "von": 0.6,
-      "bis": 3.13
+      "bis": 3.22
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Salut, Léa. Qu’est-ce qu’il y a ? Tu as l’air énervée.",
-      "von": 3.58,
-      "bis": 8.26
+      "von": 3.67,
+      "bis": 8.35
     },
     {
       "audio": 0,
       "sprecher": "lea",
       "text": "Énervée ? Je suis furieuse ! Ce matin, Hugo m’a demandé si c’est vrai que je veux quitter l’équipe de basket. Comment est-ce qu’il sait ça ?",
-      "von": 8.71,
-      "bis": 16.37
+      "von": 8.8,
+      "bis": 16.54
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Euh… je ne sais pas…",
-      "von": 16.82,
-      "bis": 19.58
+      "von": 16.99,
+      "bis": 19.43
     },
     {
       "audio": 0,
       "sprecher": "lea",
       "text": "Malo ! Je t’ai raconté ça samedi. Seulement à toi ! Et je t’ai dit : c’est un secret.",
-      "von": 20.03,
-      "bis": 25.77
+      "von": 19.88,
+      "bis": 25.69
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Bon, d’accord. J’ai parlé de ça à Hugo. Mais juste à lui ! Il est dans l’équipe, et je pensais qu’il pouvait t’aider.",
-      "von": 26.22,
-      "bis": 34.34
+      "von": 26.14,
+      "bis": 34.1
     },
     {
       "audio": 0,
       "sprecher": "lea",
       "text": "M’aider ? Maintenant, toute l’équipe le sait ! Et l’entraîneuse aussi. Elle veut me voir demain, après l’entraînement. Moi, je voulais d’abord parler de ça à mes parents.",
-      "von": 34.79,
-      "bis": 44.07
+      "von": 34.55,
+      "bis": 43.95
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Je suis désolé, Léa. Je ne voulais pas te faire de mal.",
-      "von": 44.52,
-      "bis": 48.64
+      "von": 44.4,
+      "bis": 48.76
     },
     {
       "audio": 0,
       "sprecher": "lea",
       "text": "Tu dis toujours ça. La semaine dernière, tu as oublié notre rendez-vous au cinéma. Et maintenant, ça. Tu sais quoi ? Je n’ai plus envie de te parler. Laisse-moi !",
-      "von": 49.09,
-      "bis": 59.21
+      "von": 49.21,
+      "bis": 59.38
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Léa, attends ! … Léa !",
-      "von": 59.66,
-      "bis": 61.62
+      "von": 59.83,
+      "bis": 61.71
     },
     {
       "audio": 1,
       "sprecher": "lea",
       "text": "Allô ?",
       "von": 0.6,
-      "bis": 1.38
+      "bis": 1.33
     },
     {
       "audio": 1,
       "sprecher": "malo",
       "text": "Léa ? C’est Malo. S’il te plaît, attends !",
-      "von": 1.83,
-      "bis": 4.83
+      "von": 1.78,
+      "bis": 4.86
     },
     {
       "audio": 1,
       "sprecher": "lea",
       "text": "… Bon. Je t’écoute. Deux minutes.",
-      "von": 5.28,
-      "bis": 7.98
+      "von": 5.31,
+      "bis": 7.9
     },
     {
       "audio": 1,
       "sprecher": "malo",
       "text": "J’ai beaucoup réfléchi. Tu as raison : c’était ton secret, pas mon secret. Je n’avais pas le droit de parler de ça. Pardon.",
-      "von": 8.43,
-      "bis": 15.35
+      "von": 8.35,
+      "bis": 16.47
     },
     {
       "audio": 1,
       "sprecher": "lea",
       "text": "Merci de le dire. Mais pourquoi est-ce que tu as fait ça ?",
-      "von": 15.8,
-      "bis": 19.03
+      "von": 16.92,
+      "bis": 20.16
     },
     {
       "audio": 1,
       "sprecher": "malo",
       "text": "Hugo m’a dit que tu avais l’air triste à l’entraînement. Je voulais t’aider. C’était nul, je sais.",
-      "von": 19.48,
-      "bis": 25.28
+      "von": 20.61,
+      "bis": 26.33
     },
     {
       "audio": 1,
       "sprecher": "lea",
       "text": "En fait, j’ai parlé à mes parents ce soir. Ils disent que c’est ma décision. J’arrête le basket après le grand match de décembre. Je veux faire du théâtre.",
-      "von": 25.73,
-      "bis": 34.51
+      "von": 26.78,
+      "bis": 35.64
     },
     {
       "audio": 1,
       "sprecher": "malo",
       "text": "Du théâtre ? Super ! Tu vas être géniale. Écoute, pour dire pardon, je t’invite au cinéma samedi. Et cette fois, je n’oublie pas : je mets trois alarmes sur mon portable !",
-      "von": 34.96,
-      "bis": 46.28
+      "von": 36.09,
+      "bis": 47.33
     },
     {
       "audio": 1,
       "sprecher": "lea",
       "text": "Trois alarmes ? D’accord. Mais je choisis le film !",
-      "von": 46.73,
-      "bis": 50.28
+      "von": 47.78,
+      "bis": 51.3
     },
     {
       "audio": 1,
       "sprecher": "malo",
       "text": "D’accord. Et Léa… je ne répète plus jamais rien. Plus jamais !",
-      "von": 50.73,
-      "bis": 57.09
+      "von": 51.75,
+      "bis": 56.91
     },
     {
       "audio": 1,
       "sprecher": "lea",
       "text": "J’espère bien ! Bon, à demain, Malo.",
-      "von": 57.54,
-      "bis": 60.18
+      "von": 57.36,
+      "bis": 59.98
     }
   ],
   "items": [
@@ -198,8 +198,8 @@
         5
       ],
       "stelle": [
-        8.71,
-        34.34
+        8.8,
+        34.1
       ]
     },
     {
@@ -217,8 +217,8 @@
         2
       ],
       "stelle": [
-        8.71,
-        16.37
+        8.8,
+        16.54
       ]
     },
     {
@@ -230,8 +230,8 @@
         4
       ],
       "stelle": [
-        20.03,
-        25.77
+        19.88,
+        25.69
       ]
     },
     {
@@ -247,14 +247,14 @@
         5
       ],
       "stelle": [
-        26.22,
-        34.34
+        26.14,
+        34.1
       ]
     },
     {
       "id": "i5",
       "typ": "qcm_multi",
-      "frage": "Qui connaît maintenant le secret de Léa ? Coche les bonnes réponses.",
+      "frage": "Qui connaît maintenant le secret de Léa ? Cochez les bonnes réponses.",
       "optionen": [
         "toute l’équipe",
         "l’entraîneuse",
@@ -269,8 +269,8 @@
         6
       ],
       "stelle": [
-        34.79,
-        44.07
+        34.55,
+        43.95
       ]
     },
     {
@@ -282,8 +282,8 @@
         8
       ],
       "stelle": [
-        49.09,
-        59.21
+        49.21,
+        59.38
       ]
     },
     {
@@ -301,8 +301,8 @@
         12
       ],
       "stelle": [
-        5.28,
-        7.98
+        5.31,
+        7.9
       ]
     },
     {
@@ -314,8 +314,8 @@
         13
       ],
       "stelle": [
-        8.43,
-        15.35
+        8.35,
+        16.47
       ]
     },
     {
@@ -332,8 +332,8 @@
         15
       ],
       "stelle": [
-        19.48,
-        25.28
+        20.61,
+        26.33
       ]
     },
     {
@@ -347,8 +347,8 @@
         16
       ],
       "stelle": [
-        25.73,
-        34.51
+        26.78,
+        35.64
       ]
     },
     {
@@ -364,14 +364,14 @@
         16
       ],
       "stelle": [
-        25.73,
-        34.51
+        26.78,
+        35.64
       ]
     },
     {
       "id": "i12",
       "typ": "qcm_multi",
-      "frage": "Qu’est-ce que Malo dit ? Coche les bonnes réponses.",
+      "frage": "Qu’est-ce que Malo dit ? Cochez les bonnes réponses.",
       "optionen": [
         "Il invite Léa au cinéma.",
         "Il met des alarmes sur son portable.",
@@ -389,8 +389,8 @@
         19
       ],
       "stelle": [
-        34.96,
-        57.09
+        36.09,
+        56.91
       ]
     }
   ]

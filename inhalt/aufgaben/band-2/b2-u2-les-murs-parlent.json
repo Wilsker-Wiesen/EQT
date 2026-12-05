@@ -28,7 +28,7 @@
     {
       "id": "monsieur",
       "name": "Un habitant",
-      "stimme": "pocket:cml2114"
+      "stimme": "pocket:cml4937"
     },
     {
       "id": "nina",
@@ -38,7 +38,7 @@
     {
       "id": "anim",
       "name": "L’animateur",
-      "stimme": "pocket:cml2114"
+      "stimme": "pocket:cml4937"
     }
   ],
   "worthilfen": [
@@ -57,147 +57,147 @@
       "sprecher": "journaliste",
       "text": "Je suis dans le treizième arrondissement de Paris, sur le boulevard Vincent-Auriol. Ici, sur les murs des grands immeubles, il y a des œuvres de street art géantes. Le week-end, il y a beaucoup de touristes.",
       "von": 0.6,
-      "bis": 12.02
+      "bis": 11.86
     },
     {
       "audio": 0,
       "sprecher": "journaliste",
       "text": "Monsieur, bonjour ! Vous habitez ici ?",
-      "von": 12.32,
-      "bis": 15.33
+      "von": 12.16,
+      "bis": 15.11
     },
     {
       "audio": 0,
       "sprecher": "monsieur",
       "text": "Oui, depuis trente ans.",
-      "von": 15.78,
-      "bis": 18.22
+      "von": 15.56,
+      "bis": 18.0
     },
     {
       "audio": 0,
       "sprecher": "journaliste",
       "text": "Et vous aimez les œuvres sur les murs ?",
-      "von": 18.67,
-      "bis": 20.59
+      "von": 18.45,
+      "bis": 20.39
     },
     {
       "audio": 0,
       "sprecher": "monsieur",
       "text": "J’adore ! Les murs gris, c’est triste. Avec les couleurs, le quartier a l’air content !",
-      "von": 21.04,
-      "bis": 27.72
+      "von": 20.84,
+      "bis": 26.88
     },
     {
       "audio": 0,
       "sprecher": "journaliste",
       "text": "Et les touristes ?",
-      "von": 28.17,
-      "bis": 29.36
+      "von": 27.33,
+      "bis": 28.53
     },
     {
       "audio": 0,
       "sprecher": "monsieur",
       "text": "Ils marchent avec un plan et ils prennent des photos. Pour moi, c’est sympa.",
-      "von": 29.81,
-      "bis": 34.57
+      "von": 28.98,
+      "bis": 33.74
     },
     {
       "audio": 0,
       "sprecher": "journaliste",
       "text": "Et les tags sur les portes et dans le métro, vous aimez aussi ?",
-      "von": 35.02,
-      "bis": 38.06
+      "von": 34.19,
+      "bis": 37.3
     },
     {
       "audio": 0,
       "sprecher": "monsieur",
       "text": "Ah non ! Les tags sur les portes, je n’aime pas du tout. C’est horrible !",
-      "von": 38.51,
-      "bis": 44.07
+      "von": 37.75,
+      "bis": 43.23
     },
     {
       "audio": 1,
       "sprecher": "anim",
       "text": "Aujourd’hui, nous parlons avec Nina, une jeune artiste de street art. Nina, tu as quel âge ?",
       "von": 0.6,
-      "bis": 7.36
+      "bis": 7.76
     },
     {
       "audio": 1,
       "sprecher": "nina",
-      "text": "J’ai vingt-deux ans. Mais je dessine depuis l’âge de dix ans. D’abord, j’ai dessiné des BD : des petites vignettes avec des animaux.",
-      "von": 7.81,
-      "bis": 15.4
+      "text": "J’ai vingt-deux ans. Mais je dessine depuis l’âge de dix ans. D’abord, j’ai dessiné des bandes dessinées : des petites vignettes avec des animaux.",
+      "von": 8.21,
+      "bis": 16.14
     },
     {
       "audio": 1,
       "sprecher": "anim",
       "text": "Et le street art ?",
-      "von": 15.85,
-      "bis": 17.73
+      "von": 16.59,
+      "bis": 18.39
     },
     {
       "audio": 1,
       "sprecher": "nina",
       "text": "À quatorze ans, avec un copain, j’ai tagué mon nom sur un mur du collège. Un agent a arrêté mon copain et moi. Mes parents… pas contents du tout !",
-      "von": 18.18,
-      "bis": 26.17
+      "von": 18.84,
+      "bis": 27.05
     },
     {
       "audio": 1,
       "sprecher": "anim",
       "text": "Et aujourd’hui ?",
-      "von": 26.62,
-      "bis": 28.5
+      "von": 27.5,
+      "bis": 29.3
     },
     {
       "audio": 1,
       "sprecher": "nina",
       "text": "Aujourd’hui, je demande toujours d’abord au propriétaire du mur. S’il répond non, je ne dessine pas.",
-      "von": 28.95,
-      "bis": 34.72
+      "von": 29.75,
+      "bis": 35.44
     },
     {
       "audio": 1,
       "sprecher": "anim",
       "text": "Ta dernière œuvre, c’est quoi ?",
-      "von": 35.17,
-      "bis": 37.29
+      "von": 35.89,
+      "bis": 37.85
     },
     {
       "audio": 1,
       "sprecher": "nina",
       "text": "C’est un grand chat orange avec des lunettes. Il lit un livre dans un parc.",
-      "von": 37.74,
-      "bis": 42.0
+      "von": 38.3,
+      "bis": 42.4
     },
     {
       "audio": 1,
       "sprecher": "anim",
       "text": "Pourquoi un chat ?",
-      "von": 42.45,
-      "bis": 44.33
+      "von": 42.85,
+      "bis": 44.73
     },
     {
       "audio": 1,
       "sprecher": "nina",
       "text": "Le chat, c’est mon personnage. Il est curieux, comme moi. Et il lit, parce que pour moi, les livres, c’est important. C’est mon message pour les jeunes !",
-      "von": 44.78,
-      "bis": 53.76
+      "von": 45.18,
+      "bis": 53.92
     },
     {
       "audio": 1,
       "sprecher": "anim",
       "text": "Le street art, c’est ton travail ?",
-      "von": 54.21,
-      "bis": 56.81
+      "von": 54.37,
+      "bis": 56.97
     },
     {
       "audio": 1,
       "sprecher": "nina",
       "text": "Pas encore. Le matin, je travaille dans un magasin de vêtements. L’après-midi, je dessine. Mais en mars, j’ai un grand projet : une œuvre géante pour une école, à Lyon !",
-      "von": 57.26,
-      "bis": 67.87
+      "von": 57.42,
+      "bis": 68.15
     }
   ],
   "items": [
@@ -217,7 +217,7 @@
       ],
       "stelle": [
         0.6,
-        12.02
+        11.86
       ]
     },
     {
@@ -235,7 +235,7 @@
       ],
       "stelle": [
         0.6,
-        12.02
+        11.86
       ]
     },
     {
@@ -247,8 +247,8 @@
         2
       ],
       "stelle": [
-        15.78,
-        18.22
+        15.56,
+        18.0
       ]
     },
     {
@@ -265,8 +265,8 @@
         4
       ],
       "stelle": [
-        21.04,
-        27.72
+        20.84,
+        26.88
       ]
     },
     {
@@ -278,8 +278,8 @@
         8
       ],
       "stelle": [
-        38.51,
-        44.07
+        37.75,
+        43.23
       ]
     },
     {
@@ -298,8 +298,8 @@
         10
       ],
       "stelle": [
-        7.81,
-        15.4
+        8.21,
+        16.14
       ]
     },
     {
@@ -316,8 +316,8 @@
         10
       ],
       "stelle": [
-        7.81,
-        15.4
+        8.21,
+        16.14
       ]
     },
     {
@@ -334,8 +334,8 @@
         12
       ],
       "stelle": [
-        18.18,
-        26.17
+        18.84,
+        27.05
       ]
     },
     {
@@ -352,8 +352,8 @@
         14
       ],
       "stelle": [
-        28.95,
-        34.72
+        29.75,
+        35.44
       ]
     },
     {
@@ -377,8 +377,8 @@
         16
       ],
       "stelle": [
-        37.74,
-        42.0
+        38.3,
+        42.4
       ]
     },
     {
@@ -395,8 +395,8 @@
         20
       ],
       "stelle": [
-        57.26,
-        67.87
+        57.42,
+        68.15
       ]
     },
     {
@@ -412,8 +412,8 @@
         20
       ],
       "stelle": [
-        57.26,
-        67.87
+        57.42,
+        68.15
       ]
     }
   ]

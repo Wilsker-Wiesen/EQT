@@ -8,7 +8,7 @@
   "format": "gemischt",
   "titel": "Mon livre préféré",
   "situation": "Léa présente son livre préféré dans le podcast du lycée. Après, elle parle du livre avec Malo.",
-  "consigne": "Écoute les deux documents et réponds aux questions.",
+  "consigne": "Écoutez les deux documents et répondez aux questions.",
   "audio": [
     {
       "pfad": "audio/band-3/b3-u2-mon-livre-prefere-1.mp3",
@@ -305,7 +305,7 @@
       "id": "i8",
       "typ": "qcm_multi",
       "abschnitt": "Document 2 : Au club lecture",
-      "frage": "Qu’est-ce que Malo n’aime pas dans le livre ? Coche les bonnes réponses.",
+      "frage": "Qu’est-ce que Malo n’aime pas dans le livre ? Cochez les bonnes réponses.",
       "optionen": [
         "Le début est trop lent.",
         "Il y a trop de descriptions.",

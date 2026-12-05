@@ -23,7 +23,7 @@
     {
       "id": "journaliste",
       "name": "Le journaliste",
-      "stimme": "pocket:cml2114"
+      "stimme": "pocket:cml4937"
     },
     {
       "id": "experte",
@@ -38,7 +38,7 @@
     {
       "id": "noe",
       "name": "Noé",
-      "stimme": "pocket:cml2114"
+      "stimme": "pocket:cml4937"
     }
   ],
   "worthilfen": [
@@ -53,182 +53,182 @@
       "sprecher": "journaliste",
       "text": "Vous avez dix-huit ans et vous rêvez de découvrir l’Europe ? Alors cette émission est pour vous ! Avec nous, Sophie Martin, qui s’occupe du programme DiscoverEU. Sophie, DiscoverEU, c’est quoi ?",
       "von": 0.6,
-      "bis": 12.24
+      "bis": 13.68
     },
     {
       "audio": 0,
       "sprecher": "experte",
-      "text": "DiscoverEU, c’est un programme de l’Union européenne. Il existe depuis 2018. Les jeunes de dix-huit ans peuvent gagner un pass pour voyager gratuitement en Europe, surtout en train. Vous pouvez partir entre un jour et un mois.",
-      "von": 12.69,
-      "bis": 25.65
+      "text": "DiscoverEU, c’est un programme de l’Union européenne. Il existe depuis deux mille dix-huit. Les jeunes de dix-huit ans peuvent gagner un pass pour voyager gratuitement en Europe, surtout en train. Vous pouvez partir entre un jour et un mois.",
+      "von": 14.13,
+      "bis": 27.12
     },
     {
       "audio": 0,
       "sprecher": "journaliste",
       "text": "Gratuitement ? Mais il doit y avoir des conditions…",
-      "von": 26.1,
-      "bis": 29.82
+      "von": 27.57,
+      "bis": 31.45
     },
     {
       "audio": 0,
       "sprecher": "experte",
       "text": "Oui, deux fois par an, on peut participer sur internet. Il faut avoir dix-huit ans et venir d’un pays de l’Union européenne. Ensuite, on répond à un petit quiz sur l’Europe. Comme il y a plus de jeunes que de pass, tout le monde ne gagne pas.",
-      "von": 30.27,
-      "bis": 43.79
+      "von": 31.9,
+      "bis": 45.47
     },
     {
       "audio": 0,
       "sprecher": "journaliste",
       "text": "Et le pass paie tout ? L’hôtel, les repas ?",
-      "von": 44.24,
-      "bis": 48.36
+      "von": 45.92,
+      "bis": 50.44
     },
     {
       "audio": 0,
       "sprecher": "experte",
       "text": "Non, seulement le transport. Pour dormir et manger, il faut payer soi-même. Mais les participants reçoivent aussi une carte pour payer moins cher dans les musées, les auberges de jeunesse ou les activités culturelles.",
-      "von": 48.81,
-      "bis": 61.13
+      "von": 50.89,
+      "bis": 63.15
     },
     {
       "audio": 0,
       "sprecher": "journaliste",
       "text": "Est-ce qu’on doit partir seul ?",
-      "von": 61.58,
-      "bis": 63.78
+      "von": 63.6,
+      "bis": 65.8
     },
     {
       "audio": 0,
       "sprecher": "experte",
-      "text": "Pas du tout. On peut participer en groupe, avec cinq amis au maximum. Et les jeunes qui ont un handicap reçoivent une aide spéciale, par exemple pour voyager avec une personne qui les accompagne.",
-      "von": 64.23,
-      "bis": 74.95
+      "text": "Pas du tout. On peut aussi participer en groupe : cinq personnes au maximum. Et les jeunes qui ont un handicap reçoivent une aide spéciale, par exemple pour voyager avec une personne qui les accompagne.",
+      "von": 66.25,
+      "bis": 77.34
     },
     {
       "audio": 0,
       "sprecher": "journaliste",
       "text": "Un conseil pour bien préparer son voyage ?",
-      "von": 75.4,
-      "bis": 78.56
+      "von": 77.79,
+      "bis": 80.87
     },
     {
       "audio": 0,
       "sprecher": "experte",
       "text": "Ne choisissez pas trop de villes ! Beaucoup de jeunes veulent voir dix pays en trois semaines. Ils passent leur temps dans les trains et ils rentrent très fatigués. C’est mieux de rester plusieurs jours au même endroit et prendre le temps de rencontrer les gens.",
-      "von": 79.01,
-      "bis": 91.02
+      "von": 81.32,
+      "bis": 93.33
     },
     {
       "audio": 0,
       "sprecher": "journaliste",
       "text": "Pourquoi est-ce que l’Europe paie ces voyages ?",
-      "von": 91.47,
-      "bis": 94.71
+      "von": 93.78,
+      "bis": 96.62
     },
     {
       "audio": 0,
       "sprecher": "experte",
       "text": "Parce que voyager, c’est le meilleur moyen de surmonter les préjugés ! Quand on a mangé, dormi et discuté avec des jeunes d’autres pays, on se sent plus européen. Et beaucoup de participants n’avaient jamais pris le train seuls avant.",
-      "von": 95.16,
-      "bis": 107.48
+      "von": 97.07,
+      "bis": 109.15
     },
     {
       "audio": 1,
       "sprecher": "noe",
       "text": "Maëlle ! Enfin ! Maman est inquiète, tu n’as pas donné de nouvelles depuis trois jours !",
       "von": 0.6,
-      "bis": 7.44
+      "bis": 7.36
     },
     {
       "audio": 1,
       "sprecher": "maelle",
       "text": "Je sais, désolée ! Mon portable était en panne de batterie, et dans le train de nuit, il n’y avait pas de prise.",
-      "von": 7.89,
-      "bis": 14.09
+      "von": 7.81,
+      "bis": 13.88
     },
     {
       "audio": 1,
       "sprecher": "noe",
       "text": "Tu es où, maintenant ?",
-      "von": 14.54,
-      "bis": 16.5
+      "von": 14.33,
+      "bis": 16.21
     },
     {
       "audio": 1,
       "sprecher": "maelle",
       "text": "À Ljubljana, en Slovénie ! Je suis partie de Strasbourg il y a deux semaines. J’ai fait Berlin, Prague, Vienne, et ce soir, je pars pour Venise.",
-      "von": 16.95,
-      "bis": 25.7
+      "von": 16.66,
+      "bis": 25.29
     },
     {
       "audio": 1,
       "sprecher": "noe",
       "text": "Toute seule ? Tu n’as pas peur ?",
-      "von": 26.15,
-      "bis": 28.83
+      "von": 25.74,
+      "bis": 28.02
     },
     {
       "audio": 1,
       "sprecher": "maelle",
       "text": "Je ne suis jamais vraiment seule ! À Prague, j’ai rencontré Lucía, une Espagnole qui a gagné le même pass que moi. On voyage ensemble depuis Vienne. On parle anglais, un peu français, un peu espagnol… On se comprend toujours.",
-      "von": 29.28,
-      "bis": 42.18
+      "von": 28.47,
+      "bis": 41.29
     },
     {
       "audio": 1,
       "sprecher": "noe",
       "text": "Et le train de nuit, c’était comment ?",
-      "von": 42.63,
-      "bis": 44.99
+      "von": 41.74,
+      "bis": 44.34
     },
     {
       "audio": 1,
       "sprecher": "maelle",
       "text": "Bizarre, mais drôle ! On était six dans une toute petite pièce avec des lits. Il y avait un vieux monsieur autrichien qui faisait beaucoup de bruit toute la nuit, et deux étudiantes polonaises qui ont partagé leurs gâteaux avec nous. Je n’ai presque pas dormi, mais j’ai appris trois mots de polonais !",
-      "von": 45.44,
-      "bis": 60.22
+      "von": 44.79,
+      "bis": 59.36
     },
     {
       "audio": 1,
       "sprecher": "noe",
       "text": "Et ton budget, ça va ?",
-      "von": 60.67,
-      "bis": 62.55
+      "von": 59.81,
+      "bis": 61.85
     },
     {
       "audio": 1,
       "sprecher": "maelle",
       "text": "C’est la partie difficile. Vienne, c’est cher ! Alors on dort dans des auberges de jeunesse et on fait nos courses au supermarché. Hier, on a mangé des sandwichs au bord de la rivière. C’était parfait.",
-      "von": 63.0,
-      "bis": 74.98
+      "von": 62.3,
+      "bis": 74.32
     },
     {
       "audio": 1,
       "sprecher": "noe",
       "text": "Qu’est-ce qui t’a le plus plu jusqu’ici ?",
-      "von": 75.43,
-      "bis": 77.87
+      "von": 74.77,
+      "bis": 77.37
     },
     {
       "audio": 1,
       "sprecher": "maelle",
       "text": "Berlin, bien sûr. On a pris des vélos et on a suivi le chemin du mur de Berlin. C’est fou de penser que la ville était divisée en deux. Si j’avais plus de temps, j’y retournerais tout de suite.",
-      "von": 78.32,
-      "bis": 88.15
+      "von": 77.82,
+      "bis": 87.77
     },
     {
       "audio": 1,
       "sprecher": "noe",
       "text": "Et Venise, après ?",
-      "von": 88.6,
-      "bis": 90.64
+      "von": 88.22,
+      "bis": 90.26
     },
     {
       "audio": 1,
       "sprecher": "maelle",
       "text": "Après Venise, je rentre. Il me reste quatre jours. Dis à maman que je l’appelle demain matin ! Et je vais acheter un câble pour mon portable à la gare !",
-      "von": 91.09,
-      "bis": 99.51
+      "von": 90.71,
+      "bis": 99.14
     }
   ],
   "items": [
@@ -248,8 +248,8 @@
         3
       ],
       "stelle": [
-        12.69,
-        43.79
+        14.13,
+        45.47
       ]
     },
     {
@@ -261,8 +261,8 @@
         3
       ],
       "stelle": [
-        30.27,
-        43.79
+        31.9,
+        45.47
       ]
     },
     {
@@ -283,14 +283,14 @@
         5
       ],
       "stelle": [
-        48.81,
-        61.13
+        50.89,
+        63.15
       ]
     },
     {
       "id": "i4",
       "typ": "luecke_eingabe",
-      "satz": "On peut participer en groupe, avec ___ amis au maximum.",
+      "satz": "On peut participer en groupe de ___ personnes au maximum.",
       "loesungen": [
         "5",
         "cinq"
@@ -299,8 +299,8 @@
         7
       ],
       "stelle": [
-        64.23,
-        74.95
+        66.25,
+        77.34
       ]
     },
     {
@@ -317,8 +317,8 @@
         9
       ],
       "stelle": [
-        79.01,
-        91.02
+        81.32,
+        93.33
       ]
     },
     {
@@ -335,8 +335,8 @@
         11
       ],
       "stelle": [
-        95.16,
-        107.48
+        97.07,
+        109.15
       ]
     },
     {
@@ -359,8 +359,8 @@
         13
       ],
       "stelle": [
-        7.89,
-        14.09
+        7.81,
+        13.88
       ]
     },
     {
@@ -377,8 +377,8 @@
         15
       ],
       "stelle": [
-        16.95,
-        25.7
+        16.66,
+        25.29
       ]
     },
     {
@@ -395,8 +395,8 @@
         17
       ],
       "stelle": [
-        29.28,
-        42.18
+        28.47,
+        41.29
       ]
     },
     {
@@ -408,8 +408,8 @@
         19
       ],
       "stelle": [
-        45.44,
-        60.22
+        44.79,
+        59.36
       ]
     },
     {
@@ -430,8 +430,8 @@
         21
       ],
       "stelle": [
-        63.0,
-        74.98
+        62.3,
+        74.32
       ]
     },
     {
@@ -448,8 +448,8 @@
         23
       ],
       "stelle": [
-        78.32,
-        88.15
+        77.82,
+        87.77
       ]
     }
   ]

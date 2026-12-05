@@ -73,107 +73,107 @@
     {
       "audio": 0,
       "sprecher": "anim",
-      "text": "Bonjour, ici Radio Collège ! Aujourd’hui, on parle de vos fêtes. Yanis, tu aimes quelle fête ?",
+      "text": "Bonjour, c’est Sophie, de Radio Collège ! Aujourd’hui, on parle de vos fêtes. Yanis, tu aimes quelle fête ?",
       "von": 0.6,
-      "bis": 7.16
+      "bis": 8.05
     },
     {
       "audio": 0,
       "sprecher": "yanis",
       "text": "Moi, j’adore la Fête de la musique, le vingt et un juin. On chante et on danse dans la rue avec les copains. C’est génial !",
-      "von": 7.61,
-      "bis": 14.77
+      "von": 8.5,
+      "bis": 15.66
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Et toi, Léo ?",
-      "von": 15.22,
-      "bis": 16.73
+      "von": 16.11,
+      "bis": 17.61
     },
     {
       "audio": 0,
       "sprecher": "leo",
       "text": "Moi, j’adore Noël. On fête Noël en famille, chez mes grands-parents. Il y a un arbre de Noël et des cadeaux !",
-      "von": 17.18,
-      "bis": 24.1
+      "von": 18.06,
+      "bis": 24.98
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Et moi, j’aime la fête des rois, en janvier. On mange un gâteau, et dans le gâteau, il y a une surprise !",
-      "von": 24.55,
-      "bis": 30.82
+      "von": 25.43,
+      "bis": 31.74
     },
     {
       "audio": 1,
       "sprecher": "mere",
       "text": "Léo, on prépare un calendrier pour la famille. L’anniversaire de papi, c’est quand ?",
       "von": 0.6,
-      "bis": 5.62
+      "bis": 5.6
     },
     {
       "audio": 1,
       "sprecher": "leo",
       "text": "C’est le douze mars.",
-      "von": 6.07,
-      "bis": 8.19
+      "von": 6.05,
+      "bis": 8.17
     },
     {
       "audio": 1,
       "sprecher": "mere",
       "text": "Et mamie ?",
-      "von": 8.64,
-      "bis": 9.52
+      "von": 8.62,
+      "bis": 9.51
     },
     {
       "audio": 1,
       "sprecher": "leo",
       "text": "Mamie, c’est le premier mai… euh, non : le premier juin !",
-      "von": 9.97,
-      "bis": 14.57
+      "von": 9.96,
+      "bis": 14.56
     },
     {
       "audio": 1,
       "sprecher": "mere",
       "text": "Et ta sœur Emma ?",
-      "von": 15.02,
-      "bis": 16.21
+      "von": 15.01,
+      "bis": 16.18
     },
     {
       "audio": 1,
       "sprecher": "leo",
       "text": "Le trente et un octobre. Comme Halloween !",
-      "von": 16.66,
-      "bis": 20.7
+      "von": 16.63,
+      "bis": 20.67
     },
     {
       "audio": 1,
       "sprecher": "mere",
       "text": "Et toi, Léo, c’est quand ?",
-      "von": 21.15,
-      "bis": 23.37
+      "von": 21.12,
+      "bis": 23.23
     },
     {
       "audio": 1,
       "sprecher": "leo",
       "text": "Maman ! C’est le vingt-cinq décembre, comme Noël !",
-      "von": 23.82,
-      "bis": 28.02
+      "von": 23.68,
+      "bis": 27.88
     },
     {
       "audio": 1,
       "sprecher": "mere",
       "text": "Mais oui, bien sûr ! Et en août, il y a aussi le mariage de Sarah, la fille de nos voisins.",
-      "von": 28.47,
-      "bis": 34.01
+      "von": 28.33,
+      "bis": 33.7
     },
     {
       "audio": 1,
       "sprecher": "leo",
       "text": "Un mariage ? Génial ! On danse !",
-      "von": 34.46,
-      "bis": 39.38
+      "von": 34.15,
+      "bis": 39.07
     }
   ],
   "items": [
@@ -187,8 +187,8 @@
         1
       ],
       "stelle": [
-        7.61,
-        14.77
+        8.5,
+        15.66
       ]
     },
     {
@@ -200,8 +200,8 @@
         3
       ],
       "stelle": [
-        17.18,
-        24.1
+        18.06,
+        24.98
       ]
     },
     {
@@ -213,32 +213,14 @@
         4
       ],
       "stelle": [
-        24.55,
-        30.82
-      ]
-    },
-    {
-      "id": "i4",
-      "typ": "qcm",
-      "frage": "La Fête de la musique, c’est …",
-      "optionen": [
-        "le 21 juin.",
-        "le 21 juillet.",
-        "le 1er avril."
-      ],
-      "loesung": 0,
-      "zeilen": [
-        1
-      ],
-      "stelle": [
-        7.61,
-        14.77
+        25.43,
+        31.74
       ]
     },
     {
       "id": "i5",
       "typ": "qcm_multi",
-      "frage": "Pour la Fête de la musique, Yanis et ses copains … (deux réponses)",
+      "frage": "Pour la Fête de la musique, Yanis et ses copains … Cochez les deux bonnes réponses.",
       "optionen": [
         "chantent dans la rue.",
         "dansent.",
@@ -252,8 +234,8 @@
         1
       ],
       "stelle": [
-        7.61,
-        14.77
+        8.5,
+        15.66
       ]
     },
     {
@@ -265,8 +247,8 @@
         3
       ],
       "stelle": [
-        17.18,
-        24.1
+        18.06,
+        24.98
       ]
     },
     {
@@ -282,8 +264,8 @@
         6
       ],
       "stelle": [
-        6.07,
-        8.19
+        6.05,
+        8.17
       ]
     },
     {
@@ -300,8 +282,8 @@
         8
       ],
       "stelle": [
-        9.97,
-        14.57
+        9.96,
+        14.56
       ]
     },
     {
@@ -315,8 +297,8 @@
         12
       ],
       "stelle": [
-        23.82,
-        28.02
+        23.68,
+        27.88
       ]
     },
     {
@@ -333,8 +315,8 @@
         13
       ],
       "stelle": [
-        28.47,
-        34.01
+        28.33,
+        33.7
       ]
     }
   ]

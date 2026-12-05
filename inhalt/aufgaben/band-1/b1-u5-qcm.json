@@ -157,7 +157,7 @@
   "items": [
     {
       "id": "q1",
-      "frage": "Nadia…",
+      "frage": "Nadia …",
       "optionen": [
         "est malade.",
         "a peur.",
@@ -174,7 +174,7 @@
     },
     {
       "id": "q2",
-      "frage": "Ce soir, Yanis…",
+      "frage": "Ce soir, Yanis …",
       "optionen": [
         "regarde le spectacle.",
         "filme le spectacle.",
@@ -225,7 +225,7 @@
     },
     {
       "id": "q5",
-      "frage": "La répétition est…",
+      "frage": "La répétition est …",
       "optionen": [
         "à quatre heures.",
         "à cinq heures.",
@@ -242,7 +242,7 @@
     },
     {
       "id": "q6",
-      "frage": "À la fin du spectacle, Yanis…",
+      "frage": "À la fin du spectacle, Yanis …",
       "optionen": [
         "danse avec Malik.",
         "joue du piano.",
@@ -250,6 +250,7 @@
       ],
       "loesung": 2,
       "zeilen": [
+        12,
         13
       ],
       "stelle": [

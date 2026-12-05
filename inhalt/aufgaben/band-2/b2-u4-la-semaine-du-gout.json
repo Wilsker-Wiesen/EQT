@@ -203,7 +203,7 @@
       "id": "i1",
       "typ": "qcm",
       "abschnitt": "Document 1 : Le chef",
-      "frage": "En France, la semaine du goût, c’est…",
+      "frage": "En France, la semaine du goût, c’est …",
       "optionen": [
         "en septembre.",
         "en octobre.",
@@ -221,7 +221,7 @@
     {
       "id": "i2",
       "typ": "qcm",
-      "frage": "Le chef Antoine…",
+      "frage": "Le chef Antoine …",
       "optionen": [
         "travaille à la cantine du collège.",
         "est venu pour la semaine du goût.",
@@ -252,7 +252,7 @@
     {
       "id": "i4",
       "typ": "qcm",
-      "frage": "Le chocolat noir est surtout…",
+      "frage": "Le chocolat noir est surtout …",
       "optionen": [
         "sucré.",
         "salé.",
@@ -277,12 +277,6 @@
         "une pizza",
         "des crêpes"
       ],
-      "bilder": [
-        "bilder/twemoji/soupe.svg",
-        "bilder/twemoji/quiche.svg",
-        "bilder/twemoji/pizza.svg",
-        "bilder/twemoji/crepe.svg"
-      ],
       "loesung": [
         0,
         1
@@ -298,7 +292,7 @@
     {
       "id": "i6",
       "typ": "qcm",
-      "frage": "Le chef veut donner envie aux jeunes…",
+      "frage": "Le chef veut donner envie aux jeunes …",
       "optionen": [
         "de manger vite.",
         "de faire la cuisine à la maison.",
@@ -334,7 +328,7 @@
     {
       "id": "i8",
       "typ": "qcm",
-      "frage": "Léonie fait la cuisine…",
+      "frage": "Léonie fait la cuisine …",
       "optionen": [
         "tous les jours.",
         "le week-end, avec son père.",
@@ -380,7 +374,7 @@
     {
       "id": "i11",
       "typ": "qcm",
-      "frage": "Le matin, Léonie mange…",
+      "frage": "Le matin, Léonie mange …",
       "optionen": [
         "un yaourt.",
         "du pain avec du beurre.",

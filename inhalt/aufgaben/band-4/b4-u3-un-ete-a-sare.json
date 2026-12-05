@@ -23,7 +23,7 @@
     {
       "id": "hugo",
       "name": "Hugo",
-      "stimme": "pocket:cml2114"
+      "stimme": "pocket:cml4937"
     },
     {
       "id": "amatxi",
@@ -51,13 +51,13 @@
       "sprecher": "hugo",
       "text": "Salut à tous et bienvenue dans « Racines », le podcast où des jeunes parlent de l’endroit d’où vient leur famille. Je m’appelle Hugo, j’ai seize ans et j’habite à Lyon. Mais cet été, j’ai passé six semaines chez mes grands-parents, à Sare. C’est un petit village du Pays basque, au pied de la Rhune.",
       "von": 0.6,
-      "bis": 18.8
+      "bis": 18.72
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "Mon grand-père est né à Sare, et ma grand-mère aussi. Mon père, lui, est parti à Lyon pour ses études, et il n’est jamais revenu. Alors moi, je ne connaissais pas bien la région. Avant cet été, j’y étais allé seulement deux fois, quand j’étais petit.",
-      "von": 19.1,
+      "von": 19.02,
       "bis": 33.62
     },
     {
@@ -65,77 +65,77 @@
       "sprecher": "hugo",
       "text": "Au début, ce n’était pas très drôle. Pas de cinéma, un seul bus par jour, et le réseau ne marchait pas bien dans la maison ! Mais après quelques jours, j’ai commencé à jouer à la pelote avec les jeunes du village. Il y a un fronton, un grand mur pour jouer à la pelote, juste à côté de l’église, et le soir, tout le monde se retrouve là. Les autres jouaient beaucoup mieux que moi, mais ils m’ont tout expliqué. À la fin de l’été, j’avais fait de vrais progrès !",
       "von": 33.92,
-      "bis": 60.44
+      "bis": 60.68
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "J’ai aussi appris quelques mots de basque. Par exemple, « kaixo », ça veut dire « salut », et « eskerrik asko », c’est « merci beaucoup ». Mon grand-père était très fier quand je lui ai dit bonjour en basque pour la première fois. Il m’a dit qu’il n’avait jamais pensé entendre un jour son petit-fils parler sa langue.",
-      "von": 60.74,
-      "bis": 77.9
+      "von": 60.98,
+      "bis": 77.98
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "Et puis, il y a la cuisine de ma grand-mère ! Tous les dimanches, elle faisait un gâteau basque, à la crème ou à la confiture de cerises noires. Elle m’a montré comment le faire, mais le sien est toujours meilleur que le mien.",
-      "von": 78.2,
-      "bis": 90.24
+      "von": 78.28,
+      "bis": 91.44
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "Ma grand-mère connaît aussi plein de vieilles histoires. Un soir, je l’ai enregistrée avec mon téléphone. Écoutez !",
-      "von": 90.54,
-      "bis": 97.54
+      "von": 91.74,
+      "bis": 98.9
     },
     {
       "audio": 1,
       "sprecher": "amatxi",
       "text": "Tu veux une histoire, Hugo ? Bon. Je vais te raconter celle des laminak. Mon grand-père me la racontait quand j’avais ton âge.",
       "von": 0.6,
-      "bis": 7.88
+      "bis": 7.82
     },
     {
       "audio": 1,
       "sprecher": "amatxi",
       "text": "Les laminak, ce sont des petits êtres qui vivaient il y a très longtemps dans les montagnes et dans les rivières. On ne les voyait presque jamais, parce qu’ils sortaient seulement la nuit. Mais ils étaient très forts, et ils savaient construire des maisons, des églises et des ponts.",
-      "von": 8.18,
-      "bis": 21.18
+      "von": 8.12,
+      "bis": 21.38
     },
     {
       "audio": 1,
       "sprecher": "amatxi",
       "text": "Il y a très longtemps, les habitants d’un village voulurent construire un pont sur la rivière. Mais le travail était trop difficile pour eux. Alors un jeune homme alla voir les laminak et leur demanda de l’aide. Les laminak acceptèrent, mais à une condition : ils devaient finir le pont en une seule nuit, avant le premier chant du coq. Sinon, le jeune homme devrait partir avec eux pour toujours.",
-      "von": 21.48,
-      "bis": 41.45
+      "von": 21.68,
+      "bis": 41.63
     },
     {
       "audio": 1,
       "sprecher": "amatxi",
       "text": "La nuit arriva, et les laminak se mirent au travail. Ils portaient des pierres énormes et travaillaient très vite. Vers trois heures du matin, il ne manquait plus qu’une pierre. Le jeune homme eut très peur. Mais sa mère eut une idée. Elle prit une lampe et alla voir les poules. Quand le coq vit la lumière, il pensa que le jour se levait, et il se mit à chanter.",
-      "von": 41.75,
-      "bis": 61.23
+      "von": 41.93,
+      "bis": 61.34
     },
     {
       "audio": 1,
       "sprecher": "amatxi",
       "text": "Les laminak entendirent le coq. Ils laissèrent tout tomber et disparurent dans la montagne. Le jeune homme était sauvé ! Et on raconte que depuis ce jour, il manque toujours une pierre à ce pont. Personne n’a jamais réussi à la mettre.",
-      "von": 61.53,
-      "bis": 74.16
+      "von": 61.64,
+      "bis": 74.52
     },
     {
       "audio": 1,
       "sprecher": "hugo",
       "text": "Merci, amatxi ! Et toi, tu y crois, aux laminak ?",
-      "von": 74.61,
-      "bis": 79.05
+      "von": 74.97,
+      "bis": 79.57
     },
     {
       "audio": 1,
       "sprecher": "amatxi",
       "text": "Moi ? Je ne sais pas. Mais quand je passe sur un vieux pont, la nuit, je fais toujours attention !",
-      "von": 79.5,
-      "bis": 85.03
+      "von": 80.02,
+      "bis": 85.54
     }
   ],
   "items": [
@@ -155,7 +155,7 @@
       ],
       "stelle": [
         0.6,
-        18.8
+        18.72
       ]
     },
     {
@@ -174,7 +174,7 @@
       ],
       "stelle": [
         0.6,
-        18.8
+        18.72
       ]
     },
     {
@@ -186,7 +186,7 @@
         1
       ],
       "stelle": [
-        19.1,
+        19.02,
         33.62
       ]
     },
@@ -210,7 +210,7 @@
       ],
       "stelle": [
         33.92,
-        60.44
+        60.68
       ]
     },
     {
@@ -228,7 +228,7 @@
       ],
       "stelle": [
         33.92,
-        60.44
+        60.68
       ]
     },
     {
@@ -242,8 +242,8 @@
         3
       ],
       "stelle": [
-        60.74,
-        77.9
+        60.98,
+        77.98
       ]
     },
     {
@@ -260,8 +260,8 @@
         3
       ],
       "stelle": [
-        60.74,
-        77.9
+        60.98,
+        77.98
       ]
     },
     {
@@ -279,8 +279,8 @@
         7
       ],
       "stelle": [
-        8.18,
-        21.18
+        8.12,
+        21.38
       ]
     },
     {
@@ -297,8 +297,8 @@
         8
       ],
       "stelle": [
-        21.48,
-        41.45
+        21.68,
+        41.63
       ]
     },
     {
@@ -310,8 +310,8 @@
         8
       ],
       "stelle": [
-        21.48,
-        41.45
+        21.68,
+        41.63
       ]
     },
     {
@@ -328,8 +328,8 @@
         9
       ],
       "stelle": [
-        41.75,
-        61.23
+        41.93,
+        61.34
       ]
     },
     {
@@ -348,8 +348,8 @@
         10
       ],
       "stelle": [
-        61.53,
-        74.16
+        61.64,
+        74.52
       ]
     }
   ]

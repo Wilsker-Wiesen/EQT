@@ -7,7 +7,7 @@
   "audioquelle": "eigen",
   "format": "gemischt",
   "titel": "Montréal, ville de contrastes",
-  "situation": "Léonie, une élève allemande, passe un semestre dans un lycée de Montréal. Avant son départ, elle a écouté un balado – c’est le mot québécois pour « podcast ». Là-bas, elle prépare son samedi avec son ami Félix.",
+  "situation": "Léonie, une élève allemande, passe un semestre dans un lycée de Montréal. Avant son départ, elle a écouté un balado – c’est le mot québécois pour « podcast ». Là-bas, elle prépare son samedi avec Félix, un des deux animateurs du balado.",
   "consigne": "Écoutez les deux documents et répondez aux questions.",
   "audio": [
     {
@@ -28,7 +28,7 @@
     {
       "id": "felix",
       "name": "Félix",
-      "stimme": "pocket:cml2114"
+      "stimme": "pocket:cml4937"
     },
     {
       "id": "leonie",
@@ -59,182 +59,182 @@
       "sprecher": "felix",
       "text": "Et Félix ! Bienvenue dans « Montréal pour les nuls », le balado pour les jeunes qui viennent vivre quelques mois chez nous.",
       "von": 3.22,
-      "bis": 10.86
+      "bis": 10.3
     },
     {
       "audio": 0,
       "sprecher": "rosalie",
       "text": "Première chose à savoir : Montréal est une île, au milieu du fleuve Saint-Laurent. Et au centre de l’île, il y a une petite montagne : le mont Royal. C’est d’ailleurs elle qui a donné son nom à la ville.",
-      "von": 11.31,
-      "bis": 22.56
+      "von": 10.75,
+      "bis": 21.95
     },
     {
       "audio": 0,
       "sprecher": "felix",
       "text": "Deuxième chose : ici, tu entends du français, de l’anglais, et beaucoup d’autres langues. Dans la rue, les gens passent souvent d’une langue à l’autre au milieu d’une phrase. Montréal, c’est vraiment une ville cosmopolite.",
-      "von": 23.01,
-      "bis": 36.49
+      "von": 22.4,
+      "bis": 35.96
     },
     {
       "audio": 0,
       "sprecher": "rosalie",
       "text": "Et attention : même si tout le monde comprend l’anglais, la langue officielle du Québec, c’est le français. Dans les rues, dans les magasins, sur les menus : tout est d’abord en français. Alors, si tu parles français, n’aie pas peur de l’utiliser, les gens vont aimer ça.",
-      "von": 36.94,
-      "bis": 51.99
+      "von": 36.41,
+      "bis": 51.46
     },
     {
       "audio": 0,
       "sprecher": "felix",
       "text": "Ça, c’est vrai. Et si tu commences en anglais, beaucoup de Montréalais vont quand même te répondre en français !",
-      "von": 52.44,
-      "bis": 57.92
+      "von": 51.91,
+      "bis": 57.39
     },
     {
       "audio": 0,
       "sprecher": "rosalie",
       "text": "Troisième chose : l’hiver. Il peut faire moins vingt-cinq, parfois moins trente avec le vent. Mais pas de stress ! Sous le centre-ville, il y a la ville souterraine : plus de trente kilomètres de couloirs avec des boutiques, des restaurants et des stations de métro. Tu peux aller à l’école sans sortir.",
-      "von": 58.37,
-      "bis": 74.77
+      "von": 57.84,
+      "bis": 74.22
     },
     {
       "audio": 0,
       "sprecher": "felix",
-      "text": "Et pour aller partout, il y a le métro. Il existe depuis 1966. Pour le prendre, il te faut une carte de transport. Avec ta carte d’élève, tu paies beaucoup moins cher, alors demande vite cette carte à ton école.",
-      "von": 75.22,
-      "bis": 88.7
+      "text": "Et pour aller partout, il y a le métro. Il existe depuis mille neuf cent soixante-six. Pour le prendre, il te faut une carte de transport. Avec ta carte d’élève, tu paies beaucoup moins cher, alors demande vite cette carte à ton école.",
+      "von": 74.67,
+      "bis": 88.71
     },
     {
       "audio": 0,
       "sprecher": "rosalie",
       "text": "En été, va sur le boulevard Saint-Laurent. Chaque année, en juin, il y a un festival d’art de rue, et des artistes font d’immenses peintures sur les murs des maisons. On les appelle des murales.",
-      "von": 89.15,
-      "bis": 99.39
+      "von": 89.16,
+      "bis": 99.64
     },
     {
       "audio": 0,
       "sprecher": "felix",
       "text": "Et enfin, la chose la plus importante : le hockey ! Les Canadiens de Montréal ont gagné la coupe Stanley vingt-quatre fois. C’est un record. Si tu veux te faire des amis ici, apprends les noms des joueurs !",
-      "von": 99.84,
-      "bis": 111.96
+      "von": 100.09,
+      "bis": 113.57
     },
     {
       "audio": 0,
       "sprecher": "rosalie",
       "text": "Ou alors, mange une poutine avec eux : des frites, du fromage en grains et une sauce brune. Ce n’est pas léger, mais c’est trop bon !",
-      "von": 112.41,
-      "bis": 119.8
+      "von": 114.02,
+      "bis": 121.5
     },
     {
       "audio": 1,
       "sprecher": "felix",
       "text": "Léonie ! Alors, qu’est-ce que tu veux faire samedi ?",
       "von": 0.6,
-      "bis": 3.92
+      "bis": 3.76
     },
     {
       "audio": 1,
       "sprecher": "leonie",
       "text": "J’ai envie de faire du patin à glace. Mes parents m’ont dit qu’on pouvait patiner sur un lac en pleine ville. C’est vrai ?",
-      "von": 4.37,
-      "bis": 10.66
+      "von": 4.21,
+      "bis": 10.49
     },
     {
       "audio": 1,
       "sprecher": "felix",
       "text": "Oui, sur le lac aux Castors, sur le mont Royal. Tu as des patins ?",
-      "von": 11.11,
-      "bis": 15.79
+      "von": 10.94,
+      "bis": 15.62
     },
     {
       "audio": 1,
       "sprecher": "leonie",
       "text": "Non… Je n’en ai pas apporté. Il n’y avait plus de place dans mon sac !",
-      "von": 16.24,
-      "bis": 19.69
+      "von": 16.07,
+      "bis": 19.48
     },
     {
       "audio": 1,
       "sprecher": "felix",
       "text": "Pas grave, on peut en louer sur place. Ça coûte environ dix dollars. Mais il faut bien s’habiller : samedi, la météo annonce moins vingt et un, et avec le vent, ça va être pire.",
-      "von": 20.14,
-      "bis": 31.46
+      "von": 19.93,
+      "bis": 31.25
     },
     {
       "audio": 1,
       "sprecher": "leonie",
       "text": "Moins vingt et un ! Je n’ai jamais eu aussi froid de ma vie. Je vais mettre deux pulls sous mon manteau.",
-      "von": 31.91,
-      "bis": 37.12
+      "von": 31.7,
+      "bis": 36.91
     },
     {
       "audio": 1,
       "sprecher": "felix",
-      "text": "Et une tuque, c’est-à-dire un bonnet, comme vous dites en France. Après, on va manger une poutine ?",
-      "von": 37.57,
-      "bis": 43.29
+      "text": "Et une tuque, c’est-à-dire un bonnet, comme on dit en France. Après, on va manger une poutine ?",
+      "von": 37.36,
+      "bis": 43.16
     },
     {
       "audio": 1,
       "sprecher": "leonie",
       "text": "Ah non, j’en ai mangé une hier soir avec ta sœur. Je veux plutôt goûter un bagel de Montréal. On dit qu’ils sont différents de ceux de New York.",
-      "von": 43.74,
-      "bis": 51.22
+      "von": 43.61,
+      "bis": 51.01
     },
     {
       "audio": 1,
       "sprecher": "felix",
       "text": "Bonne idée ! Je connais une boulangerie où ils les font au feu de bois depuis les années cinquante.",
-      "von": 51.67,
-      "bis": 57.55
+      "von": 51.46,
+      "bis": 57.34
     },
     {
       "audio": 1,
       "sprecher": "leonie",
       "text": "Et on se retrouve où ?",
-      "von": 58.0,
-      "bis": 59.21
+      "von": 57.79,
+      "bis": 58.98
     },
     {
       "audio": 1,
       "sprecher": "felix",
       "text": "À dix heures, à la station de métro Mont-Royal. De là, on monte à pied jusqu’au lac. Ça prend une demi-heure, mais la vue sur la ville est magnifique.",
-      "von": 59.66,
-      "bis": 68.58
+      "von": 59.43,
+      "bis": 69.71
     },
     {
       "audio": 1,
       "sprecher": "leonie",
       "text": "Dix heures, station Mont-Royal. C’est noté. Au fait, tu sais comment on m’appelle au lycée ? « La Française » ! Ils pensent tous que je viens de Paris parce que je parle français.",
-      "von": 69.03,
-      "bis": 79.14
+      "von": 70.16,
+      "bis": 80.16
     },
     {
       "audio": 1,
       "sprecher": "felix",
       "text": "C’est normal, ici, on rencontre plus de Français que d’Allemands. Tu n’as qu’à leur apprendre quelques mots d’allemand !",
-      "von": 79.59,
-      "bis": 86.03
+      "von": 80.61,
+      "bis": 87.69
     },
     {
       "audio": 1,
       "sprecher": "leonie",
       "text": "Et le soir ? Il y a un match de hockey, non ?",
-      "von": 86.48,
-      "bis": 89.38
+      "von": 88.14,
+      "bis": 91.04
     },
     {
       "audio": 1,
       "sprecher": "felix",
       "text": "Oui, mais les billets coûtent au moins cent dollars. C’est trop cher pour nous. On peut le regarder à la télé chez moi, avec ma famille. Mon père va crier très fort à chaque but, attention !",
-      "von": 89.83,
-      "bis": 100.75
+      "von": 91.49,
+      "bis": 103.13
     },
     {
       "audio": 1,
       "sprecher": "leonie",
-      "text": "Parfait. Comme ça, j’apprends les noms des joueurs. Rosalie dit que c’est le meilleur moyen de se faire des amis ici !",
-      "von": 101.2,
-      "bis": 107.26
+      "text": "Parfait. Comme ça, j’apprends les noms des joueurs. Dans ton balado, tu dis que c’est le meilleur moyen de se faire des amis ici !",
+      "von": 103.58,
+      "bis": 110.37
     }
   ],
   "items": [
@@ -254,8 +254,8 @@
         2
       ],
       "stelle": [
-        11.31,
-        22.56
+        10.75,
+        21.95
       ]
     },
     {
@@ -267,8 +267,8 @@
         3
       ],
       "stelle": [
-        23.01,
-        36.49
+        22.4,
+        35.96
       ]
     },
     {
@@ -280,8 +280,8 @@
         4
       ],
       "stelle": [
-        36.94,
-        51.99
+        36.41,
+        51.46
       ]
     },
     {
@@ -298,8 +298,8 @@
         6
       ],
       "stelle": [
-        58.37,
-        74.77
+        57.84,
+        74.22
       ]
     },
     {
@@ -321,8 +321,8 @@
         8
       ],
       "stelle": [
-        89.15,
-        99.39
+        89.16,
+        99.64
       ]
     },
     {
@@ -338,8 +338,8 @@
         9
       ],
       "stelle": [
-        99.84,
-        111.96
+        100.09,
+        113.57
       ]
     },
     {
@@ -365,8 +365,8 @@
         25
       ],
       "stelle": [
-        4.37,
-        100.75
+        4.21,
+        103.13
       ]
     },
     {
@@ -383,28 +383,8 @@
         15
       ],
       "stelle": [
-        20.14,
-        31.46
-      ]
-    },
-    {
-      "id": "i9",
-      "typ": "stichwort",
-      "frage": "Quelle température est-ce que la météo annonce pour samedi ? (en degrés)",
-      "art": "zahl",
-      "loesungen": [
-        "-21",
-        "moins 21",
-        "moins vingt et un",
-        "-21 degrés",
-        "− 21"
-      ],
-      "zeilen": [
-        15
-      ],
-      "stelle": [
-        20.14,
-        31.46
+        19.93,
+        31.25
       ]
     },
     {
@@ -422,8 +402,32 @@
         15
       ],
       "stelle": [
-        20.14,
-        31.46
+        19.93,
+        31.25
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "stichwort",
+      "frage": "Quelle température est-ce que la météo annonce pour samedi ? (en degrés)",
+      "art": "zahl",
+      "loesungen": [
+        "-21",
+        "−21",
+        "moins 21",
+        "moins vingt et un",
+        "moins vingt-et-un",
+        "-21 degrés",
+        "-21°",
+        "moins 21 degrés",
+        "− 21"
+      ],
+      "zeilen": [
+        15
+      ],
+      "stelle": [
+        19.93,
+        31.25
       ]
     },
     {
@@ -442,8 +446,8 @@
         21
       ],
       "stelle": [
-        59.66,
-        68.58
+        59.43,
+        69.71
       ]
     },
     {
@@ -460,8 +464,8 @@
         25
       ],
       "stelle": [
-        89.83,
-        100.75
+        91.49,
+        103.13
       ]
     }
   ]

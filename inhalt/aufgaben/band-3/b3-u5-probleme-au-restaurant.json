@@ -8,7 +8,7 @@
   "format": "gemischt",
   "titel": "Problème au restaurant",
   "situation": "Inès, son petit frère Hugo et leur mère passent un week-end à Marseille. Le soir, ils dînent dans un restaurant près du Vieux-Port.",
-  "consigne": "Écoute les deux documents et réponds aux questions.",
+  "consigne": "Écoutez les deux documents et répondez aux questions.",
   "audio": [
     {
       "pfad": "audio/band-3/b3-u5-probleme-au-restaurant-1.mp3",
@@ -28,12 +28,12 @@
     {
       "id": "hugo",
       "name": "Hugo",
-      "stimme": "pocket:cml2114"
+      "stimme": "pocket:cml4937"
     },
     {
       "id": "serveur",
       "name": "Le serveur",
-      "stimme": "pocket:cml4937"
+      "stimme": "pocket:cml2114"
     }
   ],
   "transkript": [
@@ -42,154 +42,154 @@
       "sprecher": "serveur",
       "text": "Bonsoir ! Vous avez choisi ?",
       "von": 0.6,
-      "bis": 3.28
+      "bis": 4.08
     },
     {
       "audio": 0,
       "sprecher": "mere",
       "text": "Oui. Pour commencer, une salade provençale pour moi. Ensuite, je prends le poisson du jour, avec des légumes.",
-      "von": 3.73,
-      "bis": 10.73
+      "von": 4.53,
+      "bis": 11.5
     },
     {
       "audio": 0,
       "sprecher": "serveur",
       "text": "Très bien. Et pour les jeunes ?",
-      "von": 11.18,
-      "bis": 13.86
+      "von": 11.95,
+      "bis": 14.71
     },
     {
       "audio": 0,
       "sprecher": "mere",
       "text": "Ma fille prend les spaghettis aux fruits de mer. Elle est aux toilettes, mais elle m’a dit son choix. Et toi, Hugo ?",
-      "von": 14.31,
-      "bis": 20.7
+      "von": 15.16,
+      "bis": 21.41
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "Moi, je veux une pizza avec du jambon et du fromage. Mais sans olives, s’il vous plaît ! Je déteste les olives.",
-      "von": 21.15,
-      "bis": 28.23
+      "von": 21.86,
+      "bis": 29.42
     },
     {
       "audio": 0,
       "sprecher": "serveur",
       "text": "Pas de problème, sans olives. Et comme boissons ?",
-      "von": 28.68,
-      "bis": 32.72
+      "von": 29.87,
+      "bis": 33.67
     },
     {
       "audio": 0,
       "sprecher": "mere",
       "text": "Une grande bouteille d’eau et un jus d’orange pour mon fils.",
-      "von": 33.17,
-      "bis": 36.46
+      "von": 34.12,
+      "bis": 37.42
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "Et le dessert ? Il y a des glaces ?",
-      "von": 36.91,
-      "bis": 39.67
+      "von": 37.87,
+      "bis": 40.39
     },
     {
       "audio": 0,
       "sprecher": "serveur",
       "text": "Bien sûr : vanille, chocolat, citron… Et notre spécialité, c’est la tarte aux pommes.",
-      "von": 40.12,
-      "bis": 46.4
+      "von": 40.84,
+      "bis": 46.88
     },
     {
       "audio": 0,
       "sprecher": "mere",
       "text": "On verra pour le dessert après, Hugo. Merci, monsieur.",
-      "von": 46.85,
-      "bis": 50.27
+      "von": 47.33,
+      "bis": 50.84
     },
     {
       "audio": 1,
       "sprecher": "hugo",
       "text": "Maman ! Regarde ma pizza ! Il y a des olives partout !",
       "von": 0.6,
-      "bis": 4.64
+      "bis": 5.52
     },
     {
       "audio": 1,
       "sprecher": "mere",
       "text": "Ah oui… Excusez-moi, monsieur ! Mon fils a demandé une pizza sans olives.",
-      "von": 5.09,
-      "bis": 9.82
+      "von": 5.97,
+      "bis": 10.64
     },
     {
       "audio": 1,
       "sprecher": "serveur",
       "text": "Oh, je suis désolé. C’est une erreur de la cuisine. Je vous apporte une autre pizza tout de suite.",
-      "von": 10.27,
-      "bis": 17.43
+      "von": 11.09,
+      "bis": 17.37
     },
     {
       "audio": 1,
       "sprecher": "mere",
       "text": "Merci. Et mon poisson est froid. Vous pouvez me donner un poisson chaud, s’il vous plaît ?",
-      "von": 17.88,
-      "bis": 22.75
+      "von": 17.82,
+      "bis": 22.62
     },
     {
       "audio": 1,
       "sprecher": "serveur",
       "text": "Je suis vraiment désolé, madame. Je vais voir le chef.",
-      "von": 23.2,
-      "bis": 27.08
+      "von": 23.07,
+      "bis": 26.87
     },
     {
       "audio": 1,
       "sprecher": "hugo",
       "text": "Maman, il y a beaucoup de monde ce soir. Le pauvre serveur court partout !",
-      "von": 27.53,
-      "bis": 32.21
+      "von": 27.32,
+      "bis": 32.56
     },
     {
       "audio": 1,
       "sprecher": "serveur",
       "text": "Voilà la nouvelle pizza, sans olives cette fois. Et votre poisson, bien chaud. Pardon pour tout ça : le dessert est gratuit.",
-      "von": 32.66,
-      "bis": 40.54
+      "von": 33.01,
+      "bis": 41.21
     },
     {
       "audio": 1,
       "sprecher": "hugo",
       "text": "Super ! Alors je prends une glace au chocolat !",
-      "von": 40.99,
-      "bis": 44.71
+      "von": 41.66,
+      "bis": 44.9
     },
     {
       "audio": 1,
       "sprecher": "mere",
       "text": "C’est très gentil, merci. … Monsieur, on peut payer, s’il vous plaît ?",
-      "von": 45.16,
-      "bis": 49.28
+      "von": 45.35,
+      "bis": 49.42
     },
     {
       "audio": 1,
       "sprecher": "serveur",
       "text": "Voilà, madame. Ça fait soixante-dix-huit euros.",
-      "von": 49.73,
-      "bis": 53.21
+      "von": 49.87,
+      "bis": 53.27
     },
     {
       "audio": 1,
       "sprecher": "mere",
       "text": "Attendez… Vous avez compté deux salades. Mais on a pris une seule salade.",
-      "von": 53.66,
-      "bis": 58.17
+      "von": 53.72,
+      "bis": 58.25
     },
     {
       "audio": 1,
       "sprecher": "serveur",
       "text": "Vous avez raison. Pardon, ce n’est vraiment pas notre soirée ! Alors, ça fait soixante-six euros.",
-      "von": 58.62,
-      "bis": 64.58
+      "von": 58.7,
+      "bis": 64.42
     }
   ],
   "items": [
@@ -208,15 +208,22 @@
         1
       ],
       "stelle": [
-        3.73,
-        10.73
+        4.53,
+        11.5
       ]
     },
     {
       "id": "i2",
       "typ": "vrai_faux",
       "aussage": "Inès est à table quand sa mère choisit les plats.",
-      "loesung": "faux"
+      "loesung": "faux",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        15.16,
+        21.41
+      ]
     },
     {
       "id": "i3",
@@ -231,14 +238,14 @@
         4
       ],
       "stelle": [
-        21.15,
-        28.23
+        21.86,
+        29.42
       ]
     },
     {
       "id": "i4",
       "typ": "qcm_multi",
-      "frage": "Qu’est-ce que la famille prend à boire ? Coche les bonnes réponses.",
+      "frage": "Qu’est-ce que la famille prend à boire ? Cochez les bonnes réponses.",
       "optionen": [
         "de l’eau",
         "un coca",
@@ -253,8 +260,8 @@
         6
       ],
       "stelle": [
-        33.17,
-        36.46
+        34.12,
+        37.42
       ]
     },
     {
@@ -263,6 +270,13 @@
       "satz": "La spécialité du restaurant, c’est la tarte aux ___.",
       "loesungen": [
         "pommes"
+      ],
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        40.84,
+        46.88
       ]
     },
     {
@@ -279,15 +293,15 @@
         9
       ],
       "stelle": [
-        46.85,
-        50.27
+        47.33,
+        50.84
       ]
     },
     {
       "id": "i7",
       "typ": "qcm_multi",
       "abschnitt": "Document 2 : Ça ne va pas !",
-      "frage": "Quels sont les problèmes ? Coche les bonnes réponses.",
+      "frage": "Quels sont les problèmes ? Cochez les bonnes réponses.",
       "optionen": [
         "Il y a des olives sur la pizza.",
         "Le poisson est froid.",
@@ -307,7 +321,7 @@
       ],
       "stelle": [
         0.6,
-        58.17
+        58.25
       ]
     },
     {
@@ -324,8 +338,8 @@
         12
       ],
       "stelle": [
-        10.27,
-        17.43
+        11.09,
+        17.37
       ]
     },
     {
@@ -337,8 +351,8 @@
         16
       ],
       "stelle": [
-        32.66,
-        40.54
+        33.01,
+        41.21
       ]
     },
     {
@@ -352,11 +366,11 @@
         "une glace chocolat"
       ],
       "zeilen": [
-        16
+        17
       ],
       "stelle": [
-        32.66,
-        40.54
+        41.66,
+        44.9
       ]
     },
     {
@@ -373,8 +387,8 @@
         20
       ],
       "stelle": [
-        53.66,
-        58.17
+        53.72,
+        58.25
       ]
     },
     {
@@ -393,8 +407,8 @@
         21
       ],
       "stelle": [
-        58.62,
-        64.58
+        58.7,
+        64.42
       ]
     }
   ]

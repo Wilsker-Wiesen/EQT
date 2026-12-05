@@ -8,7 +8,7 @@
   "format": "gemischt",
   "titel": "Randonnée sur le volcan",
   "situation": "Lucie et Romain veulent monter sur la montagne Pelée. D’abord, ils écoutent un podcast. Puis ils font la randonnée.",
-  "consigne": "Écoute les deux documents et réponds aux questions.",
+  "consigne": "Écoutez les deux documents et répondez aux questions.",
   "audio": [
     {
       "pfad": "audio/band-3/b3-u4-randonnee-sur-le-volcan-1.mp3",
@@ -28,7 +28,7 @@
     {
       "id": "romain",
       "name": "Romain",
-      "stimme": "pocket:cml2114"
+      "stimme": "pocket:cml4937"
     },
     {
       "id": "anim",
@@ -38,7 +38,7 @@
     {
       "id": "guide",
       "name": "Le guide",
-      "stimme": "pocket:cml2114"
+      "stimme": "pocket:cml4937"
     }
   ],
   "transkript": [
@@ -47,153 +47,153 @@
       "sprecher": "anim",
       "text": "Bonjour et bienvenue dans « Martinique nature » ! Aujourd’hui, nous parlons de la randonnée la plus célèbre de l’île : la montagne Pelée. Avec moi, il y a Patrick, guide de montagne depuis vingt ans. Patrick, la montagne Pelée, c’est quoi ?",
       "von": 0.6,
-      "bis": 14.07
+      "bis": 14.0
     },
     {
       "audio": 0,
       "sprecher": "guide",
-      "text": "C’est un volcan, dans le nord de l’île. Il fait mille trois cent quatre-vingt-dix-sept mètres. C’est le point le plus haut de la Martinique. Et il est toujours en activité : en 1902, il y a eu une grande catastrophe, et la ville de Saint-Pierre n’existait plus après.",
-      "von": 14.52,
-      "bis": 28.56
+      "text": "C’est un volcan, dans le nord de l’île. Il fait presque mille quatre cents mètres. C’est le point le plus haut de la Martinique. Et il est toujours en activité : en mille neuf cent deux, il y a eu une grande catastrophe, et la ville de Saint-Pierre n’existait plus après.",
+      "von": 14.45,
+      "bis": 29.37
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Combien de temps est-ce qu’il faut pour monter ?",
-      "von": 29.01,
-      "bis": 30.92
+      "von": 29.82,
+      "bis": 31.72
     },
     {
       "audio": 0,
       "sprecher": "guide",
       "text": "Environ deux heures pour monter, et une heure et demie pour descendre. C’est une randonnée assez difficile. Elle n’est pas pour les enfants de moins de dix ans.",
-      "von": 31.37,
-      "bis": 40.37
+      "von": 32.17,
+      "bis": 41.33
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Quand est-ce qu’il faut partir ?",
-      "von": 40.82,
-      "bis": 42.32
+      "von": 41.78,
+      "bis": 43.3
     },
     {
       "audio": 0,
       "sprecher": "guide",
       "text": "Très tôt le matin, à six heures ou sept heures. Après, il fait trop chaud. Et souvent, à midi, les nuages arrivent, et on ne voit plus rien.",
-      "von": 42.77,
-      "bis": 51.21
+      "von": 43.75,
+      "bis": 52.51
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Qu’est-ce qu’il faut prendre dans son sac ?",
-      "von": 51.66,
-      "bis": 53.55
+      "von": 52.96,
+      "bis": 54.83
     },
     {
       "audio": 0,
       "sprecher": "guide",
       "text": "Beaucoup d’eau : au moins un litre et demi par personne. Une casquette pour le soleil. Et une veste, parce qu’en haut, il fait souvent froid et il pleut. Et surtout de bonnes chaussures ! Le chemin est très glissant quand il pleut.",
-      "von": 54.0,
-      "bis": 67.08
+      "von": 55.28,
+      "bis": 69.72
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Et pour finir ?",
-      "von": 67.53,
-      "bis": 68.73
+      "von": 70.17,
+      "bis": 71.36
     },
     {
       "audio": 0,
       "sprecher": "guide",
       "text": "Ne quittez jamais le chemin. Et regardez la météo avant de partir. S’il y a un danger, on ne monte pas !",
-      "von": 69.18,
-      "bis": 75.94
+      "von": 71.81,
+      "bis": 79.21
     },
     {
       "audio": 1,
       "sprecher": "romain",
       "text": "Lucie, attends ! Je n’en peux plus… On marche depuis combien de temps ?",
       "von": 0.6,
-      "bis": 6.32
+      "bis": 6.48
     },
     {
       "audio": 1,
       "sprecher": "lucie",
       "text": "Depuis une heure seulement ! Allez, courage, Romain ! On est presque à la moitié.",
-      "von": 6.77,
-      "bis": 11.62
+      "von": 6.93,
+      "bis": 11.79
     },
     {
       "audio": 1,
       "sprecher": "romain",
       "text": "Seulement la moitié ? J’ai déjà bu presque toute mon eau !",
-      "von": 12.07,
-      "bis": 16.35
+      "von": 12.24,
+      "bis": 16.44
     },
     {
       "audio": 1,
       "sprecher": "lucie",
       "text": "Je t’ai dit de prendre deux bouteilles ! Tiens, je te donne un peu de mon eau.",
-      "von": 16.8,
-      "bis": 20.77
+      "von": 16.89,
+      "bis": 20.99
     },
     {
       "audio": 1,
       "sprecher": "romain",
       "text": "Merci. Oh, regarde, là, dans l’arbre ! Un petit oiseau vert. Il est très rapide !",
-      "von": 21.22,
-      "bis": 27.58
+      "von": 21.44,
+      "bis": 27.88
     },
     {
       "audio": 1,
       "sprecher": "lucie",
       "text": "C’est un colibri ! Il y en a beaucoup ici. Tu as de la chance, ils sont difficiles à photographier.",
-      "von": 28.03,
-      "bis": 33.78
+      "von": 28.33,
+      "bis": 34.21
     },
     {
       "audio": 1,
       "sprecher": "romain",
       "text": "Trop tard, il est parti… Et le temps change. Il commence à faire froid.",
-      "von": 34.23,
-      "bis": 39.95
+      "von": 34.66,
+      "bis": 40.38
     },
     {
       "audio": 1,
       "sprecher": "lucie",
       "text": "Normal, on monte. Mets ta veste. Tu vois ? Le guide du podcast avait raison !",
-      "von": 40.4,
-      "bis": 46.3
+      "von": 40.83,
+      "bis": 46.6
     },
     {
       "audio": 1,
       "sprecher": "romain",
       "text": "Lucie… Ce sont des nuages, là-haut ? On ne verra rien !",
-      "von": 46.75,
-      "bis": 51.99
+      "von": 47.05,
+      "bis": 51.65
     },
     {
       "audio": 1,
       "sprecher": "lucie",
       "text": "Peut-être que les nuages vont partir avec le vent. On monte encore trente minutes, et on regarde. Si le temps est trop mauvais, on rentre.",
-      "von": 52.44,
-      "bis": 59.75
+      "von": 52.1,
+      "bis": 59.56
     },
     {
       "audio": 1,
       "sprecher": "romain",
       "text": "D’accord. Mais à la maison, je mange tout le colombo de mamie !",
-      "von": 60.2,
-      "bis": 64.72
+      "von": 60.01,
+      "bis": 64.61
     },
     {
       "audio": 1,
       "sprecher": "lucie",
       "text": "Ha ! Si tu arrives en haut, je te donne ma part !",
-      "von": 65.17,
+      "von": 65.06,
       "bis": 68.34
     }
   ],
@@ -220,8 +220,8 @@
         1
       ],
       "stelle": [
-        14.52,
-        28.56
+        14.45,
+        29.37
       ]
     },
     {
@@ -233,8 +233,8 @@
         1
       ],
       "stelle": [
-        14.52,
-        28.56
+        14.45,
+        29.37
       ]
     },
     {
@@ -243,14 +243,16 @@
       "frage": "En quelle année est-ce qu’il y a eu la grande catastrophe de Saint-Pierre ?",
       "art": "zahl",
       "loesungen": [
-        "1902"
+        "1902",
+        "mille neuf cent deux",
+        "en 1902"
       ],
       "zeilen": [
         1
       ],
       "stelle": [
-        14.52,
-        28.56
+        14.45,
+        29.37
       ]
     },
     {
@@ -267,8 +269,8 @@
         3
       ],
       "stelle": [
-        31.37,
-        40.37
+        32.17,
+        41.33
       ]
     },
     {
@@ -285,14 +287,14 @@
         5
       ],
       "stelle": [
-        42.77,
-        51.21
+        43.75,
+        52.51
       ]
     },
     {
       "id": "i6",
       "typ": "qcm_multi",
-      "frage": "Qu’est-ce qu’il faut prendre ? Coche les bonnes images.",
+      "frage": "Qu’est-ce qu’il faut prendre ? Cochez les bonnes réponses.",
       "optionen": [
         "une casquette",
         "un maillot de bain",
@@ -316,8 +318,8 @@
         7
       ],
       "stelle": [
-        54.0,
-        67.08
+        55.28,
+        69.72
       ]
     },
     {
@@ -331,8 +333,8 @@
         9
       ],
       "stelle": [
-        69.18,
-        75.94
+        71.81,
+        79.21
       ]
     },
     {
@@ -351,8 +353,8 @@
         11
       ],
       "stelle": [
-        6.77,
-        11.62
+        6.93,
+        11.79
       ]
     },
     {
@@ -369,8 +371,8 @@
         12
       ],
       "stelle": [
-        12.07,
-        16.35
+        12.24,
+        16.44
       ]
     },
     {
@@ -394,21 +396,21 @@
         14
       ],
       "stelle": [
-        21.22,
-        27.58
+        21.44,
+        27.88
       ]
     },
     {
       "id": "i11",
       "typ": "vrai_faux",
-      "aussage": "Romain a pu faire une photo de l’animal.",
+      "aussage": "Romain a pu prendre une photo de l’animal.",
       "loesung": "faux",
       "zeilen": [
-        14
+        16
       ],
       "stelle": [
-        21.22,
-        27.58
+        34.66,
+        40.38
       ]
     },
     {
@@ -425,8 +427,8 @@
         19
       ],
       "stelle": [
-        52.44,
-        59.75
+        52.1,
+        59.56
       ]
     }
   ]

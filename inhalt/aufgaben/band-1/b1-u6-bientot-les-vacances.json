@@ -52,168 +52,175 @@
       "sprecher": "sarah",
       "text": "Bonjour ! Ici la radio du collège. Les vacances commencent dans une semaine ! Ma question : qu’est-ce que vous allez faire en vacances ?",
       "von": 0.6,
-      "bis": 8.38
+      "bis": 8.25
     },
     {
       "audio": 0,
       "sprecher": "sarah",
       "text": "Malik, tu commences ?",
-      "von": 8.68,
-      "bis": 10.37
+      "von": 8.55,
+      "bis": 10.27
     },
     {
       "audio": 0,
       "sprecher": "malik",
       "text": "Moi, je vais aller chez ma grand-mère, en Bretagne. Elle habite près de la mer. On va faire du bateau et manger des crêpes ! Là-bas, il ne fait pas très chaud, mais j’adore la Bretagne.",
-      "von": 10.82,
-      "bis": 21.18
+      "von": 10.72,
+      "bis": 21.08
     },
     {
       "audio": 0,
       "sprecher": "sarah",
       "text": "Et tu vas rester combien de temps chez ta grand-mère ?",
-      "von": 21.63,
-      "bis": 24.04
+      "von": 21.53,
+      "bis": 23.97
     },
     {
       "audio": 0,
       "sprecher": "malik",
-      "text": "Trois semaines ! Mes parents arrivent en août. Et ma cousine est là aussi. Elle a treize ans, comme moi. On va faire du vélo ensemble.",
-      "von": 24.49,
-      "bis": 33.81
+      "text": "Trois semaines ! Mes parents arrivent en août. Et ma cousine est là aussi. Elle a treize ans, comme moi. Elle est super sympa.",
+      "von": 24.42,
+      "bis": 33.74
     },
     {
       "audio": 0,
       "sprecher": "sarah",
       "text": "Super ! Et toi, Hugo ?",
-      "von": 34.26,
-      "bis": 36.57
+      "von": 34.19,
+      "bis": 36.53
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "Moi, je reste à Paris. Mes parents travaillent en juillet. Mais je vais faire un stage de foot au parc. C’est tous les jours, de neuf heures à quatre heures.",
-      "von": 37.02,
-      "bis": 46.5
+      "von": 36.98,
+      "bis": 46.46
     },
     {
       "audio": 0,
       "sprecher": "sarah",
       "text": "Et en août ?",
-      "von": 46.95,
-      "bis": 47.93
+      "von": 46.91,
+      "bis": 47.89
     },
     {
       "audio": 0,
       "sprecher": "hugo",
-      "text": "En août, on va dans la montagne, chez mes grands-parents. On va faire des promenades. Bof… Moi, je vais regarder beaucoup de séries !",
-      "von": 48.38,
-      "bis": 56.42
+      "text": "En août, on va à la montagne, chez mes grands-parents. On va faire des promenades. Bof… Moi, je vais regarder beaucoup de séries !",
+      "von": 48.34,
+      "bis": 56.38
     },
     {
       "audio": 0,
       "sprecher": "sarah",
-      "text": "Et moi ? Je vais visiter Berlin avec mon père. Il travaille là-bas pour deux semaines. Et je vais parler allemand ! Bonnes vacances à tous !",
-      "von": 56.87,
-      "bis": 65.29
+      "text": "Et moi ? Je vais visiter Berlin avec mon père. Il travaille là-bas en juillet. Et je vais parler allemand ! Bonnes vacances à tous !",
+      "von": 56.83,
+      "bis": 64.75
     },
     {
       "audio": 1,
       "sprecher": "vendeuse",
       "text": "Bonjour, monsieur ! Vous désirez ?",
       "von": 0.6,
-      "bis": 3.04
+      "bis": 3.14
     },
     {
       "audio": 1,
       "sprecher": "paul",
-      "text": "Bonjour, madame. Je voudrais de la socca, s’il vous plaît. Pour trois.",
-      "von": 3.49,
-      "bis": 8.57
-    },
-    {
-      "audio": 1,
-      "sprecher": "paul",
-      "text": "La socca, c’est quoi ?",
-      "von": 8.87,
-      "bis": 10.83
+      "text": "Bonjour, madame. Ça, c’est quoi ?",
+      "von": 3.59,
+      "bis": 5.95
     },
     {
       "audio": 1,
       "sprecher": "vendeuse",
-      "text": "C’est comme une crêpe. On mange la socca chaude, sur la plage ou dans la rue. Voilà ! Attention, elle est très chaude ! Et avec ça ?",
-      "von": 11.28,
-      "bis": 19.21
+      "text": "C’est de la socca. C’est comme une crêpe. On mange la socca chaude, sur la plage ou dans la rue.",
+      "von": 6.4,
+      "bis": 11.65
+    },
+    {
+      "audio": 1,
+      "sprecher": "paul",
+      "text": "Alors, de la socca pour trois, s’il vous plaît.",
+      "von": 12.1,
+      "bis": 15.1
+    },
+    {
+      "audio": 1,
+      "sprecher": "vendeuse",
+      "text": "Voilà ! Attention, elle est très chaude ! Et avec ça ?",
+      "von": 15.55,
+      "bis": 19.53
     },
     {
       "audio": 1,
       "sprecher": "paul",
       "text": "Deux eaux minérales et un gâteau, s’il vous plaît.",
-      "von": 19.66,
-      "bis": 22.74
+      "von": 19.98,
+      "bis": 23.06
     },
     {
       "audio": 1,
       "sprecher": "vendeuse",
       "text": "Le gâteau au chocolat ou le gâteau aux fruits ?",
-      "von": 23.19,
-      "bis": 25.44
+      "von": 23.51,
+      "bis": 25.75
     },
     {
       "audio": 1,
       "sprecher": "paul",
       "text": "Au chocolat. Ma sœur adore le chocolat.",
-      "von": 25.89,
-      "bis": 29.69
+      "von": 26.2,
+      "bis": 30.0
     },
     {
       "audio": 1,
       "sprecher": "vendeuse",
       "text": "Ça fait onze euros.",
-      "von": 30.14,
-      "bis": 31.63
+      "von": 30.45,
+      "bis": 31.87
     },
     {
       "audio": 1,
       "sprecher": "paul",
       "text": "Voilà vingt euros.",
-      "von": 32.08,
-      "bis": 34.04
+      "von": 32.32,
+      "bis": 34.28
     },
     {
       "audio": 1,
       "sprecher": "vendeuse",
       "text": "Merci. Et voilà neuf euros. Vous êtes en vacances ?",
-      "von": 34.49,
-      "bis": 38.21
+      "von": 34.73,
+      "bis": 38.46
     },
     {
       "audio": 1,
       "sprecher": "paul",
       "text": "Oui, avec ma famille. Nous sommes à Nice pour une semaine. Il fait quel temps demain ? On a envie d’aller à la plage.",
-      "von": 38.66,
-      "bis": 46.46
+      "von": 38.91,
+      "bis": 46.71
     },
     {
       "audio": 1,
       "sprecher": "vendeuse",
       "text": "Demain ? Il fait beau, comme aujourd’hui ! Mais dimanche, il pleut.",
-      "von": 46.91,
-      "bis": 51.3
+      "von": 47.16,
+      "bis": 51.56
     },
     {
       "audio": 1,
       "sprecher": "paul",
       "text": "Merci ! Et la plage, c’est loin ?",
-      "von": 51.75,
-      "bis": 54.91
+      "von": 52.01,
+      "bis": 55.17
     },
     {
       "audio": 1,
       "sprecher": "vendeuse",
       "text": "Non, à pied, c’est cinq minutes. Allez tout droit et traversez la promenade des Anglais. Bonnes vacances !",
-      "von": 55.36,
-      "bis": 61.82
+      "von": 55.62,
+      "bis": 62.27
     }
   ],
   "items": [
@@ -221,7 +228,7 @@
       "id": "i1",
       "typ": "qcm",
       "abschnitt": "Document 1 : Le sondage",
-      "frage": "Les vacances commencent…",
+      "frage": "Les vacances commencent …",
       "optionen": [
         "demain.",
         "dans une semaine.",
@@ -233,7 +240,7 @@
       ],
       "stelle": [
         0.6,
-        8.38
+        8.25
       ]
     },
     {
@@ -260,8 +267,8 @@
         2
       ],
       "stelle": [
-        10.82,
-        21.18
+        10.72,
+        21.08
       ]
     },
     {
@@ -277,8 +284,8 @@
         4
       ],
       "stelle": [
-        24.49,
-        33.81
+        24.42,
+        33.74
       ]
     },
     {
@@ -290,14 +297,14 @@
         6
       ],
       "stelle": [
-        37.02,
-        46.5
+        36.98,
+        46.46
       ]
     },
     {
       "id": "i4",
       "typ": "qcm",
-      "frage": "Hugo va faire un stage de…",
+      "frage": "Hugo va faire un stage de …",
       "optionen": [
         "tennis.",
         "judo.",
@@ -308,14 +315,14 @@
         6
       ],
       "stelle": [
-        37.02,
-        46.5
+        36.98,
+        46.46
       ]
     },
     {
       "id": "i5",
       "typ": "qcm",
-      "frage": "En août, Hugo va…",
+      "frage": "En août, Hugo va …",
       "optionen": [
         "à la montagne.",
         "à la mer.",
@@ -326,14 +333,14 @@
         8
       ],
       "stelle": [
-        48.38,
-        56.42
+        48.34,
+        56.38
       ]
     },
     {
       "id": "i6",
       "typ": "stichwort",
-      "frage": "Sarah va visiter…",
+      "frage": "Sarah va visiter …",
       "art": "name",
       "loesungen": [
         "Berlin"
@@ -342,15 +349,33 @@
         9
       ],
       "stelle": [
-        56.87,
-        65.29
+        56.83,
+        64.75
       ]
+    },
+    {
+      "id": "i10",
+      "typ": "qcm",
+      "frage": "La socca, c’est comme …",
+      "optionen": [
+        "une pizza.",
+        "une crêpe.",
+        "une gaufre."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        12
+      ],
+      "stelle": [
+        6.4,
+        11.65
+      ],
+      "abschnitt": "Document 2 : Au marché"
     },
     {
       "id": "i7",
       "typ": "qcm_multi",
-      "abschnitt": "Document 2 : Au marché",
-      "frage": "Paul achète… Cochez les trois bonnes réponses.",
+      "frage": "Paul achète … Cochez les trois bonnes réponses.",
       "optionen": [
         "de la socca",
         "des chips",
@@ -363,12 +388,12 @@
         3
       ],
       "zeilen": [
-        11,
-        14
+        13,
+        15
       ],
       "stelle": [
-        3.49,
-        22.74
+        12.1,
+        23.06
       ]
     },
     {
@@ -387,11 +412,11 @@
         "onze euros"
       ],
       "zeilen": [
-        17
+        18
       ],
       "stelle": [
-        30.14,
-        31.63
+        30.45,
+        31.87
       ]
     },
     {
@@ -400,29 +425,11 @@
       "aussage": "Demain, il pleut.",
       "loesung": "faux",
       "zeilen": [
-        21
+        22
       ],
       "stelle": [
-        46.91,
-        51.3
-      ]
-    },
-    {
-      "id": "i10",
-      "typ": "qcm",
-      "frage": "La socca, c’est comme…",
-      "optionen": [
-        "une pizza.",
-        "une crêpe.",
-        "une gaufre."
-      ],
-      "loesung": 1,
-      "zeilen": [
-        13
-      ],
-      "stelle": [
-        11.28,
-        19.21
+        47.16,
+        51.56
       ]
     }
   ]

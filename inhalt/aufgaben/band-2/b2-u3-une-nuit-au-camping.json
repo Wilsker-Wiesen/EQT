@@ -28,12 +28,12 @@
     {
       "id": "hugo",
       "name": "Hugo",
-      "stimme": "pocket:cml2114"
+      "stimme": "pocket:cml4937"
     },
     {
       "id": "gardien",
       "name": "Le gardien",
-      "stimme": "pocket:cml4937"
+      "stimme": "pocket:cml2114"
     }
   ],
   "worthilfen": [
@@ -71,154 +71,154 @@
       "sprecher": "camille",
       "text": "Oui, c’est ça. Nos parents arrivent dans une heure. Ils sont encore à Grenoble.",
       "von": 6.13,
-      "bis": 10.75
+      "bis": 10.82
     },
     {
       "audio": 0,
       "sprecher": "gardien",
       "text": "Pas de problème. Votre place, c’est le numéro vingt-trois, là-bas, à côté du grand arbre.",
-      "von": 11.2,
-      "bis": 17.56
+      "von": 11.27,
+      "bis": 17.23
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "Et le soir, on peut faire un barbecue ?",
-      "von": 18.01,
-      "bis": 20.69
+      "von": 17.68,
+      "bis": 20.44
     },
     {
       "audio": 0,
       "sprecher": "gardien",
       "text": "Non, désolé, ce n’est pas autorisé. C’est trop dangereux, à cause des arbres.",
-      "von": 21.14,
-      "bis": 26.7
+      "von": 20.89,
+      "bis": 25.65
     },
     {
       "audio": 0,
       "sprecher": "camille",
       "text": "Et le week-end, il y a des activités ?",
-      "von": 27.15,
-      "bis": 29.79
+      "von": 26.1,
+      "bis": 28.7
     },
     {
       "audio": 0,
       "sprecher": "gardien",
       "text": "Oui ! Samedi soir, il y a un concert à vingt et une heures, sur la place du camping. Et dimanche matin, il y a une grande promenade dans la montagne, avec un guide. Le départ est à huit heures.",
-      "von": 30.24,
-      "bis": 42.68
+      "von": 29.15,
+      "bis": 40.47
     },
     {
       "audio": 0,
       "sprecher": "gardien",
       "text": "Ah, et une chose importante : la nuit, les choses à manger restent dans la voiture, pas devant la tente. Il y a des animaux ici !",
-      "von": 42.98,
-      "bis": 51.74
+      "von": 40.77,
+      "bis": 47.45
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "Des animaux ? Des ours ?",
-      "von": 52.19,
-      "bis": 54.71
+      "von": 47.9,
+      "bis": 50.42
     },
     {
       "audio": 0,
       "sprecher": "gardien",
       "text": "Non, non, il n’y a pas d’ours dans le Vercors ! Mais il y a des renards, et ils sont très curieux.",
-      "von": 55.16,
-      "bis": 60.8
+      "von": 50.87,
+      "bis": 56.27
     },
     {
       "audio": 1,
       "sprecher": "camille",
       "text": "Hugo ! Hugo, tu dors ? Tu as entendu ?",
       "von": 0.6,
-      "bis": 3.56
+      "bis": 3.58
     },
     {
       "audio": 1,
       "sprecher": "hugo",
       "text": "Hein ? Il est tard ?",
-      "von": 4.01,
-      "bis": 6.53
+      "von": 4.03,
+      "bis": 6.47
     },
     {
       "audio": 1,
       "sprecher": "camille",
       "text": "Il est deux heures du matin. Écoute… Il y a un bruit devant la tente.",
-      "von": 6.98,
-      "bis": 10.56
+      "von": 6.92,
+      "bis": 10.5
     },
     {
       "audio": 1,
       "sprecher": "hugo",
       "text": "C’est papa, il parle toujours quand il dort.",
-      "von": 11.01,
-      "bis": 14.01
+      "von": 10.95,
+      "bis": 13.79
     },
     {
       "audio": 1,
       "sprecher": "camille",
       "text": "Mais non, papa et maman dorment dans l’autre tente ! Le bruit est à côté de notre sac.",
-      "von": 14.46,
-      "bis": 19.77
+      "von": 14.24,
+      "bis": 19.81
     },
     {
       "audio": 1,
       "sprecher": "hugo",
       "text": "Un fantôme, peut-être ? Allume la lampe !",
-      "von": 20.22,
-      "bis": 23.86
+      "von": 20.26,
+      "bis": 23.66
     },
     {
       "audio": 1,
       "sprecher": "camille",
       "text": "Je n’ai pas la lampe. Elle est dans la voiture…",
-      "von": 24.31,
-      "bis": 27.04
+      "von": 24.11,
+      "bis": 26.78
     },
     {
       "audio": 1,
       "sprecher": "hugo",
       "text": "Bon, je vais regarder… Camille ! Notre sac est ouvert ! Le pain et les biscuits ne sont plus là !",
-      "von": 27.49,
-      "bis": 35.05
+      "von": 27.23,
+      "bis": 34.07
     },
     {
       "audio": 1,
       "sprecher": "gardien",
       "text": "Bonjour les jeunes ! Alors, vous avez bien dormi ?",
-      "von": 35.5,
-      "bis": 38.5
+      "von": 34.52,
+      "bis": 38.32
     },
     {
       "audio": 1,
       "sprecher": "camille",
       "text": "Pas vraiment ! La nuit, quelqu’un a pris notre pain et nos biscuits !",
-      "von": 38.95,
-      "bis": 42.64
+      "von": 38.77,
+      "bis": 42.43
     },
     {
       "audio": 1,
       "sprecher": "gardien",
       "text": "Ah, je sais qui c’est. Regardez là-bas, sous l’arbre : un renard ! Il vient ici toutes les nuits. Et votre sac, il est resté devant la tente, non ?",
-      "von": 43.09,
-      "bis": 52.89
+      "von": 42.88,
+      "bis": 52.6
     },
     {
       "audio": 1,
       "sprecher": "hugo",
       "text": "Euh… oui. C’est notre faute.",
-      "von": 53.34,
-      "bis": 56.02
+      "von": 53.05,
+      "bis": 55.49
     },
     {
       "audio": 1,
       "sprecher": "gardien",
       "text": "Pas de problème. Mais le soir, tout dans la voiture !",
-      "von": 56.47,
-      "bis": 60.11
+      "von": 55.94,
+      "bis": 60.38
     }
   ],
   "items": [
@@ -226,7 +226,7 @@
       "id": "i1",
       "typ": "qcm",
       "abschnitt": "Document 1 : On arrive au camping",
-      "frage": "Les parents de Camille et Hugo sont…",
+      "frage": "Les parents de Camille et Hugo sont …",
       "optionen": [
         "à Grenoble.",
         "à la gare.",
@@ -238,13 +238,13 @@
       ],
       "stelle": [
         6.13,
-        10.75
+        10.82
       ]
     },
     {
       "id": "i2",
       "typ": "stichwort",
-      "frage": "Leur place au camping a le numéro…",
+      "frage": "Leur place au camping a le numéro …",
       "art": "zahl",
       "loesungen": [
         "23",
@@ -254,8 +254,21 @@
         2
       ],
       "stelle": [
-        11.2,
-        17.56
+        11.27,
+        17.23
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "vrai_faux",
+      "aussage": "Au camping, on peut faire un barbecue le soir.",
+      "loesung": "faux",
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        20.89,
+        25.65
       ]
     },
     {
@@ -275,21 +288,8 @@
         6
       ],
       "stelle": [
-        30.24,
-        42.68
-      ]
-    },
-    {
-      "id": "i4",
-      "typ": "vrai_faux",
-      "aussage": "Au camping, on peut faire un barbecue le soir.",
-      "loesung": "faux",
-      "zeilen": [
-        4
-      ],
-      "stelle": [
-        21.14,
-        26.7
+        29.15,
+        40.47
       ]
     },
     {
@@ -310,8 +310,8 @@
         6
       ],
       "stelle": [
-        30.24,
-        42.68
+        29.15,
+        40.47
       ]
     },
     {
@@ -329,14 +329,14 @@
         6
       ],
       "stelle": [
-        30.24,
-        42.68
+        29.15,
+        40.47
       ]
     },
     {
       "id": "i7",
       "typ": "qcm",
-      "frage": "Dans le Vercors, il y a des…",
+      "frage": "Pour le gardien, les animaux très curieux, ici, ce sont les …",
       "optionen": [
         "ours.",
         "renards.",
@@ -352,8 +352,8 @@
         9
       ],
       "stelle": [
-        55.16,
-        60.8
+        50.87,
+        56.27
       ]
     },
     {
@@ -373,8 +373,8 @@
         12
       ],
       "stelle": [
-        6.98,
-        10.56
+        6.92,
+        10.5
       ]
     },
     {
@@ -386,14 +386,14 @@
         16
       ],
       "stelle": [
-        24.31,
-        27.04
+        24.11,
+        26.78
       ]
     },
     {
       "id": "i10",
       "typ": "qcm",
-      "frage": "Dans le sac, il n’y a plus…",
+      "frage": "Dans le sac, il n’y a plus …",
       "optionen": [
         "le pain et les biscuits.",
         "les clés de la voiture.",
@@ -404,8 +404,8 @@
         17
       ],
       "stelle": [
-        27.49,
-        35.05
+        27.23,
+        34.07
       ]
     },
     {
@@ -422,8 +422,8 @@
         20
       ],
       "stelle": [
-        43.09,
-        52.89
+        42.88,
+        52.6
       ]
     },
     {
@@ -435,8 +435,8 @@
         22
       ],
       "stelle": [
-        56.47,
-        60.11
+        55.94,
+        60.38
       ]
     }
   ]

@@ -23,7 +23,7 @@
     {
       "id": "sami",
       "name": "Sami",
-      "stimme": "pocket:cml2114"
+      "stimme": "pocket:cml4937"
     },
     {
       "id": "julie",
@@ -33,7 +33,7 @@
     {
       "id": "adam",
       "name": "Adam",
-      "stimme": "pocket:cml4937"
+      "stimme": "pocket:cml2114"
     }
   ],
   "consigne_de": "Hört die beiden Dokumente. Kreuzt die richtige Antwort an oder ergänzt die Sätze.",
@@ -43,140 +43,140 @@
       "sprecher": "julie",
       "text": "Oh, c’est cool, ici ! Il y a un ordinateur, une télé… et une guitare !",
       "von": 0.6,
-      "bis": 4.84
+      "bis": 4.94
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "Oui, et voilà Caramel, le lapin.",
-      "von": 5.29,
-      "bis": 8.69
+      "von": 5.39,
+      "bis": 8.63
     },
     {
       "audio": 0,
       "sprecher": "julie",
       "text": "Il est super ! Et là, avec le casque, tu écoutes quoi ?",
-      "von": 9.14,
-      "bis": 13.04
+      "von": 9.08,
+      "bis": 12.96
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "Le rap ! J’adore le rap ! Et toi, tu aimes le rap ?",
-      "von": 13.49,
-      "bis": 18.33
+      "von": 13.41,
+      "bis": 18.01
     },
     {
       "audio": 0,
       "sprecher": "julie",
       "text": "Le rap ? Euh… Moi, j’écoute la musique classique. Et la pop, aussi.",
-      "von": 18.78,
-      "bis": 23.42
+      "von": 18.46,
+      "bis": 22.94
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "La musique classique ? Ah bon ? Alors… on joue ensemble ? Un jeu vidéo ?",
-      "von": 23.87,
-      "bis": 29.75
+      "von": 23.39,
+      "bis": 28.71
     },
     {
       "audio": 0,
       "sprecher": "julie",
       "text": "Les jeux vidéo ? Je déteste ça ! Moi, j’aime les livres et les BD.",
-      "von": 30.2,
-      "bis": 35.42
+      "von": 29.16,
+      "bis": 34.34
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "D’accord, d’accord… Alors, on regarde la télé ?",
-      "von": 35.87,
-      "bis": 39.91
+      "von": 34.79,
+      "bis": 39.07
     },
     {
       "audio": 0,
       "sprecher": "julie",
       "text": "La télé ? Pourquoi pas… Mais regarde, Caramel cherche quelque chose !",
-      "von": 40.36,
-      "bis": 44.52
+      "von": 39.52,
+      "bis": 43.69
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "Ah, Caramel ! Il cherche, il cherche… là, dans le sac !",
-      "von": 44.97,
-      "bis": 49.97
+      "von": 44.14,
+      "bis": 50.02
     },
     {
       "audio": 1,
       "sprecher": "adam",
       "text": "Coucou, Sami ! C’est Adam.",
       "von": 0.6,
-      "bis": 3.2
+      "bis": 3.52
     },
     {
       "audio": 1,
       "sprecher": "sami",
       "text": "Salut, Adam ! Ça va ?",
-      "von": 3.65,
-      "bis": 6.01
+      "von": 3.97,
+      "bis": 6.25
     },
     {
       "audio": 1,
       "sprecher": "adam",
-      "text": "Oui, ça va. Écoute : il y a un match de foot dans le parc, avec les copains. Tu arrives ?",
-      "von": 6.46,
-      "bis": 13.38
+      "text": "Oui, ça va. Alors, il y a un match de foot dans le parc, avec les copains. Tu arrives ?",
+      "von": 6.7,
+      "bis": 12.1
     },
     {
       "audio": 1,
       "sprecher": "sami",
       "text": "Euh… Je suis avec Julie. Julie, tu aimes le foot ?",
-      "von": 13.83,
-      "bis": 19.07
+      "von": 12.55,
+      "bis": 17.31
     },
     {
       "audio": 1,
       "sprecher": "julie",
       "text": "Le foot ? Oui, j’adore le foot ! Allez, on arrive !",
-      "von": 19.52,
-      "bis": 23.65
+      "von": 17.76,
+      "bis": 21.88
     },
     {
       "audio": 1,
       "sprecher": "adam",
       "text": "Super ! Et Sami, le ballon, s’il te plaît ! Il est dans la chambre.",
-      "von": 24.1,
-      "bis": 29.5
+      "von": 22.33,
+      "bis": 27.81
     },
     {
       "audio": 1,
       "sprecher": "sami",
       "text": "Le ballon… Il est où ? Ah, voilà ! D’accord, Adam !",
-      "von": 29.95,
-      "bis": 34.71
+      "von": 28.26,
+      "bis": 32.94
     },
     {
       "audio": 1,
       "sprecher": "sami",
-      "text": "Euh… Julie, on arrive comment ? En vélo ?",
-      "von": 35.01,
-      "bis": 39.21
+      "text": "Euh… Julie, on arrive comment ? À vélo ?",
+      "von": 33.24,
+      "bis": 37.68
     },
     {
       "audio": 1,
       "sprecher": "julie",
       "text": "Non ! Regarde, il y a les rollers, là ! Allez, on arrive en roller !",
-      "von": 39.66,
-      "bis": 44.86
+      "von": 38.13,
+      "bis": 43.26
     },
     {
       "audio": 1,
       "sprecher": "adam",
       "text": "Cool ! Alors, à plus ! Et Sami… le ballon !",
-      "von": 45.31,
-      "bis": 49.67
+      "von": 43.71,
+      "bis": 48.79
     }
   ],
   "items": [
@@ -207,7 +207,7 @@
       ],
       "stelle": [
         0.6,
-        4.84
+        4.94
       ]
     },
     {
@@ -229,8 +229,8 @@
         1
       ],
       "stelle": [
-        5.29,
-        8.69
+        5.39,
+        8.63
       ]
     },
     {
@@ -244,8 +244,8 @@
         2
       ],
       "stelle": [
-        9.14,
-        13.04
+        9.08,
+        12.96
       ]
     },
     {
@@ -262,8 +262,8 @@
         3
       ],
       "stelle": [
-        13.49,
-        18.33
+        13.41,
+        18.01
       ]
     },
     {
@@ -284,8 +284,8 @@
         4
       ],
       "stelle": [
-        18.78,
-        23.42
+        18.46,
+        22.94
       ]
     },
     {
@@ -297,27 +297,8 @@
         6
       ],
       "stelle": [
-        30.2,
-        35.42
-      ]
-    },
-    {
-      "id": "i7",
-      "typ": "qcm",
-      "abschnitt": "Document 2 : Adam",
-      "frage": "Adam, c’est …",
-      "optionen": [
-        "un copain de Julie.",
-        "le frère de Sami.",
-        "un professeur."
-      ],
-      "loesung": 1,
-      "zeilen": [
-        10
-      ],
-      "stelle": [
-        0.6,
-        3.2
+        29.16,
+        34.34
       ]
     },
     {
@@ -334,9 +315,10 @@
         12
       ],
       "stelle": [
-        6.46,
-        13.38
-      ]
+        6.7,
+        12.1
+      ],
+      "abschnitt": "Document 2 : Adam"
     },
     {
       "id": "i9",
@@ -347,8 +329,8 @@
         14
       ],
       "stelle": [
-        19.52,
-        23.65
+        17.76,
+        21.88
       ]
     },
     {
@@ -359,11 +341,12 @@
         "ballon"
       ],
       "zeilen": [
-        15
+        15,
+        16
       ],
       "stelle": [
-        24.1,
-        29.5
+        22.33,
+        32.94
       ]
     },
     {
@@ -371,7 +354,7 @@
       "typ": "qcm",
       "frage": "Sami et Julie arrivent …",
       "optionen": [
-        "en vélo.",
+        "à vélo.",
         "en roller.",
         "en métro."
       ],
@@ -385,8 +368,8 @@
         18
       ],
       "stelle": [
-        39.66,
-        44.86
+        38.13,
+        43.26
       ]
     }
   ]

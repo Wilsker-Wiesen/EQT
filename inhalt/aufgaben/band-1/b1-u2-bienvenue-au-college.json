@@ -50,154 +50,154 @@
       "sprecher": "hannah",
       "text": "Salut ! Je m’appelle Hannah. Je suis de Cologne, en Allemagne.",
       "von": 3.65,
-      "bis": 7.69
+      "bis": 7.74
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Moi, c’est Malo. Bienvenue au collège ! Tu parles bien français !",
-      "von": 8.14,
-      "bis": 12.9
+      "von": 8.19,
+      "bis": 12.95
     },
     {
       "audio": 0,
       "sprecher": "hannah",
       "text": "Merci ! Papa est français. Il est de Lyon.",
-      "von": 13.35,
-      "bis": 16.45
+      "von": 13.4,
+      "bis": 16.54
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Et tu aimes quoi, Hannah ?",
-      "von": 16.9,
-      "bis": 18.94
+      "von": 16.99,
+      "bis": 19.03
     },
     {
       "audio": 0,
       "sprecher": "hannah",
       "text": "J’adore le basket. Et la musique, aussi. Et toi ?",
-      "von": 19.39,
-      "bis": 22.99
+      "von": 19.48,
+      "bis": 23.12
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Moi, j’aime le foot et les jeux vidéo. Mais le basket, c’est cool aussi. Il y a un club de basket au collège, avec monsieur Ba.",
-      "von": 23.44,
-      "bis": 31.32
+      "von": 23.57,
+      "bis": 31.45
     },
     {
       "audio": 0,
       "sprecher": "hannah",
       "text": "Super ! Et toi, Malo ? Tu es dans un club ?",
-      "von": 31.77,
-      "bis": 35.46
+      "von": 31.9,
+      "bis": 35.6
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Oui, dans le club théâtre. On prépare une pièce. C’est cool !",
-      "von": 35.91,
-      "bis": 40.99
+      "von": 36.05,
+      "bis": 41.13
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Allez, viens ! On cherche la salle de classe. C’est là-bas.",
-      "von": 41.29,
-      "bis": 45.65
+      "von": 41.43,
+      "bis": 45.79
     },
     {
       "audio": 1,
       "sprecher": "ba",
-      "text": "Bonjour, les élèves ! Entrez, s’il vous plaît. En silence ! Ah, et voilà Hannah. Bienvenue, Hannah !",
+      "text": "Bonjour, les élèves ! En silence, s’il vous plaît ! Ah, et voilà Hannah. Bienvenue, Hannah !",
       "von": 0.6,
-      "bis": 7.04
+      "bis": 7.12
     },
     {
       "audio": 1,
       "sprecher": "hannah",
       "text": "Merci, monsieur !",
-      "von": 7.49,
-      "bis": 8.73
+      "von": 7.57,
+      "bis": 8.77
     },
     {
       "audio": 1,
       "sprecher": "ba",
       "text": "Alors, les élèves, on prépare une pièce de théâtre ! Une idée, s’il vous plaît ?",
-      "von": 9.18,
-      "bis": 14.34
+      "von": 9.22,
+      "bis": 14.38
     },
     {
       "audio": 1,
       "sprecher": "malo",
       "text": "Une pièce avec un chien et un chat !",
-      "von": 14.79,
-      "bis": 17.79
+      "von": 14.83,
+      "bis": 17.83
     },
     {
       "audio": 1,
       "sprecher": "hannah",
       "text": "Et avec une chanson !",
-      "von": 18.24,
-      "bis": 19.57
+      "von": 18.28,
+      "bis": 19.56
     },
     {
       "audio": 1,
       "sprecher": "ba",
       "text": "Super ! Hannah, tu chantes ?",
-      "von": 20.02,
-      "bis": 22.62
+      "von": 20.01,
+      "bis": 22.61
     },
     {
       "audio": 1,
       "sprecher": "hannah",
       "text": "Oui, monsieur. J’adore chanter !",
-      "von": 23.07,
-      "bis": 25.5
+      "von": 23.06,
+      "bis": 25.54
     },
     {
       "audio": 1,
       "sprecher": "ba",
       "text": "Alors, Hannah chante. Et Malo… Malo joue le chien !",
-      "von": 25.95,
-      "bis": 30.23
+      "von": 25.99,
+      "bis": 30.27
     },
     {
       "audio": 1,
       "sprecher": "malo",
       "text": "Le chien ? Oh non… C’est nul !",
-      "von": 30.68,
-      "bis": 33.2
+      "von": 30.72,
+      "bis": 33.24
     },
     {
       "audio": 1,
       "sprecher": "ba",
       "text": "Malo ! Le chien, c’est super ! Et il chante, aussi.",
-      "von": 33.65,
-      "bis": 38.49
+      "von": 33.69,
+      "bis": 38.53
     },
     {
       "audio": 1,
       "sprecher": "hannah",
       "text": "Allez, Malo ! Pourquoi pas ?",
-      "von": 38.94,
-      "bis": 40.92
+      "von": 38.98,
+      "bis": 41.02
     },
     {
       "audio": 1,
       "sprecher": "malo",
       "text": "Bon… D’accord.",
-      "von": 41.37,
-      "bis": 43.81
+      "von": 41.47,
+      "bis": 43.91
     },
     {
       "audio": 1,
       "sprecher": "ba",
       "text": "Super ! Alors, on travaille ensemble. Hannah, Malo, sur la scène, s’il vous plaît !",
-      "von": 44.26,
-      "bis": 49.82
+      "von": 44.36,
+      "bis": 49.92
     }
   ],
   "items": [
@@ -217,7 +217,7 @@
       ],
       "stelle": [
         3.65,
-        7.69
+        7.74
       ]
     },
     {
@@ -229,8 +229,8 @@
         3
       ],
       "stelle": [
-        13.35,
-        16.45
+        13.4,
+        16.54
       ]
     },
     {
@@ -257,14 +257,14 @@
         5
       ],
       "stelle": [
-        19.39,
-        22.99
+        19.48,
+        23.12
       ]
     },
     {
       "id": "i4",
       "typ": "qcm_multi",
-      "frage": "Malo aime … Cochez les bonnes images.",
+      "frage": "Malo aime … Cochez les trois bonnes images.",
       "optionen": [
         "le basket",
         "la musique",
@@ -286,21 +286,8 @@
         6
       ],
       "stelle": [
-        23.44,
-        31.32
-      ]
-    },
-    {
-      "id": "i12",
-      "typ": "vrai_faux",
-      "aussage": "Malo est dans le club théâtre.",
-      "loesung": "vrai",
-      "zeilen": [
-        8
-      ],
-      "stelle": [
-        35.91,
-        40.99
+        23.57,
+        31.45
       ]
     },
     {
@@ -317,8 +304,21 @@
         6
       ],
       "stelle": [
-        23.44,
-        31.32
+        23.57,
+        31.45
+      ]
+    },
+    {
+      "id": "i12",
+      "typ": "vrai_faux",
+      "aussage": "Malo est dans le club théâtre.",
+      "loesung": "vrai",
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        36.05,
+        41.13
       ]
     },
     {
@@ -336,14 +336,14 @@
         12
       ],
       "stelle": [
-        9.18,
-        14.34
+        9.22,
+        14.38
       ]
     },
     {
       "id": "i7",
       "typ": "qcm_multi",
-      "frage": "Les idées de Malo et de Hannah :",
+      "frage": "Les idées de Malo et de Hannah, c’est … Cochez les deux bonnes réponses.",
       "optionen": [
         "une pièce avec un chien et un chat",
         "une chanson",
@@ -359,8 +359,8 @@
         14
       ],
       "stelle": [
-        14.79,
-        19.57
+        14.83,
+        19.56
       ]
     },
     {
@@ -372,8 +372,8 @@
         16
       ],
       "stelle": [
-        23.07,
-        25.5
+        23.06,
+        25.54
       ]
     },
     {
@@ -395,21 +395,21 @@
         17
       ],
       "stelle": [
-        25.95,
-        30.23
+        25.99,
+        30.27
       ]
     },
     {
       "id": "i10",
       "typ": "vrai_faux",
-      "aussage": "Malo trouve ça super.",
+      "aussage": "Pour Malo, jouer le chien, c’est super.",
       "loesung": "faux",
       "zeilen": [
         18
       ],
       "stelle": [
-        30.68,
-        33.2
+        30.72,
+        33.24
       ]
     },
     {
@@ -421,8 +421,8 @@
         21
       ],
       "stelle": [
-        41.37,
-        43.81
+        41.47,
+        43.91
       ]
     }
   ]

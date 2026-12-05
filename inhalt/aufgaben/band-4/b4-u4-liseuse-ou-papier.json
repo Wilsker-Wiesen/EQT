@@ -28,17 +28,17 @@
     {
       "id": "thomas",
       "name": "Thomas",
-      "stimme": "pocket:cml2114"
+      "stimme": "pocket:cml4937"
     },
     {
       "id": "nils",
       "name": "Nils",
-      "stimme": "pocket:cml4937"
+      "stimme": "pocket:cml2114"
     },
     {
       "id": "animateur",
       "name": "Le journaliste",
-      "stimme": "pocket:cml2114"
+      "stimme": "pocket:cml4937"
     },
     {
       "id": "helene",
@@ -67,114 +67,114 @@
     {
       "audio": 0,
       "sprecher": "thomas",
-      "text": "Moi, j’ai adoré. Elsa part chercher son père, qui a disparu sur une petite île en Bretagne. C’est passionnant ! En lisant les premières pages, j’ai cru que c’était un livre pour enfants. Mais pas du tout : c’est plein de suspense.",
+      "text": "Moi, j’ai adoré. Elsa part chercher son père, qui a disparu sur une petite île en Bretagne. C’est passionnant ! Quand j’ai lu les premières pages, j’ai cru que c’était un livre pour enfants. Mais pas du tout : c’est plein de suspense.",
       "von": 9.18,
-      "bis": 23.3
+      "bis": 23.46
     },
     {
       "audio": 0,
       "sprecher": "nils",
       "text": "Moi, j’ai moins aimé. Le début est trop long : il ne se passe rien pendant cent pages ! Et la fin, je l’avais devinée dès le chapitre six.",
-      "von": 23.75,
-      "bis": 32.83
+      "von": 23.91,
+      "bis": 32.59
     },
     {
       "audio": 0,
       "sprecher": "duval",
       "text": "Tu n’as rien aimé, Nils ?",
-      "von": 33.28,
-      "bis": 34.83
+      "von": 33.04,
+      "bis": 34.63
     },
     {
       "audio": 0,
       "sprecher": "nils",
-      "text": "Si, les descriptions de l’île. En les lisant, on entend presque la mer. Et le vieux pêcheur, il est génial.",
-      "von": 35.28,
-      "bis": 42.52
+      "text": "Si, les descriptions de l’île. Quand on les lit, on entend presque la mer. Et le vieux pêcheur, il est génial.",
+      "von": 35.08,
+      "bis": 43.2
     },
     {
       "audio": 0,
       "sprecher": "duval",
       "text": "Merci pour vos avis. Maintenant, j’ai une nouvelle : le CDI a acheté dix liseuses ! Vous pourrez les prendre pour deux semaines, comme les livres. Il y a déjà deux cents romans sur ces liseuses.",
-      "von": 42.97,
-      "bis": 53.61
+      "von": 43.65,
+      "bis": 54.21
     },
     {
       "audio": 0,
       "sprecher": "thomas",
       "text": "Génial ! Comme ça, je n’aurai plus besoin de porter trois livres dans mon sac.",
-      "von": 54.06,
-      "bis": 59.22
+      "von": 54.66,
+      "bis": 60.22
     },
     {
       "audio": 0,
       "sprecher": "nils",
       "text": "Moi, je préfère le papier. J’aime l’odeur des livres, et puis, je passe déjà assez de temps devant les écrans.",
-      "von": 59.67,
-      "bis": 66.35
+      "von": 60.67,
+      "bis": 67.03
     },
     {
       "audio": 0,
       "sprecher": "duval",
       "text": "Les deux sont possibles, Nils ! Le prochain livre du club existera dans les deux versions. On se retrouve le trois mai, à midi et demi.",
-      "von": 66.8,
-      "bis": 74.3
+      "von": 67.48,
+      "bis": 75.02
     },
     {
       "audio": 1,
       "sprecher": "animateur",
       "text": "Bonjour à tous ! Aujourd’hui, une question qui divise : est-ce que le livre papier a encore un avenir ? Mon invitée, Hélène Marchand, est libraire à Toulouse depuis vingt-cinq ans. Hélène, est-ce que les liseuses vont remplacer les livres ?",
       "von": 0.6,
-      "bis": 14.96
+      "bis": 15.28
     },
     {
       "audio": 1,
       "sprecher": "helene",
       "text": "Je ne crois pas. On disait la même chose il y a quinze ans, quand les premières liseuses sont arrivées. Mais aujourd’hui, les gens achètent toujours beaucoup plus de livres papier que de livres numériques.",
-      "von": 15.41,
-      "bis": 24.88
+      "von": 15.73,
+      "bis": 25.05
     },
     {
       "audio": 1,
       "sprecher": "animateur",
       "text": "Mais les liseuses ont des avantages, non ?",
-      "von": 25.33,
-      "bis": 28.01
+      "von": 25.5,
+      "bis": 28.18
     },
     {
       "audio": 1,
       "sprecher": "helene",
       "text": "Bien sûr ! On peut emporter beaucoup de livres en voyage, et on peut faire les lettres plus grandes. C’est pratique pour les personnes qui voient mal. Moi-même, j’en utilise une en vacances.",
-      "von": 28.46,
-      "bis": 39.08
+      "von": 28.63,
+      "bis": 39.31
     },
     {
       "audio": 1,
       "sprecher": "animateur",
       "text": "Alors, pourquoi est-ce que le papier résiste ?",
-      "von": 39.53,
-      "bis": 42.37
+      "von": 39.76,
+      "bis": 42.68
     },
     {
       "audio": 1,
       "sprecher": "helene",
-      "text": "Pour plusieurs raisons. D’abord, un livre, c’est un objet : on le touche, on l’offre, on le prête à un ami. Ensuite, beaucoup de lecteurs disent qu’ils se souviennent mieux de ce qu’ils ont lu sur papier. Et puis, en lisant un livre papier, on ne reçoit pas de messages ! On est seul avec l’histoire.",
-      "von": 42.82,
-      "bis": 59.12
+      "text": "Pour plusieurs raisons. D’abord, un livre, c’est un objet : on le touche, on l’offre, on le prête à un ami. Ensuite, beaucoup de lecteurs disent qu’ils se souviennent mieux de ce qu’ils ont lu sur papier. Et puis, quand on lit un livre papier, on ne reçoit pas de messages ! On est seul avec l’histoire.",
+      "von": 43.13,
+      "bis": 59.36
     },
     {
       "audio": 1,
       "sprecher": "animateur",
       "text": "Et les jeunes, ils lisent encore ?",
-      "von": 59.57,
-      "bis": 62.81
+      "von": 59.81,
+      "bis": 61.93
     },
     {
       "audio": 1,
       "sprecher": "helene",
       "text": "Oui, plus qu’on le croit ! Grâce aux réseaux sociaux, beaucoup d’ados découvrent des romans et viennent les acheter chez nous. Le samedi, ma librairie est pleine de lycéens. Ce qui est triste, ce n’est pas la liseuse. C’est quand on ne lit plus du tout.",
-      "von": 63.26,
-      "bis": 76.31
+      "von": 62.38,
+      "bis": 75.79
     }
   ],
   "items": [
@@ -194,7 +194,7 @@
       ],
       "stelle": [
         9.18,
-        23.3
+        23.46
       ]
     },
     {
@@ -212,7 +212,7 @@
       ],
       "stelle": [
         9.18,
-        23.3
+        23.46
       ]
     },
     {
@@ -233,8 +233,8 @@
         2
       ],
       "stelle": [
-        23.75,
-        32.83
+        23.91,
+        32.59
       ]
     },
     {
@@ -251,8 +251,8 @@
         4
       ],
       "stelle": [
-        35.28,
-        42.52
+        35.08,
+        43.2
       ]
     },
     {
@@ -268,8 +268,8 @@
         5
       ],
       "stelle": [
-        42.97,
-        53.61
+        43.65,
+        54.21
       ]
     },
     {
@@ -281,8 +281,8 @@
         7
       ],
       "stelle": [
-        59.67,
-        66.35
+        60.67,
+        67.03
       ]
     },
     {
@@ -301,8 +301,8 @@
         8
       ],
       "stelle": [
-        66.8,
-        74.3
+        67.48,
+        75.02
       ]
     },
     {
@@ -314,6 +314,7 @@
       "loesungen": [
         "25",
         "vingt-cinq",
+        "vingt cinq",
         "25 ans",
         "vingt-cinq ans"
       ],
@@ -322,7 +323,7 @@
       ],
       "stelle": [
         0.6,
-        14.96
+        15.28
       ]
     },
     {
@@ -334,8 +335,8 @@
         10
       ],
       "stelle": [
-        15.41,
-        24.88
+        15.73,
+        25.05
       ]
     },
     {
@@ -356,8 +357,8 @@
         12
       ],
       "stelle": [
-        28.46,
-        39.08
+        28.63,
+        39.31
       ]
     },
     {
@@ -374,8 +375,8 @@
         14
       ],
       "stelle": [
-        42.82,
-        59.12
+        43.13,
+        59.36
       ]
     },
     {
@@ -392,8 +393,8 @@
         16
       ],
       "stelle": [
-        63.26,
-        76.31
+        62.38,
+        75.79
       ]
     }
   ]

@@ -28,17 +28,17 @@
     {
       "id": "mathis",
       "name": "Mathis",
-      "stimme": "pocket:cml2114"
+      "stimme": "pocket:cml4937"
     },
     {
       "id": "marchand",
       "name": "Le marchand",
-      "stimme": "pocket:cml4937"
+      "stimme": "pocket:cml2114"
     },
     {
       "id": "prof",
       "name": "Monsieur Lefèvre",
-      "stimme": "pocket:cml4937"
+      "stimme": "pocket:cml2114"
     }
   ],
   "worthilfen": [
@@ -57,175 +57,175 @@
       "sprecher": "marchand",
       "text": "Bonjour, les jeunes ! Qu’est-ce que vous voulez ?",
       "von": 0.6,
-      "bis": 3.2
+      "bis": 4.0
     },
     {
       "audio": 0,
       "sprecher": "chloe",
       "text": "Bonjour, monsieur. Samedi, on fait un pique-nique avec notre classe. Il faut des tomates. Elles sont bio ?",
-      "von": 3.65,
-      "bis": 10.02
+      "von": 4.45,
+      "bis": 10.67
     },
     {
       "audio": 0,
       "sprecher": "marchand",
       "text": "Oui, ici, tout est bio, et tout vient de la région. Vous en voulez combien ?",
-      "von": 10.47,
-      "bis": 16.03
+      "von": 11.12,
+      "bis": 16.6
     },
     {
       "audio": 0,
       "sprecher": "chloe",
       "text": "Un kilo, s’il vous plaît.",
-      "von": 16.48,
-      "bis": 18.07
+      "von": 17.05,
+      "bis": 18.74
     },
     {
       "audio": 0,
       "sprecher": "marchand",
       "text": "Voilà un kilo de tomates. Et avec ça ?",
-      "von": 18.52,
-      "bis": 22.16
+      "von": 19.19,
+      "bis": 22.75
     },
     {
       "audio": 0,
       "sprecher": "mathis",
       "text": "Des pêches ! Elles sont à combien ?",
-      "von": 22.61,
-      "bis": 25.93
+      "von": 23.2,
+      "bis": 26.44
     },
     {
       "audio": 0,
       "sprecher": "marchand",
       "text": "Trois euros le kilo.",
-      "von": 26.38,
-      "bis": 28.42
+      "von": 26.89,
+      "bis": 29.09
     },
     {
       "audio": 0,
       "sprecher": "mathis",
       "text": "Alors deux kilos. Dans la classe, on est vingt-cinq.",
-      "von": 28.87,
-      "bis": 32.59
+      "von": 29.54,
+      "bis": 33.98
     },
     {
       "audio": 0,
       "sprecher": "marchand",
       "text": "Deux kilos de pêches. Et du fromage ? J’ai un très bon fromage de la région.",
-      "von": 33.04,
-      "bis": 39.32
+      "von": 34.43,
+      "bis": 40.63
     },
     {
       "audio": 0,
       "sprecher": "chloe",
       "text": "Non, merci, on a déjà du fromage. Mais il faut du pain. Vous en avez ?",
-      "von": 39.77,
-      "bis": 44.46
+      "von": 41.08,
+      "bis": 45.78
     },
     {
       "audio": 0,
       "sprecher": "marchand",
       "text": "Non, désolé, je n’ai pas de pain. Mais il y a une boulangerie à côté du parc.",
-      "von": 44.91,
-      "bis": 50.31
+      "von": 46.23,
+      "bis": 51.55
     },
     {
       "audio": 0,
       "sprecher": "mathis",
       "text": "Et je prends aussi une bouteille de jus de pomme.",
-      "von": 50.76,
-      "bis": 53.92
+      "von": 52.0,
+      "bis": 55.0
     },
     {
       "audio": 0,
       "sprecher": "marchand",
       "text": "Voilà. Alors, les tomates, quatre euros, les pêches, six euros, et le jus, trois euros. Ça fait treize euros.",
-      "von": 54.37,
-      "bis": 61.85
+      "von": 55.45,
+      "bis": 62.93
     },
     {
       "audio": 0,
       "sprecher": "chloe",
       "text": "Voilà quinze euros.",
-      "von": 62.3,
-      "bis": 63.62
+      "von": 63.38,
+      "bis": 64.7
     },
     {
       "audio": 0,
       "sprecher": "marchand",
       "text": "Et deux euros pour vous. Merci, et bon pique-nique !",
-      "von": 64.07,
-      "bis": 68.11
+      "von": 65.15,
+      "bis": 70.39
     },
     {
       "audio": 1,
       "sprecher": "prof",
       "text": "Bon, tout le monde est là ? Alors, on mange là-bas, sous les arbres.",
       "von": 0.6,
-      "bis": 4.48
+      "bis": 4.8
     },
     {
       "audio": 1,
       "sprecher": "mathis",
       "text": "Monsieur, il faut un couteau pour les tomates. Qui a un couteau ?",
-      "von": 4.93,
-      "bis": 8.81
+      "von": 5.25,
+      "bis": 9.53
     },
     {
       "audio": 1,
       "sprecher": "chloe",
       "text": "Moi ! Et j’ai aussi des assiettes et des verres. Ils ne sont pas en plastique, ils sont en papier. C’est bien pour l’environnement.",
-      "von": 9.26,
-      "bis": 16.61
+      "von": 9.98,
+      "bis": 17.39
     },
     {
       "audio": 1,
       "sprecher": "prof",
       "text": "Très bien, Chloé ! Et attention : on ne jette rien par terre. Il y a trois poubelles : une pour le plastique, une pour le papier et une pour les restes.",
-      "von": 17.06,
-      "bis": 26.86
+      "von": 17.84,
+      "bis": 27.0
     },
     {
       "audio": 1,
       "sprecher": "mathis",
-      "text": "Monsieur, et le pain ? Qui est allé à la boulangerie ?",
-      "von": 27.31,
-      "bis": 31.75
+      "text": "Et le pain ? Chloé, tu as le pain ?",
+      "von": 27.45,
+      "bis": 30.45
     },
     {
       "audio": 1,
       "sprecher": "chloe",
-      "text": "Oh non… C’est moi ! J’ai oublié…",
-      "von": 32.2,
-      "bis": 34.37
+      "text": "Oh non… J’ai oublié le pain !",
+      "von": 30.9,
+      "bis": 32.38
     },
     {
       "audio": 1,
       "sprecher": "prof",
       "text": "Pas de problème. Mathis, tu vas à la boulangerie avec Chloé ? Elle est à cinq minutes, de l’autre côté du parc. Prenez cinq baguettes.",
-      "von": 34.82,
-      "bis": 43.1
+      "von": 32.83,
+      "bis": 42.31
     },
     {
       "audio": 1,
       "sprecher": "mathis",
       "text": "D’accord ! On arrive tout de suite.",
-      "von": 43.55,
-      "bis": 46.95
+      "von": 42.76,
+      "bis": 45.68
     },
     {
       "audio": 1,
       "sprecher": "chloe",
       "text": "On est là ! Cinq baguettes, et un gâteau au chocolat pour tout le monde !",
-      "von": 47.4,
-      "bis": 51.38
+      "von": 46.13,
+      "bis": 50.08
     },
     {
       "audio": 1,
       "sprecher": "prof",
       "text": "Un gâteau ? C’est super ! Mais regardez là-haut… Il va pleuvoir ! Vite, tout le monde sous les arbres !",
-      "von": 51.83,
-      "bis": 59.95
+      "von": 50.53,
+      "bis": 58.73
     }
   ],
   "items": [
@@ -233,7 +233,7 @@
       "id": "i1",
       "typ": "qcm",
       "abschnitt": "Document 1 : Au marché",
-      "frage": "Le pique-nique, c’est…",
+      "frage": "Le pique-nique, c’est …",
       "optionen": [
         "samedi, avec la classe.",
         "dimanche, avec la famille.",
@@ -244,8 +244,8 @@
         1
       ],
       "stelle": [
-        3.65,
-        10.02
+        4.45,
+        10.67
       ]
     },
     {
@@ -263,14 +263,14 @@
         3
       ],
       "stelle": [
-        16.48,
-        18.07
+        17.05,
+        18.74
       ]
     },
     {
       "id": "i3",
       "typ": "qcm",
-      "frage": "Les pêches coûtent…",
+      "frage": "Les pêches coûtent …",
       "optionen": [
         "deux euros le kilo.",
         "trois euros le kilo.",
@@ -281,8 +281,8 @@
         6
       ],
       "stelle": [
-        26.38,
-        28.42
+        26.89,
+        29.09
       ]
     },
     {
@@ -294,8 +294,8 @@
         10
       ],
       "stelle": [
-        44.91,
-        50.31
+        46.23,
+        51.55
       ]
     },
     {
@@ -313,20 +313,20 @@
         12
       ],
       "stelle": [
-        54.37,
-        61.85
+        55.45,
+        62.93
       ]
     },
     {
       "id": "i6",
       "typ": "qcm_multi",
       "abschnitt": "Document 2 : Au parc",
-      "frage": "Qu’est-ce que Chloé a dans son sac ? Cochez les deux bonnes réponses.",
+      "frage": "Chloé a un couteau. Qu’est-ce qu’elle a aussi ? Cochez les deux bonnes réponses.",
       "optionen": [
         "des assiettes",
         "des verres",
-        "des couteaux",
-        "des bouteilles"
+        "des bouteilles",
+        "des sandwichs"
       ],
       "loesung": [
         0,
@@ -336,8 +336,8 @@
         17
       ],
       "stelle": [
-        9.26,
-        16.61
+        9.98,
+        17.39
       ]
     },
     {
@@ -349,8 +349,8 @@
         17
       ],
       "stelle": [
-        9.26,
-        16.61
+        9.98,
+        17.39
       ]
     },
     {
@@ -367,8 +367,8 @@
         18
       ],
       "stelle": [
-        17.06,
-        26.86
+        17.84,
+        27.0
       ]
     },
     {
@@ -385,8 +385,8 @@
         20
       ],
       "stelle": [
-        32.2,
-        34.37
+        30.9,
+        32.38
       ]
     },
     {
@@ -402,8 +402,8 @@
         21
       ],
       "stelle": [
-        34.82,
-        43.1
+        32.83,
+        42.31
       ]
     },
     {
@@ -422,17 +422,17 @@
       ],
       "loesung": 1,
       "zeilen": [
-        24
+        23
       ],
       "stelle": [
-        51.83,
-        59.95
+        46.13,
+        50.08
       ]
     },
     {
       "id": "i12",
       "typ": "qcm",
-      "frage": "À la fin, il va…",
+      "frage": "À la fin, il va …",
       "optionen": [
         "faire très chaud.",
         "pleuvoir.",
@@ -448,8 +448,8 @@
         24
       ],
       "stelle": [
-        51.83,
-        59.95
+        50.53,
+        58.73
       ]
     }
   ]

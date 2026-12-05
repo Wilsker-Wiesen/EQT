@@ -18,7 +18,7 @@
     {
       "id": "paul",
       "name": "Paul",
-      "stimme": "pocket:cml2114"
+      "stimme": "pocket:cml4937"
     },
     {
       "id": "dame",
@@ -39,98 +39,98 @@
       "sprecher": "dame",
       "text": "Non, ce n’est pas loin. À pied, c’est dix minutes.",
       "von": 5.33,
-      "bis": 8.72
+      "bis": 8.73
     },
     {
       "audio": 0,
       "sprecher": "dame",
       "text": "Allez tout droit, puis tournez à gauche, dans la rue de France. Traversez la promenade des Anglais, et voilà la mer !",
-      "von": 9.02,
-      "bis": 15.99
+      "von": 9.03,
+      "bis": 15.85
     },
     {
       "audio": 0,
       "sprecher": "paul",
       "text": "Tout droit, puis à gauche, rue de France… Merci ! Et pour la colline du Château, il y a un bus ?",
-      "von": 16.44,
-      "bis": 24.08
+      "von": 16.3,
+      "bis": 22.74
     },
     {
       "audio": 0,
       "sprecher": "dame",
-      "text": "Oui, c’est le bus numéro trente-trois. L’arrêt est à côté de la boulangerie, là-bas.",
-      "von": 24.53,
-      "bis": 29.41
+      "text": "Oui, c’est le bus numéro trente-trois. Il va au port, à côté de la colline. L’arrêt est à côté de la boulangerie, là-bas.",
+      "von": 23.19,
+      "bis": 30.51
     },
     {
       "audio": 0,
       "sprecher": "paul",
       "text": "Et le bus passe à quelle heure ?",
-      "von": 29.86,
-      "bis": 32.38
+      "von": 30.96,
+      "bis": 33.16
     },
     {
       "audio": 0,
       "sprecher": "dame",
       "text": "Il y a un bus à onze heures et quart. Mais avec le bus, ce n’est pas très drôle. Prenez l’escalier ! En haut, la vue est très belle.",
-      "von": 32.83,
-      "bis": 40.79
+      "von": 33.61,
+      "bis": 41.53
     },
     {
       "audio": 0,
       "sprecher": "paul",
       "text": "Ah, l’escalier ? Ma sœur a mal au pied… Alors, on va prendre le bus. Et le billet, c’est combien ?",
-      "von": 41.24,
-      "bis": 48.88
+      "von": 41.98,
+      "bis": 49.54
     },
     {
       "audio": 0,
       "sprecher": "dame",
       "text": "Deux euros. Vous êtes d’où ? Vous êtes anglais ?",
-      "von": 49.33,
-      "bis": 52.4
+      "von": 49.99,
+      "bis": 53.0
     },
     {
       "audio": 0,
       "sprecher": "paul",
       "text": "Non, je suis allemand. J’habite à Cologne. Je suis à Nice avec ma sœur pour une semaine.",
-      "von": 52.85,
-      "bis": 59.45
+      "von": 53.45,
+      "bis": 59.57
     },
     {
       "audio": 0,
       "sprecher": "dame",
       "text": "Ah, Cologne ! Ma fille habite à Cologne ! Alors, une question pour vous : est-ce que vous connaissez la socca ?",
-      "von": 59.9,
-      "bis": 66.64
+      "von": 60.02,
+      "bis": 66.71
     },
     {
       "audio": 0,
       "sprecher": "paul",
       "text": "La socca ? Non. C’est quoi ?",
-      "von": 67.09,
-      "bis": 70.01
+      "von": 67.16,
+      "bis": 70.0
     },
     {
       "audio": 0,
       "sprecher": "dame",
       "text": "C’est la spécialité de Nice ! Allez au marché, dans la vieille ville. Là, la socca est très bonne.",
-      "von": 70.46,
-      "bis": 76.47
+      "von": 70.45,
+      "bis": 76.6
     },
     {
       "audio": 0,
       "sprecher": "paul",
       "text": "Merci beaucoup, madame !",
-      "von": 76.92,
-      "bis": 79.04
+      "von": 77.05,
+      "bis": 79.33
     },
     {
       "audio": 0,
       "sprecher": "dame",
       "text": "Bonne journée et bonnes vacances !",
-      "von": 79.49,
-      "bis": 81.74
+      "von": 79.78,
+      "bis": 82.04
     }
   ],
   "items": [
@@ -149,12 +149,12 @@
       ],
       "stelle": [
         5.33,
-        8.72
+        8.73
       ]
     },
     {
       "id": "s2",
-      "frage": "Paul tourne à gauche dans la rue…",
+      "frage": "Paul tourne à gauche dans la rue …",
       "art": "name",
       "loesungen": [
         "de France",
@@ -166,8 +166,8 @@
         2
       ],
       "stelle": [
-        9.02,
-        15.99
+        9.03,
+        15.85
       ]
     },
     {
@@ -183,13 +183,13 @@
         4
       ],
       "stelle": [
-        24.53,
-        29.41
+        23.19,
+        30.51
       ]
     },
     {
       "id": "s4",
-      "frage": "L’arrêt de bus est à côté de…",
+      "frage": "L’arrêt de bus est à côté de …",
       "art": "text",
       "loesungen": [
         "la boulangerie",
@@ -200,8 +200,8 @@
         4
       ],
       "stelle": [
-        24.53,
-        29.41
+        23.19,
+        30.51
       ]
     },
     {
@@ -212,15 +212,14 @@
         "11h15",
         "11 h 15",
         "11:15",
-        "11h15",
         "onze heures et quart"
       ],
       "zeilen": [
         6
       ],
       "stelle": [
-        32.83,
-        40.79
+        33.61,
+        41.53
       ]
     },
     {
@@ -241,13 +240,13 @@
         8
       ],
       "stelle": [
-        49.33,
-        52.4
+        49.99,
+        53.0
       ]
     },
     {
       "id": "s7",
-      "frage": "Paul habite à…",
+      "frage": "Paul habite à …",
       "art": "name",
       "loesungen": [
         "Cologne"
@@ -256,13 +255,13 @@
         9
       ],
       "stelle": [
-        52.85,
-        59.45
+        53.45,
+        59.57
       ]
     },
     {
       "id": "s8",
-      "frage": "Pour la socca, la dame propose…",
+      "frage": "Pour la socca, la dame propose …",
       "art": "text",
       "loesungen": [
         "le marché",
@@ -275,8 +274,8 @@
         12
       ],
       "stelle": [
-        70.46,
-        76.47
+        70.45,
+        76.6
       ]
     }
   ]

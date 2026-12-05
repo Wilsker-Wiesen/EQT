@@ -8,7 +8,7 @@
   "format": "gemischt",
   "titel": "La musique des Antilles",
   "situation": "Dans une émission de radio, un musicien parle de la musique de la Martinique. Le soir, Lucie et Romain vont à une soirée bèlè.",
-  "consigne": "Écoute les deux documents et réponds aux questions.",
+  "consigne": "Écoutez les deux documents et répondez aux questions.",
   "audio": [
     {
       "pfad": "audio/band-3/b3-u4-la-musique-des-antilles-1.mp3",
@@ -251,7 +251,7 @@
     {
       "id": "i4",
       "typ": "qcm_multi",
-      "frage": "Qu’est-ce qu’il y a dans le bèlè ? Coche les bonnes réponses.",
+      "frage": "Qu’est-ce qu’il y a dans le bèlè ? Cochez les bonnes réponses.",
       "optionen": [
         "le tambour",
         "la guitare électrique",
@@ -358,12 +358,12 @@
     {
       "id": "i10",
       "typ": "qcm_multi",
-      "frage": "Avec qui ou où est-ce que Lucie parle créole ou apprend le créole ? Coche les bonnes réponses.",
+      "frage": "Où et avec qui est-ce que Lucie parle créole ? Cochez les bonnes réponses.",
       "optionen": [
         "avec ses grands-parents",
         "avec Romain",
-        "dans un cours au collège",
-        "avec ses professeurs de maths"
+        "au cours de créole du collège",
+        "en cours de maths"
       ],
       "loesung": [
         0,

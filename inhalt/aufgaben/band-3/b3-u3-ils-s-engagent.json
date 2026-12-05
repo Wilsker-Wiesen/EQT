@@ -7,8 +7,8 @@
   "audioquelle": "eigen",
   "format": "gemischt",
   "titel": "Ils s’engagent",
-  "situation": "Dans l’émission « Jeunes et solidaires », Camille parle avec Nathan. Il est bénévole dans un refuge pour animaux. Un refuge, c’est une maison pour les animaux qui n’ont pas de famille. Le samedi après, Camille va au refuge avec lui.",
-  "consigne": "Écoute les deux documents et réponds aux questions.",
+  "situation": "Dans l’émission « Jeunes et solidaires », Camille parle avec Nathan. Il est bénévole dans un refuge pour animaux. Un refuge, c’est une maison pour les animaux qui n’ont pas de famille. Une semaine plus tard, Camille va au refuge avec lui.",
+  "consigne": "Écoutez les deux documents et répondez aux questions.",
   "audio": [
     {
       "pfad": "audio/band-3/b3-u3-ils-s-engagent-1.mp3",
@@ -234,7 +234,7 @@
       "id": "i1",
       "typ": "qcm_multi",
       "abschnitt": "Document 1 : L’émission « Jeunes et solidaires »",
-      "frage": "Quels animaux est-ce qu’il y a au refuge ? Coche les bonnes images.",
+      "frage": "Quels animaux est-ce qu’il y a au refuge ? Cochez les bonnes réponses.",
       "optionen": [
         "des chiens",
         "des chevaux",
@@ -354,7 +354,7 @@
     {
       "id": "i7",
       "typ": "qcm_multi",
-      "frage": "Pourquoi est-ce que le refuge est important pour Nathan ? Coche les bonnes réponses.",
+      "frage": "Pourquoi est-ce que le refuge est important pour Nathan ? Cochez les bonnes réponses.",
       "optionen": [
         "Il se sent bien.",
         "Il gagne un peu d’argent.",
@@ -397,7 +397,7 @@
     {
       "id": "i9",
       "typ": "qcm_multi",
-      "frage": "Qu’est-ce qui est important au refuge ? Coche les bonnes réponses.",
+      "frage": "Qu’est-ce qui est important au refuge ? Cochez les bonnes réponses.",
       "optionen": [
         "On ne donne pas à manger aux animaux sans demander.",
         "On ne parle pas aux chiens.",

@@ -8,7 +8,7 @@
   "format": "gemischt",
   "titel": "Une semaine en classe de découvertes",
   "situation": "La classe de Noé passe une semaine dans un centre de vacances au bord de la mer, près de Saint-Malo. Le premier soir, Clémence, qui travaille au centre, présente le programme. Puis Noé appelle sa mère.",
-  "consigne": "Écoutez les deux documents. Répondez aux questions.",
+  "consigne": "Lisez d’abord les questions. Écoutez les deux documents, puis répondez aux questions.",
   "audio": [
     {
       "pfad": "audio/band-2/b2-u5-classe-de-decouvertes-1.mp3",
@@ -202,7 +202,7 @@
     {
       "id": "g4",
       "typ": "vrai_faux",
-      "aussage": "Pour faire du kayak, il faut savoir nager.",
+      "aussage": "Tous les élèves de la classe savent nager.",
       "loesung": "vrai",
       "zeilen": [
         2

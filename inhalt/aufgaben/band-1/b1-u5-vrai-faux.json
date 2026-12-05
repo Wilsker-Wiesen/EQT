@@ -22,7 +22,7 @@
     },
     {
       "id": "ethan",
-      "name": "Ethan",
+      "name": "Louis",
       "stimme": "pocket:cml2114"
     }
   ],
@@ -30,43 +30,43 @@
     {
       "audio": 0,
       "sprecher": "ethan",
-      "text": "Bonjour à tous ! Ici Ethan, de la radio du collège. Aujourd’hui, Léna est avec moi. Bonjour Léna !",
+      "text": "Bonjour à tous ! Ici Louis, de la radio du collège. Aujourd’hui, Léna est avec moi. Bonjour Léna !",
       "von": 0.6,
-      "bis": 7.68
+      "bis": 8.0
     },
     {
       "audio": 0,
       "sprecher": "lena",
-      "text": "Bonjour Ethan !",
-      "von": 8.13,
-      "bis": 9.49
+      "text": "Bonjour Louis !",
+      "von": 8.45,
+      "bis": 9.47
     },
     {
       "audio": 0,
       "sprecher": "ethan",
       "text": "Tu as quatorze ans et tu es déjà une star !",
-      "von": 9.94,
-      "bis": 13.02
+      "von": 9.92,
+      "bis": 13.0
     },
     {
       "audio": 0,
       "sprecher": "lena",
       "text": "Non, je ne suis pas une star ! Je joue dans un film, mais je suis une élève, comme toi.",
-      "von": 13.47,
-      "bis": 18.74
+      "von": 13.45,
+      "bis": 18.72
     },
     {
       "audio": 0,
       "sprecher": "ethan",
       "text": "Le film, c’est quoi ?",
-      "von": 19.19,
-      "bis": 21.07
+      "von": 19.17,
+      "bis": 21.05
     },
     {
       "audio": 0,
       "sprecher": "lena",
       "text": "C’est l’histoire d’une fille. Elle habite à Marseille avec son père. Elle cherche sa mère.",
-      "von": 21.52,
+      "von": 21.5,
       "bis": 26.47
     },
     {
@@ -81,77 +81,77 @@
       "sprecher": "lena",
       "text": "Oui, c’est mon rôle.",
       "von": 29.57,
-      "bis": 31.33
+      "bis": 31.27
     },
     {
       "audio": 0,
       "sprecher": "ethan",
       "text": "Est-ce qu’il y a une scène que tu adores ?",
-      "von": 31.78,
-      "bis": 34.38
+      "von": 31.72,
+      "bis": 34.32
     },
     {
       "audio": 0,
       "sprecher": "lena",
       "text": "Oui, la scène avec le chien ! Dans le film, la fille a un chien. Il s’appelle Pirate. Il est super. Mais parfois, il mange le sandwich de l’acteur !",
-      "von": 34.83,
-      "bis": 44.54
+      "von": 34.77,
+      "bis": 44.29
     },
     {
       "audio": 0,
       "sprecher": "ethan",
       "text": "Et le collège ? Tu as le temps ?",
-      "von": 44.99,
-      "bis": 48.23
+      "von": 44.74,
+      "bis": 47.98
     },
     {
       "audio": 0,
       "sprecher": "lena",
       "text": "C’est le stress ! Le matin, je suis au collège. L’après-midi, je travaille sur le film. Et le soir, je fais mes exercices.",
-      "von": 48.68,
-      "bis": 56.95
+      "von": 48.43,
+      "bis": 56.73
     },
     {
       "audio": 0,
       "sprecher": "ethan",
       "text": "Est-ce que ta famille aime le film ?",
-      "von": 57.4,
-      "bis": 59.92
+      "von": 57.18,
+      "bis": 59.7
     },
     {
       "audio": 0,
       "sprecher": "lena",
       "text": "Mes parents adorent l’histoire. Mais mon frère trouve le film nul ! Il adore les films de foot.",
-      "von": 60.37,
-      "bis": 66.12
+      "von": 60.15,
+      "bis": 65.58
     },
     {
       "audio": 0,
       "sprecher": "ethan",
       "text": "Et on peut regarder le film quand ?",
-      "von": 66.57,
-      "bis": 68.85
+      "von": 66.03,
+      "bis": 68.31
     },
     {
       "audio": 0,
       "sprecher": "lena",
       "text": "En décembre. Le vingt décembre, au cinéma !",
-      "von": 69.3,
-      "bis": 72.51
+      "von": 68.76,
+      "bis": 72.06
     },
     {
       "audio": 0,
       "sprecher": "ethan",
       "text": "Et après, qu’est-ce que tu vas faire ? Un autre film ?",
-      "von": 72.96,
-      "bis": 77.4
+      "von": 72.51,
+      "bis": 76.95
     },
     {
       "audio": 0,
       "sprecher": "lena",
       "text": "Je ne sais pas. J’ai envie de faire du théâtre. Mais d’abord, je vais rester au collège !",
-      "von": 77.85,
-      "bis": 83.06
+      "von": 77.4,
+      "bis": 82.81
     }
   ],
   "items": [
@@ -163,8 +163,8 @@
         3
       ],
       "stelle": [
-        13.47,
-        18.74
+        13.45,
+        18.72
       ]
     },
     {
@@ -175,7 +175,7 @@
         5
       ],
       "stelle": [
-        21.52,
+        21.5,
         26.47
       ]
     },
@@ -187,8 +187,8 @@
         9
       ],
       "stelle": [
-        34.83,
-        44.54
+        34.77,
+        44.29
       ]
     },
     {
@@ -199,8 +199,8 @@
         11
       ],
       "stelle": [
-        48.68,
-        56.95
+        48.43,
+        56.73
       ]
     },
     {
@@ -211,8 +211,8 @@
         13
       ],
       "stelle": [
-        60.37,
-        66.12
+        60.15,
+        65.58
       ]
     },
     {
@@ -223,8 +223,8 @@
         15
       ],
       "stelle": [
-        69.3,
-        72.51
+        68.76,
+        72.06
       ]
     },
     {
@@ -235,8 +235,8 @@
         17
       ],
       "stelle": [
-        77.85,
-        83.06
+        77.4,
+        82.81
       ]
     }
   ]

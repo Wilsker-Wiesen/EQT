@@ -47,72 +47,72 @@
     {
       "audio": 0,
       "sprecher": "lina",
-      "text": "Oui. Mes parents ne sont plus ensemble depuis trois ans. D’abord, j’ai habité avec ma mère à Paris. Et puis ma mère a rencontré Karim. Il est ingénieur, et il travaille à Grenoble. Alors, en été, on est partis à Grenoble.",
+      "text": "Oui. Mes parents ne sont plus ensemble depuis trois ans. D’abord, j’ai habité avec ma mère à Paris. Et puis ma mère a rencontré Karim. Il est ingénieur, et il travaille à Grenoble. Alors, on est partis à Grenoble.",
       "von": 9.57,
-      "bis": 23.66
+      "bis": 22.96
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Et Karim a des enfants ?",
-      "von": 24.11,
-      "bis": 26.15
+      "von": 23.41,
+      "bis": 25.45
     },
     {
       "audio": 0,
       "sprecher": "lina",
       "text": "Oui, un fils, Noé. Il a douze ans. Maintenant, c’est un peu mon petit frère.",
-      "von": 26.6,
-      "bis": 31.95
+      "von": 25.9,
+      "bis": 31.26
     },
     {
       "audio": 0,
       "sprecher": "lina",
       "text": "Au début, ça n’a pas été facile ! On a dû partager la salle de bains, et Noé est entré dans ma chambre sans demander.",
-      "von": 32.25,
-      "bis": 38.62
+      "von": 31.56,
+      "bis": 38.0
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Et maintenant ?",
-      "von": 39.07,
-      "bis": 40.71
+      "von": 38.45,
+      "bis": 40.09
     },
     {
       "audio": 0,
       "sprecher": "lina",
       "text": "Maintenant, ça va bien. On joue souvent aux jeux vidéo ensemble. Et Noé est super fort en maths : il fait mes devoirs de maths avec moi !",
-      "von": 41.16,
-      "bis": 48.98
+      "von": 40.54,
+      "bis": 48.45
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Et tes amis de Paris ?",
-      "von": 49.43,
-      "bis": 51.31
+      "von": 48.9,
+      "bis": 50.78
     },
     {
       "audio": 0,
       "sprecher": "lina",
-      "text": "Je pense souvent à eux. On parle tous les soirs sur Internet. Mais à Grenoble, j’ai aussi une nouvelle copine, Maëlle. Et ici, il y a les montagnes ! En janvier, j’ai appris à faire du ski.",
-      "von": 51.76,
-      "bis": 62.64
+      "text": "Je pense souvent à eux. On parle tous les soirs sur Internet. Mais à Grenoble, j’ai aussi une nouvelle copine, Inès. Et ici, il y a les montagnes ! En janvier, j’ai appris à faire du ski.",
+      "von": 51.23,
+      "bis": 62.57
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Et ton père ?",
-      "von": 63.09,
-      "bis": 64.81
+      "von": 63.02,
+      "bis": 64.74
     },
     {
       "audio": 0,
       "sprecher": "lina",
       "text": "Il habite toujours à Paris. Je vais chez lui pendant les vacances, et un week-end par mois. En TGV, Paris, c’est à trois heures.",
-      "von": 65.26,
-      "bis": 72.93
+      "von": 65.19,
+      "bis": 72.68
     },
     {
       "audio": 1,
@@ -126,70 +126,70 @@
       "sprecher": "lina",
       "text": "Salut papa ! Oui, ça va. Et toi ?",
       "von": 4.05,
-      "bis": 7.24
+      "bis": 7.25
     },
     {
       "audio": 1,
       "sprecher": "papa",
       "text": "Très bien. Écoute, pour les prochaines vacances, j’ai une idée. On peut partir une semaine en Bretagne, tous les deux, au bord de la mer. Tu es d’accord ?",
-      "von": 7.69,
-      "bis": 17.89
+      "von": 7.7,
+      "bis": 17.9
     },
     {
       "audio": 1,
       "sprecher": "lina",
       "text": "En Bretagne ? Super ! Mais… je peux venir avec Noé ? Il n’est pas encore allé à la mer.",
-      "von": 18.34,
-      "bis": 23.75
+      "von": 18.35,
+      "bis": 23.73
     },
     {
       "audio": 1,
       "sprecher": "papa",
-      "text": "Avec Noé ? Hmm… Je dois d’abord parler avec ta mère et Karim. Mais pourquoi pas !",
-      "von": 24.2,
-      "bis": 30.48
+      "text": "Avec Noé ? Euh… Je dois d’abord parler avec ta mère et Karim. Mais pourquoi pas !",
+      "von": 24.18,
+      "bis": 30.78
     },
     {
       "audio": 1,
       "sprecher": "lina",
       "text": "Merci, papa ! Et on prend le train ?",
-      "von": 30.93,
-      "bis": 33.48
+      "von": 31.23,
+      "bis": 33.82
     },
     {
       "audio": 1,
       "sprecher": "papa",
       "text": "Non, je viens vous chercher en voiture. J’arrive à Grenoble le vendredi soir, et on part samedi matin, très tôt.",
-      "von": 33.93,
-      "bis": 41.01
+      "von": 34.27,
+      "bis": 41.35
     },
     {
       "audio": 1,
       "sprecher": "lina",
       "text": "Et on dort où ?",
-      "von": 41.46,
-      "bis": 42.48
+      "von": 41.8,
+      "bis": 42.81
     },
     {
       "audio": 1,
       "sprecher": "papa",
       "text": "Dans un petit hôtel à Saint-Malo, à côté de la plage.",
-      "von": 42.93,
-      "bis": 46.97
+      "von": 43.26,
+      "bis": 47.3
     },
     {
       "audio": 1,
       "sprecher": "lina",
       "text": "Génial ! Ah, papa, une chose : Noé a peur des chiens. Et toi, tu as Max…",
-      "von": 47.42,
-      "bis": 53.07
+      "von": 47.75,
+      "bis": 53.45
     },
     {
       "audio": 1,
       "sprecher": "papa",
       "text": "Pas de problème. Pendant les vacances, Max va rester chez ma voisine.",
-      "von": 53.52,
-      "bis": 57.8
+      "von": 53.9,
+      "bis": 58.18
     }
   ],
   "items": [
@@ -197,7 +197,7 @@
       "id": "i1",
       "typ": "qcm",
       "abschnitt": "Document 1 : À la radio",
-      "frage": "Lina habite à Grenoble depuis…",
+      "frage": "Lina habite à Grenoble depuis …",
       "optionen": [
         "septembre.",
         "trois ans.",
@@ -215,7 +215,7 @@
     {
       "id": "i2",
       "typ": "qcm",
-      "frage": "Karim, c’est…",
+      "frage": "Karim, c’est …",
       "optionen": [
         "le père de Lina.",
         "le copain de la mère de Lina.",
@@ -227,7 +227,7 @@
       ],
       "stelle": [
         9.57,
-        23.66
+        22.96
       ]
     },
     {
@@ -245,8 +245,8 @@
         3
       ],
       "stelle": [
-        26.6,
-        31.95
+        25.9,
+        31.26
       ]
     },
     {
@@ -258,8 +258,8 @@
         4
       ],
       "stelle": [
-        32.25,
-        38.62
+        31.56,
+        38.0
       ]
     },
     {
@@ -280,8 +280,8 @@
         6
       ],
       "stelle": [
-        41.16,
-        48.98
+        40.54,
+        48.45
       ]
     },
     {
@@ -293,8 +293,8 @@
         8
       ],
       "stelle": [
-        51.76,
-        62.64
+        51.23,
+        62.57
       ]
     },
     {
@@ -308,8 +308,8 @@
         8
       ],
       "stelle": [
-        51.76,
-        62.64
+        51.23,
+        62.57
       ]
     },
     {
@@ -327,15 +327,15 @@
         10
       ],
       "stelle": [
-        65.26,
-        72.93
+        65.19,
+        72.68
       ]
     },
     {
       "id": "i9",
       "typ": "qcm",
       "abschnitt": "Document 2 : Le coup de téléphone",
-      "frage": "Pendant les prochaines vacances, le père veut aller…",
+      "frage": "Pendant les prochaines vacances, le père veut aller …",
       "optionen": [
         "à la montagne.",
         "à la mer.",
@@ -351,8 +351,8 @@
         13
       ],
       "stelle": [
-        7.69,
-        17.89
+        7.7,
+        17.9
       ]
     },
     {
@@ -364,14 +364,14 @@
         14
       ],
       "stelle": [
-        18.34,
-        23.75
+        18.35,
+        23.73
       ]
     },
     {
       "id": "i11",
       "typ": "qcm",
-      "frage": "Le père va venir à Grenoble…",
+      "frage": "Le père va venir à Grenoble …",
       "optionen": [
         "en train.",
         "en voiture.",
@@ -382,14 +382,14 @@
         17
       ],
       "stelle": [
-        33.93,
-        41.01
+        34.27,
+        41.35
       ]
     },
     {
       "id": "i12",
       "typ": "qcm",
-      "frage": "Pendant les vacances, le chien Max va…",
+      "frage": "Pendant les vacances, le chien Max va …",
       "optionen": [
         "venir avec eux.",
         "rester chez une voisine.",
@@ -400,8 +400,8 @@
         21
       ],
       "stelle": [
-        53.52,
-        57.8
+        53.9,
+        58.18
       ]
     }
   ]

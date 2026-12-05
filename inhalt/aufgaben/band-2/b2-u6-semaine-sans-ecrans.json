@@ -8,7 +8,7 @@
   "format": "gemischt",
   "titel": "Une semaine sans écrans",
   "situation": "Le collège Jean-Moulin fait une semaine sans écrans. D’abord, la CPE présente le défi à la radio du collège. Une semaine plus tard, Léonie et Mathéo racontent leur semaine.",
-  "consigne": "Écoutez les deux documents. Répondez aux questions.",
+  "consigne": "Lisez d’abord les questions. Écoutez les deux documents, puis répondez aux questions.",
   "audio": [
     {
       "pfad": "audio/band-2/b2-u6-semaine-sans-ecrans-1.mp3",
@@ -33,7 +33,7 @@
     {
       "id": "matheo",
       "name": "Mathéo",
-      "stimme": "pocket:cml2114"
+      "stimme": "pocket:cml4937"
     }
   ],
   "worthilfen": [
@@ -54,100 +54,100 @@
     {
       "audio": 0,
       "sprecher": "cpe",
-      "text": "Bonjour à tous ! Ici madame Diallo. Vous connaissez les résultats de notre sondage : en moyenne, vous passez trois heures par jour devant un écran. Alors, voilà notre défi : du lundi douze au dimanche dix-huit juin, c’est la semaine sans écrans !",
+      "text": "Bonjour à tous ! Ici madame Diallo. Vous connaissez les résultats de notre sondage : en moyenne, vous passez trois heures par jour devant un écran. Alors, voilà notre défi : du lundi quatorze au dimanche vingt juin, c’est la semaine sans écrans !",
       "von": 0.6,
-      "bis": 14.81
+      "bis": 14.3
     },
     {
       "audio": 0,
       "sprecher": "cpe",
       "text": "C’est facile. Pendant sept jours, pas de télévision, pas de jeux vidéo, pas de réseaux sociaux. Votre portable, c’est seulement pour appeler vos parents.",
-      "von": 15.11,
-      "bis": 24.2
+      "von": 14.6,
+      "bis": 23.5
     },
     {
       "audio": 0,
       "sprecher": "cpe",
       "text": "Et l’ordinateur pour les devoirs ? Pas de problème : vous avez le droit de l’utiliser au CDI.",
-      "von": 24.5,
-      "bis": 29.45
+      "von": 23.8,
+      "bis": 28.73
     },
     {
       "audio": 0,
       "sprecher": "cpe",
       "text": "Pour vous aider, le collège propose des activités : du ping-pong à la récré, un club d’échecs le mardi, et le jeudi soir, une grande soirée jeux au gymnase. Vos parents peuvent venir aussi !",
-      "von": 29.75,
-      "bis": 40.78
+      "von": 29.03,
+      "bis": 39.79
     },
     {
       "audio": 0,
       "sprecher": "cpe",
       "text": "À la fin, chaque classe qui participe gagne un prix : une sortie à la piscine pour toute la classe. Donnez votre nom à votre professeur principal avant vendredi !",
-      "von": 41.08,
-      "bis": 49.95
+      "von": 40.09,
+      "bis": 49.18
     },
     {
       "audio": 1,
       "sprecher": "leonie",
       "text": "Alors, Mathéo, ta semaine sans écrans, ça a été ?",
       "von": 0.6,
-      "bis": 3.92
+      "bis": 3.93
     },
     {
       "audio": 1,
       "sprecher": "matheo",
       "text": "Oh là là, les deux premiers jours, ça a été horrible ! Le soir, je n’ai pas su quoi faire. Et j’ai eu peur de ne pas voir les messages de mes copains.",
-      "von": 4.37,
-      "bis": 12.73
+      "von": 4.38,
+      "bis": 12.74
     },
     {
       "audio": 1,
       "sprecher": "leonie",
       "text": "Et après ?",
-      "von": 13.18,
-      "bis": 14.04
+      "von": 13.19,
+      "bis": 14.05
     },
     {
       "audio": 1,
       "sprecher": "matheo",
       "text": "Après, ça a été super. Mercredi, j’ai fait du vélo avec mon père, et jeudi, j’ai gagné trois parties d’échecs à la soirée jeux ! Maintenant, j’adore les échecs !",
-      "von": 14.49,
-      "bis": 24.69
+      "von": 14.5,
+      "bis": 24.62
     },
     {
       "audio": 1,
       "sprecher": "leonie",
       "text": "Moi, mon grand problème, c’est la musique. D’habitude, j’écoute de la musique en streaming toute la journée. Alors, j’ai pris la radio de ma grand-mère !",
-      "von": 25.14,
-      "bis": 33.99
+      "von": 25.07,
+      "bis": 33.64
     },
     {
       "audio": 1,
       "sprecher": "matheo",
       "text": "Et tu as fait les sept jours ?",
-      "von": 34.44,
-      "bis": 36.64
+      "von": 34.09,
+      "bis": 36.21
     },
     {
       "audio": 1,
       "sprecher": "leonie",
       "text": "Oui ! J’ai lu deux romans, et j’ai très bien dormi. Le matin, je ne suis pas fatiguée.",
-      "von": 37.09,
-      "bis": 42.5
+      "von": 36.66,
+      "bis": 42.08
     },
     {
       "audio": 1,
       "sprecher": "matheo",
-      "text": "Et notre classe a gagné la sortie à la piscine ! On y va la semaine prochaine.",
-      "von": 42.95,
-      "bis": 48.11
+      "text": "Et notre classe a gagné la sortie à la piscine ! On va à la piscine la semaine prochaine !",
+      "von": 42.53,
+      "bis": 48.41
     },
     {
       "audio": 1,
       "sprecher": "leonie",
       "text": "Super ! Mais maintenant, je veux mon portable, hein. J’ai deux cents messages à lire !",
-      "von": 48.56,
-      "bis": 53.77
+      "von": 48.86,
+      "bis": 53.82
     }
   ],
   "items": [
@@ -157,9 +157,9 @@
       "abschnitt": "Document 1 : Le défi",
       "frage": "La semaine sans écrans est …",
       "optionen": [
-        "du 2 au 8 juin.",
-        "du 12 au 18 juin.",
-        "du 12 au 18 juillet."
+        "du 4 au 10 juin.",
+        "du 14 au 20 juin.",
+        "du 14 au 20 juillet."
       ],
       "loesung": 1,
       "zeilen": [
@@ -167,7 +167,7 @@
       ],
       "stelle": [
         0.6,
-        14.81
+        14.3
       ]
     },
     {
@@ -180,12 +180,6 @@
         "appeler ses parents",
         "les réseaux sociaux"
       ],
-      "bilder": [
-        "bilder/twemoji/television.svg",
-        "bilder/twemoji/jeu-video.svg",
-        "bilder/twemoji/portable.svg",
-        "bilder/twemoji/ordinateur.svg"
-      ],
       "loesung": [
         0,
         1,
@@ -195,8 +189,8 @@
         1
       ],
       "stelle": [
-        15.11,
-        24.2
+        14.6,
+        23.5
       ]
     },
     {
@@ -214,8 +208,8 @@
         2
       ],
       "stelle": [
-        24.5,
-        29.45
+        23.8,
+        28.73
       ]
     },
     {
@@ -232,8 +226,8 @@
         3
       ],
       "stelle": [
-        29.75,
-        40.78
+        29.03,
+        39.79
       ]
     },
     {
@@ -255,8 +249,8 @@
         4
       ],
       "stelle": [
-        41.08,
-        49.95
+        40.09,
+        49.18
       ]
     },
     {
@@ -269,8 +263,8 @@
         6
       ],
       "stelle": [
-        4.37,
-        12.73
+        4.38,
+        12.74
       ]
     },
     {
@@ -287,8 +281,8 @@
         8
       ],
       "stelle": [
-        14.49,
-        24.69
+        14.5,
+        24.62
       ]
     },
     {
@@ -304,8 +298,8 @@
         8
       ],
       "stelle": [
-        14.49,
-        24.69
+        14.5,
+        24.62
       ]
     },
     {
@@ -322,8 +316,8 @@
         9
       ],
       "stelle": [
-        25.14,
-        33.99
+        25.07,
+        33.64
       ]
     },
     {
@@ -344,8 +338,8 @@
         11
       ],
       "stelle": [
-        37.09,
-        42.5
+        36.66,
+        42.08
       ]
     },
     {
@@ -357,8 +351,8 @@
         12
       ],
       "stelle": [
-        42.95,
-        48.11
+        42.53,
+        48.41
       ]
     }
   ]

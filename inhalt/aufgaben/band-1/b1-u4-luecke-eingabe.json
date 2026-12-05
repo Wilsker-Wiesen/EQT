@@ -23,7 +23,7 @@
     {
       "id": "hugo",
       "name": "Hugo",
-      "stimme": "pocket:cml2114"
+      "stimme": "pocket:cml4937"
     }
   ],
   "transkript": [
@@ -32,13 +32,13 @@
       "sprecher": "hugo",
       "text": "Allô ?",
       "von": 0.6,
-      "bis": 2.08
+      "bis": 2.0
     },
     {
       "audio": 0,
       "sprecher": "clara",
       "text": "Salut Hugo, c’est Clara ! Ça va ?",
-      "von": 2.53,
+      "von": 2.45,
       "bis": 5.21
     },
     {
@@ -46,119 +46,119 @@
       "sprecher": "hugo",
       "text": "Oui, ça va. Et toi ?",
       "von": 5.66,
-      "bis": 8.02
+      "bis": 7.94
     },
     {
       "audio": 0,
       "sprecher": "clara",
       "text": "Super ! Hugo, tu es libre samedi ?",
-      "von": 8.47,
-      "bis": 11.42
+      "von": 8.39,
+      "bis": 11.37
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "Samedi matin, non. J’ai cours de tennis. Mais l’après-midi, oui. Pourquoi ?",
-      "von": 11.87,
-      "bis": 17.59
+      "von": 11.82,
+      "bis": 18.58
     },
     {
       "audio": 0,
       "sprecher": "clara",
       "text": "Je vais au cinéma avec Inès et son frère. Tu viens ?",
-      "von": 18.04,
-      "bis": 21.45
+      "von": 19.03,
+      "bis": 22.49
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "Trop bien ! C’est quel film ?",
-      "von": 21.9,
-      "bis": 24.5
+      "von": 22.94,
+      "bis": 25.54
     },
     {
       "audio": 0,
       "sprecher": "clara",
       "text": "C’est l’histoire d’un chien et d’un perroquet à Paris. C’est une histoire super !",
-      "von": 24.95,
-      "bis": 28.91
+      "von": 25.99,
+      "bis": 30.03
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "Ah, cool ! Et le frère d’Inès, il a quel âge ?",
-      "von": 29.36,
-      "bis": 33.4
+      "von": 30.48,
+      "bis": 34.44
     },
     {
       "audio": 0,
       "sprecher": "clara",
       "text": "Léo ? Il a dix ans. Il est très sympa, et il adore les perroquets !",
-      "von": 33.85,
-      "bis": 38.32
+      "von": 34.89,
+      "bis": 39.38
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "Alors, c’est le film pour Léo ! Et le film commence à quelle heure ?",
-      "von": 38.77,
-      "bis": 43.13
+      "von": 39.83,
+      "bis": 44.11
     },
     {
       "audio": 0,
       "sprecher": "clara",
       "text": "À cinq heures et quart.",
-      "von": 43.58,
-      "bis": 44.88
+      "von": 44.56,
+      "bis": 45.87
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "Et on a rendez-vous où ?",
-      "von": 45.33,
-      "bis": 47.45
+      "von": 46.32,
+      "bis": 48.36
     },
     {
       "audio": 0,
       "sprecher": "clara",
       "text": "À cinq heures, à l’arrêt de bus, rue Victor Hugo. Et après le film, on mange une crêpe.",
-      "von": 47.9,
-      "bis": 53.36
+      "von": 48.81,
+      "bis": 54.36
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "Génial ! J’adore les crêpes. Euh, Clara, ton numéro, c’est quoi ?",
-      "von": 53.81,
-      "bis": 59.93
+      "von": 54.81,
+      "bis": 60.13
     },
     {
       "audio": 0,
       "sprecher": "clara",
       "text": "C’est le zéro six, douze, trente-quatre, dix-huit, vingt.",
-      "von": 60.38,
-      "bis": 64.11
+      "von": 60.58,
+      "bis": 64.4
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "Merci ! Et on rentre à quelle heure ?",
-      "von": 64.56,
-      "bis": 67.8
+      "von": 64.85,
+      "bis": 68.01
     },
     {
       "audio": 0,
       "sprecher": "clara",
       "text": "À huit heures. Ma mère est là, à la station de métro.",
-      "von": 68.25,
-      "bis": 71.67
+      "von": 68.46,
+      "bis": 71.8
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "Super ! À samedi, Clara !",
-      "von": 72.12,
-      "bis": 76.0
+      "von": 72.25,
+      "bis": 75.25
     }
   ],
   "items": [
@@ -172,8 +172,8 @@
         4
       ],
       "stelle": [
-        11.87,
-        17.59
+        11.82,
+        18.58
       ]
     },
     {
@@ -187,8 +187,8 @@
         5
       ],
       "stelle": [
-        18.04,
-        21.45
+        19.03,
+        22.49
       ]
     },
     {
@@ -201,8 +201,8 @@
         7
       ],
       "stelle": [
-        24.95,
-        28.91
+        25.99,
+        30.03
       ]
     },
     {
@@ -215,8 +215,8 @@
         11
       ],
       "stelle": [
-        43.58,
-        44.88
+        44.56,
+        45.87
       ]
     },
     {
@@ -229,8 +229,8 @@
         13
       ],
       "stelle": [
-        47.9,
-        53.36
+        48.81,
+        54.36
       ]
     },
     {
@@ -243,8 +243,8 @@
         13
       ],
       "stelle": [
-        47.9,
-        53.36
+        48.81,
+        54.36
       ]
     },
     {
@@ -258,8 +258,8 @@
         15
       ],
       "stelle": [
-        60.38,
-        64.11
+        60.58,
+        64.4
       ]
     }
   ]

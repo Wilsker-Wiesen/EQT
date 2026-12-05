@@ -259,7 +259,7 @@
     {
       "id": "i4",
       "typ": "qcm_multi",
-      "frage": "Quelles langues est-ce que les élèves pourront parler ensemble ? Cochez les bonnes réponses.",
+      "frage": "De quelles langues est-ce que la professeure parle ? Cochez les trois bonnes réponses.",
       "optionen": [
         "le français",
         "l’anglais",
@@ -344,12 +344,14 @@
     },
     {
       "id": "i9",
-      "typ": "stichwort",
+      "typ": "qcm",
       "frage": "Comment s’appelle le correspondant de Lucas ?",
-      "art": "name",
-      "loesungen": [
-        "Iker"
+      "optionen": [
+        "Iker",
+        "Unai",
+        "Ibai"
       ],
+      "loesung": 0,
       "zeilen": [
         12
       ],
@@ -361,7 +363,7 @@
     {
       "id": "i10",
       "typ": "vrai_faux",
-      "aussage": "Lucas sait tout de suite pour quand il faut rendre l’autorisation.",
+      "aussage": "Lucas sait tout de suite quand il faut rendre l’autorisation.",
       "loesung": "faux",
       "zeilen": [
         16

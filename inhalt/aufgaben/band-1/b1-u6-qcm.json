@@ -136,7 +136,7 @@
   "items": [
     {
       "id": "q1",
-      "frage": "Lina est…",
+      "frage": "Lina est …",
       "optionen": [
         "sous un palmier.",
         "devant le restaurant.",
@@ -153,7 +153,7 @@
     },
     {
       "id": "q2",
-      "frage": "Adam et ses amis sont…",
+      "frage": "Adam et ses amis sont …",
       "optionen": [
         "derrière le restaurant.",
         "sur le bateau.",
@@ -170,7 +170,7 @@
     },
     {
       "id": "q3",
-      "frage": "Le bateau est…",
+      "frage": "Le bateau est …",
       "optionen": [
         "blanc.",
         "bleu.",
@@ -187,7 +187,7 @@
     },
     {
       "id": "q4",
-      "frage": "Aujourd’hui, Adam a une casquette…",
+      "frage": "Aujourd’hui, Adam a une casquette …",
       "optionen": [
         "jaune.",
         "noire.",
@@ -221,7 +221,7 @@
     },
     {
       "id": "q6",
-      "frage": "Jade…",
+      "frage": "Jade …",
       "optionen": [
         "mange une glace.",
         "nage.",
@@ -238,7 +238,7 @@
     },
     {
       "id": "q7",
-      "frage": "Le sac de Lina est…",
+      "frage": "Le sac de Lina est …",
       "optionen": [
         "vert.",
         "noir.",

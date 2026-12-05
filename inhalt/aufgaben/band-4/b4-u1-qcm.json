@@ -30,6 +30,14 @@
     {
       "fr": "une Exposition universelle",
       "de": "eine Weltausstellung"
+    },
+    {
+      "fr": "l’indépendance",
+      "de": "die Unabhängigkeit"
+    },
+    {
+      "fr": "un balcon",
+      "de": "ein Balkon"
     }
   ],
   "transkript": [
@@ -38,119 +46,119 @@
       "sprecher": "anim",
       "text": "Bonjour à toutes et à tous, et bienvenue dans « Il était une fois » ! Aujourd’hui, nous parlons de quatre mots qui ont fait beaucoup de bruit : « Vive le Québec libre ! ». Avec moi, l’historien Paul Lévesque. Bonjour !",
       "von": 0.6,
-      "bis": 12.85
+      "bis": 13.12
     },
     {
       "audio": 0,
       "sprecher": "historien",
       "text": "Bonjour !",
-      "von": 13.3,
-      "bis": 15.18
+      "von": 13.57,
+      "bis": 15.45
     },
     {
       "audio": 0,
       "sprecher": "anim",
-      "text": "Alors, nous sommes en 1967. Pourquoi est-ce que le président français Charles de Gaulle va au Canada cet été-là ?",
-      "von": 15.63,
-      "bis": 21.93
+      "text": "Alors, nous sommes en mille neuf cent soixante-sept. Pourquoi est-ce que le président français Charles de Gaulle va au Canada cet été-là ?",
+      "von": 15.9,
+      "bis": 22.39
     },
     {
       "audio": 0,
       "sprecher": "historien",
-      "text": "Cette année-là, le Canada fête ses cent ans. Et à Montréal, il y a une Exposition universelle, l’Expo 67. Des présidents et des rois du monde entier viennent la visiter. De Gaulle est invité, lui aussi.",
-      "von": 22.38,
-      "bis": 35.62
+      "text": "Cette année-là, le Canada fête ses cent ans. Et à Montréal, il y a une Exposition universelle, l’Expo soixante-sept. Des présidents et des rois du monde entier viennent la visiter. De Gaulle est invité, lui aussi.",
+      "von": 22.84,
+      "bis": 36.32
     },
     {
       "audio": 0,
       "sprecher": "anim",
-      "text": "L’Expo 67, c’était un grand succès, non ?",
-      "von": 36.07,
-      "bis": 39.31
+      "text": "L’Expo soixante-sept, c’était un grand succès, non ?",
+      "von": 36.77,
+      "bis": 40.1
     },
     {
       "audio": 0,
       "sprecher": "historien",
       "text": "Un très grand succès ! Il y a eu plus de cinquante millions de visites en six mois. Les Montréalais étaient très fiers : le monde entier regardait leur ville.",
-      "von": 39.76,
-      "bis": 49.16
+      "von": 40.55,
+      "bis": 49.95
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Et il prend l’avion, j’imagine ?",
-      "von": 49.61,
-      "bis": 51.66
+      "von": 50.4,
+      "bis": 52.5
     },
     {
       "audio": 0,
       "sprecher": "historien",
       "text": "Non, pas du tout ! Il traverse l’océan en bateau, et il arrive d’abord dans la ville de Québec. Le lendemain, il part en voiture vers Montréal, sur une vieille route le long du fleuve Saint-Laurent. Et partout, il y a du monde au bord de la route : des familles, des enfants avec des drapeaux. De Gaulle est très impressionné.",
-      "von": 52.11,
-      "bis": 69.59
+      "von": 52.95,
+      "bis": 70.43
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Et puis, il arrive à Montréal…",
-      "von": 70.04,
-      "bis": 72.22
+      "von": 70.88,
+      "bis": 72.99
     },
     {
       "audio": 0,
       "sprecher": "historien",
-      "text": "Oui, le soir du 24 juillet, à l’hôtel de ville. Normalement, il ne devait pas parler au balcon. Ce n’était pas dans le programme. Mais les gens l’appellent, et il décide de dire quelques mots. Il termine son discours par : « Vive Montréal ! Vive le Québec ! Vive le Québec libre ! »",
-      "von": 72.67,
-      "bis": 93.43
+      "text": "Oui, le soir du vingt-quatre juillet, à l’hôtel de ville. Normalement, il ne devait pas parler au balcon. Ce n’était pas dans le programme. Mais les gens l’appellent, et il décide de dire quelques mots. Vers la fin de son discours, il crie : « Vive Montréal ! Vive le Québec ! Vive le Québec libre ! »",
+      "von": 73.44,
+      "bis": 92.52
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Pourquoi est-ce que ces mots posent un problème ?",
-      "von": 93.88,
-      "bis": 96.35
+      "von": 92.97,
+      "bis": 95.53
     },
     {
       "audio": 0,
       "sprecher": "historien",
-      "text": "Parce que « Québec libre », c’était le slogan des Québécois qui voulaient l’indépendance. Le gouvernement canadien est très en colère. Pour lui, le président d’un autre pays n’a pas à dire aux Canadiens ce qu’ils doivent faire. Le Premier ministre dit que ces paroles sont « inacceptables ».",
-      "von": 96.8,
-      "bis": 111.88
+      "text": "Parce que « Québec libre », c’était le slogan des Québécois qui voulaient l’indépendance, c’est-à-dire un pays à eux, sans le Canada. À Ottawa, le Premier ministre canadien est très en colère. Pour lui, le président d’un autre pays n’a pas à dire aux Canadiens ce qu’ils doivent faire. Il dit que ces paroles sont « inacceptables ».",
+      "von": 95.98,
+      "bis": 114.18
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Et comment est-ce que l’histoire se termine ?",
-      "von": 112.33,
-      "bis": 114.47
+      "von": 114.63,
+      "bis": 116.72
     },
     {
       "audio": 0,
       "sprecher": "historien",
       "text": "De Gaulle devait encore aller à Ottawa, la capitale. Mais il ne va pas à Ottawa : il rentre directement en France.",
-      "von": 114.92,
-      "bis": 121.76
+      "von": 117.17,
+      "bis": 124.01
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Est-ce que ces quatre mots ont changé quelque chose pour le Québec ?",
-      "von": 122.21,
-      "bis": 125.28
+      "von": 124.46,
+      "bis": 127.52
     },
     {
       "audio": 0,
       "sprecher": "historien",
-      "text": "Le Québec n’est pas devenu indépendant, bien sûr. Mais grâce à ce discours, le monde entier a parlé des Québécois et de leur envie de protéger leur langue et leur culture. Encore aujourd’hui, presque tout le monde ici connaît cette phrase.",
-      "von": 125.73,
-      "bis": 140.41
+      "text": "Le Québec n’est pas devenu indépendant, bien sûr. Mais grâce à ce discours, le monde entier a parlé des Québécois et de leur envie de protéger leur langue et leur culture. Encore aujourd’hui, presque tout le monde au Québec connaît cette phrase.",
+      "von": 127.97,
+      "bis": 143.05
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Merci beaucoup ! Et à vous qui nous écoutez : à la semaine prochaine dans « Il était une fois » !",
-      "von": 140.86,
-      "bis": 145.84
+      "von": 143.5,
+      "bis": 148.47
     }
   ],
   "items": [
@@ -167,8 +175,8 @@
         3
       ],
       "stelle": [
-        22.38,
-        35.62
+        22.84,
+        36.32
       ]
     },
     {
@@ -184,8 +192,8 @@
         7
       ],
       "stelle": [
-        52.11,
-        69.59
+        52.95,
+        70.43
       ]
     },
     {
@@ -201,8 +209,8 @@
         7
       ],
       "stelle": [
-        52.11,
-        69.59
+        52.95,
+        70.43
       ]
     },
     {
@@ -218,8 +226,8 @@
         9
       ],
       "stelle": [
-        72.67,
-        93.43
+        73.44,
+        92.52
       ]
     },
     {
@@ -235,8 +243,8 @@
         11
       ],
       "stelle": [
-        96.8,
-        111.88
+        95.98,
+        114.18
       ]
     },
     {
@@ -252,8 +260,8 @@
         13
       ],
       "stelle": [
-        114.92,
-        121.76
+        117.17,
+        124.01
       ]
     }
   ]

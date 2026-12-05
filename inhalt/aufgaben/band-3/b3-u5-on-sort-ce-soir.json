@@ -8,7 +8,7 @@
   "format": "gemischt",
   "titel": "On sort ce soir ?",
   "situation": "C’est samedi. Chloé et Enzo ne savent pas quoi faire ce soir. Après, ils parlent du film qu’ils ont vu.",
-  "consigne": "Écoute les deux documents et réponds aux questions.",
+  "consigne": "Écoutez les deux documents et répondez aux questions.",
   "audio": [
     {
       "pfad": "audio/band-3/b3-u5-on-sort-ce-soir-1.mp3",
@@ -44,56 +44,56 @@
       "sprecher": "chloe",
       "text": "Rien de spécial. Mais je n’ai pas envie de rester à la maison. Tu as une idée ?",
       "von": 4.69,
-      "bis": 9.23
+      "bis": 9.35
     },
     {
       "audio": 0,
       "sprecher": "enzo",
       "text": "On peut aller au bowling ? Ce n’est pas cher : deux parties pour huit euros.",
-      "von": 9.68,
-      "bis": 13.56
+      "von": 9.8,
+      "bis": 13.68
     },
     {
       "audio": 0,
       "sprecher": "chloe",
       "text": "Bof, la dernière fois, j’ai perdu toutes les parties. Et un concert ? Il y a un groupe de rock au café de la place.",
-      "von": 14.01,
-      "bis": 20.73
+      "von": 14.13,
+      "bis": 20.81
     },
     {
       "audio": 0,
       "sprecher": "enzo",
       "text": "J’ai regardé : il n’y a plus de billets.",
-      "von": 21.18,
-      "bis": 23.54
+      "von": 21.26,
+      "bis": 23.62
     },
     {
       "audio": 0,
       "sprecher": "chloe",
-      "text": "Dommage… Alors, le cinéma ? Il y a le nouveau film de Léa Moreau, « La Dernière Vague ». Tout le monde en parle !",
-      "von": 23.99,
-      "bis": 30.64
+      "text": "Dommage… Alors, le cinéma ? Il y a le nouveau film de Léa Moreau, « La Grande Vague ». Tout le monde en parle !",
+      "von": 24.07,
+      "bis": 30.57
     },
     {
       "audio": 0,
       "sprecher": "enzo",
       "text": "C’est l’histoire de la surfeuse, c’est ça ? D’accord, mais je ne veux pas voir un film triste.",
-      "von": 31.09,
-      "bis": 36.57
+      "von": 31.02,
+      "bis": 36.5
     },
     {
       "audio": 0,
       "sprecher": "chloe",
       "text": "Ce n’est pas triste, c’est un film d’aventure ! La séance est à vingt heures quinze. On peut manger une pizza avant ?",
-      "von": 37.02,
-      "bis": 43.53
+      "von": 36.95,
+      "bis": 43.43
     },
     {
       "audio": 0,
       "sprecher": "enzo",
       "text": "Parfait. Rendez-vous à dix-neuf heures devant la pizzeria, à côté du cinéma.",
-      "von": 43.98,
-      "bis": 49.46
+      "von": 43.88,
+      "bis": 49.36
     },
     {
       "audio": 1,
@@ -107,56 +107,56 @@
       "sprecher": "chloe",
       "text": "J’ai adoré ! Les images de l’océan étaient magnifiques. Et l’actrice principale joue super bien.",
       "von": 2.77,
-      "bis": 8.52
+      "bis": 8.54
     },
     {
       "audio": 1,
       "sprecher": "enzo",
       "text": "C’est vrai, les scènes de surf sont impressionnantes. Mais l’histoire… Je l’ai trouvée un peu longue. Le film dure deux heures quarante !",
-      "von": 8.97,
-      "bis": 18.77
+      "von": 8.99,
+      "bis": 18.79
     },
     {
       "audio": 1,
       "sprecher": "chloe",
       "text": "Pas du tout ! Moi, je n’ai pas vu le temps passer.",
-      "von": 19.22,
-      "bis": 22.12
+      "von": 19.24,
+      "bis": 22.03
     },
     {
       "audio": 1,
       "sprecher": "enzo",
       "text": "Et la fin, je ne l’ai pas comprise. Elle gagne la compétition ou pas ?",
-      "von": 22.57,
-      "bis": 27.09
+      "von": 22.48,
+      "bis": 27.0
     },
     {
       "audio": 1,
       "sprecher": "chloe",
       "text": "On ne sait pas. C’est le spectateur qui décide. C’est ça qui est génial !",
-      "von": 27.54,
-      "bis": 31.88
+      "von": 27.45,
+      "bis": 31.77
     },
     {
       "audio": 1,
       "sprecher": "enzo",
       "text": "Bon… Moi, je donne deux sur cinq. Et toi ?",
-      "von": 32.33,
-      "bis": 36.45
+      "von": 32.22,
+      "bis": 36.34
     },
     {
       "audio": 1,
       "sprecher": "chloe",
       "text": "Cinq sur cinq, bien sûr ! La prochaine fois, c’est toi qui choisis le film.",
-      "von": 36.9,
-      "bis": 41.52
+      "von": 36.79,
+      "bis": 41.36
     },
     {
       "audio": 1,
       "sprecher": "enzo",
       "text": "D’accord. Mais attention : ce sera une comédie !",
-      "von": 41.97,
-      "bis": 46.01
+      "von": 41.81,
+      "bis": 45.85
     }
   ],
   "items": [
@@ -164,7 +164,7 @@
       "id": "i1",
       "typ": "qcm_multi",
       "abschnitt": "Document 1 : Au téléphone",
-      "frage": "Quelles activités est-ce que Chloé et Enzo proposent ? Coche les bonnes images.",
+      "frage": "Quelles activités est-ce que Chloé et Enzo proposent ? Cochez les bonnes réponses.",
       "optionen": [
         "le bowling",
         "un concert",
@@ -183,6 +183,15 @@
         0,
         1,
         2
+      ],
+      "zeilen": [
+        2,
+        3,
+        5
+      ],
+      "stelle": [
+        9.8,
+        30.57
       ]
     },
     {
@@ -199,8 +208,8 @@
         4
       ],
       "stelle": [
-        21.18,
-        23.54
+        21.26,
+        23.62
       ]
     },
     {
@@ -209,16 +218,16 @@
       "frage": "Comment s’appelle le film ?",
       "art": "name",
       "loesungen": [
-        "La Dernière Vague",
-        "« La Dernière Vague »",
-        "Dernière Vague"
+        "La Grande Vague",
+        "« La Grande Vague »",
+        "Grande Vague"
       ],
       "zeilen": [
         5
       ],
       "stelle": [
-        23.99,
-        30.64
+        24.07,
+        30.57
       ]
     },
     {
@@ -235,8 +244,8 @@
         7
       ],
       "stelle": [
-        37.02,
-        43.53
+        36.95,
+        43.43
       ]
     },
     {
@@ -254,8 +263,8 @@
         7
       ],
       "stelle": [
-        37.02,
-        43.53
+        36.95,
+        43.43
       ]
     },
     {
@@ -280,15 +289,15 @@
         8
       ],
       "stelle": [
-        37.02,
-        49.46
+        36.95,
+        49.36
       ]
     },
     {
       "id": "i7",
       "typ": "qcm_multi",
       "abschnitt": "Document 2 : Après le film",
-      "frage": "Qu’est-ce que Chloé a aimé ? Coche les bonnes réponses.",
+      "frage": "Qu’est-ce que Chloé a aimé ? Cochez les bonnes réponses.",
       "optionen": [
         "les images de l’océan",
         "l’actrice principale",
@@ -304,20 +313,20 @@
       ],
       "stelle": [
         2.77,
-        8.52
+        8.54
       ]
     },
     {
       "id": "i8",
       "typ": "vrai_faux",
-      "aussage": "Enzo trouve que le film est trop long.",
+      "aussage": "Enzo trouve le film un peu long.",
       "loesung": "vrai",
       "zeilen": [
         11
       ],
       "stelle": [
-        8.97,
-        18.77
+        8.99,
+        18.79
       ]
     },
     {
@@ -332,8 +341,8 @@
         11
       ],
       "stelle": [
-        8.97,
-        18.77
+        8.99,
+        18.79
       ]
     },
     {
@@ -345,8 +354,8 @@
         13
       ],
       "stelle": [
-        22.57,
-        27.09
+        22.48,
+        27.0
       ]
     },
     {
@@ -360,11 +369,11 @@
       ],
       "loesung": 0,
       "zeilen": [
-        16
+        15
       ],
       "stelle": [
-        36.9,
-        41.52
+        32.22,
+        36.34
       ]
     },
     {
@@ -381,8 +390,8 @@
         17
       ],
       "stelle": [
-        41.97,
-        46.01
+        41.81,
+        45.85
       ]
     }
   ]

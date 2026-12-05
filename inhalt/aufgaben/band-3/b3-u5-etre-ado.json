@@ -8,7 +8,17 @@
   "format": "gemischt",
   "titel": "Être ado",
   "situation": "Dans l’émission de radio « Parlons-en ! », des jeunes appellent pour parler de leurs problèmes. Une psychologue leur répond.",
-  "consigne": "Écoute les deux appels et réponds aux questions.",
+  "consigne": "Écoutez les deux appels et répondez aux questions.",
+  "worthilfen": [
+    {
+      "fr": "un appel",
+      "de": "ein Anruf"
+    },
+    {
+      "fr": "strict / stricte",
+      "de": "streng"
+    }
+  ],
   "audio": [
     {
       "pfad": "audio/band-3/b3-u5-etre-ado-1.mp3",
@@ -16,7 +26,7 @@
     },
     {
       "pfad": "audio/band-3/b3-u5-etre-ado-2.mp3",
-      "titel": "Document 2 : L’appel de Sarah"
+      "titel": "Document 2 : L’appel de Lucas"
     }
   ],
   "sprecher": [
@@ -28,17 +38,17 @@
     {
       "id": "maxime",
       "name": "Maxime",
-      "stimme": "pocket:cml2114"
+      "stimme": "pocket:cml4937"
     },
     {
-      "id": "sarah",
-      "name": "Sarah",
-      "stimme": "fr_FR-siwis-medium"
+      "id": "lucas",
+      "name": "Lucas",
+      "stimme": "pocket:cml4937"
     },
     {
       "id": "anim",
       "name": "L’animateur",
-      "stimme": "pocket:cml4937"
+      "stimme": "pocket:cml2114"
     }
   ],
   "transkript": [
@@ -47,112 +57,112 @@
       "sprecher": "anim",
       "text": "Bonsoir et bienvenue dans « Parlons-en ! ». Avec moi ce soir, Hélène, psychologue. Premier appel : Maxime, quatorze ans. Bonsoir, Maxime !",
       "von": 0.6,
-      "bis": 10.88
+      "bis": 10.08
     },
     {
       "audio": 0,
       "sprecher": "maxime",
       "text": "Bonsoir. Voilà, j’ai un problème avec mes parents. Ils veulent toujours savoir où je suis et avec qui. Je dois rentrer à dix-neuf heures, même le samedi. Tous mes copains peuvent rentrer à vingt-deux heures !",
-      "von": 11.33,
-      "bis": 23.21
+      "von": 10.53,
+      "bis": 23.61
     },
     {
       "audio": 0,
       "sprecher": "psy",
       "text": "Je comprends. Et tes parents, qu’est-ce qu’ils disent ?",
-      "von": 23.66,
-      "bis": 26.84
+      "von": 24.06,
+      "bis": 27.26
     },
     {
       "audio": 0,
       "sprecher": "maxime",
       "text": "Ils disent que la ville est dangereuse, et que je suis encore trop jeune. Mais j’ai quatorze ans, pas huit ! Hier, on s’est disputés, et je suis parti dans ma chambre sans manger.",
-      "von": 27.29,
-      "bis": 38.29
+      "von": 27.71,
+      "bis": 38.95
     },
     {
       "audio": 0,
       "sprecher": "psy",
       "text": "Tes parents ont peur pour toi, c’est normal. Mais toi, tu as besoin de liberté, c’est normal aussi. Il faut trouver un compromis.",
-      "von": 38.74,
-      "bis": 46.26
+      "von": 39.4,
+      "bis": 47.22
     },
     {
       "audio": 0,
       "sprecher": "maxime",
       "text": "Un compromis ? Comment ?",
-      "von": 46.71,
-      "bis": 48.83
+      "von": 47.67,
+      "bis": 49.79
     },
     {
       "audio": 0,
       "sprecher": "psy",
       "text": "Propose-leur un essai : le samedi, tu rentres à vingt et une heures, et tu leur envoies un message quand tu changes d’endroit. Si ça marche pendant un mois, ils te feront plus confiance.",
-      "von": 49.28,
-      "bis": 58.91
+      "von": 50.24,
+      "bis": 59.8
     },
     {
       "audio": 0,
       "sprecher": "maxime",
       "text": "Ça peut marcher… Je vais leur parler ce soir. Mais sans crier !",
-      "von": 59.36,
-      "bis": 64.36
+      "von": 60.25,
+      "bis": 64.85
     },
     {
       "audio": 1,
       "sprecher": "anim",
-      "text": "Deuxième appel : Sarah, quinze ans. Bonsoir, Sarah !",
+      "text": "Deuxième appel : Lucas, quinze ans. Bonsoir, Lucas !",
       "von": 0.6,
-      "bis": 4.88
+      "bis": 5.44
     },
     {
       "audio": 1,
-      "sprecher": "sarah",
-      "text": "Bonsoir. Moi, mon problème, c’est les réseaux sociaux. Je passe cinq heures par jour sur mon portable. Le soir, je ne dors pas avant une heure du matin, et à l’école, je suis toujours fatiguée.",
-      "von": 5.33,
-      "bis": 16.42
+      "sprecher": "lucas",
+      "text": "Bonsoir. Moi, mon problème, c’est les réseaux sociaux. Je passe cinq heures par jour sur mon portable. Le soir, je ne dors pas avant une heure du matin, et à l’école, je suis toujours fatigué.",
+      "von": 5.89,
+      "bis": 18.73
     },
     {
       "audio": 1,
       "sprecher": "psy",
       "text": "Tu sais pourquoi tu restes si longtemps sur ton portable ?",
-      "von": 16.87,
-      "bis": 19.75
+      "von": 19.18,
+      "bis": 22.07
     },
     {
       "audio": 1,
-      "sprecher": "sarah",
-      "text": "J’ai peur de ne pas tout voir. Toutes mes amies postent des photos de leurs sorties. Et quand je vois ça, je me sens nulle, parce que ma vie est moins intéressante.",
-      "von": 20.2,
-      "bis": 28.15
+      "sprecher": "lucas",
+      "text": "J’ai peur de ne pas tout voir. Tous mes amis postent des photos de leurs sorties. Et quand je vois ça, je me sens nul, parce que ma vie est moins intéressante.",
+      "von": 22.52,
+      "bis": 32.56
     },
     {
       "audio": 1,
       "sprecher": "psy",
       "text": "Tu sais, sur les réseaux, les gens montrent seulement les meilleurs moments. Ce n’est pas la vraie vie. Personne n’a une vie parfaite !",
-      "von": 28.6,
-      "bis": 34.85
+      "von": 33.01,
+      "bis": 39.29
     },
     {
       "audio": 1,
-      "sprecher": "sarah",
+      "sprecher": "lucas",
       "text": "C’est vrai… Mais comment est-ce que je peux changer ?",
-      "von": 35.3,
-      "bis": 37.52
+      "von": 39.74,
+      "bis": 43.22
     },
     {
       "audio": 1,
       "sprecher": "psy",
-      "text": "Commence par des petites choses. Le soir, laisse ton portable dans la cuisine, pas dans ta chambre. Et pendant le week-end, fais une activité sans écran : du sport, de la musique, une sortie avec une amie.",
-      "von": 37.97,
-      "bis": 49.5
+      "text": "Commence par des petites choses. Le soir, laisse ton portable dans la cuisine, pas dans ta chambre. Et pendant le week-end, fais une activité sans écran : du sport, de la musique, une sortie avec des amis.",
+      "von": 43.67,
+      "bis": 55.2
     },
     {
       "audio": 1,
-      "sprecher": "sarah",
+      "sprecher": "lucas",
       "text": "Le portable dans la cuisine ? Ça va être dur ! Mais je vais essayer. Merci beaucoup !",
-      "von": 49.95,
-      "bis": 55.62
+      "von": 55.65,
+      "bis": 61.69
     }
   ],
   "items": [
@@ -171,8 +181,8 @@
         1
       ],
       "stelle": [
-        11.33,
-        23.21
+        10.53,
+        23.61
       ]
     },
     {
@@ -190,14 +200,14 @@
         1
       ],
       "stelle": [
-        11.33,
-        23.21
+        10.53,
+        23.61
       ]
     },
     {
       "id": "i3",
       "typ": "qcm_multi",
-      "frage": "Pourquoi est-ce que les parents de Maxime veulent qu’il rentre tôt ? Coche les bonnes réponses.",
+      "frage": "Selon ses parents, pourquoi est-ce que Maxime doit rentrer tôt ? Cochez les bonnes réponses.",
       "optionen": [
         "La ville est dangereuse.",
         "Il doit faire ses devoirs.",
@@ -212,8 +222,8 @@
         3
       ],
       "stelle": [
-        27.29,
-        38.29
+        27.71,
+        38.95
       ]
     },
     {
@@ -225,8 +235,8 @@
         3
       ],
       "stelle": [
-        27.29,
-        38.29
+        27.71,
+        38.95
       ]
     },
     {
@@ -240,8 +250,8 @@
         4
       ],
       "stelle": [
-        38.74,
-        46.26
+        39.4,
+        47.22
       ]
     },
     {
@@ -258,15 +268,15 @@
         6
       ],
       "stelle": [
-        49.28,
-        58.91
+        50.24,
+        59.8
       ]
     },
     {
       "id": "i7",
       "typ": "stichwort",
-      "abschnitt": "Document 2 : L’appel de Sarah",
-      "frage": "Combien d’heures par jour est-ce que Sarah passe sur son portable ?",
+      "abschnitt": "Document 2 : L’appel de Lucas",
+      "frage": "Combien d’heures par jour est-ce que Lucas passe sur son portable ?",
       "art": "zahl",
       "loesungen": [
         "5",
@@ -278,19 +288,19 @@
         9
       ],
       "stelle": [
-        5.33,
-        16.42
+        5.89,
+        18.73
       ]
     },
     {
       "id": "i8",
       "typ": "qcm_multi",
-      "frage": "Quels sont les problèmes de Sarah ? Coche les bonnes réponses.",
+      "frage": "Quels sont les problèmes de Lucas ? Cochez les bonnes réponses.",
       "optionen": [
-        "Elle dort très tard.",
-        "Elle a mal aux yeux.",
-        "Elle est fatiguée à l’école.",
-        "Elle a perdu ses amies."
+        "Il dort très tard.",
+        "Il a mal aux yeux.",
+        "Il est fatigué à l’école.",
+        "Il a perdu ses amis."
       ],
       "loesung": [
         0,
@@ -300,26 +310,26 @@
         9
       ],
       "stelle": [
-        5.33,
-        16.42
+        5.89,
+        18.73
       ]
     },
     {
       "id": "i9",
       "typ": "qcm",
-      "frage": "Pourquoi est-ce que Sarah reste si longtemps sur son portable ?",
+      "frage": "Pourquoi est-ce que Lucas reste si longtemps sur son portable ?",
       "optionen": [
-        "Elle a peur de ne pas tout voir.",
-        "Elle travaille pour l’école.",
-        "Elle joue à des jeux vidéo."
+        "Il a peur de ne pas tout voir.",
+        "Il travaille pour l’école.",
+        "Il joue à des jeux vidéo."
       ],
       "loesung": 0,
       "zeilen": [
         11
       ],
       "stelle": [
-        20.2,
-        28.15
+        22.52,
+        32.56
       ]
     },
     {
@@ -331,14 +341,14 @@
         12
       ],
       "stelle": [
-        28.6,
-        34.85
+        33.01,
+        39.29
       ]
     },
     {
       "id": "i11",
       "typ": "qcm_multi",
-      "frage": "Quels conseils est-ce qu’Hélène donne à Sarah ? Coche les bonnes réponses.",
+      "frage": "Quels conseils est-ce qu’Hélène donne à Lucas ? Cochez les bonnes réponses.",
       "optionen": [
         "laisser le portable dans la cuisine le soir",
         "ne plus jamais utiliser les réseaux sociaux",
@@ -353,21 +363,21 @@
         14
       ],
       "stelle": [
-        37.97,
-        49.5
+        43.67,
+        55.2
       ]
     },
     {
       "id": "i12",
       "typ": "vrai_faux",
-      "aussage": "Sarah va essayer les conseils d’Hélène.",
+      "aussage": "Lucas va essayer les conseils d’Hélène.",
       "loesung": "vrai",
       "zeilen": [
         15
       ],
       "stelle": [
-        49.95,
-        55.62
+        55.65,
+        61.69
       ]
     }
   ]
