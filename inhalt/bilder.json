@@ -215,12 +215,6 @@
     "lizenz": "CC BY 4.0",
     "titel": "Oiseau"
   },
-  "bilder/twemoji/ananas.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f34d.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Ananas"
-  },
   "bilder/twemoji/arbre.svg": {
     "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f333.svg",
     "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
@@ -274,24 +268,6 @@
     "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
     "lizenz": "CC BY 4.0",
     "titel": "Trompette"
-  },
-  "bilder/twemoji/eglise.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/26ea.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Église"
-  },
-  "bilder/twemoji/stade.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f3df.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Stade"
-  },
-  "bilder/twemoji/musee.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f3db.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Musée"
   },
   "bilder/twemoji/pizza.svg": {
     "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f355.svg",
@@ -359,12 +335,6 @@
     "lizenz": "CC BY 4.0",
     "titel": "Fruits"
   },
-  "bilder/twemoji/chateau.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f3f0.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Château"
-  },
   "bilder/twemoji/perroquet.svg": {
     "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f99c.svg",
     "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
@@ -395,35 +365,11 @@
     "lizenz": "CC BY 4.0",
     "titel": "Basket"
   },
-  "bilder/twemoji/danse.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f483.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Danse"
-  },
   "bilder/twemoji/natation.svg": {
     "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f3ca.svg",
     "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
     "lizenz": "CC BY 4.0",
     "titel": "Natation"
-  },
-  "bilder/twemoji/judo.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f94b.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Judo"
-  },
-  "bilder/twemoji/escalade.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f9d7.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Escalade"
-  },
-  "bilder/twemoji/pingpong.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f3d3.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Ping-pong"
   },
   "bilder/twemoji/musique.svg": {
     "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f3b5.svg",
@@ -436,12 +382,6 @@
     "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
     "lizenz": "CC BY 4.0",
     "titel": "Jeu vidéo"
-  },
-  "bilder/twemoji/accordeon.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1fa97.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Accordéon"
   },
   "bilder/twemoji/ordinateur.svg": {
     "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f4bb.svg",
@@ -466,12 +406,6 @@
     "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
     "lizenz": "CC BY 4.0",
     "titel": "Casque"
-  },
-  "bilder/twemoji/t-shirt.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f455.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "T-shirt"
   },
   "bilder/twemoji/quiche.svg": {
     "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f967.svg",
@@ -509,12 +443,6 @@
     "lizenz": "CC BY 4.0",
     "titel": "Poisson"
   },
-  "bilder/twemoji/baguette.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f956.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Baguette"
-  },
   "bilder/twemoji/shopping.svg": {
     "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f6cd.svg",
     "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
@@ -539,18 +467,6 @@
     "lizenz": "CC BY 4.0",
     "titel": "Kayak"
   },
-  "bilder/twemoji/ski.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/26f7.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Ski"
-  },
-  "bilder/twemoji/tente.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/26fa.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Tente"
-  },
   "bilder/twemoji/ours.svg": {
     "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f43b.svg",
     "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
@@ -563,30 +479,6 @@
     "lizenz": "CC BY 4.0",
     "titel": "Renard"
   },
-  "bilder/twemoji/pomme.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f34e.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Pomme"
-  },
-  "bilder/twemoji/banane.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f34c.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Banane"
-  },
-  "bilder/twemoji/lait.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f95b.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Lait"
-  },
-  "bilder/twemoji/orange.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f34a.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Orange"
-  },
   "bilder/twemoji/soleil.svg": {
     "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/2600.svg",
     "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
@@ -598,18 +490,6 @@
     "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
     "lizenz": "CC BY 4.0",
     "titel": "Neige"
-  },
-  "bilder/twemoji/jus.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f9c3.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Jus"
-  },
-  "bilder/twemoji/appareil-photo.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f4f7.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Appareil photo"
   },
   "bilder/twemoji/lunettes.svg": {
     "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f453.svg",
@@ -641,66 +521,6 @@
     "lizenz": "CC BY 4.0",
     "titel": "Bus"
   },
-  "bilder/twemoji/panier.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f9fa.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Panier"
-  },
-  "bilder/twemoji/triste.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f622.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Triste"
-  },
-  "bilder/twemoji/fatigue.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f634.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Fatigué"
-  },
-  "bilder/twemoji/peur.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f628.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Peur"
-  },
-  "bilder/twemoji/content.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f604.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Content"
-  },
-  "bilder/twemoji/curieux.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f914.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Curieux"
-  },
-  "bilder/twemoji/colere.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f621.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Colère"
-  },
-  "bilder/twemoji/epees.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/2694.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Bataille"
-  },
-  "bilder/twemoji/drapeau-canada.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f1e8-1f1e6.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Canada"
-  },
-  "bilder/twemoji/urne.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f5f3.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Urne"
-  },
   "bilder/twemoji/peinture.svg": {
     "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f3a8.svg",
     "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
@@ -718,24 +538,6 @@
     "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
     "lizenz": "CC BY 4.0",
     "titel": "Érable"
-  },
-  "bilder/twemoji/recyclage.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/267b.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Recyclage"
-  },
-  "bilder/twemoji/pain.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f35e.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Pain"
-  },
-  "bilder/twemoji/handball.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f93e.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Handball"
   },
   "bilder/twemoji/tram.svg": {
     "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f68a.svg",
@@ -760,23 +562,5 @@
     "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
     "lizenz": "CC BY 4.0",
     "titel": "Fraise"
-  },
-  "bilder/twemoji/fee.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f9da.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Fée"
-  },
-  "bilder/twemoji/fusee.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/1f680.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Fusée"
-  },
-  "bilder/twemoji/coeur.svg": {
-    "quelle": "https://github.com/jdecked/twemoji/blob/v15.1.0/assets/svg/2764.svg",
-    "urheber": "Twemoji (Twitter, Inc. und Mitwirkende)",
-    "lizenz": "CC BY 4.0",
-    "titel": "Cœur"
   }
 }
