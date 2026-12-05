@@ -3,12 +3,12 @@
   "lernjahr": 1,
   "einheit": "u1",
   "niveau": "A1",
-  "status": "entwurf",
+  "status": "freigegeben",
   "audioquelle": "eigen",
   "format": "luecke_auswahl",
   "titel": "Regarde, c’est Paris !",
   "situation": "Hugo zeigt Ana Fotos auf seinem Handy.",
-  "consigne": "Hör zu und wähle das richtige Wort für die Lücke.",
+  "consigne": "Écoutez et complétez les phrases. Cochez la bonne réponse.",
   "audio": [
     {
       "pfad": "audio/band-1/b1-u1-luecke-auswahl.mp3"
@@ -26,6 +26,7 @@
       "stimme": "pocket:cml2114"
     }
   ],
+  "consigne_de": "Hört zu und ergänzt die Sätze. Kreuzt die richtige Antwort an.",
   "transkript": [
     {
       "audio": 0,
@@ -39,63 +40,91 @@
       "sprecher": "ana",
       "text": "C’est où, ça ?",
       "von": 3.65,
-      "bis": 4.72
+      "bis": 4.73
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "C’est la place du Tertre, à Montmartre.",
-      "von": 5.17,
-      "bis": 8.01
+      "von": 5.18,
+      "bis": 8.02
     },
     {
       "audio": 0,
       "sprecher": "ana",
       "text": "Et le garçon, c’est qui ?",
-      "von": 8.46,
-      "bis": 10.11
+      "von": 8.47,
+      "bis": 10.13
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "C’est Tim. C’est un ami de Coblence.",
-      "von": 10.56,
-      "bis": 13.56
+      "von": 10.58,
+      "bis": 13.58
+    },
+    {
+      "audio": 0,
+      "sprecher": "ana",
+      "text": "Et là, c’est qui ? C’est une amie ?",
+      "von": 14.03,
+      "bis": 16.27
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Oui, c’est Lina. C’est une copine de Coblence, aussi. Elle a onze ans.",
+      "von": 16.72,
+      "bis": 21.64
+    },
+    {
+      "audio": 0,
+      "sprecher": "ana",
+      "text": "Elle est sympa ?",
+      "von": 22.09,
+      "bis": 23.14
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Oui, elle est super sympa !",
+      "von": 23.59,
+      "bis": 25.87
     },
     {
       "audio": 0,
       "sprecher": "ana",
       "text": "Et la dame, là ?",
-      "von": 14.01,
-      "bis": 15.46
+      "von": 26.32,
+      "bis": 27.72
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "C’est mamie ! Et voilà Coco, le perroquet de mamie.",
-      "von": 15.91,
-      "bis": 20.11
+      "von": 28.17,
+      "bis": 32.37
     },
     {
       "audio": 0,
       "sprecher": "ana",
       "text": "Il est super ! Et ça ? C’est la tour Eiffel ?",
-      "von": 20.56,
-      "bis": 23.82
+      "von": 32.82,
+      "bis": 36.12
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "Oui ! Et là, c’est papa, dans le métro.",
-      "von": 24.27,
-      "bis": 27.67
+      "von": 36.57,
+      "bis": 39.97
     },
     {
       "audio": 0,
       "sprecher": "ana",
       "text": "Cool !",
-      "von": 28.12,
-      "bis": 28.89
+      "von": 40.42,
+      "bis": 41.18
     }
   ],
   "items": [
@@ -112,8 +141,8 @@
         2
       ],
       "stelle": [
-        5.17,
-        8.01
+        5.18,
+        8.02
       ]
     },
     {
@@ -129,8 +158,25 @@
         4
       ],
       "stelle": [
-        10.56,
-        13.56
+        10.58,
+        13.58
+      ]
+    },
+    {
+      "id": "l6",
+      "satz": "Lina a ___ ans.",
+      "optionen": [
+        "onze",
+        "douze",
+        "treize"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        16.72,
+        21.64
       ]
     },
     {
@@ -143,11 +189,11 @@
       ],
       "loesung": 2,
       "zeilen": [
-        6
+        10
       ],
       "stelle": [
-        15.91,
-        20.11
+        28.17,
+        32.37
       ]
     },
     {
@@ -165,11 +211,11 @@
       ],
       "loesung": 1,
       "zeilen": [
-        6
+        10
       ],
       "stelle": [
-        15.91,
-        20.11
+        28.17,
+        32.37
       ]
     },
     {
@@ -187,11 +233,11 @@
       ],
       "loesung": 0,
       "zeilen": [
-        8
+        12
       ],
       "stelle": [
-        24.27,
-        27.67
+        36.57,
+        39.97
       ]
     }
   ]

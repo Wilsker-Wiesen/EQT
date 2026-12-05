@@ -3,28 +3,28 @@
   "lernjahr": 1,
   "einheit": "u2",
   "niveau": "A1",
-  "status": "entwurf",
+  "status": "freigegeben",
   "audioquelle": "eigen",
   "format": "zuordnung",
-  "titel": "Entraînement DELF : quatre documents",
-  "situation": "Entraînement pour le DELF A1 : quatre documents.",
-  "consigne": "Écoute. Trouve la bonne image pour chaque document. Attention : il y a deux images de trop.",
+  "titel": "Entraînement DELF : quatre dialogues",
+  "situation": "Entraînement pour le DELF A1.",
+  "consigne": "Vous allez entendre quatre petits dialogues. Il y a deux écoutes. Trouvez la bonne image pour chaque dialogue. Attention : il y a deux images en trop !",
   "audio": [
     {
       "pfad": "audio/band-1/b1-u2-delf-1.mp3",
-      "titel": "Document 1"
+      "titel": "Dialogue 1"
     },
     {
       "pfad": "audio/band-1/b1-u2-delf-2.mp3",
-      "titel": "Document 2"
+      "titel": "Dialogue 2"
     },
     {
       "pfad": "audio/band-1/b1-u2-delf-3.mp3",
-      "titel": "Document 3"
+      "titel": "Dialogue 3"
     },
     {
       "pfad": "audio/band-1/b1-u2-delf-4.mp3",
-      "titel": "Document 4"
+      "titel": "Dialogue 4"
     }
   ],
   "sprecher": [
@@ -75,93 +75,142 @@
     {
       "audio": 0,
       "sprecher": "f",
-      "text": "Attention, s’il vous plaît ! Les élèves du club musique : on retrouve madame Simon dans la salle douze. Merci !",
+      "text": "Attention, les élèves du club musique ! On retrouve madame Simon dans la salle douze, s’il vous plaît.",
       "von": 0.6,
-      "bis": 7.81
+      "bis": 6.4
+    },
+    {
+      "audio": 0,
+      "sprecher": "h",
+      "text": "Pardon, madame ? La salle deux ?",
+      "von": 6.85,
+      "bis": 10.25
+    },
+    {
+      "audio": 0,
+      "sprecher": "f",
+      "text": "Non, la salle douze ! Et la guitare, s’il te plaît, Hugo !",
+      "von": 10.7,
+      "bis": 14.78
+    },
+    {
+      "audio": 0,
+      "sprecher": "h",
+      "text": "D’accord, madame !",
+      "von": 15.23,
+      "bis": 17.19
     },
     {
       "audio": 1,
       "sprecher": "h",
-      "text": "Salut, Inès, c’est Hugo. Il y a un match de basket au collège, avec les copains. Tu arrives ? À plus !",
+      "text": "Salut, Inès ! C’est Hugo. Il y a un match de basket au collège, avec les copains. Tu arrives ?",
       "von": 0.6,
-      "bis": 8.64
+      "bis": 8.88
+    },
+    {
+      "audio": 1,
+      "sprecher": "f",
+      "text": "Le basket ? Super ! J’arrive avec Clara.",
+      "von": 9.33,
+      "bis": 12.8
+    },
+    {
+      "audio": 1,
+      "sprecher": "h",
+      "text": "Cool ! Et le ballon, s’il te plaît ! À plus !",
+      "von": 13.25,
+      "bis": 17.69
     },
     {
       "audio": 2,
       "sprecher": "f",
-      "text": "Coucou, Paul, c’est mamie. Je cherche Caramel, le chat. Il est chez toi ? Merci, et bisou !",
+      "text": "Coucou, Paul ! C’est mamie. Je cherche Caramel, le chat. Il est chez toi ?",
       "von": 0.6,
-      "bis": 6.54
+      "bis": 5.75
+    },
+    {
+      "audio": 2,
+      "sprecher": "h",
+      "text": "Caramel ? Oui, mamie, il est là, dans la chambre, avec moi.",
+      "von": 6.2,
+      "bis": 10.8
+    },
+    {
+      "audio": 2,
+      "sprecher": "f",
+      "text": "Ah, merci, Paul ! Bisou !",
+      "von": 11.25,
+      "bis": 13.57
     },
     {
       "audio": 3,
       "sprecher": "h",
-      "text": "Pardon, madame. Le métro, c’est où ?",
+      "text": "Pardon, madame. Le métro, c’est où, s’il vous plaît ?",
       "von": 0.6,
-      "bis": 4.08
+      "bis": 4.64
     },
     {
       "audio": 3,
       "sprecher": "f",
-      "text": "Le métro ? C’est là-bas, dans la rue Lepic.",
-      "von": 4.53,
-      "bis": 7.46
+      "text": "Le métro ? C’est là-bas, dans la rue Lepic. C’est la station Abbesses.",
+      "von": 5.09,
+      "bis": 9.54
     },
     {
       "audio": 3,
       "sprecher": "h",
-      "text": "Merci, madame !",
-      "von": 7.91,
-      "bis": 9.95
+      "text": "Abbesses… D’accord. Merci, madame ! Au revoir !",
+      "von": 9.99,
+      "bis": 15.07
     }
   ],
   "items": [
     {
       "id": "z1",
-      "frage": "Document 1",
+      "frage": "Dialogue 1",
       "loesung": "musique",
       "zeilen": [
         0
       ],
       "stelle": [
         0.6,
-        7.81
+        6.4
       ]
     },
     {
       "id": "z2",
-      "frage": "Document 2",
+      "frage": "Dialogue 2",
       "loesung": "basket",
       "zeilen": [
-        1
+        4
       ],
       "stelle": [
         0.6,
-        8.64
+        8.88
       ]
     },
     {
       "id": "z3",
-      "frage": "Document 3",
+      "frage": "Dialogue 3",
       "loesung": "chat",
       "zeilen": [
-        2
+        7
       ],
       "stelle": [
         0.6,
-        6.54
+        5.75
       ]
     },
     {
       "id": "z4",
-      "frage": "Document 4",
+      "frage": "Dialogue 4",
       "loesung": "metro",
       "zeilen": [
-        3
+        10
       ],
       "stelle": [
         0.6,
-        4.08
+        4.64
       ]
     }
   ]

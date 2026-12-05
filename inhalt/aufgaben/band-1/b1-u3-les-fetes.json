@@ -3,12 +3,12 @@
   "lernjahr": 1,
   "einheit": "u3",
   "niveau": "A2",
-  "status": "entwurf",
+  "status": "freigegeben",
   "audioquelle": "eigen",
   "format": "gemischt",
   "titel": "Les fêtes de l’année",
-  "situation": "Document 1 : À Radio Collège, Yanis, Léo et Sophie parlent de leurs fêtes. Document 2 : Léo et sa mère préparent un calendrier pour la famille.",
-  "consigne": "Écoutez les deux documents et répondez aux questions.",
+  "situation": "Dokument 1: Bei Radio Collège sprechen Sophie, Yanis und Léo über ihre Lieblingsfeste. Dokument 2: Léo und seine Mutter machen einen Familienkalender.",
+  "consigne": "Écoutez les deux documents. Cochez la bonne réponse ou complétez. Document 1 : Qui aime quelle fête ? Attention : il y a deux fêtes en trop.",
   "audio": [
     {
       "pfad": "audio/band-1/b1-u3-les-fetes-1.mp3",
@@ -68,61 +68,62 @@
       "bild": "bilder/twemoji/poisson.svg"
     }
   ],
+  "consigne_de": "Hört die beiden Dokumente. Kreuzt die richtige Antwort an oder ergänzt. Dokument 1: Wer mag welches Fest? Achtung: Zwei Feste bleiben übrig.",
   "transkript": [
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Bonjour, ici Radio Collège ! Aujourd’hui, on parle de vos fêtes. Yanis, tu aimes quelle fête ?",
       "von": 0.6,
-      "bis": 6.93
+      "bis": 7.16
     },
     {
       "audio": 0,
       "sprecher": "yanis",
       "text": "Moi, j’adore la Fête de la musique, le vingt et un juin. On chante et on danse dans la rue avec les copains. C’est génial !",
-      "von": 7.38,
-      "bis": 14.54
+      "von": 7.61,
+      "bis": 14.77
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Et toi, Léo ?",
-      "von": 14.99,
-      "bis": 16.52
+      "von": 15.22,
+      "bis": 16.73
     },
     {
       "audio": 0,
       "sprecher": "leo",
       "text": "Moi, j’adore Noël. On fête Noël en famille, chez mes grands-parents. Il y a un arbre de Noël et des cadeaux !",
-      "von": 16.97,
-      "bis": 23.89
+      "von": 17.18,
+      "bis": 24.1
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Et moi, j’aime la fête des rois, en janvier. On mange un gâteau, et dans le gâteau, il y a une surprise !",
-      "von": 24.34,
-      "bis": 30.59
+      "von": 24.55,
+      "bis": 30.82
     },
     {
       "audio": 1,
       "sprecher": "mere",
       "text": "Léo, on prépare un calendrier pour la famille. L’anniversaire de papi, c’est quand ?",
       "von": 0.6,
-      "bis": 5.65
+      "bis": 5.62
     },
     {
       "audio": 1,
       "sprecher": "leo",
       "text": "C’est le douze mars.",
-      "von": 6.1,
-      "bis": 8.22
+      "von": 6.07,
+      "bis": 8.19
     },
     {
       "audio": 1,
       "sprecher": "mere",
       "text": "Et mamie ?",
-      "von": 8.67,
+      "von": 8.64,
       "bis": 9.52
     },
     {
@@ -151,28 +152,28 @@
       "sprecher": "mere",
       "text": "Et toi, Léo, c’est quand ?",
       "von": 21.15,
-      "bis": 23.31
+      "bis": 23.37
     },
     {
       "audio": 1,
       "sprecher": "leo",
       "text": "Maman ! C’est le vingt-cinq décembre, comme Noël !",
-      "von": 23.76,
-      "bis": 27.96
+      "von": 23.82,
+      "bis": 28.02
     },
     {
       "audio": 1,
       "sprecher": "mere",
       "text": "Mais oui, bien sûr ! Et en août, il y a aussi le mariage de Sarah, la fille de nos voisins.",
-      "von": 28.41,
-      "bis": 33.97
+      "von": 28.47,
+      "bis": 34.01
     },
     {
       "audio": 1,
       "sprecher": "leo",
       "text": "Un mariage ? Génial ! On danse !",
-      "von": 34.42,
-      "bis": 39.34
+      "von": 34.46,
+      "bis": 39.38
     }
   ],
   "items": [
@@ -186,8 +187,8 @@
         1
       ],
       "stelle": [
-        7.38,
-        14.54
+        7.61,
+        14.77
       ]
     },
     {
@@ -199,8 +200,8 @@
         3
       ],
       "stelle": [
-        16.97,
-        23.89
+        17.18,
+        24.1
       ]
     },
     {
@@ -212,32 +213,32 @@
         4
       ],
       "stelle": [
-        24.34,
-        30.59
+        24.55,
+        30.82
       ]
     },
     {
       "id": "i4",
       "typ": "qcm",
-      "frage": "La Fête de la musique, c’est quand ?",
+      "frage": "La Fête de la musique, c’est …",
       "optionen": [
-        "le 21 juin",
-        "le 21 juillet",
-        "le 1er avril"
+        "le 21 juin.",
+        "le 21 juillet.",
+        "le 1er avril."
       ],
       "loesung": 0,
       "zeilen": [
         1
       ],
       "stelle": [
-        7.38,
-        14.54
+        7.61,
+        14.77
       ]
     },
     {
       "id": "i5",
       "typ": "qcm_multi",
-      "frage": "Pour la Fête de la musique, Yanis et ses copains … (Plusieurs réponses)",
+      "frage": "Pour la Fête de la musique, Yanis et ses copains … (deux réponses)",
       "optionen": [
         "chantent dans la rue.",
         "dansent.",
@@ -251,8 +252,8 @@
         1
       ],
       "stelle": [
-        7.38,
-        14.54
+        7.61,
+        14.77
       ]
     },
     {
@@ -264,8 +265,8 @@
         3
       ],
       "stelle": [
-        16.97,
-        23.89
+        17.18,
+        24.1
       ]
     },
     {
@@ -281,8 +282,8 @@
         6
       ],
       "stelle": [
-        6.1,
-        8.22
+        6.07,
+        8.19
       ]
     },
     {
@@ -290,9 +291,9 @@
       "typ": "qcm",
       "frage": "L’anniversaire de mamie, c’est …",
       "optionen": [
-        "le 1er mai",
-        "le 1er juin",
-        "le 12 juin"
+        "le 1er mai.",
+        "le 1er juin.",
+        "le 12 juin."
       ],
       "loesung": 1,
       "zeilen": [
@@ -314,8 +315,8 @@
         12
       ],
       "stelle": [
-        23.76,
-        27.96
+        23.82,
+        28.02
       ]
     },
     {
@@ -323,17 +324,17 @@
       "typ": "qcm",
       "frage": "En août, il y a …",
       "optionen": [
-        "un baptême",
-        "un mariage",
-        "la fête des rois"
+        "un baptême.",
+        "un mariage.",
+        "la fête des rois."
       ],
       "loesung": 1,
       "zeilen": [
         13
       ],
       "stelle": [
-        28.41,
-        33.97
+        28.47,
+        34.01
       ]
     }
   ]

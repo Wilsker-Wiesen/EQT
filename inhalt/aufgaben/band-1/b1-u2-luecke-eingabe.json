@@ -3,12 +3,12 @@
   "lernjahr": 1,
   "einheit": "u2",
   "niveau": "A1",
-  "status": "entwurf",
+  "status": "freigegeben",
   "audioquelle": "eigen",
   "format": "luecke_eingabe",
   "titel": "Où est le stylo ?",
-  "situation": "Léo est dans la chambre. Il cherche quelque chose pour le collège.",
-  "consigne": "Hör zu und schreib das fehlende Wort in die Lücke.",
+  "situation": "Léo ist in seinem Zimmer. Er sucht etwas für das Collège.",
+  "consigne": "Écoutez et complétez les phrases.",
   "audio": [
     {
       "pfad": "audio/band-1/b1-u2-luecke-eingabe.mp3"
@@ -26,6 +26,7 @@
       "stimme": "pocket:cml2114"
     }
   ],
+  "consigne_de": "Hört zu und ergänzt die Sätze.",
   "transkript": [
     {
       "audio": 0,
@@ -39,49 +40,70 @@
       "sprecher": "maman",
       "text": "Le stylo ? Il est dans le sac ?",
       "von": 5.17,
-      "bis": 7.2
+      "bis": 7.34
     },
     {
       "audio": 0,
       "sprecher": "leo",
       "text": "Non… Regarde : dans le sac, il y a un cahier, deux livres, une BD… et le portable. Mais le stylo…",
-      "von": 7.65,
-      "bis": 15.45
+      "von": 7.79,
+      "bis": 15.59
     },
     {
       "audio": 0,
       "sprecher": "maman",
-      "text": "Et dans la chambre ?",
-      "von": 15.9,
-      "bis": 17.16
+      "text": "Et le cahier de maths, il est là ?",
+      "von": 16.04,
+      "bis": 17.99
+    },
+    {
+      "audio": 0,
+      "sprecher": "leo",
+      "text": "Oui, oui, il est dans le sac. Mais le stylo, il est où ?",
+      "von": 18.44,
+      "bis": 22.88
+    },
+    {
+      "audio": 0,
+      "sprecher": "maman",
+      "text": "Et dans la chambre ? Sur la table ?",
+      "von": 23.33,
+      "bis": 25.77
     },
     {
       "audio": 0,
       "sprecher": "leo",
       "text": "Je ne sais pas…",
-      "von": 17.61,
-      "bis": 19.25
+      "von": 26.22,
+      "bis": 27.86
     },
     {
       "audio": 0,
       "sprecher": "maman",
       "text": "Ah, voilà le stylo ! Il est là, dans la chambre, avec Minou, le chat !",
-      "von": 19.7,
-      "bis": 24.41
+      "von": 28.31,
+      "bis": 32.93
+    },
+    {
+      "audio": 0,
+      "sprecher": "leo",
+      "text": "Minou ! Le stylo, c’est pour le collège !",
+      "von": 33.38,
+      "bis": 37.02
     },
     {
       "audio": 0,
       "sprecher": "leo",
       "text": "Merci, maman ! Oh là là, il est tard ! J’arrive trop tard au collège !",
-      "von": 24.86,
-      "bis": 29.94
+      "von": 37.32,
+      "bis": 42.4
     },
     {
       "audio": 0,
       "sprecher": "maman",
       "text": "Allez, Léo ! À plus tard !",
-      "von": 30.39,
-      "bis": 32.66
+      "von": 42.85,
+      "bis": 45.21
     }
   ],
   "items": [
@@ -109,8 +131,8 @@
         2
       ],
       "stelle": [
-        7.65,
-        15.45
+        7.79,
+        15.59
       ]
     },
     {
@@ -124,8 +146,8 @@
         2
       ],
       "stelle": [
-        7.65,
-        15.45
+        7.79,
+        15.59
       ]
     },
     {
@@ -135,11 +157,11 @@
         "chambre"
       ],
       "zeilen": [
-        5
+        7
       ],
       "stelle": [
-        19.7,
-        24.41
+        28.31,
+        32.93
       ]
     },
     {
@@ -149,11 +171,11 @@
         "chat"
       ],
       "zeilen": [
-        5
+        7
       ],
       "stelle": [
-        19.7,
-        24.41
+        28.31,
+        32.93
       ]
     },
     {
@@ -163,11 +185,11 @@
         "tard"
       ],
       "zeilen": [
-        6
+        9
       ],
       "stelle": [
-        24.86,
-        29.94
+        37.32,
+        42.4
       ]
     }
   ]

@@ -3,12 +3,12 @@
   "lernjahr": 1,
   "einheit": "u2",
   "niveau": "A1+",
-  "status": "entwurf",
+  "status": "freigegeben",
   "audioquelle": "eigen",
   "format": "gemischt",
   "titel": "Chez Sami",
-  "situation": "Julie est chez Sami, dans la chambre de Sami. Après, Sami parle avec Adam, le frère de Sami.",
-  "consigne": "Hör die zwei Dokumente an und beantworte die Fragen.",
+  "situation": "Julie ist bei Sami in seinem Zimmer. Danach ruft Adam an, Samis Bruder.",
+  "consigne": "Écoutez les deux documents. Cochez la bonne réponse ou complétez les phrases.",
   "audio": [
     {
       "pfad": "audio/band-1/b1-u2-chez-sami-1.mp3",
@@ -36,76 +36,77 @@
       "stimme": "pocket:cml4937"
     }
   ],
+  "consigne_de": "Hört die beiden Dokumente. Kreuzt die richtige Antwort an oder ergänzt die Sätze.",
   "transkript": [
     {
       "audio": 0,
       "sprecher": "julie",
       "text": "Oh, c’est cool, ici ! Il y a un ordinateur, une télé… et une guitare !",
       "von": 0.6,
-      "bis": 4.9
+      "bis": 4.84
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "Oui, et voilà Caramel, le lapin.",
-      "von": 5.35,
-      "bis": 8.75
+      "von": 5.29,
+      "bis": 8.69
     },
     {
       "audio": 0,
       "sprecher": "julie",
       "text": "Il est super ! Et là, avec le casque, tu écoutes quoi ?",
-      "von": 9.2,
-      "bis": 13.18
+      "von": 9.14,
+      "bis": 13.04
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "Le rap ! J’adore le rap ! Et toi, tu aimes le rap ?",
-      "von": 13.63,
-      "bis": 18.47
+      "von": 13.49,
+      "bis": 18.33
     },
     {
       "audio": 0,
       "sprecher": "julie",
       "text": "Le rap ? Euh… Moi, j’écoute la musique classique. Et la pop, aussi.",
-      "von": 18.92,
-      "bis": 23.49
+      "von": 18.78,
+      "bis": 23.42
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "La musique classique ? Ah bon ? Alors… on joue ensemble ? Un jeu vidéo ?",
-      "von": 23.94,
-      "bis": 29.82
+      "von": 23.87,
+      "bis": 29.75
     },
     {
       "audio": 0,
       "sprecher": "julie",
       "text": "Les jeux vidéo ? Je déteste ça ! Moi, j’aime les livres et les BD.",
-      "von": 30.27,
-      "bis": 35.5
+      "von": 30.2,
+      "bis": 35.42
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "D’accord, d’accord… Alors, on regarde la télé ?",
-      "von": 35.95,
-      "bis": 39.99
+      "von": 35.87,
+      "bis": 39.91
     },
     {
       "audio": 0,
       "sprecher": "julie",
       "text": "La télé ? Pourquoi pas… Mais regarde, Caramel cherche quelque chose !",
-      "von": 40.44,
-      "bis": 44.45
+      "von": 40.36,
+      "bis": 44.52
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "Ah, Caramel ! Il cherche, il cherche… là, dans le sac !",
-      "von": 44.9,
-      "bis": 49.9
+      "von": 44.97,
+      "bis": 49.97
     },
     {
       "audio": 1,
@@ -140,28 +141,42 @@
       "sprecher": "julie",
       "text": "Le foot ? Oui, j’adore le foot ! Allez, on arrive !",
       "von": 19.52,
-      "bis": 23.78
+      "bis": 23.65
     },
     {
       "audio": 1,
       "sprecher": "adam",
       "text": "Super ! Et Sami, le ballon, s’il te plaît ! Il est dans la chambre.",
-      "von": 24.23,
-      "bis": 29.63
+      "von": 24.1,
+      "bis": 29.5
     },
     {
       "audio": 1,
       "sprecher": "sami",
-      "text": "D’accord ! Euh… Julie, on arrive comment ? En vélo ?",
-      "von": 30.08,
-      "bis": 35.16
+      "text": "Le ballon… Il est où ? Ah, voilà ! D’accord, Adam !",
+      "von": 29.95,
+      "bis": 34.71
+    },
+    {
+      "audio": 1,
+      "sprecher": "sami",
+      "text": "Euh… Julie, on arrive comment ? En vélo ?",
+      "von": 35.01,
+      "bis": 39.21
     },
     {
       "audio": 1,
       "sprecher": "julie",
       "text": "Non ! Regarde, il y a les rollers, là ! Allez, on arrive en roller !",
-      "von": 35.61,
-      "bis": 40.67
+      "von": 39.66,
+      "bis": 44.86
+    },
+    {
+      "audio": 1,
+      "sprecher": "adam",
+      "text": "Cool ! Alors, à plus ! Et Sami… le ballon !",
+      "von": 45.31,
+      "bis": 49.67
     }
   ],
   "items": [
@@ -169,7 +184,7 @@
       "id": "i1",
       "typ": "qcm_multi",
       "abschnitt": "Document 1 : Dans la chambre",
-      "frage": "Was gibt es in Samis Zimmer? Kreuze alle richtigen Bilder an.",
+      "frage": "Dans la chambre de Sami, il y a … Cochez les trois bonnes images.",
       "optionen": [
         "un ordinateur",
         "une télé",
@@ -192,17 +207,17 @@
       ],
       "stelle": [
         0.6,
-        4.9
+        4.84
       ]
     },
     {
       "id": "i2",
       "typ": "qcm",
-      "frage": "Welches Tier hat Sami?",
+      "frage": "Caramel, c’est …",
       "optionen": [
-        "un chat",
-        "un lapin",
-        "un chien"
+        "un chat.",
+        "un lapin.",
+        "un chien."
       ],
       "bilder": [
         "bilder/twemoji/chat.svg",
@@ -214,53 +229,52 @@
         1
       ],
       "stelle": [
-        5.35,
-        8.75
+        5.29,
+        8.69
       ]
     },
     {
       "id": "i3",
-      "typ": "stichwort",
-      "frage": "Wie heißt das Tier?",
-      "art": "name",
+      "typ": "luecke_eingabe",
+      "satz": "Sami écoute la musique avec le ___.",
       "loesungen": [
-        "Caramel"
+        "casque"
       ],
       "zeilen": [
-        1
+        2
       ],
       "stelle": [
-        5.35,
-        8.75
+        9.14,
+        13.04
       ]
     },
     {
       "id": "i4",
       "typ": "qcm",
-      "frage": "Welche Musik hört Sami gern?",
+      "frage": "Sami adore …",
       "optionen": [
-        "Rock",
-        "Rap",
-        "Elektro"
+        "le rock.",
+        "le rap.",
+        "l’électro."
       ],
       "loesung": 1,
       "zeilen": [
         3
       ],
       "stelle": [
-        13.63,
-        18.47
+        13.49,
+        18.33
       ]
     },
     {
       "id": "i5",
       "typ": "qcm_multi",
-      "frage": "Welche Musik hört Julie?",
+      "frage": "Julie écoute … Cochez les deux bonnes réponses.",
       "optionen": [
-        "Rap",
-        "klassische Musik",
-        "Pop",
-        "Rock"
+        "le rap",
+        "la musique classique",
+        "la pop",
+        "le rock"
       ],
       "loesung": [
         1,
@@ -270,8 +284,8 @@
         4
       ],
       "stelle": [
-        18.92,
-        23.49
+        18.78,
+        23.42
       ]
     },
     {
@@ -283,19 +297,19 @@
         6
       ],
       "stelle": [
-        30.27,
-        35.5
+        30.2,
+        35.42
       ]
     },
     {
       "id": "i7",
       "typ": "qcm",
       "abschnitt": "Document 2 : Adam",
-      "frage": "Wer ist Adam?",
+      "frage": "Adam, c’est …",
       "optionen": [
-        "ein Freund von Julie",
-        "der Bruder von Sami",
-        "ein Lehrer"
+        "un copain de Julie.",
+        "le frère de Sami.",
+        "un professeur."
       ],
       "loesung": 1,
       "zeilen": [
@@ -309,11 +323,11 @@
     {
       "id": "i8",
       "typ": "qcm",
-      "frage": "Wo ist das Fußballspiel?",
+      "frage": "Le match de foot est …",
       "optionen": [
-        "im Hof des Collège",
-        "im Park",
-        "in der Straße"
+        "dans la cour du collège.",
+        "dans le parc.",
+        "dans la rue."
       ],
       "loesung": 1,
       "zeilen": [
@@ -334,36 +348,32 @@
       ],
       "stelle": [
         19.52,
-        23.78
+        23.65
       ]
     },
     {
       "id": "i10",
-      "typ": "stichwort",
-      "frage": "Was soll Sami mitbringen?",
+      "typ": "luecke_eingabe",
+      "satz": "Sami cherche le ___ pour le match.",
       "loesungen": [
-        "den Ball",
-        "Ball",
-        "einen Ball",
-        "le ballon",
         "ballon"
       ],
       "zeilen": [
         15
       ],
       "stelle": [
-        24.23,
-        29.63
+        24.1,
+        29.5
       ]
     },
     {
       "id": "i11",
       "typ": "qcm",
-      "frage": "Wie kommen Sami und Julie zum Park?",
+      "frage": "Sami et Julie arrivent …",
       "optionen": [
-        "en vélo",
-        "en roller",
-        "en métro"
+        "en vélo.",
+        "en roller.",
+        "en métro."
       ],
       "bilder": [
         "bilder/twemoji/velo.svg",
@@ -372,11 +382,11 @@
       ],
       "loesung": 1,
       "zeilen": [
-        17
+        18
       ],
       "stelle": [
-        35.61,
-        40.67
+        39.66,
+        44.86
       ]
     }
   ]

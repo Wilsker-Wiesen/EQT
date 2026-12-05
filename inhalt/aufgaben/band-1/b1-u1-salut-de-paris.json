@@ -3,12 +3,12 @@
   "lernjahr": 1,
   "einheit": "u1",
   "niveau": "A1+",
-  "status": "entwurf",
+  "status": "freigegeben",
   "audioquelle": "eigen",
   "format": "gemischt",
   "titel": "Salut de Paris !",
   "situation": "Chloé aus Paris und Ben aus Dresden sind neue Brieffreunde. Sie schicken sich Sprachnachrichten.",
-  "consigne": "Hör die zwei Nachrichten an und beantworte die Fragen.",
+  "consigne": "Écoutez les deux documents. Cochez la bonne réponse ou notez la réponse.",
   "audio": [
     {
       "pfad": "audio/band-1/b1-u1-salut-de-paris-1.mp3",
@@ -31,55 +31,56 @@
       "stimme": "pocket:cml2114"
     }
   ],
+  "consigne_de": "Hört die beiden Dokumente. Kreuzt die richtige Antwort an oder schreibt die Antwort auf.",
   "transkript": [
     {
       "audio": 0,
       "sprecher": "chloe",
       "text": "Coucou, Ben ! C’est Chloé, de Paris. Ça va ?",
       "von": 0.6,
-      "bis": 4.28
+      "bis": 4.43
     },
     {
       "audio": 0,
       "sprecher": "chloe",
       "text": "Alors, voilà : je m’appelle Chloé, et j’ai douze ans.",
-      "von": 4.58,
-      "bis": 8.23
+      "von": 4.73,
+      "bis": 8.35
     },
     {
       "audio": 0,
       "sprecher": "chloe",
       "text": "Je suis à Paris, dans le quartier des Batignolles. C’est un quartier super !",
-      "von": 8.53,
-      "bis": 12.75
+      "von": 8.65,
+      "bis": 12.95
     },
     {
       "audio": 0,
       "sprecher": "chloe",
       "text": "Ici, c’est le parc des Batignolles. Il est cool, le parc !",
-      "von": 13.05,
-      "bis": 16.83
+      "von": 13.25,
+      "bis": 16.92
     },
     {
       "audio": 0,
       "sprecher": "chloe",
       "text": "Et là, c’est le café de madame Martin. Elle est super sympa.",
-      "von": 17.13,
-      "bis": 21.11
+      "von": 17.22,
+      "bis": 21.19
     },
     {
       "audio": 0,
       "sprecher": "chloe",
       "text": "Et voilà Sami. C’est un copain. Il est sympa. Et voilà Lucie : c’est une amie. Elle a onze ans.",
-      "von": 21.41,
-      "bis": 27.87
+      "von": 21.49,
+      "bis": 28.01
     },
     {
       "audio": 0,
       "sprecher": "chloe",
       "text": "Et toi, Ben ? Tu es comment ? Et Dresde, c’est comment ? À bientôt ! Bisou !",
-      "von": 28.17,
-      "bis": 33.99
+      "von": 28.31,
+      "bis": 34.25
     },
     {
       "audio": 1,
@@ -136,25 +137,24 @@
       "id": "i1",
       "typ": "stichwort",
       "abschnitt": "Document 1 : Chloé",
-      "frage": "Wie alt ist Chloé?",
+      "frage": "Chloé a quel âge ?",
       "art": "zahl",
       "loesungen": [
         "12",
-        "zwölf",
         "douze"
       ],
       "zeilen": [
         1
       ],
       "stelle": [
-        4.58,
-        8.23
+        4.73,
+        8.35
       ]
     },
     {
       "id": "i2",
       "typ": "stichwort",
-      "frage": "Wie heißt Chloés Viertel?",
+      "frage": "Le quartier de Chloé, c’est …",
       "art": "name",
       "loesungen": [
         "Batignolles",
@@ -165,18 +165,18 @@
         2
       ],
       "stelle": [
-        8.53,
-        12.75
+        8.65,
+        12.95
       ]
     },
     {
       "id": "i3",
       "typ": "qcm",
-      "frage": "Was zeigt Chloé zuerst?",
+      "frage": "Chloé est …",
       "optionen": [
-        "den Park",
-        "die Metro",
-        "das Café"
+        "dans le parc.",
+        "dans le métro.",
+        "dans le café."
       ],
       "bilder": [
         "bilder/twemoji/arbre.svg",
@@ -188,50 +188,49 @@
         3
       ],
       "stelle": [
-        13.05,
-        16.83
+        13.25,
+        16.92
       ]
     },
     {
       "id": "i4",
       "typ": "qcm",
-      "frage": "Wer ist Sami?",
+      "frage": "Sami, c’est …",
       "optionen": [
-        "ein Bruder",
-        "ein Freund",
-        "ein Nachbar"
+        "un frère.",
+        "un copain.",
+        "un voisin."
       ],
       "loesung": 1,
       "zeilen": [
         5
       ],
       "stelle": [
-        21.41,
-        27.87
+        21.49,
+        28.01
       ]
     },
     {
       "id": "i5",
       "typ": "vrai_faux",
-      "aussage": "Lucie ist zwölf Jahre alt.",
+      "aussage": "Lucie a douze ans.",
       "loesung": "faux",
       "zeilen": [
         5
       ],
       "stelle": [
-        21.41,
-        27.87
+        21.49,
+        28.01
       ]
     },
     {
       "id": "i6",
       "typ": "stichwort",
       "abschnitt": "Document 2 : Ben",
-      "frage": "Wie alt ist Ben?",
+      "frage": "Ben a quel âge ?",
       "art": "zahl",
       "loesungen": [
         "13",
-        "dreizehn",
         "treize"
       ],
       "zeilen": [
@@ -245,11 +244,11 @@
     {
       "id": "i7",
       "typ": "qcm",
-      "frage": "Wer ist Paula?",
+      "frage": "Paula, c’est …",
       "optionen": [
-        "eine Freundin",
-        "eine Schwester",
-        "eine Nachbarin"
+        "une amie.",
+        "une sœur.",
+        "une voisine."
       ],
       "loesung": 1,
       "zeilen": [
@@ -263,11 +262,11 @@
     {
       "id": "i10",
       "typ": "qcm",
-      "frage": "Woher kommt Kalle?",
+      "frage": "Kalle est de …",
       "optionen": [
-        "aus Köln",
-        "aus Kassel",
-        "aus Dresden"
+        "Cologne.",
+        "Cassel.",
+        "Dresde."
       ],
       "loesung": 0,
       "zeilen": [
@@ -281,11 +280,11 @@
     {
       "id": "i8",
       "typ": "qcm",
-      "frage": "Wer ist Pepe?",
+      "frage": "Pepe, c’est …",
       "optionen": [
-        "eine Katze",
-        "ein Papagei",
-        "ein Freund"
+        "un chat.",
+        "un perroquet.",
+        "un garçon."
       ],
       "bilder": [
         "bilder/twemoji/chat.svg",
@@ -304,7 +303,7 @@
     {
       "id": "i9",
       "typ": "vrai_faux",
-      "aussage": "Ben findet Paris super.",
+      "aussage": "Pour Ben, Paris, c’est super.",
       "loesung": "vrai",
       "zeilen": [
         12

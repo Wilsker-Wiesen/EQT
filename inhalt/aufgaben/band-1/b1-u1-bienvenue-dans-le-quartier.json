@@ -3,12 +3,12 @@
   "lernjahr": 1,
   "einheit": "u1",
   "niveau": "A1+",
-  "status": "entwurf",
+  "status": "freigegeben",
   "audioquelle": "eigen",
   "format": "gemischt",
   "titel": "Bienvenue dans le quartier !",
-  "situation": "Jonas aus Deutschland wohnt jetzt in Paris. In der Straße trifft er Léna. Dann machen die beiden eine Runde durch das Viertel.",
-  "consigne": "Hör die zwei Dokumente an und beantworte die Fragen.",
+  "situation": "Jonas aus Deutschland ist neu in Paris. In der Straße trifft er Léna. Dann machen die beiden eine Runde durch das Viertel.",
+  "consigne": "Écoutez les deux documents. Cochez la bonne réponse ou notez la réponse.",
   "audio": [
     {
       "pfad": "audio/band-1/b1-u1-bienvenue-dans-le-quartier-1.mp3",
@@ -36,153 +36,154 @@
       "stimme": "pocket:cml4937"
     }
   ],
+  "consigne_de": "Hört die beiden Dokumente. Kreuzt die richtige Antwort an oder schreibt die Antwort auf.",
   "transkript": [
     {
       "audio": 0,
       "sprecher": "lena",
       "text": "Salut ! Tu es qui ?",
       "von": 0.6,
-      "bis": 2.2
+      "bis": 2.21
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "Salut ! Je m’appelle Jonas. Je suis de Cologne, en Allemagne.",
-      "von": 2.65,
-      "bis": 7.97
+      "von": 2.66,
+      "bis": 7.98
     },
     {
       "audio": 0,
       "sprecher": "lena",
       "text": "De Cologne ? Cool ! Moi, c’est Léna. Je suis la voisine. Bienvenue à Paris, Jonas !",
-      "von": 8.42,
-      "bis": 14.55
+      "von": 8.43,
+      "bis": 14.6
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "Merci ! Et ici, c’est où ? C’est la rue Lepic ?",
-      "von": 15.0,
-      "bis": 18.64
+      "von": 15.05,
+      "bis": 18.69
     },
     {
       "audio": 0,
       "sprecher": "lena",
       "text": "Oui, c’est la rue Lepic. On est à Montmartre.",
-      "von": 19.09,
-      "bis": 22.13
+      "von": 19.14,
+      "bis": 22.09
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "Merci ! Et ça, c’est quoi ? Un chat ?",
-      "von": 22.58,
-      "bis": 26.38
+      "von": 22.54,
+      "bis": 26.34
     },
     {
       "audio": 0,
       "sprecher": "lena",
       "text": "Oui. C’est Caramel, le chat de mamie. Et toi ? Tiens… c’est quoi, ça ?",
-      "von": 26.83,
-      "bis": 31.8
+      "von": 26.79,
+      "bis": 31.73
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "Ça ? C’est Rio, le perroquet de papa. Il est super !",
-      "von": 32.25,
-      "bis": 36.85
+      "von": 32.18,
+      "bis": 36.78
     },
     {
       "audio": 0,
       "sprecher": "lena",
       "text": "Il est cool ! Moi, j’ai onze ans. Et toi, Jonas ?",
-      "von": 37.3,
-      "bis": 41.32
+      "von": 37.23,
+      "bis": 41.39
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "J’ai douze ans.",
-      "von": 41.77,
-      "bis": 43.57
+      "von": 41.84,
+      "bis": 43.64
     },
     {
       "audio": 1,
       "sprecher": "lena",
       "text": "Allez, Jonas ! On fait un tour ? Regarde, ici, c’est la place. Et là, c’est le café de monsieur Diallo.",
       "von": 0.6,
-      "bis": 8.0
+      "bis": 7.82
     },
     {
       "audio": 1,
       "sprecher": "diallo",
       "text": "Bonjour, Léna ! Ça va ? Et le garçon, c’est qui ?",
-      "von": 8.45,
-      "bis": 12.09
+      "von": 8.27,
+      "bis": 11.91
     },
     {
       "audio": 1,
       "sprecher": "lena",
       "text": "Bonjour, monsieur Diallo ! C’est Jonas, le voisin. Il est de Cologne.",
-      "von": 12.54,
-      "bis": 17.03
+      "von": 12.36,
+      "bis": 16.9
     },
     {
       "audio": 1,
       "sprecher": "diallo",
       "text": "De Cologne ? Super ! Bienvenue, Jonas !",
-      "von": 17.48,
-      "bis": 21.68
+      "von": 17.35,
+      "bis": 21.55
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "Merci, monsieur !",
-      "von": 22.13,
-      "bis": 24.09
+      "von": 22.0,
+      "bis": 23.96
     },
     {
       "audio": 1,
       "sprecher": "lena",
       "text": "Et voilà le parc. Et là, c’est la station de métro : la station Abbesses.",
-      "von": 24.54,
-      "bis": 29.12
+      "von": 24.41,
+      "bis": 29.01
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "Abbesses ? Cool ! Et la tour Eiffel, c’est où ?",
-      "von": 29.57,
-      "bis": 33.69
+      "von": 29.46,
+      "bis": 33.58
     },
     {
       "audio": 1,
       "sprecher": "lena",
       "text": "La tour Eiffel ? Ah, Jonas… Ça, c’est pour bientôt !",
-      "von": 34.14,
-      "bis": 37.64
+      "von": 34.03,
+      "bis": 37.74
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "Oh, pardon, Léna. Le portable… Oui, maman ? Je suis au parc, avec Léna. D’accord. À plus, maman !",
-      "von": 38.09,
-      "bis": 45.89
+      "von": 38.19,
+      "bis": 45.99
     },
     {
       "audio": 1,
       "sprecher": "lena",
       "text": "Alors, Jonas, ça va ?",
-      "von": 46.34,
-      "bis": 48.29
+      "von": 46.44,
+      "bis": 48.43
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "Oui, ça va ! Le quartier, il est super. Merci, Léna ! À bientôt !",
-      "von": 48.74,
-      "bis": 54.54
+      "von": 48.88,
+      "bis": 54.68
     }
   ],
   "items": [
@@ -190,25 +191,25 @@
       "id": "i1",
       "typ": "qcm",
       "abschnitt": "Document 1 : Dans la rue",
-      "frage": "Woher kommt Jonas?",
+      "frage": "Jonas est de …",
       "optionen": [
-        "aus Berlin",
-        "aus Köln",
-        "aus Koblenz"
+        "Berlin.",
+        "Cologne.",
+        "Coblence."
       ],
       "loesung": 1,
       "zeilen": [
         1
       ],
       "stelle": [
-        2.65,
-        7.97
+        2.66,
+        7.98
       ]
     },
     {
       "id": "i2",
       "typ": "qcm_multi",
-      "frage": "Welche Tiere gibt es? Kreuze alle richtigen Bilder an.",
+      "frage": "Caramel et Rio, ce sont … Cochez les deux bonnes images.",
       "optionen": [
         "un chat",
         "un perroquet",
@@ -230,51 +231,50 @@
         7
       ],
       "stelle": [
-        26.83,
-        36.85
+        26.79,
+        36.78
       ]
     },
     {
       "id": "i3",
       "typ": "vrai_faux",
-      "aussage": "Der Papagei gehört Jonas’ Papa.",
+      "aussage": "Rio, c’est le perroquet de papa.",
       "loesung": "vrai",
       "zeilen": [
         7
       ],
       "stelle": [
-        32.25,
-        36.85
+        32.18,
+        36.78
       ]
     },
     {
       "id": "i4",
       "typ": "stichwort",
-      "frage": "Wie alt ist Léna?",
+      "frage": "Léna a quel âge ?",
       "art": "zahl",
       "loesungen": [
         "11",
-        "elf",
         "onze"
       ],
       "zeilen": [
         8
       ],
       "stelle": [
-        37.3,
-        41.32
+        37.23,
+        41.39
       ]
     },
     {
       "id": "i5",
       "typ": "qcm_multi",
       "abschnitt": "Document 2 : On fait un tour",
-      "frage": "Was zeigt Léna Jonas? Kreuze alle richtigen Bilder an.",
+      "frage": "C’est dans le quartier. Cochez les trois bonnes images.",
       "optionen": [
-        "den Platz und das Café",
-        "den Park",
-        "die Metrostation",
-        "den Eiffelturm"
+        "la place et le café",
+        "le parc",
+        "la station de métro",
+        "la tour Eiffel"
       ],
       "bilder": [
         "bilder/twemoji/cafe.svg",
@@ -293,13 +293,13 @@
       ],
       "stelle": [
         0.6,
-        29.12
+        29.01
       ]
     },
     {
       "id": "i10",
       "typ": "stichwort",
-      "frage": "Wie heißt die Metrostation?",
+      "frage": "La station de métro s’appelle …",
       "art": "name",
       "loesungen": [
         "Abbesses",
@@ -309,77 +309,75 @@
         15
       ],
       "stelle": [
-        24.54,
-        29.12
+        24.41,
+        29.01
       ]
     },
     {
       "id": "i6",
       "typ": "qcm",
-      "frage": "Wer ist Monsieur Diallo?",
+      "frage": "Monsieur Diallo est …",
       "optionen": [
-        "der Lehrer von Léna",
-        "der Mann vom Café",
-        "der Papa von Jonas"
+        "dans le café.",
+        "dans le métro.",
+        "dans le parc."
       ],
-      "loesung": 1,
+      "loesung": 0,
       "zeilen": [
+        10,
         11
       ],
       "stelle": [
-        8.45,
-        12.09
+        0.6,
+        11.91
       ]
     },
     {
       "id": "i7",
       "typ": "vrai_faux",
-      "aussage": "Monsieur Diallo findet Köln toll.",
+      "aussage": "Pour monsieur Diallo, Cologne, c’est super.",
       "loesung": "vrai",
       "zeilen": [
         13
       ],
       "stelle": [
-        17.48,
-        21.68
+        17.35,
+        21.55
       ]
     },
     {
       "id": "i8",
       "typ": "stichwort",
-      "frage": "Mit wem telefoniert Jonas?",
+      "frage": "Au portable, c’est qui ?",
       "loesungen": [
-        "Mama",
-        "mit Mama",
-        "mit seiner Mama",
-        "Mutter",
-        "mit seiner Mutter",
-        "maman"
+        "maman",
+        "la maman de Jonas",
+        "sa maman"
       ],
       "zeilen": [
         18
       ],
       "stelle": [
-        38.09,
-        45.89
+        38.19,
+        45.99
       ]
     },
     {
       "id": "i9",
       "typ": "qcm",
-      "frage": "Wo sind Jonas und Léna am Ende?",
+      "frage": "Jonas et Léna sont …",
       "optionen": [
-        "im Café",
-        "in der Metro",
-        "im Park"
+        "dans le café.",
+        "dans le métro.",
+        "dans le parc."
       ],
       "loesung": 2,
       "zeilen": [
         18
       ],
       "stelle": [
-        38.09,
-        45.89
+        38.19,
+        45.99
       ]
     }
   ]

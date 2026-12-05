@@ -3,12 +3,12 @@
   "lernjahr": 1,
   "einheit": "u6",
   "niveau": "A1+",
-  "status": "entwurf",
+  "status": "freigegeben",
   "audioquelle": "eigen",
   "format": "qcm",
   "titel": "Vous êtes où ?",
   "situation": "Lina arrive à la plage. Elle cherche son frère Adam et leurs amis. Elle appelle Adam.",
-  "consigne": "Écoute et trouve la bonne réponse.",
+  "consigne": "Lisez d’abord les questions. Écoutez, puis cochez la bonne réponse.",
   "audio": [
     {
       "pfad": "audio/band-1/b1-u6-qcm.mp3"
@@ -39,80 +39,108 @@
       "sprecher": "lina",
       "text": "Allô, Adam ? Je suis à la plage, devant le restaurant bleu. Vous êtes où ?",
       "von": 2.53,
-      "bis": 7.12
+      "bis": 7.06
     },
     {
       "audio": 0,
       "sprecher": "adam",
       "text": "Nous sommes près de l’eau, sous un grand palmier. Tu vois le palmier ?",
-      "von": 7.57,
-      "bis": 11.77
+      "von": 7.51,
+      "bis": 11.71
     },
     {
       "audio": 0,
       "sprecher": "lina",
       "text": "Il y a beaucoup de palmiers ici !",
-      "von": 12.22,
-      "bis": 13.97
+      "von": 12.16,
+      "bis": 13.96
     },
     {
       "audio": 0,
       "sprecher": "adam",
       "text": "Regarde à droite du restaurant. Il y a un bateau blanc. Nous sommes entre le bateau et le palmier.",
-      "von": 14.42,
-      "bis": 20.78
+      "von": 14.41,
+      "bis": 20.77
     },
     {
       "audio": 0,
       "sprecher": "lina",
-      "text": "Ah oui, je vois le bateau. Et toi, tu as ta casquette jaune ?",
-      "von": 21.23,
-      "bis": 25.34
+      "text": "Ah oui, je vois le bateau. Mais il y a beaucoup de gens… Et toi, tu as ta casquette jaune ?",
+      "von": 21.22,
+      "bis": 26.27
     },
     {
       "audio": 0,
       "sprecher": "adam",
       "text": "Non, aujourd’hui, j’ai une casquette verte et un t-shirt noir.",
-      "von": 25.79,
-      "bis": 29.43
+      "von": 26.72,
+      "bis": 30.36
+    },
+    {
+      "audio": 0,
+      "sprecher": "lina",
+      "text": "Une casquette verte… Je ne vois pas. Il y a qui avec toi ?",
+      "von": 30.81,
+      "bis": 34.38
     },
     {
       "audio": 0,
       "sprecher": "adam",
-      "text": "Et Sami est avec moi. Il a un t-shirt rouge.",
-      "von": 29.73,
-      "bis": 33.85
+      "text": "Sami est avec moi. Il a un t-shirt rouge. Il joue au ballon avec deux garçons.",
+      "von": 34.83,
+      "bis": 41.11
     },
     {
       "audio": 0,
       "sprecher": "lina",
       "text": "Et Jade ? Elle est où ?",
-      "von": 34.3,
-      "bis": 36.12
+      "von": 41.56,
+      "bis": 43.39
     },
     {
       "audio": 0,
       "sprecher": "adam",
-      "text": "Jade ? Elle est dans l’eau. Elle nage avec les dauphins ! Non, je rigole. Elle nage, c’est tout.",
-      "von": 36.57,
-      "bis": 44.29
+      "text": "Jade ? Elle est dans l’eau. Elle nage avec les dauphins ! Non, je rigole. Elle nage, c’est tout. Elle a un maillot jaune.",
+      "von": 43.84,
+      "bis": 53.32
     },
     {
       "audio": 0,
       "sprecher": "lina",
-      "text": "D’accord. J’arrive !",
-      "von": 44.74,
-      "bis": 46.75
+      "text": "Ah, voilà ! Je vois un garçon avec un t-shirt rouge et un ballon. C’est Sami ?",
+      "von": 53.77,
+      "bis": 58.94
+    },
+    {
+      "audio": 0,
+      "sprecher": "adam",
+      "text": "Oui ! Et maintenant, je te vois aussi ! Tu as ton sac bleu ! Viens, il y a encore de la place sous le palmier.",
+      "von": 59.39,
+      "bis": 66.71
+    },
+    {
+      "audio": 0,
+      "sprecher": "lina",
+      "text": "J’arrive ! Et j’ai des glaces pour vous !",
+      "von": 67.16,
+      "bis": 69.63
+    },
+    {
+      "audio": 0,
+      "sprecher": "adam",
+      "text": "Génial ! Merci, Lina !",
+      "von": 70.08,
+      "bis": 73.64
     }
   ],
   "items": [
     {
       "id": "q1",
-      "frage": "Où est Lina ?",
+      "frage": "Lina est…",
       "optionen": [
-        "sous un palmier",
-        "devant le restaurant",
-        "dans l’eau"
+        "sous un palmier.",
+        "devant le restaurant.",
+        "dans l’eau."
       ],
       "loesung": 1,
       "zeilen": [
@@ -120,41 +148,41 @@
       ],
       "stelle": [
         2.53,
-        7.12
+        7.06
       ]
     },
     {
       "id": "q2",
-      "frage": "Où sont Adam et ses amis ?",
+      "frage": "Adam et ses amis sont…",
       "optionen": [
-        "derrière le restaurant",
-        "sur le bateau",
-        "entre le bateau et le palmier"
+        "derrière le restaurant.",
+        "sur le bateau.",
+        "entre le bateau et le palmier."
       ],
       "loesung": 2,
       "zeilen": [
         4
       ],
       "stelle": [
-        14.42,
-        20.78
+        14.41,
+        20.77
       ]
     },
     {
       "id": "q3",
-      "frage": "Le bateau est de quelle couleur ?",
+      "frage": "Le bateau est…",
       "optionen": [
-        "blanc",
-        "bleu",
-        "rouge"
+        "blanc.",
+        "bleu.",
+        "rouge."
       ],
       "loesung": 0,
       "zeilen": [
         4
       ],
       "stelle": [
-        14.42,
-        20.78
+        14.41,
+        20.77
       ]
     },
     {
@@ -170,8 +198,8 @@
         6
       ],
       "stelle": [
-        25.79,
-        29.43
+        26.72,
+        30.36
       ]
     },
     {
@@ -184,28 +212,67 @@
       ],
       "loesung": 1,
       "zeilen": [
-        7
+        8
       ],
       "stelle": [
-        29.73,
-        33.85
+        34.83,
+        41.11
       ]
     },
     {
       "id": "q6",
-      "frage": "Que fait Jade ?",
+      "frage": "Jade…",
       "optionen": [
-        "Elle mange une glace.",
-        "Elle nage.",
-        "Elle regarde les dauphins."
+        "mange une glace.",
+        "nage.",
+        "regarde les dauphins."
       ],
       "loesung": 1,
       "zeilen": [
-        9
+        10
       ],
       "stelle": [
-        36.57,
-        44.29
+        43.84,
+        53.32
+      ]
+    },
+    {
+      "id": "q7",
+      "frage": "Le sac de Lina est…",
+      "optionen": [
+        "vert.",
+        "noir.",
+        "bleu."
+      ],
+      "loesung": 2,
+      "zeilen": [
+        12
+      ],
+      "stelle": [
+        59.39,
+        66.71
+      ]
+    },
+    {
+      "id": "q8",
+      "frage": "Lina a quelque chose pour ses amis. Cochez la bonne image.",
+      "optionen": [
+        "des glaces",
+        "des sandwichs",
+        "de la pizza"
+      ],
+      "bilder": [
+        "bilder/twemoji/glace.svg",
+        "bilder/twemoji/sandwich.svg",
+        "bilder/twemoji/pizza.svg"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        13
+      ],
+      "stelle": [
+        67.16,
+        69.63
       ]
     }
   ]

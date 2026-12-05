@@ -3,12 +3,12 @@
   "lernjahr": 1,
   "einheit": "u5",
   "niveau": "A1",
-  "status": "entwurf",
+  "status": "freigegeben",
   "audioquelle": "eigen",
   "format": "zuordnung",
   "titel": "Qu’est-ce que tu fais ce soir ?",
-  "situation": "C’est vendredi. Quatre amis de Sarah racontent : qu’est-ce qu’ils vont faire ce soir ?",
-  "consigne": "Écoute. Où est-ce qu’ils vont ? Attention : il y a une réponse de trop.",
+  "situation": "C’est vendredi. Cinq amis de Sarah racontent : qu’est-ce qu’ils vont faire ce soir ?",
+  "consigne": "Écoutez. Qui va où ? Trouvez la bonne image. Attention : il y a deux images en trop !",
   "audio": [
     {
       "pfad": "audio/band-1/b1-u5-zuordnung-1.mp3",
@@ -25,6 +25,10 @@
     {
       "pfad": "audio/band-1/b1-u5-zuordnung-4.mp3",
       "titel": "Personne 4 : Hugo"
+    },
+    {
+      "pfad": "audio/band-1/b1-u5-zuordnung-5.mp3",
+      "titel": "Personne 5 : Inès"
     }
   ],
   "sprecher": [
@@ -47,8 +51,14 @@
       "id": "hugo",
       "name": "Hugo",
       "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "ines",
+      "name": "Inès",
+      "stimme": "fr_FR-siwis-medium"
     }
   ],
+  "consigne_de": "Wer geht wohin? Findet das passende Bild. Achtung: Zwei Bilder bleiben übrig!",
   "ziele": [
     {
       "id": "concert",
@@ -66,6 +76,16 @@
       "bild": "bilder/twemoji/livre.svg"
     },
     {
+      "id": "piscine",
+      "text": "une piscine",
+      "bild": "bilder/twemoji/nager.svg"
+    },
+    {
+      "id": "bowling",
+      "text": "le bowling",
+      "bild": "bilder/twemoji/bowling.svg"
+    },
+    {
       "id": "cinema",
       "text": "un cinéma",
       "bild": "bilder/twemoji/cinema.svg"
@@ -80,30 +100,37 @@
     {
       "audio": 0,
       "sprecher": "lea",
-      "text": "Ce soir, je vais au cinéma avec ma sœur. On va regarder un film génial. Le film commence à huit heures.",
+      "text": "Ce soir, je vais au cinéma avec ma sœur. On va regarder un film génial avec Léna Martin. Le film commence à huit heures. Avant, on va manger une crêpe.",
       "von": 0.6,
-      "bis": 7.46
+      "bis": 10.5
     },
     {
       "audio": 1,
       "sprecher": "malik",
-      "text": "Moi, je vais à un concert de rap avec mon frère. Les billets coûtent vingt euros. Mais c’est mon anniversaire, alors c’est un cadeau de mon père !",
+      "text": "Moi, je vais à un concert de rap avec mon frère. Les billets coûtent vingt euros. Mais c’est mon anniversaire, alors c’est un cadeau de mon père ! Je vais filmer le concert avec mon portable.",
       "von": 0.6,
-      "bis": 8.96
+      "bis": 11.68
     },
     {
       "audio": 2,
       "sprecher": "nina",
-      "text": "Ce soir ? Je reste à la maison. Je vais regarder un match de foot à la télé avec mon père. Allez le PSG !",
+      "text": "Ce soir ? Je reste à la maison. Je vais regarder un match de foot à la télé avec mon père. C’est Paris contre Marseille ! Mon père adore Marseille, mais moi, je suis pour Paris. Allez le PSG !",
       "von": 0.6,
-      "bis": 6.85
+      "bis": 11.76
     },
     {
       "audio": 3,
       "sprecher": "hugo",
-      "text": "Je vais à la librairie avec ma mère. Je voudrais acheter une BD pour mon ami Yanis. C’est son anniversaire demain.",
+      "text": "Je vais à la librairie avec ma mère. Je voudrais acheter une BD pour mon ami Yanis. C’est son anniversaire demain. Il adore les BD avec des chats.",
       "von": 0.6,
-      "bis": 7.36
+      "bis": 9.92
+    },
+    {
+      "audio": 4,
+      "sprecher": "ines",
+      "text": "Moi, je vais à la piscine avec mon club. Le vendredi soir, on fait de la natation de sept heures à huit heures et demie. Après, je rentre à la maison et je mange ! J’ai toujours faim après la piscine.",
+      "von": 0.6,
+      "bis": 11.68
     }
   ],
   "items": [
@@ -116,7 +143,7 @@
       ],
       "stelle": [
         0.6,
-        7.46
+        10.5
       ]
     },
     {
@@ -128,7 +155,7 @@
       ],
       "stelle": [
         0.6,
-        8.96
+        11.68
       ]
     },
     {
@@ -140,7 +167,7 @@
       ],
       "stelle": [
         0.6,
-        6.85
+        11.76
       ]
     },
     {
@@ -152,7 +179,19 @@
       ],
       "stelle": [
         0.6,
-        7.36
+        9.92
+      ]
+    },
+    {
+      "id": "a5",
+      "frage": "Inès",
+      "loesung": "piscine",
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        0.6,
+        11.68
       ]
     }
   ]

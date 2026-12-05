@@ -3,11 +3,11 @@
   "lernjahr": 1,
   "einheit": "u3",
   "niveau": "A1",
-  "status": "entwurf",
+  "status": "freigegeben",
   "audioquelle": "eigen",
   "format": "luecke_eingabe",
   "titel": "La tombola",
-  "situation": "C’est la fête au collège. Il y a une tombola.",
+  "situation": "Beim Schulfest gibt es eine Tombola.",
   "consigne": "Écoutez et complétez les phrases.",
   "audio": [
     {
@@ -26,6 +26,7 @@
       "stimme": "pocket:cml2114"
     }
   ],
+  "consigne_de": "Hört zu und ergänzt die Sätze.",
   "transkript": [
     {
       "audio": 0,
@@ -39,42 +40,56 @@
       "sprecher": "prof",
       "text": "Le premier cadeau, c’est un ballon de foot. C’est pour le… dix-sept ! Le dix-sept !",
       "von": 6.25,
-      "bis": 11.15
+      "bis": 11.43
     },
     {
       "audio": 0,
       "sprecher": "eleve",
       "text": "Dix-sept ? C’est moi ! Super !",
-      "von": 11.6,
-      "bis": 14.92
+      "von": 11.88,
+      "bis": 15.2
     },
     {
       "audio": 0,
       "sprecher": "prof",
       "text": "Puis, il y a une BD. C’est pour le… trente-deux ! Trente-deux !",
-      "von": 15.37,
-      "bis": 19.34
+      "von": 15.65,
+      "bis": 19.42
     },
     {
       "audio": 0,
       "sprecher": "prof",
       "text": "Et voilà une casquette PSG. C’est pour le… vingt-six ! Vingt-six !",
-      "von": 19.64,
-      "bis": 23.94
+      "von": 19.72,
+      "bis": 24.04
+    },
+    {
+      "audio": 0,
+      "sprecher": "prof",
+      "text": "Et voilà un jeu vidéo ! C’est pour le… neuf ! Le neuf !",
+      "von": 24.34,
+      "bis": 27.94
+    },
+    {
+      "audio": 0,
+      "sprecher": "eleve",
+      "text": "Neuf ? Oh, c’est Chloé, là-bas. La chance !",
+      "von": 28.39,
+      "bis": 32.83
     },
     {
       "audio": 0,
       "sprecher": "prof",
       "text": "Et maintenant, le cadeau surprise ! C’est… un vélo ! C’est pour le… quatorze ! Le quatorze !",
-      "von": 24.24,
-      "bis": 30.15
+      "von": 33.28,
+      "bis": 39.12
     },
     {
       "audio": 0,
       "sprecher": "eleve",
       "text": "Quatorze ? Ah non, moi, j’ai le quarante. C’est nul !",
-      "von": 30.6,
-      "bis": 34.96
+      "von": 39.57,
+      "bis": 43.93
     }
   ],
   "items": [
@@ -90,7 +105,7 @@
       ],
       "stelle": [
         6.25,
-        11.15
+        11.43
       ]
     },
     {
@@ -104,8 +119,8 @@
         3
       ],
       "stelle": [
-        15.37,
-        19.34
+        15.65,
+        19.42
       ]
     },
     {
@@ -119,37 +134,52 @@
         4
       ],
       "stelle": [
-        19.64,
-        23.94
+        19.72,
+        24.04
       ]
     },
     {
       "id": "l4",
-      "satz": "Le cadeau surprise, c’est un ___.",
+      "satz": "Le jeu vidéo, c’est pour le ___.",
       "loesungen": [
-        "vélo"
+        "9",
+        "neuf"
       ],
       "zeilen": [
         5
       ],
       "stelle": [
-        24.24,
-        30.15
+        24.34,
+        27.94
       ]
     },
     {
       "id": "l5",
+      "satz": "Le cadeau surprise, c’est un ___.",
+      "loesungen": [
+        "vélo"
+      ],
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        33.28,
+        39.12
+      ]
+    },
+    {
+      "id": "l6",
       "satz": "Le vélo, c’est pour le ___.",
       "loesungen": [
         "14",
         "quatorze"
       ],
       "zeilen": [
-        5
+        7
       ],
       "stelle": [
-        24.24,
-        30.15
+        33.28,
+        39.12
       ]
     }
   ]

@@ -3,12 +3,12 @@
   "lernjahr": 1,
   "einheit": "u1",
   "niveau": "A1",
-  "status": "entwurf",
+  "status": "freigegeben",
   "audioquelle": "eigen",
   "format": "zuordnung",
   "titel": "Salut !",
-  "situation": "Im Viertel treffen sich Leute. Du hörst vier kurze Gespräche.",
-  "consigne": "Hör zu. Welche Situation passt zu welchem Gespräch? Eine Situation bleibt übrig.",
+  "situation": "Inès und Hugo sind im Viertel unterwegs. Ihr hört vier kurze Szenen.",
+  "consigne": "Écoutez les quatre dialogues et trouvez la bonne image. Attention : il y a une image en trop !",
   "audio": [
     {
       "pfad": "audio/band-1/b1-u1-zuordnung-1.mp3",
@@ -39,26 +39,32 @@
       "stimme": "pocket:cml2114"
     }
   ],
+  "consigne_de": "Hört die vier Dialoge und findet das passende Bild. Achtung: Ein Bild ist zu viel!",
   "ziele": [
     {
-      "id": "gruss",
-      "text": "Zwei Freunde begrüßen sich."
+      "id": "parc",
+      "text": "le parc",
+      "bild": "bilder/twemoji/arbre.svg"
     },
     {
-      "id": "vorstellen",
-      "text": "Ein Junge stellt sich einer Nachbarin vor."
+      "id": "cafe",
+      "text": "le café",
+      "bild": "bilder/twemoji/cafe.svg"
+    },
+    {
+      "id": "perroquet",
+      "text": "le perroquet",
+      "bild": "bilder/twemoji/perroquet.svg"
     },
     {
       "id": "metro",
-      "text": "Jemand sucht die Metrostation."
+      "text": "le métro",
+      "bild": "bilder/twemoji/metro.svg"
     },
     {
-      "id": "katze",
-      "text": "Ein Mädchen sucht eine Katze."
-    },
-    {
-      "id": "abschied",
-      "text": "Zwei Freunde verabschieden sich."
+      "id": "chat",
+      "text": "le chat",
+      "bild": "bilder/twemoji/chat.svg"
     }
   ],
   "transkript": [
@@ -67,119 +73,161 @@
       "sprecher": "ines",
       "text": "Salut, Hugo ! Ça va ?",
       "von": 0.6,
-      "bis": 2.85
+      "bis": 2.89
     },
     {
       "audio": 0,
       "sprecher": "hugo",
-      "text": "Salut, Inès ! Oui, ça va bien, merci. Et toi ?",
-      "von": 3.3,
-      "bis": 8.3
+      "text": "Salut, Inès ! Ça va bien, merci. Et toi ?",
+      "von": 3.34,
+      "bis": 8.18
     },
     {
       "audio": 0,
       "sprecher": "ines",
-      "text": "Ça va, ça va !",
-      "von": 8.75,
-      "bis": 10.32
+      "text": "Ça va. Tu es où, là ?",
+      "von": 8.63,
+      "bis": 10.73
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Je suis au café, avec papa. C’est le café de monsieur Diallo, dans la rue Lepic.",
+      "von": 11.18,
+      "bis": 16.34
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Ah, d’accord ! Il est cool, le café !",
+      "von": 16.79,
+      "bis": 19.54
     },
     {
       "audio": 1,
       "sprecher": "hugo",
-      "text": "Bonjour, madame. Pardon… Je m’appelle Hugo. Je suis le voisin. Là, ici.",
+      "text": "Pardon, madame. Je suis Hugo, le voisin. La station Abbesses, c’est où ?",
       "von": 0.6,
-      "bis": 8.0
+      "bis": 6.48
     },
     {
       "audio": 1,
       "sprecher": "ines",
-      "text": "Ah, bonjour, Hugo ! Bienvenue !",
-      "von": 8.45,
-      "bis": 10.85
+      "text": "La station ? C’est là, Hugo ! Attention, voilà le métro ! Allez, allez !",
+      "von": 6.93,
+      "bis": 12.82
+    },
+    {
+      "audio": 1,
+      "sprecher": "hugo",
+      "text": "Merci, madame ! À bientôt !",
+      "von": 13.27,
+      "bis": 16.59
     },
     {
       "audio": 2,
       "sprecher": "ines",
-      "text": "Pardon, monsieur. Où est Minou ? C’est le chat de mamie.",
+      "text": "Coucou ! Tiens, c’est qui, ça ? C’est un chat ?",
       "von": 0.6,
-      "bis": 3.89
+      "bis": 3.58
     },
     {
       "audio": 2,
       "sprecher": "hugo",
-      "text": "Le chat ? Regarde, il est là, dans le parc !",
-      "von": 4.34,
-      "bis": 8.14
+      "text": "Oui, c’est Minou. C’est le chat de mamie.",
+      "von": 4.03,
+      "bis": 6.87
     },
     {
       "audio": 2,
       "sprecher": "ines",
-      "text": "Ah, oui ! Merci, monsieur !",
-      "von": 8.59,
-      "bis": 10.56
+      "text": "Il est super, Minou ! Il a deux ans ?",
+      "von": 7.32,
+      "bis": 10.01
+    },
+    {
+      "audio": 2,
+      "sprecher": "hugo",
+      "text": "Non, il a sept ans.",
+      "von": 10.46,
+      "bis": 12.98
     },
     {
       "audio": 3,
       "sprecher": "hugo",
-      "text": "Allez, Inès, à plus !",
+      "text": "Regarde, Inès, c’est le parc ! On fait un tour ?",
       "von": 0.6,
-      "bis": 2.56
+      "bis": 4.96
     },
     {
       "audio": 3,
       "sprecher": "ines",
-      "text": "Salut, Hugo ! À bientôt ! Et un bisou à mamie !",
-      "von": 3.01,
-      "bis": 6.69
+      "text": "D’accord ! Oh, voilà Clara et Malik, là, dans le parc ! Salut, les amis !",
+      "von": 5.41,
+      "bis": 10.97
+    },
+    {
+      "audio": 3,
+      "sprecher": "hugo",
+      "text": "Allez, à plus, Inès !",
+      "von": 11.42,
+      "bis": 13.46
+    },
+    {
+      "audio": 3,
+      "sprecher": "ines",
+      "text": "À plus, Hugo ! Et un bisou à mamie !",
+      "von": 13.91,
+      "bis": 16.54
     }
   ],
   "items": [
     {
       "id": "z1",
       "frage": "Dialogue 1",
-      "loesung": "gruss",
+      "loesung": "cafe",
       "zeilen": [
         0
       ],
       "stelle": [
         0.6,
-        2.85
+        2.89
       ]
     },
     {
       "id": "z2",
       "frage": "Dialogue 2",
-      "loesung": "vorstellen",
-      "zeilen": [
-        3
-      ],
-      "stelle": [
-        0.6,
-        8.0
-      ]
-    },
-    {
-      "id": "z3",
-      "frage": "Dialogue 3",
-      "loesung": "katze",
+      "loesung": "metro",
       "zeilen": [
         5
       ],
       "stelle": [
         0.6,
-        3.89
+        6.48
       ]
     },
     {
-      "id": "z4",
-      "frage": "Dialogue 4",
-      "loesung": "abschied",
+      "id": "z3",
+      "frage": "Dialogue 3",
+      "loesung": "chat",
       "zeilen": [
         8
       ],
       "stelle": [
         0.6,
-        2.56
+        3.58
+      ]
+    },
+    {
+      "id": "z4",
+      "frage": "Dialogue 4",
+      "loesung": "parc",
+      "zeilen": [
+        12
+      ],
+      "stelle": [
+        0.6,
+        4.96
       ]
     }
   ]

@@ -2,6 +2,22 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
+import { readdirSync, readFileSync } from 'node:fs'
+import { join } from 'node:path'
+
+/** Audio von Aufgaben, die nicht freigegeben sind: kommt nicht in den Offline-Speicher der Schülerversion. */
+function audioOhneFreigabe(): string[] {
+  const wurzel = 'inhalt/aufgaben'
+  const pfade: string[] = []
+  for (const band of readdirSync(wurzel)) {
+    for (const datei of readdirSync(join(wurzel, band)).filter((d) => d.endsWith('.json'))) {
+      const a = JSON.parse(readFileSync(join(wurzel, band, datei), 'utf8'))
+      if (a.status === 'freigegeben') continue
+      for (const { pfad } of a.audio ?? []) pfade.push(pfad, pfad.replace(/\.mp3$/, '--*.mp3'))
+    }
+  }
+  return pfade
+}
 
 export default defineConfig({
   plugins: [
@@ -21,6 +37,7 @@ export default defineConfig({
       workbox: {
         // App, alle Audios und Bilder offline verfügbar
         globPatterns: ['**/*.{js,css,html,svg,mp3,webp,jpg,png}'],
+        globIgnores: ['**/node_modules/**', ...audioOhneFreigabe()],
         maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
       },
     }),

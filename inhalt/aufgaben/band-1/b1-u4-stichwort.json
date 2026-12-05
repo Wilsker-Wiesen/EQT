@@ -3,12 +3,12 @@
   "lernjahr": 1,
   "einheit": "u4",
   "niveau": "A1+",
-  "status": "entwurf",
+  "status": "freigegeben",
   "audioquelle": "eigen",
   "format": "stichwort",
   "titel": "Rendez-vous à quelle heure ?",
   "situation": "Sarah téléphone à Malik. Mercredi, il y a un concert aux Halles.",
-  "consigne": "Écoutez le dialogue. Notez les heures.",
+  "consigne": "Écoutez le dialogue une première fois : qui va au concert ? Puis écoutez une deuxième fois et notez les heures.",
   "audio": [
     {
       "pfad": "audio/band-1/b1-u4-stichwort.mp3"
@@ -26,96 +26,142 @@
       "stimme": "pocket:cml2114"
     }
   ],
+  "worthilfen": [
+    {
+      "fr": "une première fois",
+      "de": "beim ersten Mal"
+    },
+    {
+      "fr": "une deuxième fois",
+      "de": "beim zweiten Mal"
+    }
+  ],
   "transkript": [
     {
       "audio": 0,
       "sprecher": "sarah",
       "text": "Allô, Malik ? C’est Sarah. Tu es libre mercredi après-midi ?",
       "von": 0.6,
-      "bis": 4.93
+      "bis": 4.88
     },
     {
       "audio": 0,
       "sprecher": "malik",
       "text": "Mercredi ? Oui, pourquoi ?",
-      "von": 5.38,
-      "bis": 8.06
+      "von": 5.33,
+      "bis": 8.01
     },
     {
       "audio": 0,
       "sprecher": "sarah",
       "text": "Il y a un concert de rap aux Halles. Et c’est gratuit !",
-      "von": 8.51,
-      "bis": 11.42
+      "von": 8.46,
+      "bis": 11.35
     },
     {
       "audio": 0,
       "sprecher": "malik",
       "text": "Trop bien ! Le concert commence à quelle heure ?",
-      "von": 11.87,
-      "bis": 15.91
+      "von": 11.8,
+      "bis": 15.84
     },
     {
       "audio": 0,
       "sprecher": "sarah",
       "text": "À trois heures.",
-      "von": 16.36,
-      "bis": 17.51
+      "von": 16.29,
+      "bis": 17.44
     },
     {
       "audio": 0,
       "sprecher": "malik",
       "text": "Et on a rendez-vous à quelle heure ?",
-      "von": 17.96,
-      "bis": 20.4
+      "von": 17.89,
+      "bis": 20.33
     },
     {
       "audio": 0,
       "sprecher": "sarah",
-      "text": "À deux heures et quart, à l’arrêt de bus.",
-      "von": 20.85,
-      "bis": 23.36
+      "text": "À deux heures et quart, à l’arrêt de bus, rue de Rennes.",
+      "von": 20.78,
+      "bis": 24.15
     },
     {
       "audio": 0,
       "sprecher": "malik",
-      "text": "Deux heures et quart ? Oh non. J’ai cours de piano de une heure à deux heures et demie.",
-      "von": 23.81,
-      "bis": 29.61
+      "text": "Deux heures et quart ? Oh non. Le mercredi, j’ai cours de piano de une heure à deux heures et demie.",
+      "von": 24.6,
+      "bis": 31.44
     },
     {
       "audio": 0,
       "sprecher": "sarah",
-      "text": "Bon, alors rendez-vous à trois heures moins le quart, à la station de métro Les Halles.",
-      "von": 30.06,
-      "bis": 34.38
+      "text": "Ah, bon. Alors rendez-vous à trois heures moins le quart, à la station de métro Les Halles. D’accord ?",
+      "von": 31.89,
+      "bis": 37.63
     },
     {
       "audio": 0,
       "sprecher": "malik",
-      "text": "D’accord. Et le concert, c’est de trois heures à quelle heure ?",
-      "von": 34.83,
-      "bis": 39.11
+      "text": "D’accord. Et Inès ? Elle est libre aussi ?",
+      "von": 38.08,
+      "bis": 42.92
     },
     {
       "audio": 0,
       "sprecher": "sarah",
-      "text": "De trois heures à cinq heures.",
-      "von": 39.56,
-      "bis": 41.06
+      "text": "Non, Inès a un match de basket mercredi. Mais Yanis est libre. Il va au concert avec nous.",
+      "von": 43.37,
+      "bis": 49.19
     },
     {
       "audio": 0,
       "sprecher": "malik",
-      "text": "Super ! Je rentre à six heures, alors. À mercredi !",
-      "von": 41.51,
-      "bis": 46.59
+      "text": "Super ! Et le concert, c’est de trois heures à quelle heure ?",
+      "von": 49.64,
+      "bis": 54.24
+    },
+    {
+      "audio": 0,
+      "sprecher": "sarah",
+      "text": "De trois heures à cinq heures. Après, on mange une crêpe ?",
+      "von": 54.69,
+      "bis": 58.2
+    },
+    {
+      "audio": 0,
+      "sprecher": "malik",
+      "text": "Bonne idée ! Mais je rentre à six heures. Chez moi, on mange à six heures et demie.",
+      "von": 58.65,
+      "bis": 64.13
+    },
+    {
+      "audio": 0,
+      "sprecher": "sarah",
+      "text": "D’accord. À mercredi, Malik !",
+      "von": 64.58,
+      "bis": 66.81
     }
   ],
   "items": [
     {
+      "id": "s0",
+      "frage": "Au concert, avec Sarah et Malik, il y a …",
+      "art": "name",
+      "loesungen": [
+        "Yanis"
+      ],
+      "zeilen": [
+        10
+      ],
+      "stelle": [
+        43.37,
+        49.19
+      ]
+    },
+    {
       "id": "s1",
-      "frage": "Le concert commence à quelle heure ?",
+      "frage": "Le concert commence à …",
       "art": "uhrzeit",
       "loesungen": [
         "15h",
@@ -127,13 +173,13 @@
         4
       ],
       "stelle": [
-        16.36,
-        17.51
+        16.29,
+        17.44
       ]
     },
     {
       "id": "s2",
-      "frage": "Le cours de piano de Malik : de 13 h à … ?",
+      "frage": "Le cours de piano de Malik : de 13 h à …",
       "art": "uhrzeit",
       "loesungen": [
         "14h30",
@@ -145,13 +191,13 @@
         7
       ],
       "stelle": [
-        23.81,
-        29.61
+        24.6,
+        31.44
       ]
     },
     {
       "id": "s3",
-      "frage": "Sarah et Malik ont rendez-vous à quelle heure ?",
+      "frage": "Sarah et Malik ont rendez-vous à …",
       "art": "uhrzeit",
       "loesungen": [
         "14h45",
@@ -163,34 +209,31 @@
         8
       ],
       "stelle": [
-        30.06,
-        34.38
+        31.89,
+        37.63
       ]
     },
     {
       "id": "s4",
-      "frage": "Le rendez-vous, c’est où ?",
+      "frage": "Ils ont rendez-vous où ? À la station de métro …",
       "art": "ort",
       "loesungen": [
-        "à la station de métro Les Halles",
-        "station de métro Les Halles",
-        "la station Les Halles",
-        "station Les Halles",
-        "métro Les Halles",
         "Les Halles",
-        "aux Halles"
+        "Halles",
+        "à la station de métro Les Halles",
+        "station de métro Les Halles"
       ],
       "zeilen": [
         8
       ],
       "stelle": [
-        30.06,
-        34.38
+        31.89,
+        37.63
       ]
     },
     {
       "id": "s5",
-      "frage": "Le concert : de 15 h à … ?",
+      "frage": "Le concert : de 15 h à …",
       "art": "uhrzeit",
       "loesungen": [
         "17h",
@@ -199,16 +242,16 @@
         "17:00"
       ],
       "zeilen": [
-        10
+        12
       ],
       "stelle": [
-        39.56,
-        41.06
+        54.69,
+        58.2
       ]
     },
     {
       "id": "s6",
-      "frage": "Malik rentre à quelle heure ?",
+      "frage": "Malik rentre à …",
       "art": "uhrzeit",
       "loesungen": [
         "18h",
@@ -217,11 +260,11 @@
         "18:00"
       ],
       "zeilen": [
-        11
+        13
       ],
       "stelle": [
-        41.51,
-        46.59
+        58.65,
+        64.13
       ]
     }
   ]

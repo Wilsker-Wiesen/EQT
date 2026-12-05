@@ -3,12 +3,12 @@
   "lernjahr": 1,
   "einheit": "u6",
   "niveau": "A1+",
-  "status": "entwurf",
+  "status": "freigegeben",
   "audioquelle": "eigen",
   "format": "zuordnung",
   "titel": "Une visite de Nice",
-  "situation": "Julie et Marc montrent la ville de Nice à des touristes.",
-  "consigne": "Écoute. De quel endroit est-ce qu’ils parlent ? Attention : il y a une réponse de trop.",
+  "situation": "Julie et Marc montrent la ville de Nice à des touristes. Ils parlent de six endroits.",
+  "consigne": "Écoutez. De quel endroit est-ce qu’ils parlent ? Trouvez la bonne image. Attention : il y a une image en trop !",
   "audio": [
     {
       "pfad": "audio/band-1/b1-u6-zuordnung-1.mp3",
@@ -25,6 +25,14 @@
     {
       "pfad": "audio/band-1/b1-u6-zuordnung-4.mp3",
       "titel": "Endroit 4"
+    },
+    {
+      "pfad": "audio/band-1/b1-u6-zuordnung-5.mp3",
+      "titel": "Endroit 5"
+    },
+    {
+      "pfad": "audio/band-1/b1-u6-zuordnung-6.mp3",
+      "titel": "Endroit 6"
     }
   ],
   "sprecher": [
@@ -39,11 +47,17 @@
       "stimme": "pocket:cml2114"
     }
   ],
+  "worthilfen": [
+    {
+      "fr": "le port",
+      "de": "der Hafen"
+    }
+  ],
   "ziele": [
     {
-      "id": "cathedrale",
-      "text": "la cathédrale",
-      "bild": "bilder/twemoji/eglise.svg"
+      "id": "port",
+      "text": "le port",
+      "bild": "bilder/twemoji/bateau.svg"
     },
     {
       "id": "place",
@@ -51,14 +65,24 @@
       "bild": "bilder/twemoji/ville.svg"
     },
     {
+      "id": "cathedrale",
+      "text": "la cathédrale",
+      "bild": "bilder/twemoji/eglise.svg"
+    },
+    {
       "id": "promenade",
       "text": "la promenade des Anglais",
-      "bild": "bilder/twemoji/plage.svg"
+      "bild": "bilder/twemoji/velo.svg"
     },
     {
       "id": "marche",
       "text": "le marché",
       "bild": "bilder/twemoji/fleurs.svg"
+    },
+    {
+      "id": "plage",
+      "text": "la plage",
+      "bild": "bilder/twemoji/plage.svg"
     },
     {
       "id": "colline",
@@ -70,30 +94,44 @@
     {
       "audio": 0,
       "sprecher": "julie",
-      "text": "Voilà la promenade des Anglais. Elle est très longue. Ici, les gens font du vélo ou du roller devant la mer.",
+      "text": "Bonjour à tous et bienvenue à Nice ! Nous sommes ici sur une longue promenade, devant la mer. Elle s’appelle la promenade des Anglais. Ici, les gens font du vélo ou du roller. Le matin, il y a aussi du jogging.",
       "von": 0.6,
-      "bis": 6.88
+      "bis": 13.32
     },
     {
       "audio": 1,
       "sprecher": "marc",
-      "text": "Pour monter ici, il y a un escalier ou un ascenseur. En haut, on a une très belle vue sur la ville et sur la mer. Mais attention : sur la colline du Château, il n’y a pas de château !",
+      "text": "Maintenant, nous sommes en bas, devant l’eau. En été, il y a des milliers de touristes ici. Ils nagent dans la Méditerranée ou ils restent au soleil. Attention : ici, on a parfois mal aux pieds !",
       "von": 0.6,
-      "bis": 10.88
+      "bis": 11.92
     },
     {
       "audio": 2,
       "sprecher": "julie",
-      "text": "Ici, c’est le marché, dans la vieille ville. Le matin, les vendeurs proposent des fleurs et des fruits. Et mangez la socca, c’est la spécialité de Nice !",
+      "text": "Pour monter ici, il y a un escalier ou un ascenseur. En haut, on a une très belle vue sur la ville et sur la mer. Mais attention : sur la colline du Château, il n’y a pas de château ! Il y a un parc.",
       "von": 0.6,
-      "bis": 8.97
+      "bis": 12.18
     },
     {
       "audio": 3,
       "sprecher": "marc",
-      "text": "Voilà la place Masséna. Elle est grande et très jolie, avec ses bâtiments rouges. Le soir, il y a parfois des concerts.",
+      "text": "Ici, c’est le marché, dans la vieille ville. Le matin, les vendeurs proposent des fleurs et des fruits. Et mangez la socca, c’est la spécialité de Nice ! Elle est chaude et très bonne.",
       "von": 0.6,
-      "bis": 8.48
+      "bis": 12.48
+    },
+    {
+      "audio": 4,
+      "sprecher": "julie",
+      "text": "Voilà la place Masséna. Elle est grande et très jolie, avec ses bâtiments rouges. Le soir, il y a parfois des concerts. Et en février, il y a le carnaval de Nice ici !",
+      "von": 0.6,
+      "bis": 10.21
+    },
+    {
+      "audio": 5,
+      "sprecher": "marc",
+      "text": "Et enfin, voilà les bateaux. Les petits bateaux sont bleus et blancs. Les grands bateaux vont en Corse. On reste ici une heure, et après, on va manger au restaurant !",
+      "von": 0.6,
+      "bis": 10.72
     }
   ],
   "items": [
@@ -106,43 +144,67 @@
       ],
       "stelle": [
         0.6,
-        6.88
+        13.32
       ]
     },
     {
       "id": "a2",
       "frage": "Endroit 2",
-      "loesung": "colline",
+      "loesung": "plage",
       "zeilen": [
         1
       ],
       "stelle": [
         0.6,
-        10.88
+        11.92
       ]
     },
     {
       "id": "a3",
       "frage": "Endroit 3",
-      "loesung": "marche",
+      "loesung": "colline",
       "zeilen": [
         2
       ],
       "stelle": [
         0.6,
-        8.97
+        12.18
       ]
     },
     {
       "id": "a4",
       "frage": "Endroit 4",
-      "loesung": "place",
+      "loesung": "marche",
       "zeilen": [
         3
       ],
       "stelle": [
         0.6,
-        8.48
+        12.48
+      ]
+    },
+    {
+      "id": "a5",
+      "frage": "Endroit 5",
+      "loesung": "place",
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        0.6,
+        10.21
+      ]
+    },
+    {
+      "id": "a6",
+      "frage": "Endroit 6",
+      "loesung": "port",
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        0.6,
+        10.72
       ]
     }
   ]

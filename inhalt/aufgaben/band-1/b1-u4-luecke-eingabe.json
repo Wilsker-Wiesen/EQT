@@ -3,11 +3,11 @@
   "lernjahr": 1,
   "einheit": "u4",
   "niveau": "A1",
-  "status": "entwurf",
+  "status": "freigegeben",
   "audioquelle": "eigen",
   "format": "luecke_eingabe",
   "titel": "Samedi au cinéma",
-  "situation": "Clara parle avec Hugo au téléphone.",
+  "situation": "Clara téléphone à Hugo.",
   "consigne": "Écoutez le dialogue et complétez les phrases.",
   "audio": [
     {
@@ -37,145 +37,229 @@
     {
       "audio": 0,
       "sprecher": "clara",
-      "text": "Salut Hugo, c’est Clara ! Tu es libre samedi ?",
+      "text": "Salut Hugo, c’est Clara ! Ça va ?",
       "von": 2.53,
-      "bis": 5.61
+      "bis": 5.21
     },
     {
       "audio": 0,
       "sprecher": "hugo",
-      "text": "Samedi ? Oui. Pourquoi ?",
-      "von": 6.06,
-      "bis": 9.14
+      "text": "Oui, ça va. Et toi ?",
+      "von": 5.66,
+      "bis": 8.02
     },
     {
       "audio": 0,
       "sprecher": "clara",
-      "text": "Je vais au cinéma avec Inès. Tu viens ?",
-      "von": 9.59,
-      "bis": 12.67
+      "text": "Super ! Hugo, tu es libre samedi ?",
+      "von": 8.47,
+      "bis": 11.42
     },
     {
       "audio": 0,
       "sprecher": "hugo",
-      "text": "Trop bien ! Le film commence à quelle heure ?",
-      "von": 13.12,
-      "bis": 16.76
+      "text": "Samedi matin, non. J’ai cours de tennis. Mais l’après-midi, oui. Pourquoi ?",
+      "von": 11.87,
+      "bis": 17.59
+    },
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "Je vais au cinéma avec Inès et son frère. Tu viens ?",
+      "von": 18.04,
+      "bis": 21.45
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Trop bien ! C’est quel film ?",
+      "von": 21.9,
+      "bis": 24.5
+    },
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "C’est l’histoire d’un chien et d’un perroquet à Paris. C’est une histoire super !",
+      "von": 24.95,
+      "bis": 28.91
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Ah, cool ! Et le frère d’Inès, il a quel âge ?",
+      "von": 29.36,
+      "bis": 33.4
+    },
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "Léo ? Il a dix ans. Il est très sympa, et il adore les perroquets !",
+      "von": 33.85,
+      "bis": 38.32
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Alors, c’est le film pour Léo ! Et le film commence à quelle heure ?",
+      "von": 38.77,
+      "bis": 43.13
     },
     {
       "audio": 0,
       "sprecher": "clara",
       "text": "À cinq heures et quart.",
-      "von": 17.21,
-      "bis": 18.5
+      "von": 43.58,
+      "bis": 44.88
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "Et on a rendez-vous où ?",
-      "von": 18.95,
-      "bis": 21.07
+      "von": 45.33,
+      "bis": 47.45
     },
     {
       "audio": 0,
       "sprecher": "clara",
-      "text": "À cinq heures, à l’arrêt de bus, rue Victor Hugo.",
-      "von": 21.52,
-      "bis": 24.77
+      "text": "À cinq heures, à l’arrêt de bus, rue Victor Hugo. Et après le film, on mange une crêpe.",
+      "von": 47.9,
+      "bis": 53.36
     },
     {
       "audio": 0,
       "sprecher": "hugo",
-      "text": "D’accord. Euh, Clara, ton numéro, c’est quoi ?",
-      "von": 25.22,
-      "bis": 29.9
+      "text": "Génial ! J’adore les crêpes. Euh, Clara, ton numéro, c’est quoi ?",
+      "von": 53.81,
+      "bis": 59.93
     },
     {
       "audio": 0,
       "sprecher": "clara",
       "text": "C’est le zéro six, douze, trente-quatre, dix-huit, vingt.",
-      "von": 30.35,
-      "bis": 34.29
+      "von": 60.38,
+      "bis": 64.11
     },
     {
       "audio": 0,
       "sprecher": "hugo",
-      "text": "Super, merci ! À samedi !",
-      "von": 34.74,
-      "bis": 38.38
+      "text": "Merci ! Et on rentre à quelle heure ?",
+      "von": 64.56,
+      "bis": 67.8
+    },
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "À huit heures. Ma mère est là, à la station de métro.",
+      "von": 68.25,
+      "bis": 71.67
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Super ! À samedi, Clara !",
+      "von": 72.12,
+      "bis": 76.0
     }
   ],
   "items": [
     {
       "id": "l1",
-      "satz": "Le rendez-vous, c’est ___.",
+      "satz": "Samedi matin, Hugo a cours de ___.",
       "loesungen": [
-        "samedi"
+        "tennis"
       ],
       "zeilen": [
-        1
+        4
       ],
       "stelle": [
-        2.53,
-        5.61
+        11.87,
+        17.59
       ]
     },
     {
       "id": "l2",
-      "satz": "Clara va au ___ avec Inès.",
+      "satz": "Clara va au ___ avec Inès et son frère.",
       "loesungen": [
         "cinéma",
         "ciné"
       ],
       "zeilen": [
-        3
+        5
       ],
       "stelle": [
-        9.59,
-        12.67
+        18.04,
+        21.45
       ]
     },
     {
       "id": "l3",
-      "satz": "Le film commence à cinq heures et ___.",
+      "satz": "Le film, c’est l’histoire d’un chien et d’un ___.",
       "loesungen": [
-        "quart"
-      ],
-      "zeilen": [
-        5
-      ],
-      "stelle": [
-        17.21,
-        18.5
-      ]
-    },
-    {
-      "id": "l4",
-      "satz": "Rendez-vous à l’___ de bus, rue Victor Hugo.",
-      "loesungen": [
-        "arrêt"
+        "perroquet"
       ],
       "zeilen": [
         7
       ],
       "stelle": [
-        21.52,
-        24.77
+        24.95,
+        28.91
+      ]
+    },
+    {
+      "id": "l4",
+      "satz": "Le film commence à cinq heures et ___.",
+      "loesungen": [
+        "quart"
+      ],
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        43.58,
+        44.88
       ]
     },
     {
       "id": "l5",
+      "satz": "Rendez-vous à l’___ de bus, rue Victor Hugo.",
+      "loesungen": [
+        "arrêt"
+      ],
+      "zeilen": [
+        13
+      ],
+      "stelle": [
+        47.9,
+        53.36
+      ]
+    },
+    {
+      "id": "l6",
+      "satz": "Après le film, ils mangent une ___.",
+      "loesungen": [
+        "crêpe"
+      ],
+      "zeilen": [
+        13
+      ],
+      "stelle": [
+        47.9,
+        53.36
+      ]
+    },
+    {
+      "id": "l7",
       "satz": "Le numéro de Clara : 06 12 34 ___ 20.",
       "loesungen": [
         "18",
         "dix-huit"
       ],
       "zeilen": [
-        9
+        15
       ],
       "stelle": [
-        30.35,
-        34.29
+        60.38,
+        64.11
       ]
     }
   ]

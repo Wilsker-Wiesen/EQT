@@ -3,12 +3,12 @@
   "lernjahr": 1,
   "einheit": "u3",
   "niveau": "A1+",
-  "status": "entwurf",
+  "status": "freigegeben",
   "audioquelle": "eigen",
   "format": "qcm",
   "titel": "Un cadeau pour Noah",
-  "situation": "Léna parle avec son beau-père Marc. Bientôt, c’est l’anniversaire de Noah, le frère de Léna.",
-  "consigne": "Écoutez le dialogue. Choisissez la bonne réponse.",
+  "situation": "Bald hat Noah Geburtstag. Seine Schwester Léna spricht mit ihrem Stiefvater Marc.",
+  "consigne": "Écoutez le dialogue. Cochez la bonne réponse.",
   "audio": [
     {
       "pfad": "audio/band-1/b1-u3-qcm.mp3"
@@ -26,142 +26,157 @@
       "stimme": "pocket:cml2114"
     }
   ],
+  "consigne_de": "Hört den Dialog. Kreuzt die richtige Antwort an.",
   "transkript": [
     {
       "audio": 0,
       "sprecher": "lena",
       "text": "Marc, c’est quand, l’anniversaire de Noah ?",
       "von": 0.6,
-      "bis": 3.44
+      "bis": 3.4
     },
     {
       "audio": 0,
       "sprecher": "marc",
       "text": "C’est le dix-huit février. Il a seize ans !",
-      "von": 3.89,
-      "bis": 7.53
+      "von": 3.85,
+      "bis": 7.49
     },
     {
       "audio": 0,
       "sprecher": "lena",
       "text": "Seize ans ! Et on fête son anniversaire quand ?",
-      "von": 7.98,
-      "bis": 10.62
+      "von": 7.94,
+      "bis": 10.6
     },
     {
       "audio": 0,
       "sprecher": "marc",
       "text": "Dimanche, en famille, avec papi et mamie.",
-      "von": 11.07,
-      "bis": 15.03
+      "von": 11.05,
+      "bis": 15.01
+    },
+    {
+      "audio": 0,
+      "sprecher": "lena",
+      "text": "Et le gâteau ?",
+      "von": 15.46,
+      "bis": 16.48
+    },
+    {
+      "audio": 0,
+      "sprecher": "marc",
+      "text": "Mamie prépare un gâteau. C’est une surprise ! Et il y a seize bougies, bien sûr.",
+      "von": 16.93,
+      "bis": 23.37
     },
     {
       "audio": 0,
       "sprecher": "lena",
       "text": "Super ! Et pour le cadeau ? Un jeu vidéo, peut-être ?",
-      "von": 15.48,
-      "bis": 19.51
+      "von": 23.82,
+      "bis": 27.92
     },
     {
       "audio": 0,
       "sprecher": "marc",
       "text": "Non, Noah a déjà trop de jeux vidéo.",
-      "von": 19.96,
-      "bis": 23.52
+      "von": 28.37,
+      "bis": 31.93
     },
     {
       "audio": 0,
       "sprecher": "lena",
       "text": "Un livre ?",
-      "von": 23.97,
-      "bis": 24.97
+      "von": 32.38,
+      "bis": 33.35
     },
     {
       "audio": 0,
       "sprecher": "marc",
       "text": "Un livre ? Noah déteste les livres !",
-      "von": 25.42,
-      "bis": 28.98
+      "von": 33.8,
+      "bis": 37.36
     },
     {
       "audio": 0,
       "sprecher": "lena",
       "text": "Ah, bon ?",
-      "von": 29.43,
-      "bis": 30.26
+      "von": 37.81,
+      "bis": 38.67
     },
     {
       "audio": 0,
       "sprecher": "marc",
       "text": "Mais il adore la musique. Et il cherche un casque.",
-      "von": 30.71,
-      "bis": 34.67
+      "von": 39.12,
+      "bis": 43.08
     },
     {
       "audio": 0,
       "sprecher": "lena",
       "text": "Un casque ? C’est génial ! Et moi, je voudrais aussi un t-shirt PSG pour Noah.",
-      "von": 35.12,
-      "bis": 40.56
+      "von": 43.53,
+      "bis": 48.95
     },
     {
       "audio": 0,
       "sprecher": "marc",
       "text": "D’accord ! Noah adore le PSG.",
-      "von": 41.01,
-      "bis": 44.81
+      "von": 49.4,
+      "bis": 53.2
     }
   ],
   "items": [
     {
       "id": "q1",
-      "frage": "L’anniversaire de Noah, c’est quand ?",
+      "frage": "L’anniversaire de Noah, c’est …",
       "optionen": [
-        "le 8 février",
-        "le 18 février",
-        "le 18 novembre"
+        "le 8 février.",
+        "le 18 février.",
+        "le 18 novembre."
       ],
       "loesung": 1,
       "zeilen": [
         1
       ],
       "stelle": [
-        3.89,
-        7.53
+        3.85,
+        7.49
       ]
     },
     {
       "id": "q2",
-      "frage": "Le 18 février, Noah a quel âge ?",
+      "frage": "Le 18 février, Noah a …",
       "optionen": [
-        "15 ans",
-        "16 ans",
-        "17 ans"
+        "15 ans.",
+        "16 ans.",
+        "17 ans."
       ],
       "loesung": 1,
       "zeilen": [
         1
       ],
       "stelle": [
-        3.89,
-        7.53
+        3.85,
+        7.49
       ]
     },
     {
       "id": "q3",
-      "frage": "On fête l’anniversaire de Noah avec qui ?",
+      "frage": "On fête l’anniversaire de Noah …",
       "optionen": [
-        "avec ses copains",
-        "avec ses grands-parents",
-        "avec ses professeurs"
+        "avec ses copains.",
+        "avec papi et mamie.",
+        "avec ses professeurs."
       ],
       "loesung": 1,
       "zeilen": [
         3
       ],
       "stelle": [
-        11.07,
-        15.03
+        11.05,
+        15.01
       ]
     },
     {
@@ -174,20 +189,20 @@
       ],
       "loesung": 1,
       "zeilen": [
-        9
+        11
       ],
       "stelle": [
-        30.71,
-        34.67
+        39.12,
+        43.08
       ]
     },
     {
       "id": "q5",
       "frage": "L’idée de Marc, c’est …",
       "optionen": [
-        "un casque",
-        "un livre",
-        "un jeu vidéo"
+        "un casque.",
+        "un livre.",
+        "un jeu vidéo."
       ],
       "bilder": [
         "bilder/twemoji/casque.svg",
@@ -196,20 +211,20 @@
       ],
       "loesung": 0,
       "zeilen": [
-        9
+        11
       ],
       "stelle": [
-        30.71,
-        34.67
+        39.12,
+        43.08
       ]
     },
     {
       "id": "q6",
-      "frage": "Et Léna, elle cherche quoi pour Noah ?",
+      "frage": "Pour Noah, Léna cherche …",
       "optionen": [
-        "un t-shirt",
-        "une casquette",
-        "un ballon"
+        "un t-shirt.",
+        "une casquette.",
+        "un ballon."
       ],
       "bilder": [
         "bilder/twemoji/t-shirt.svg",
@@ -218,11 +233,28 @@
       ],
       "loesung": 0,
       "zeilen": [
-        10
+        12
       ],
       "stelle": [
-        35.12,
-        40.56
+        43.53,
+        48.95
+      ]
+    },
+    {
+      "id": "q7",
+      "frage": "Sur le gâteau, il y a …",
+      "optionen": [
+        "six bougies.",
+        "quinze bougies.",
+        "seize bougies."
+      ],
+      "loesung": 2,
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        16.93,
+        23.37
       ]
     }
   ]

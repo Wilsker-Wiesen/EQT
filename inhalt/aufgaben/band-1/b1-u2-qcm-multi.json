@@ -3,12 +3,12 @@
   "lernjahr": 1,
   "einheit": "u2",
   "niveau": "A1",
-  "status": "entwurf",
+  "status": "freigegeben",
   "audioquelle": "eigen",
   "format": "qcm_multi",
   "titel": "Les clubs du collège",
-  "situation": "Au collège Jean-Moulin, il y a des clubs. Madame Moreau parle avec les élèves.",
-  "consigne": "Hör zu. Kreuze alle richtigen Antworten an.",
+  "situation": "Am Collège Jean-Moulin stellt Madame Moreau den Schülern die Clubs vor.",
+  "consigne": "Écoutez et cochez les bonnes réponses.",
   "audio": [
     {
       "pfad": "audio/band-1/b1-u2-qcm-multi.mp3"
@@ -26,67 +26,68 @@
       "stimme": "pocket:cml2114"
     }
   ],
+  "consigne_de": "Hört zu und kreuzt die richtigen Antworten an. Es gibt jedes Mal mehrere richtige Antworten.",
   "transkript": [
     {
       "audio": 0,
       "sprecher": "moreau",
       "text": "Bonjour, les élèves ! Bienvenue au collège ! Au collège, il y a des clubs. Écoutez !",
       "von": 0.6,
-      "bis": 6.96
+      "bis": 6.86
     },
     {
       "audio": 0,
       "sprecher": "moreau",
       "text": "Il y a un club théâtre. Dans le club théâtre, les élèves préparent une pièce. Et après, ils jouent la pièce sur une scène.",
-      "von": 7.26,
-      "bis": 14.72
+      "von": 7.16,
+      "bis": 14.5
     },
     {
       "audio": 0,
       "sprecher": "moreau",
       "text": "Il y a aussi un club musique. Les élèves chantent des chansons de rap, de pop et de rock. Et il y a une guitare, une batterie et un piano.",
-      "von": 15.02,
-      "bis": 23.07
+      "von": 14.8,
+      "bis": 22.91
     },
     {
       "audio": 0,
       "sprecher": "moreau",
       "text": "Et voilà le club technique : les élèves travaillent avec des ordinateurs et des drones.",
-      "von": 23.37,
-      "bis": 28.33
+      "von": 23.21,
+      "bis": 28.13
     },
     {
       "audio": 0,
       "sprecher": "ilyes",
       "text": "Pardon, madame. Et le foot ? Il y a un club de foot ?",
-      "von": 28.78,
-      "bis": 33.7
+      "von": 28.58,
+      "bis": 33.5
     },
     {
       "audio": 0,
       "sprecher": "moreau",
       "text": "Le foot ? Désolée, je ne sais pas. Mais il y a un club de basket, avec monsieur Petit.",
-      "von": 34.15,
-      "bis": 39.56
+      "von": 33.95,
+      "bis": 39.41
     },
     {
       "audio": 0,
       "sprecher": "ilyes",
       "text": "Le basket ? Hmm… Mais le club technique, c’est cool !",
-      "von": 40.01,
-      "bis": 44.13
+      "von": 39.86,
+      "bis": 43.98
     }
   ],
   "items": [
     {
       "id": "m1",
-      "frage": "Welche Clubs gibt es am Collège sicher?",
+      "frage": "Au collège, il y a un club …",
       "optionen": [
-        "Theater",
-        "Musik",
-        "Fußball",
-        "Technik",
-        "Basketball"
+        "théâtre.",
+        "musique.",
+        "foot.",
+        "technique.",
+        "basket."
       ],
       "loesung": [
         0,
@@ -101,18 +102,18 @@
         5
       ],
       "stelle": [
-        7.26,
-        39.56
+        7.16,
+        39.41
       ]
     },
     {
       "id": "m2",
-      "frage": "Was machen die Schüler im Theaterclub?",
+      "frage": "Dans le club théâtre, les élèves …",
       "optionen": [
-        "ein Stück vorbereiten",
-        "Lieder singen",
-        "das Stück auf einer Bühne spielen",
-        "Filme ansehen"
+        "préparent une pièce.",
+        "chantent des chansons.",
+        "jouent la pièce sur une scène.",
+        "regardent la télé."
       ],
       "loesung": [
         0,
@@ -122,19 +123,18 @@
         1
       ],
       "stelle": [
-        7.26,
-        14.72
+        7.16,
+        14.5
       ]
     },
     {
       "id": "m3",
-      "frage": "Welche Musik singen die Schüler im Musikclub?",
+      "frage": "Dans le club musique, les élèves chantent …",
       "optionen": [
-        "Rap",
-        "Klassik",
-        "Pop",
-        "Rock",
-        "Elektro"
+        "le rap.",
+        "la musique classique.",
+        "la pop.",
+        "le rock."
       ],
       "loesung": [
         0,
@@ -145,18 +145,18 @@
         2
       ],
       "stelle": [
-        15.02,
-        23.07
+        14.8,
+        22.91
       ]
     },
     {
       "id": "m4",
-      "frage": "Welche Instrumente gibt es im Musikclub?",
+      "frage": "Dans le club musique, il y a …",
       "optionen": [
-        "la guitare",
-        "l’accordéon",
-        "la batterie",
-        "le piano"
+        "une guitare.",
+        "un accordéon.",
+        "une batterie.",
+        "un piano."
       ],
       "bilder": [
         "bilder/twemoji/guitare.svg",
@@ -173,18 +173,18 @@
         2
       ],
       "stelle": [
-        15.02,
-        23.07
+        14.8,
+        22.91
       ]
     },
     {
       "id": "m5",
-      "frage": "Womit arbeiten die Schüler im Technikclub?",
+      "frage": "Dans le club technique, les élèves travaillent avec …",
       "optionen": [
-        "mit Computern",
-        "mit Drohnen",
-        "mit Autos",
-        "mit Handys"
+        "des ordinateurs.",
+        "des drones.",
+        "des voitures.",
+        "des portables."
       ],
       "loesung": [
         0,
@@ -194,8 +194,8 @@
         3
       ],
       "stelle": [
-        23.37,
-        28.33
+        23.21,
+        28.13
       ]
     }
   ]

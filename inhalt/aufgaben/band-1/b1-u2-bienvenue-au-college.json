@@ -3,12 +3,12 @@
   "lernjahr": 1,
   "einheit": "u2",
   "niveau": "A1+",
-  "status": "entwurf",
+  "status": "freigegeben",
   "audioquelle": "eigen",
   "format": "gemischt",
   "titel": "Bienvenue au collège !",
-  "situation": "Hannah est de Cologne. Elle est à Paris, au collège Jean-Moulin. Dans la cour, elle parle avec Malo. Après, ils sont dans la salle de classe avec monsieur Ba.",
-  "consigne": "Hör die zwei Dokumente an und beantworte die Fragen.",
+  "situation": "Hannah kommt aus Köln und ist jetzt am Collège Jean-Moulin in Paris. Im Hof spricht sie mit Malo. Danach sind beide mit Monsieur Ba im Klassenraum.",
+  "consigne": "Écoutez les deux documents. Cochez la bonne réponse ou notez la réponse.",
   "audio": [
     {
       "pfad": "audio/band-1/b1-u2-bienvenue-au-college-1.mp3",
@@ -36,6 +36,7 @@
       "stimme": "pocket:cml4937"
     }
   ],
+  "consigne_de": "Hört die beiden Dokumente. Kreuzt die richtige Antwort an oder schreibt die Antwort auf.",
   "transkript": [
     {
       "audio": 0,
@@ -49,63 +50,63 @@
       "sprecher": "hannah",
       "text": "Salut ! Je m’appelle Hannah. Je suis de Cologne, en Allemagne.",
       "von": 3.65,
-      "bis": 7.74
+      "bis": 7.69
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Moi, c’est Malo. Bienvenue au collège ! Tu parles bien français !",
-      "von": 8.19,
-      "bis": 12.95
+      "von": 8.14,
+      "bis": 12.9
     },
     {
       "audio": 0,
       "sprecher": "hannah",
       "text": "Merci ! Papa est français. Il est de Lyon.",
-      "von": 13.4,
-      "bis": 16.51
+      "von": 13.35,
+      "bis": 16.45
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Et tu aimes quoi, Hannah ?",
-      "von": 16.96,
-      "bis": 19.0
+      "von": 16.9,
+      "bis": 18.94
     },
     {
       "audio": 0,
       "sprecher": "hannah",
       "text": "J’adore le basket. Et la musique, aussi. Et toi ?",
-      "von": 19.45,
-      "bis": 23.04
+      "von": 19.39,
+      "bis": 22.99
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Moi, j’aime le foot et les jeux vidéo. Mais le basket, c’est cool aussi. Il y a un club de basket au collège, avec monsieur Ba.",
-      "von": 23.49,
-      "bis": 31.37
+      "von": 23.44,
+      "bis": 31.32
     },
     {
       "audio": 0,
       "sprecher": "hannah",
       "text": "Super ! Et toi, Malo ? Tu es dans un club ?",
-      "von": 31.82,
-      "bis": 35.62
+      "von": 31.77,
+      "bis": 35.46
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Oui, dans le club théâtre. On prépare une pièce. C’est cool !",
-      "von": 36.07,
-      "bis": 41.15
+      "von": 35.91,
+      "bis": 40.99
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Allez, viens ! On cherche la salle de classe. C’est là-bas.",
-      "von": 41.45,
-      "bis": 45.81
+      "von": 41.29,
+      "bis": 45.65
     },
     {
       "audio": 1,
@@ -119,77 +120,84 @@
       "sprecher": "hannah",
       "text": "Merci, monsieur !",
       "von": 7.49,
-      "bis": 8.7
+      "bis": 8.73
     },
     {
       "audio": 1,
       "sprecher": "ba",
       "text": "Alors, les élèves, on prépare une pièce de théâtre ! Une idée, s’il vous plaît ?",
-      "von": 9.15,
-      "bis": 14.31
+      "von": 9.18,
+      "bis": 14.34
     },
     {
       "audio": 1,
       "sprecher": "malo",
       "text": "Une pièce avec un chien et un chat !",
-      "von": 14.76,
-      "bis": 17.76
+      "von": 14.79,
+      "bis": 17.79
     },
     {
       "audio": 1,
       "sprecher": "hannah",
       "text": "Et avec une chanson !",
-      "von": 18.21,
-      "bis": 19.51
+      "von": 18.24,
+      "bis": 19.57
     },
     {
       "audio": 1,
       "sprecher": "ba",
       "text": "Super ! Hannah, tu chantes ?",
-      "von": 19.96,
-      "bis": 22.56
+      "von": 20.02,
+      "bis": 22.62
     },
     {
       "audio": 1,
       "sprecher": "hannah",
       "text": "Oui, monsieur. J’adore chanter !",
-      "von": 23.01,
-      "bis": 25.41
+      "von": 23.07,
+      "bis": 25.5
     },
     {
       "audio": 1,
       "sprecher": "ba",
       "text": "Alors, Hannah chante. Et Malo… Malo joue le chien !",
-      "von": 25.86,
-      "bis": 30.14
+      "von": 25.95,
+      "bis": 30.23
     },
     {
       "audio": 1,
       "sprecher": "malo",
       "text": "Le chien ? Oh non… C’est nul !",
-      "von": 30.59,
-      "bis": 33.11
+      "von": 30.68,
+      "bis": 33.2
     },
     {
       "audio": 1,
       "sprecher": "ba",
       "text": "Malo ! Le chien, c’est super ! Et il chante, aussi.",
-      "von": 33.56,
-      "bis": 38.4
+      "von": 33.65,
+      "bis": 38.49
     },
     {
       "audio": 1,
       "sprecher": "hannah",
       "text": "Allez, Malo ! Pourquoi pas ?",
-      "von": 38.85,
-      "bis": 40.84
+      "von": 38.94,
+      "bis": 40.92
     },
     {
       "audio": 1,
       "sprecher": "malo",
       "text": "Bon… D’accord.",
-      "von": 41.29,
-      "bis": 43.73
+      "von": 41.37,
+      "bis": 43.81
+    },
+    {
+      "audio": 1,
+      "sprecher": "ba",
+      "text": "Super ! Alors, on travaille ensemble. Hannah, Malo, sur la scène, s’il vous plaît !",
+      "von": 44.26,
+      "bis": 49.82
     }
   ],
   "items": [
@@ -197,11 +205,11 @@
       "id": "i1",
       "typ": "qcm",
       "abschnitt": "Document 1 : Dans la cour",
-      "frage": "Woher kommt Hannah?",
+      "frage": "Hannah est de …",
       "optionen": [
-        "aus Kassel",
-        "aus Köln",
-        "aus Koblenz"
+        "Cassel.",
+        "Cologne.",
+        "Coblence."
       ],
       "loesung": 1,
       "zeilen": [
@@ -209,7 +217,7 @@
       ],
       "stelle": [
         3.65,
-        7.74
+        7.69
       ]
     },
     {
@@ -221,14 +229,14 @@
         3
       ],
       "stelle": [
-        13.4,
-        16.51
+        13.35,
+        16.45
       ]
     },
     {
       "id": "i3",
       "typ": "qcm_multi",
-      "frage": "Was mag Hannah? Kreuze alle richtigen Bilder an.",
+      "frage": "Hannah aime … Cochez les deux bonnes images.",
       "optionen": [
         "le basket",
         "la musique",
@@ -249,14 +257,14 @@
         5
       ],
       "stelle": [
-        19.45,
-        23.04
+        19.39,
+        22.99
       ]
     },
     {
       "id": "i4",
       "typ": "qcm_multi",
-      "frage": "Was mag Malo? Kreuze alle richtigen Bilder an.",
+      "frage": "Malo aime … Cochez les bonnes images.",
       "optionen": [
         "le basket",
         "la musique",
@@ -278,8 +286,8 @@
         6
       ],
       "stelle": [
-        23.49,
-        31.37
+        23.44,
+        31.32
       ]
     },
     {
@@ -291,57 +299,56 @@
         8
       ],
       "stelle": [
-        36.07,
-        41.15
+        35.91,
+        40.99
       ]
     },
     {
       "id": "i5",
       "typ": "stichwort",
-      "frage": "Wer leitet den Basketballclub?",
+      "frage": "Le club de basket, c’est avec …",
       "art": "name",
       "loesungen": [
-        "Monsieur Ba",
+        "monsieur Ba",
         "M. Ba",
-        "Herr Ba",
         "Ba"
       ],
       "zeilen": [
         6
       ],
       "stelle": [
-        23.49,
-        31.37
+        23.44,
+        31.32
       ]
     },
     {
       "id": "i6",
       "typ": "qcm",
       "abschnitt": "Document 2 : Dans la salle de classe",
-      "frage": "Was bereitet die Klasse vor?",
+      "frage": "Les élèves préparent …",
       "optionen": [
-        "ein Fußballspiel",
-        "ein Theaterstück",
-        "ein Konzert"
+        "un match de foot.",
+        "une pièce de théâtre.",
+        "une BD."
       ],
       "loesung": 1,
       "zeilen": [
         12
       ],
       "stelle": [
-        9.15,
-        14.31
+        9.18,
+        14.34
       ]
     },
     {
       "id": "i7",
       "typ": "qcm_multi",
-      "frage": "Welche Ideen haben Malo und Hannah?",
+      "frage": "Les idées de Malo et de Hannah :",
       "optionen": [
-        "ein Stück mit einem Hund und einer Katze",
-        "ein Lied",
-        "ein Film",
-        "ein Videospiel"
+        "une pièce avec un chien et un chat",
+        "une chanson",
+        "une BD",
+        "un jeu vidéo"
       ],
       "loesung": [
         0,
@@ -352,8 +359,8 @@
         14
       ],
       "stelle": [
-        14.76,
-        19.51
+        14.79,
+        19.57
       ]
     },
     {
@@ -365,18 +372,18 @@
         16
       ],
       "stelle": [
-        23.01,
-        25.41
+        23.07,
+        25.5
       ]
     },
     {
       "id": "i9",
       "typ": "qcm",
-      "frage": "Welche Rolle spielt Malo?",
+      "frage": "Dans la pièce, Malo joue …",
       "optionen": [
-        "le chien",
-        "le chat",
-        "le cheval"
+        "le chien.",
+        "le chat.",
+        "le cheval."
       ],
       "bilder": [
         "bilder/twemoji/chien.svg",
@@ -388,8 +395,8 @@
         17
       ],
       "stelle": [
-        25.86,
-        30.14
+        25.95,
+        30.23
       ]
     },
     {
@@ -401,8 +408,8 @@
         18
       ],
       "stelle": [
-        30.59,
-        33.11
+        30.68,
+        33.2
       ]
     },
     {
@@ -414,8 +421,8 @@
         21
       ],
       "stelle": [
-        41.29,
-        43.73
+        41.37,
+        43.81
       ]
     }
   ]

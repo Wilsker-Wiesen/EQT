@@ -3,12 +3,12 @@
   "lernjahr": 1,
   "einheit": "u6",
   "niveau": "A1+",
-  "status": "entwurf",
+  "status": "freigegeben",
   "audioquelle": "eigen",
   "format": "gemischt",
-  "titel": "Entraînement DELF : quatre documents",
-  "situation": "Tu es en vacances à Nice. Tu écoutes quatre documents.",
-  "consigne": "Lis d’abord les questions. Écoute, puis trouve les bonnes réponses.",
+  "titel": "Entraînement DELF : trois documents",
+  "situation": "Vous êtes en vacances à Nice.",
+  "consigne": "Vous allez écouter trois documents. Il y a deux écoutes. Lisez d’abord les questions. Écoutez, puis cochez la bonne réponse : A, B ou C.",
   "audio": [
     {
       "pfad": "audio/band-1/b1-u6-delf-1.mp3",
@@ -21,10 +21,6 @@
     {
       "pfad": "audio/band-1/b1-u6-delf-3.mp3",
       "titel": "Document 3"
-    },
-    {
-      "pfad": "audio/band-1/b1-u6-delf-4.mp3",
-      "titel": "Document 4"
     }
   ],
   "sprecher": [
@@ -44,67 +40,95 @@
       "stimme": "fr_FR-siwis-medium"
     },
     {
-      "id": "radio",
-      "name": "La radio",
-      "stimme": "pocket:cml2114"
+      "id": "vendeur",
+      "name": "Le vendeur",
+      "stimme": "pocket:cml4937"
     }
   ],
   "transkript": [
     {
       "audio": 0,
       "sprecher": "sami",
-      "text": "Salut Lina, c’est Sami. Ce soir, on va au cinéma avec Adam. Le film commence à huit heures et quart.",
+      "text": "Salut Lina, c’est Sami. Tu es où ? Je téléphone, mais tu n’es pas là ! Ce soir, on va au cinéma avec Adam et Jade. On va voir le film avec Léna Martin.",
       "von": 0.6,
-      "bis": 7.52
+      "bis": 11.6
     },
     {
       "audio": 0,
       "sprecher": "sami",
-      "text": "On a rendez-vous devant le cinéma, à huit heures. Appelle-moi ! À ce soir !",
-      "von": 7.82,
-      "bis": 13.7
+      "text": "Le film commence à huit heures et quart. On a rendez-vous devant le cinéma, à huit heures. Le cinéma est à côté de la place Masséna.",
+      "von": 11.9,
+      "bis": 20.5
+    },
+    {
+      "audio": 0,
+      "sprecher": "sami",
+      "text": "Avant, on va manger une pizza chez Mario, près de la plage. Tu viens aussi ? Le billet coûte huit euros, et la pizza, dix euros. Appelle-moi ! À ce soir !",
+      "von": 20.8,
+      "bis": 32.36
     },
     {
       "audio": 1,
       "sprecher": "plage",
       "text": "Attention, attention ! Aujourd’hui, il y a beaucoup de vent sur la plage.",
       "von": 0.6,
-      "bis": 5.16
+      "bis": 5.12
     },
     {
       "audio": 1,
       "sprecher": "plage",
-      "text": "Après quatre heures, c’est interdit de nager. Merci !",
-      "von": 5.46,
-      "bis": 8.88
+      "text": "Après quatre heures, c’est interdit de nager. Les enfants restent avec leurs parents, s’il vous plaît. Merci !",
+      "von": 5.42,
+      "bis": 11.6
     },
     {
       "audio": 2,
       "sprecher": "jade",
-      "text": "Coucou Lina ! Demain, c’est l’anniversaire de mon frère. On fait une fête dans le jardin, à trois heures.",
+      "text": "Bonjour, monsieur. Je voudrais un cadeau pour mon frère. C’est son anniversaire demain.",
       "von": 0.6,
-      "bis": 6.79
+      "bis": 5.35
+    },
+    {
+      "audio": 2,
+      "sprecher": "vendeur",
+      "text": "Il a quel âge ?",
+      "von": 5.8,
+      "bis": 7.52
     },
     {
       "audio": 2,
       "sprecher": "jade",
-      "text": "Tu prends des chips ? Moi, je fais un gâteau au chocolat. À demain !",
-      "von": 7.09,
-      "bis": 11.35
+      "text": "Douze ans. Il adore le foot et la musique.",
+      "von": 7.97,
+      "bis": 10.58
     },
     {
-      "audio": 3,
-      "sprecher": "radio",
-      "text": "En juillet, au musée Matisse, l’entrée est gratuite pour les jeunes ! Visitez le musée de dix heures à six heures.",
-      "von": 0.6,
-      "bis": 7.84
+      "audio": 2,
+      "sprecher": "vendeur",
+      "text": "Alors, un ballon ? Ou une casquette de l’OGC Nice, le club de foot de la ville ?",
+      "von": 11.03,
+      "bis": 16.83
     },
     {
-      "audio": 3,
-      "sprecher": "radio",
-      "text": "Attention : le lundi, on ne peut pas visiter le musée.",
-      "von": 8.14,
-      "bis": 13.14
+      "audio": 2,
+      "sprecher": "jade",
+      "text": "Hmm… Il a déjà un ballon. La casquette, c’est combien ?",
+      "von": 17.28,
+      "bis": 20.58
+    },
+    {
+      "audio": 2,
+      "sprecher": "vendeur",
+      "text": "Quinze euros.",
+      "von": 21.03,
+      "bis": 22.59
+    },
+    {
+      "audio": 2,
+      "sprecher": "jade",
+      "text": "D’accord, je prends la casquette !",
+      "von": 23.04,
+      "bis": 25.08
     }
   ],
   "items": [
@@ -112,11 +136,11 @@
       "id": "i1",
       "typ": "qcm",
       "abschnitt": "Document 1",
-      "frage": "Le film commence à quelle heure ?",
+      "frage": "Ce soir, les amis vont…",
       "optionen": [
-        "à huit heures",
-        "à huit heures et quart",
-        "à huit heures et demie"
+        "à la plage.",
+        "au cinéma.",
+        "à un concert."
       ],
       "loesung": 1,
       "zeilen": [
@@ -124,29 +148,70 @@
       ],
       "stelle": [
         0.6,
-        7.52
+        11.6
       ]
     },
     {
       "id": "i2",
       "typ": "qcm",
-      "frage": "Ils ont rendez-vous où ?",
+      "frage": "Ils ont rendez-vous à quelle heure ?",
       "optionen": [
-        "chez Adam",
-        "à la gare",
-        "devant le cinéma"
+        "à huit heures",
+        "à huit heures et quart",
+        "à huit heures et demie"
       ],
-      "loesung": 2,
+      "loesung": 0,
       "zeilen": [
         1
       ],
       "stelle": [
-        7.82,
-        13.7
+        11.9,
+        20.5
       ]
     },
     {
       "id": "i3",
+      "typ": "qcm",
+      "frage": "Le cinéma est à côté…",
+      "optionen": [
+        "de la plage.",
+        "de la place Masséna.",
+        "de la gare."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        11.9,
+        20.5
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "qcm",
+      "frage": "Avant le film, ils vont manger… Cochez la bonne image.",
+      "optionen": [
+        "une pizza.",
+        "une crêpe.",
+        "un sandwich."
+      ],
+      "bilder": [
+        "bilder/twemoji/pizza.svg",
+        "bilder/twemoji/crepe.svg",
+        "bilder/twemoji/sandwich.svg"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        20.8,
+        32.36
+      ]
+    },
+    {
+      "id": "i5",
       "typ": "qcm",
       "abschnitt": "Document 2",
       "frage": "Il fait quel temps ?",
@@ -157,15 +222,15 @@
       ],
       "loesung": 1,
       "zeilen": [
-        2
+        3
       ],
       "stelle": [
         0.6,
-        5.16
+        5.12
       ]
     },
     {
-      "id": "i4",
+      "id": "i6",
       "typ": "qcm",
       "frage": "Après quatre heures, on ne peut pas…",
       "optionen": [
@@ -175,85 +240,53 @@
       ],
       "loesung": 0,
       "zeilen": [
-        3
-      ],
-      "stelle": [
-        5.46,
-        8.88
-      ]
-    },
-    {
-      "id": "i5",
-      "typ": "qcm",
-      "abschnitt": "Document 3",
-      "frage": "La fête est où ?",
-      "optionen": [
-        "au restaurant",
-        "dans le jardin",
-        "à la plage"
-      ],
-      "loesung": 1,
-      "zeilen": [
         4
       ],
       "stelle": [
-        0.6,
-        6.79
-      ]
-    },
-    {
-      "id": "i6",
-      "typ": "qcm",
-      "frage": "Qu’est-ce que Lina prend pour la fête ?",
-      "optionen": [
-        "un gâteau",
-        "des boissons",
-        "des chips"
-      ],
-      "loesung": 2,
-      "zeilen": [
-        5
-      ],
-      "stelle": [
-        7.09,
-        11.35
+        5.42,
+        11.6
       ]
     },
     {
       "id": "i7",
       "typ": "qcm",
-      "abschnitt": "Document 4",
-      "frage": "Pour les jeunes, l’entrée du musée…",
+      "abschnitt": "Document 3",
+      "frage": "Jade cherche un cadeau pour…",
       "optionen": [
-        "est gratuite.",
-        "coûte deux euros.",
-        "coûte dix euros."
+        "sa sœur.",
+        "son frère.",
+        "sa mère."
       ],
-      "loesung": 0,
+      "loesung": 1,
       "zeilen": [
-        6
+        11
       ],
       "stelle": [
-        0.6,
-        7.84
+        23.04,
+        25.08
       ]
     },
     {
       "id": "i8",
       "typ": "qcm",
-      "frage": "Quel jour est-ce qu’on ne peut pas visiter le musée ?",
+      "frage": "Jade achète… Cochez la bonne image.",
       "optionen": [
-        "le dimanche",
-        "le mardi",
-        "le lundi"
+        "un ballon.",
+        "une casquette.",
+        "un livre."
       ],
-      "loesung": 2,
+      "bilder": [
+        "bilder/twemoji/foot.svg",
+        "bilder/twemoji/casquette.svg",
+        "bilder/twemoji/livre.svg"
+      ],
+      "loesung": 1,
       "zeilen": [
-        7
+        11
       ],
       "stelle": [
-        8.14,
-        13.14
+        23.04,
+        25.08
       ]
     }
   ]

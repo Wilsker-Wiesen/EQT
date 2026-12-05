@@ -3,12 +3,12 @@
   "lernjahr": 1,
   "einheit": "u2",
   "niveau": "A1",
-  "status": "entwurf",
+  "status": "freigegeben",
   "audioquelle": "eigen",
   "format": "qcm",
   "titel": "Le sport, c’est super !",
-  "situation": "Au parc, Nora parle avec Tim et Hugo. Ils parlent de sport.",
-  "consigne": "Hör zu. Kreuze das richtige Bild an.",
+  "situation": "Im Park sprechen Nora, Tim und Hugo über Sport.",
+  "consigne": "Écoutez et cochez la bonne image.",
   "audio": [
     {
       "pfad": "audio/band-1/b1-u2-qcm.mp3"
@@ -31,72 +31,108 @@
       "stimme": "pocket:cml4937"
     }
   ],
+  "consigne_de": "Hört zu und kreuzt das richtige Bild an.",
   "transkript": [
     {
       "audio": 0,
       "sprecher": "nora",
       "text": "Salut, Tim ! Salut, Hugo ! Vous aimez quoi, comme sport ?",
       "von": 0.6,
-      "bis": 5.34
+      "bis": 5.42
     },
     {
       "audio": 0,
       "sprecher": "tim",
       "text": "Moi, j’adore le basket. Le basket, c’est super !",
-      "von": 5.79,
-      "bis": 10.23
+      "von": 5.87,
+      "bis": 10.31
     },
     {
       "audio": 0,
       "sprecher": "hugo",
-      "text": "Et moi, j’aime le judo. Je travaille le judo avec papa.",
-      "von": 10.68,
-      "bis": 14.96
+      "text": "Et le foot, Tim ? Tu aimes le foot ?",
+      "von": 10.76,
+      "bis": 14.24
+    },
+    {
+      "audio": 0,
+      "sprecher": "tim",
+      "text": "Le foot ? Je regarde les matchs du PSG avec papa. C’est cool. Mais le basket, c’est super !",
+      "von": 14.69,
+      "bis": 22.25
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Et moi, j’aime le judo. Je travaille le judo avec papa. C’est cool !",
+      "von": 22.7,
+      "bis": 27.86
     },
     {
       "audio": 0,
       "sprecher": "tim",
       "text": "Et toi, Nora ?",
-      "von": 15.41,
-      "bis": 17.29
+      "von": 28.31,
+      "bis": 30.19
     },
     {
       "audio": 0,
       "sprecher": "nora",
-      "text": "Moi, j’aime la natation. Mais l’escalade… je déteste l’escalade ! C’est nul.",
-      "von": 17.74,
-      "bis": 22.8
+      "text": "Moi, j’aime la natation. Et j’adore danser, aussi.",
+      "von": 30.64,
+      "bis": 34.43
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Et l’escalade, Nora ?",
+      "von": 34.88,
+      "bis": 37.24
+    },
+    {
+      "audio": 0,
+      "sprecher": "nora",
+      "text": "L’escalade ? Je déteste l’escalade ! C’est nul.",
+      "von": 37.69,
+      "bis": 41.37
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "Ah bon ? Moi, j’adore l’escalade !",
-      "von": 23.25,
-      "bis": 26.17
+      "von": 41.82,
+      "bis": 44.74
     },
     {
       "audio": 0,
       "sprecher": "tim",
       "text": "Et le ping-pong ? Regardez, il y a une table, là-bas. On joue ensemble ?",
-      "von": 26.62,
-      "bis": 31.46
+      "von": 45.19,
+      "bis": 50.03
     },
     {
       "audio": 0,
       "sprecher": "nora",
-      "text": "D’accord ! Allez, on joue !",
-      "von": 31.91,
-      "bis": 34.24
+      "text": "Le ping-pong ? D’accord ! Allez, on joue !",
+      "von": 50.48,
+      "bis": 54.12
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Super ! Moi, j’adore le ping-pong !",
+      "von": 54.57,
+      "bis": 57.97
     }
   ],
   "items": [
     {
       "id": "q1",
-      "frage": "Was mag Tim?",
+      "frage": "Tim adore …",
       "optionen": [
-        "le foot",
-        "le basket",
-        "le vélo"
+        "le foot.",
+        "le basket.",
+        "le vélo."
       ],
       "bilder": [
         "bilder/twemoji/foot.svg",
@@ -108,17 +144,17 @@
         1
       ],
       "stelle": [
-        5.79,
-        10.23
+        5.87,
+        10.31
       ]
     },
     {
       "id": "q2",
-      "frage": "Was mag Hugo?",
+      "frage": "Hugo aime …",
       "optionen": [
-        "la danse",
-        "la natation",
-        "le judo"
+        "la danse.",
+        "la natation.",
+        "le judo."
       ],
       "bilder": [
         "bilder/twemoji/danse.svg",
@@ -127,20 +163,20 @@
       ],
       "loesung": 2,
       "zeilen": [
-        2
+        4
       ],
       "stelle": [
-        10.68,
-        14.96
+        22.7,
+        27.86
       ]
     },
     {
       "id": "q3",
-      "frage": "Was mag Nora?",
+      "frage": "Nora aime …",
       "optionen": [
-        "la natation",
-        "le basket",
-        "le judo"
+        "la natation.",
+        "le basket.",
+        "le judo."
       ],
       "bilder": [
         "bilder/twemoji/natation.svg",
@@ -149,20 +185,20 @@
       ],
       "loesung": 0,
       "zeilen": [
-        4
+        6
       ],
       "stelle": [
-        17.74,
-        22.8
+        30.64,
+        34.43
       ]
     },
     {
       "id": "q4",
-      "frage": "Was findet Nora blöd?",
+      "frage": "Nora déteste …",
       "optionen": [
-        "la danse",
-        "l’escalade",
-        "le ping-pong"
+        "la danse.",
+        "l’escalade.",
+        "le ping-pong."
       ],
       "bilder": [
         "bilder/twemoji/danse.svg",
@@ -171,20 +207,20 @@
       ],
       "loesung": 1,
       "zeilen": [
-        4
+        8
       ],
       "stelle": [
-        17.74,
-        22.8
+        37.69,
+        41.37
       ]
     },
     {
       "id": "q5",
-      "frage": "Was spielen die drei zusammen?",
+      "frage": "Ensemble, ils jouent. C’est …",
       "optionen": [
-        "le foot",
-        "le basket",
-        "le ping-pong"
+        "le foot.",
+        "le basket.",
+        "le ping-pong."
       ],
       "bilder": [
         "bilder/twemoji/foot.svg",
@@ -193,11 +229,11 @@
       ],
       "loesung": 2,
       "zeilen": [
-        6
+        10
       ],
       "stelle": [
-        26.62,
-        31.46
+        45.19,
+        50.03
       ]
     }
   ]

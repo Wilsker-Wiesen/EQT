@@ -3,12 +3,12 @@
   "lernjahr": 1,
   "einheit": "u3",
   "niveau": "A1",
-  "status": "entwurf",
+  "status": "freigegeben",
   "audioquelle": "eigen",
   "format": "zuordnung",
   "titel": "Les photos de Hugo",
-  "situation": "Voilà les photos de Noël de Hugo. Il parle avec sa copine Emma.",
-  "consigne": "Écoutez. C’est qui sur la photo ? Attention : il y a deux réponses de trop.",
+  "situation": "Hugo zeigt seiner Freundin Emma seine Weihnachtsfotos.",
+  "consigne": "Écoutez. C’est qui sur la photo ? Attention : il y a deux réponses en trop.",
   "audio": [
     {
       "pfad": "audio/band-1/b1-u3-zuordnung.mp3"
@@ -56,90 +56,91 @@
       "text": "le frère"
     }
   ],
+  "consigne_de": "Hört zu. Wer ist auf dem Foto? Achtung: Zwei Antworten bleiben übrig.",
   "transkript": [
     {
       "audio": 0,
       "sprecher": "emma",
       "text": "C’est quoi, ça, Hugo ?",
       "von": 0.6,
-      "bis": 2.48
+      "bis": 2.55
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "Ce sont mes photos de Noël. Regarde !",
-      "von": 2.93,
-      "bis": 6.33
+      "von": 3.0,
+      "bis": 6.4
     },
     {
       "audio": 0,
       "sprecher": "emma",
       "text": "Photo un : c’est qui, là, avec la casquette ?",
-      "von": 6.78,
-      "bis": 10.18
+      "von": 6.85,
+      "bis": 10.32
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "C’est mon grand-père. Il adore les casquettes !",
-      "von": 10.63,
-      "bis": 13.87
+      "von": 10.77,
+      "bis": 14.01
     },
     {
       "audio": 0,
       "sprecher": "emma",
       "text": "Photo deux : et la dame avec le gâteau ?",
-      "von": 14.32,
-      "bis": 16.45
+      "von": 14.46,
+      "bis": 16.69
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "C’est ma grand-mère. Ses gâteaux sont super !",
-      "von": 16.9,
-      "bis": 20.46
+      "von": 17.14,
+      "bis": 20.7
     },
     {
       "audio": 0,
       "sprecher": "emma",
       "text": "Photo trois : et la fille avec le chat ?",
-      "von": 20.91,
-      "bis": 23.07
+      "von": 21.15,
+      "bis": 23.36
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "C’est Chloé, ma sœur. Elle a dix-sept ans.",
-      "von": 23.52,
-      "bis": 27.16
+      "von": 23.81,
+      "bis": 27.45
     },
     {
       "audio": 0,
       "sprecher": "emma",
       "text": "Photo quatre : et là, c’est ton père ?",
-      "von": 27.61,
-      "bis": 30.25
+      "von": 27.9,
+      "bis": 30.52
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "Non, c’est mon beau-père, Karim. Mon père habite à Berlin.",
-      "von": 30.7,
-      "bis": 34.9
+      "von": 30.97,
+      "bis": 35.17
     },
     {
       "audio": 0,
       "sprecher": "emma",
       "text": "Photo cinq : et le garçon avec la guitare ?",
-      "von": 35.35,
-      "bis": 38.17
+      "von": 35.62,
+      "bis": 38.34
     },
     {
       "audio": 0,
       "sprecher": "hugo",
       "text": "C’est mon frère, Lucas. Il chante, il chante, il chante… C’est l’horreur !",
-      "von": 38.62,
-      "bis": 44.02
+      "von": 38.79,
+      "bis": 44.19
     }
   ],
   "items": [
@@ -152,8 +153,8 @@
         3
       ],
       "stelle": [
-        6.78,
-        13.87
+        6.85,
+        14.01
       ]
     },
     {
@@ -165,8 +166,8 @@
         5
       ],
       "stelle": [
-        14.32,
-        20.46
+        14.46,
+        20.7
       ]
     },
     {
@@ -178,8 +179,8 @@
         7
       ],
       "stelle": [
-        20.91,
-        27.16
+        21.15,
+        27.45
       ]
     },
     {
@@ -191,8 +192,8 @@
         9
       ],
       "stelle": [
-        27.61,
-        34.9
+        27.9,
+        35.17
       ]
     },
     {
@@ -204,8 +205,8 @@
         11
       ],
       "stelle": [
-        35.35,
-        44.02
+        35.62,
+        44.19
       ]
     }
   ]

@@ -3,12 +3,12 @@
   "lernjahr": 1,
   "einheit": "u4",
   "niveau": "A1+",
-  "status": "entwurf",
+  "status": "freigegeben",
   "audioquelle": "eigen",
   "format": "qcm",
   "titel": "Entraînement DELF : quatre documents",
-  "situation": "Il y a quatre documents. Pour chaque document, il y a deux questions.",
-  "consigne": "Lisez d’abord les questions. Puis écoutez et choisissez la bonne réponse.",
+  "situation": "Quatre documents. Pour chaque document, il y a deux questions.",
+  "consigne": "Vous allez entendre quatre documents. Il y a deux écoutes. Lisez d’abord les questions. Écoutez, puis cochez la bonne réponse.",
   "audio": [
     {
       "pfad": "audio/band-1/b1-u4-delf-1.mp3",
@@ -49,66 +49,83 @@
       "stimme": "pocket:cml2114"
     }
   ],
+  "worthilfen": [
+    {
+      "fr": "entendre",
+      "de": "hören"
+    },
+    {
+      "fr": "une écoute",
+      "de": "ein Hördurchgang"
+    }
+  ],
   "transkript": [
     {
       "audio": 0,
       "sprecher": "annonce",
-      "text": "Attention, s’il vous plaît ! Le cours de théâtre de mercredi est dans la salle douze. Il commence à deux heures et demie. Merci !",
+      "text": "Attention, s’il vous plaît ! Une information pour le club de théâtre : mercredi, le cours n’est pas dans la salle huit. Il est dans la salle douze. Et il commence à deux heures et demie, pas à deux heures. Merci !",
       "von": 0.6,
-      "bis": 8.19
+      "bis": 12.65
     },
     {
       "audio": 1,
       "sprecher": "papa",
-      "text": "Coucou Inès, c’est papa. Ce soir, je rentre tard, à huit heures. Pour manger, il y a une quiche. Bisous !",
+      "text": "Coucou Inès, c’est papa. Ce soir, je rentre tard, à huit heures. J’ai un rendez-vous. Pour manger, il y a une quiche. Et il y a aussi des petits gâteaux pour ton frère et toi. À ce soir ! Bisous !",
       "von": 0.6,
-      "bis": 8.64
+      "bis": 13.76
     },
     {
       "audio": 2,
       "sprecher": "annonce",
-      "text": "Samedi, à la piscine Molière, c’est la journée des familles ! De dix heures à six heures, c’est gratuit pour les enfants.",
+      "text": "Samedi, à la piscine Molière, c’est la journée des familles ! De dix heures à six heures, c’est gratuit pour les enfants. Et à midi, il y a un grand buffet pour les familles !",
       "von": 0.6,
-      "bis": 7.23
+      "bis": 9.95
     },
     {
       "audio": 3,
       "sprecher": "lisa",
-      "text": "Théo, on va au cinéma ce soir ?",
+      "text": "Théo, on va au cinéma ce soir ? Il y a un film super !",
       "von": 0.6,
-      "bis": 3.0
+      "bis": 4.77
     },
     {
       "audio": 3,
       "sprecher": "theo",
-      "text": "Ce soir ? Non, je reste à la maison. J’ai une interrogation écrite jeudi.",
-      "von": 3.45,
-      "bis": 9.65
+      "text": "Ce soir ? Non, je reste à la maison. J’ai une interrogation écrite jeudi, en mathématiques.",
+      "von": 5.22,
+      "bis": 12.78
     },
     {
       "audio": 3,
       "sprecher": "lisa",
-      "text": "Alors, on va au cinéma samedi ?",
-      "von": 10.1,
-      "bis": 12.39
+      "text": "Oh, c’est nul ! Alors, on va au cinéma samedi ?",
+      "von": 13.23,
+      "bis": 16.76
     },
     {
       "audio": 3,
       "sprecher": "theo",
-      "text": "D’accord ! Samedi après-midi.",
-      "von": 12.84,
-      "bis": 15.76
+      "text": "D’accord ! Samedi après-midi. Rendez-vous à trois heures, à la station de métro ?",
+      "von": 17.21,
+      "bis": 23.25
+    },
+    {
+      "audio": 3,
+      "sprecher": "lisa",
+      "text": "D’accord. À samedi, Théo !",
+      "von": 23.7,
+      "bis": 26.4
     }
   ],
   "items": [
     {
       "id": "q1",
       "abschnitt": "Document 1",
-      "frage": "Le cours de théâtre, c’est quand ?",
+      "frage": "Le cours de théâtre, c’est …",
       "optionen": [
-        "mardi",
-        "mercredi",
-        "jeudi"
+        "mardi.",
+        "mercredi.",
+        "jeudi."
       ],
       "loesung": 1,
       "zeilen": [
@@ -116,16 +133,16 @@
       ],
       "stelle": [
         0.6,
-        8.19
+        12.65
       ]
     },
     {
       "id": "q2",
-      "frage": "Le cours de théâtre est dans quelle salle ?",
+      "frage": "Le cours de théâtre est dans …",
       "optionen": [
-        "salle 2",
-        "salle 12",
-        "salle 20"
+        "la salle 8.",
+        "la salle 12.",
+        "la salle 20."
       ],
       "loesung": 1,
       "zeilen": [
@@ -133,17 +150,17 @@
       ],
       "stelle": [
         0.6,
-        8.19
+        12.65
       ]
     },
     {
       "id": "q3",
       "abschnitt": "Document 2",
-      "frage": "Le père rentre à quelle heure ?",
+      "frage": "Le père rentre …",
       "optionen": [
-        "à sept heures",
-        "à huit heures",
-        "à neuf heures"
+        "à sept heures.",
+        "à huit heures.",
+        "à neuf heures."
       ],
       "loesung": 1,
       "zeilen": [
@@ -151,7 +168,7 @@
       ],
       "stelle": [
         0.6,
-        8.64
+        13.76
       ]
     },
     {
@@ -173,17 +190,17 @@
       ],
       "stelle": [
         0.6,
-        8.64
+        13.76
       ]
     },
     {
       "id": "q5",
       "abschnitt": "Document 3",
-      "frage": "La journée des familles, c’est quand ?",
+      "frage": "La journée des familles, c’est …",
       "optionen": [
-        "vendredi",
-        "samedi",
-        "dimanche"
+        "vendredi.",
+        "samedi.",
+        "dimanche."
       ],
       "loesung": 1,
       "zeilen": [
@@ -191,16 +208,16 @@
       ],
       "stelle": [
         0.6,
-        7.23
+        9.95
       ]
     },
     {
       "id": "q6",
-      "frage": "C’est gratuit pour qui ?",
+      "frage": "C’est gratuit pour …",
       "optionen": [
-        "pour les enfants",
-        "pour les parents",
-        "pour les grands-parents"
+        "les enfants.",
+        "les parents.",
+        "les grands-parents."
       ],
       "loesung": 0,
       "zeilen": [
@@ -208,42 +225,42 @@
       ],
       "stelle": [
         0.6,
-        7.23
+        9.95
       ]
     },
     {
       "id": "q7",
       "abschnitt": "Document 4",
-      "frage": "Ce soir, Théo reste où ?",
+      "frage": "Ce soir, Théo reste …",
       "optionen": [
-        "à la maison",
-        "au cinéma",
-        "chez Lisa"
+        "à la maison.",
+        "au cinéma.",
+        "chez Lisa."
       ],
       "loesung": 0,
       "zeilen": [
         4
       ],
       "stelle": [
-        3.45,
-        9.65
+        5.22,
+        12.78
       ]
     },
     {
       "id": "q8",
-      "frage": "Lisa et Théo vont au cinéma quand ?",
+      "frage": "Lisa et Théo vont au cinéma …",
       "optionen": [
-        "ce soir",
-        "jeudi",
-        "samedi après-midi"
+        "ce soir.",
+        "jeudi.",
+        "samedi après-midi."
       ],
       "loesung": 2,
       "zeilen": [
         6
       ],
       "stelle": [
-        12.84,
-        15.76
+        17.21,
+        23.25
       ]
     }
   ]

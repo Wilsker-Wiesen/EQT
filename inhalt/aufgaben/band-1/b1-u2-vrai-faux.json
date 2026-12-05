@@ -3,12 +3,12 @@
   "lernjahr": 1,
   "einheit": "u2",
   "niveau": "A1",
-  "status": "entwurf",
+  "status": "freigegeben",
   "audioquelle": "eigen",
   "format": "vrai_faux",
   "titel": "On joue ensemble ?",
-  "situation": "Sami cherche Inès. Il parle avec Inès sur le portable.",
-  "consigne": "Hör zu. Vrai, faux oder on ne sait pas?",
+  "situation": "Sami ruft Inès auf dem Handy an.",
+  "consigne": "Lisez les phrases, puis écoutez. Vrai, faux ou on ne sait pas ?",
   "audio": [
     {
       "pfad": "audio/band-1/b1-u2-vrai-faux.mp3"
@@ -24,6 +24,13 @@
       "id": "sami",
       "name": "Sami",
       "stimme": "pocket:cml2114"
+    }
+  ],
+  "consigne_de": "Lest die Sätze, dann hört zu. Richtig, falsch oder steht nicht im Text?",
+  "worthilfen": [
+    {
+      "fr": "on ne sait pas",
+      "de": "man weiß es nicht (steht nicht im Text)"
     }
   ],
   "mit_on_ne_sait_pas": true,
@@ -54,42 +61,49 @@
       "sprecher": "ines",
       "text": "Le ping-pong ? Oui, pourquoi pas ! Mais plus tard, d’accord ?",
       "von": 16.2,
-      "bis": 20.49
+      "bis": 20.44
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "D’accord. Et Clara ? Elle aime le ping-pong ?",
-      "von": 20.94,
-      "bis": 25.86
+      "von": 20.89,
+      "bis": 25.81
     },
     {
       "audio": 0,
       "sprecher": "ines",
       "text": "Clara ? Oh là là, non ! Clara déteste le sport. Elle adore les jeux vidéo et la musique.",
-      "von": 26.31,
-      "bis": 32.85
+      "von": 26.26,
+      "bis": 32.63
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Et elle chante, aussi. Elle chante super bien !",
+      "von": 32.93,
+      "bis": 35.88
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "Ah bon ? Alors, je retrouve Lucas. Lucas adore le ping-pong.",
-      "von": 33.3,
-      "bis": 38.54
+      "von": 36.33,
+      "bis": 41.57
     },
     {
       "audio": 0,
       "sprecher": "ines",
       "text": "Super ! Alors, plus tard, on joue ensemble dans le parc : toi, Lucas et moi.",
-      "von": 38.99,
-      "bis": 44.62
+      "von": 42.02,
+      "bis": 47.46
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "Cool ! À plus, Inès !",
-      "von": 45.07,
-      "bis": 47.99
+      "von": 47.91,
+      "bis": 50.83
     }
   ],
   "items": [
@@ -137,8 +151,8 @@
         5
       ],
       "stelle": [
-        26.31,
-        32.85
+        26.26,
+        32.63
       ]
     },
     {
@@ -149,8 +163,8 @@
         5
       ],
       "stelle": [
-        26.31,
-        32.85
+        26.26,
+        32.63
       ]
     },
     {
@@ -160,14 +174,14 @@
     },
     {
       "id": "v7",
-      "aussage": "Plus tard, Sami, Lucas et Inès jouent dans le parc.",
+      "aussage": "Sami, Lucas et Inès jouent dans le parc.",
       "loesung": "vrai",
       "zeilen": [
-        7
+        8
       ],
       "stelle": [
-        38.99,
-        44.62
+        42.02,
+        47.46
       ]
     }
   ]
