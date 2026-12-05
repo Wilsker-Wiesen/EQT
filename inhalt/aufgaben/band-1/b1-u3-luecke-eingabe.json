@@ -1,0 +1,156 @@
+{
+  "id": "b1-u3-luecke-eingabe",
+  "lernjahr": 1,
+  "einheit": "u3",
+  "niveau": "A1",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "luecke_eingabe",
+  "titel": "La tombola",
+  "situation": "C’est la fête au collège. Il y a une tombola.",
+  "consigne": "Écoutez et complétez les phrases.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u3-luecke-eingabe.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "prof",
+      "name": "La professeure",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "eleve",
+      "name": "Un élève",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "prof",
+      "text": "Bonjour à tous ! C’est la fête au collège ! Et maintenant… c’est la tombola ! Attention !",
+      "von": 0.6,
+      "bis": 5.95
+    },
+    {
+      "audio": 0,
+      "sprecher": "prof",
+      "text": "Le premier cadeau, c’est un ballon de foot. C’est pour le… dix-sept ! Le dix-sept !",
+      "von": 6.25,
+      "bis": 11.15
+    },
+    {
+      "audio": 0,
+      "sprecher": "eleve",
+      "text": "Dix-sept ? C’est moi ! Super !",
+      "von": 11.6,
+      "bis": 14.92
+    },
+    {
+      "audio": 0,
+      "sprecher": "prof",
+      "text": "Puis, il y a une BD. C’est pour le… trente-deux ! Trente-deux !",
+      "von": 15.37,
+      "bis": 19.34
+    },
+    {
+      "audio": 0,
+      "sprecher": "prof",
+      "text": "Et voilà une casquette PSG. C’est pour le… vingt-six ! Vingt-six !",
+      "von": 19.64,
+      "bis": 23.94
+    },
+    {
+      "audio": 0,
+      "sprecher": "prof",
+      "text": "Et maintenant, le cadeau surprise ! C’est… un vélo ! C’est pour le… quatorze ! Le quatorze !",
+      "von": 24.24,
+      "bis": 30.15
+    },
+    {
+      "audio": 0,
+      "sprecher": "eleve",
+      "text": "Quatorze ? Ah non, moi, j’ai le quarante. C’est nul !",
+      "von": 30.6,
+      "bis": 34.96
+    }
+  ],
+  "items": [
+    {
+      "id": "l1",
+      "satz": "Le ballon de foot, c’est pour le ___.",
+      "loesungen": [
+        "17",
+        "dix-sept"
+      ],
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        6.25,
+        11.15
+      ]
+    },
+    {
+      "id": "l2",
+      "satz": "La BD, c’est pour le ___.",
+      "loesungen": [
+        "32",
+        "trente-deux"
+      ],
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        15.37,
+        19.34
+      ]
+    },
+    {
+      "id": "l3",
+      "satz": "La casquette, c’est pour le ___.",
+      "loesungen": [
+        "26",
+        "vingt-six"
+      ],
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        19.64,
+        23.94
+      ]
+    },
+    {
+      "id": "l4",
+      "satz": "Le cadeau surprise, c’est un ___.",
+      "loesungen": [
+        "vélo"
+      ],
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        24.24,
+        30.15
+      ]
+    },
+    {
+      "id": "l5",
+      "satz": "Le vélo, c’est pour le ___.",
+      "loesungen": [
+        "14",
+        "quatorze"
+      ],
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        24.24,
+        30.15
+      ]
+    }
+  ]
+}

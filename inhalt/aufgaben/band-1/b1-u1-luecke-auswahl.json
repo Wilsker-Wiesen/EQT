@@ -1,0 +1,198 @@
+{
+  "id": "b1-u1-luecke-auswahl",
+  "lernjahr": 1,
+  "einheit": "u1",
+  "niveau": "A1",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "luecke_auswahl",
+  "titel": "Regarde, c’est Paris !",
+  "situation": "Hugo zeigt Ana Fotos auf seinem Handy.",
+  "consigne": "Hör zu und wähle das richtige Wort für die Lücke.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u1-luecke-auswahl.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "ana",
+      "name": "Ana",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "hugo",
+      "name": "Hugo",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Regarde, Ana : Paris !",
+      "von": 0.6,
+      "bis": 3.2
+    },
+    {
+      "audio": 0,
+      "sprecher": "ana",
+      "text": "C’est où, ça ?",
+      "von": 3.65,
+      "bis": 4.72
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "C’est la place du Tertre, à Montmartre.",
+      "von": 5.17,
+      "bis": 8.01
+    },
+    {
+      "audio": 0,
+      "sprecher": "ana",
+      "text": "Et le garçon, c’est qui ?",
+      "von": 8.46,
+      "bis": 10.11
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "C’est Tim. C’est un ami de Coblence.",
+      "von": 10.56,
+      "bis": 13.56
+    },
+    {
+      "audio": 0,
+      "sprecher": "ana",
+      "text": "Et la dame, là ?",
+      "von": 14.01,
+      "bis": 15.46
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "C’est mamie ! Et voilà Coco, le perroquet de mamie.",
+      "von": 15.91,
+      "bis": 20.11
+    },
+    {
+      "audio": 0,
+      "sprecher": "ana",
+      "text": "Il est super ! Et ça ? C’est la tour Eiffel ?",
+      "von": 20.56,
+      "bis": 23.82
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Oui ! Et là, c’est papa, dans le métro.",
+      "von": 24.27,
+      "bis": 27.67
+    },
+    {
+      "audio": 0,
+      "sprecher": "ana",
+      "text": "Cool !",
+      "von": 28.12,
+      "bis": 28.89
+    }
+  ],
+  "items": [
+    {
+      "id": "l1",
+      "satz": "C’est ___ du Tertre.",
+      "optionen": [
+        "la rue",
+        "la place",
+        "le café"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        5.17,
+        8.01
+      ]
+    },
+    {
+      "id": "l2",
+      "satz": "Tim est un ami de ___.",
+      "optionen": [
+        "Cologne",
+        "Coblence",
+        "Berlin"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        10.56,
+        13.56
+      ]
+    },
+    {
+      "id": "l3",
+      "satz": "La dame, c’est ___.",
+      "optionen": [
+        "maman",
+        "la voisine",
+        "mamie"
+      ],
+      "loesung": 2,
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        15.91,
+        20.11
+      ]
+    },
+    {
+      "id": "l4",
+      "satz": "Coco, c’est ___.",
+      "optionen": [
+        "le chat",
+        "le perroquet",
+        "le frère"
+      ],
+      "bilder": [
+        "bilder/twemoji/chat.svg",
+        "bilder/twemoji/perroquet.svg",
+        "bilder/twemoji/garcon.svg"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        15.91,
+        20.11
+      ]
+    },
+    {
+      "id": "l5",
+      "satz": "Papa est dans ___.",
+      "optionen": [
+        "le métro",
+        "le parc",
+        "le café"
+      ],
+      "bilder": [
+        "bilder/twemoji/metro.svg",
+        "bilder/twemoji/arbre.svg",
+        "bilder/twemoji/cafe.svg"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        24.27,
+        27.67
+      ]
+    }
+  ]
+}

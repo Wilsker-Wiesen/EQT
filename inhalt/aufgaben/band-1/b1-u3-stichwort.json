@@ -1,0 +1,206 @@
+{
+  "id": "b1-u3-stichwort",
+  "lernjahr": 1,
+  "einheit": "u3",
+  "niveau": "A1",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "stichwort",
+  "titel": "La famille de Léna",
+  "situation": "Léna parle de sa famille avec Samuel, un garçon de sa classe.",
+  "consigne": "Écoutez le dialogue. Notez l’âge.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u3-stichwort.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "lena",
+      "name": "Léna",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "samuel",
+      "name": "Samuel",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "samuel",
+      "text": "Salut ! Je m’appelle Samuel. Et toi ?",
+      "von": 0.6,
+      "bis": 5.04
+    },
+    {
+      "audio": 0,
+      "sprecher": "lena",
+      "text": "Moi, c’est Léna. J’ai douze ans. J’habite ici, rue Molière, avec ma famille.",
+      "von": 5.49,
+      "bis": 10.89
+    },
+    {
+      "audio": 0,
+      "sprecher": "samuel",
+      "text": "Tu as une photo de ta famille ?",
+      "von": 11.34,
+      "bis": 13.7
+    },
+    {
+      "audio": 0,
+      "sprecher": "lena",
+      "text": "Oui, regarde ! Voilà ma mère. Elle s’appelle Nadia. Elle a trente-neuf ans.",
+      "von": 14.15,
+      "bis": 19.29
+    },
+    {
+      "audio": 0,
+      "sprecher": "lena",
+      "text": "Et voilà mon beau-père, Marc. Il a quarante ans. Il est très sympa.",
+      "von": 19.59,
+      "bis": 23.92
+    },
+    {
+      "audio": 0,
+      "sprecher": "samuel",
+      "text": "Et le garçon avec le ballon, c’est qui ?",
+      "von": 24.37,
+      "bis": 26.97
+    },
+    {
+      "audio": 0,
+      "sprecher": "lena",
+      "text": "C’est mon frère, Noah. Il a quinze ans. Il adore le foot.",
+      "von": 27.42,
+      "bis": 31.57
+    },
+    {
+      "audio": 0,
+      "sprecher": "samuel",
+      "text": "Et la fille avec le lapin ?",
+      "von": 32.02,
+      "bis": 34.14
+    },
+    {
+      "audio": 0,
+      "sprecher": "lena",
+      "text": "C’est ma sœur, Jade. Elle a sept ans.",
+      "von": 34.59,
+      "bis": 37.34
+    },
+    {
+      "audio": 0,
+      "sprecher": "samuel",
+      "text": "Et le chien ? Il est super !",
+      "von": 37.79,
+      "bis": 40.55
+    },
+    {
+      "audio": 0,
+      "sprecher": "lena",
+      "text": "C’est Rocky, le chien de mamie. Il a onze ans !",
+      "von": 41.0,
+      "bis": 43.94
+    }
+  ],
+  "items": [
+    {
+      "id": "s1",
+      "frage": "Léna a quel âge ?",
+      "art": "zahl",
+      "loesungen": [
+        "12",
+        "douze"
+      ],
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        5.49,
+        10.89
+      ]
+    },
+    {
+      "id": "s2",
+      "frage": "La mère de Léna a quel âge ?",
+      "art": "zahl",
+      "loesungen": [
+        "39",
+        "trente-neuf"
+      ],
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        14.15,
+        19.29
+      ]
+    },
+    {
+      "id": "s3",
+      "frage": "Le beau-père de Léna a quel âge ?",
+      "art": "zahl",
+      "loesungen": [
+        "40",
+        "quarante"
+      ],
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        19.59,
+        23.92
+      ]
+    },
+    {
+      "id": "s4",
+      "frage": "Noah a quel âge ?",
+      "art": "zahl",
+      "loesungen": [
+        "15",
+        "quinze"
+      ],
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        27.42,
+        31.57
+      ]
+    },
+    {
+      "id": "s5",
+      "frage": "Jade a quel âge ?",
+      "art": "zahl",
+      "loesungen": [
+        "7",
+        "sept"
+      ],
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        34.59,
+        37.34
+      ]
+    },
+    {
+      "id": "s6",
+      "frage": "Le chien de mamie a quel âge ?",
+      "art": "zahl",
+      "loesungen": [
+        "11",
+        "onze"
+      ],
+      "zeilen": [
+        10
+      ],
+      "stelle": [
+        41.0,
+        43.94
+      ]
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "id": "b1-u2-delf",
+  "lernjahr": 1,
+  "einheit": "u2",
+  "niveau": "A1",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "zuordnung",
+  "titel": "Entraînement DELF : quatre documents",
+  "situation": "Entraînement pour le DELF A1 : quatre documents.",
+  "consigne": "Écoute. Trouve la bonne image pour chaque document. Attention : il y a deux images de trop.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u2-delf-1.mp3",
+      "titel": "Document 1"
+    },
+    {
+      "pfad": "audio/band-1/b1-u2-delf-2.mp3",
+      "titel": "Document 2"
+    },
+    {
+      "pfad": "audio/band-1/b1-u2-delf-3.mp3",
+      "titel": "Document 3"
+    },
+    {
+      "pfad": "audio/band-1/b1-u2-delf-4.mp3",
+      "titel": "Document 4"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "f",
+      "name": "Une femme",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "h",
+      "name": "Un homme",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "ziele": [
+    {
+      "id": "velo",
+      "text": "A",
+      "bild": "bilder/twemoji/velo.svg"
+    },
+    {
+      "id": "musique",
+      "text": "B",
+      "bild": "bilder/twemoji/guitare.svg"
+    },
+    {
+      "id": "chat",
+      "text": "C",
+      "bild": "bilder/twemoji/chat.svg"
+    },
+    {
+      "id": "chien",
+      "text": "D",
+      "bild": "bilder/twemoji/chien.svg"
+    },
+    {
+      "id": "metro",
+      "text": "E",
+      "bild": "bilder/twemoji/metro.svg"
+    },
+    {
+      "id": "basket",
+      "text": "F",
+      "bild": "bilder/twemoji/basket.svg"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "f",
+      "text": "Attention, s’il vous plaît ! Les élèves du club musique : on retrouve madame Simon dans la salle douze. Merci !",
+      "von": 0.6,
+      "bis": 7.81
+    },
+    {
+      "audio": 1,
+      "sprecher": "h",
+      "text": "Salut, Inès, c’est Hugo. Il y a un match de basket au collège, avec les copains. Tu arrives ? À plus !",
+      "von": 0.6,
+      "bis": 8.64
+    },
+    {
+      "audio": 2,
+      "sprecher": "f",
+      "text": "Coucou, Paul, c’est mamie. Je cherche Caramel, le chat. Il est chez toi ? Merci, et bisou !",
+      "von": 0.6,
+      "bis": 6.54
+    },
+    {
+      "audio": 3,
+      "sprecher": "h",
+      "text": "Pardon, madame. Le métro, c’est où ?",
+      "von": 0.6,
+      "bis": 4.08
+    },
+    {
+      "audio": 3,
+      "sprecher": "f",
+      "text": "Le métro ? C’est là-bas, dans la rue Lepic.",
+      "von": 4.53,
+      "bis": 7.46
+    },
+    {
+      "audio": 3,
+      "sprecher": "h",
+      "text": "Merci, madame !",
+      "von": 7.91,
+      "bis": 9.95
+    }
+  ],
+  "items": [
+    {
+      "id": "z1",
+      "frage": "Document 1",
+      "loesung": "musique",
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        7.81
+      ]
+    },
+    {
+      "id": "z2",
+      "frage": "Document 2",
+      "loesung": "basket",
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        0.6,
+        8.64
+      ]
+    },
+    {
+      "id": "z3",
+      "frage": "Document 3",
+      "loesung": "chat",
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        0.6,
+        6.54
+      ]
+    },
+    {
+      "id": "z4",
+      "frage": "Document 4",
+      "loesung": "metro",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        0.6,
+        4.08
+      ]
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "id": "b1-u1-stichwort",
+  "lernjahr": 1,
+  "einheit": "u1",
+  "niveau": "A1",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "stichwort",
+  "titel": "J’ai onze ans !",
+  "situation": "Im Park stellt Emma einem Jungen ihre Freunde vor.",
+  "consigne": "Hör zu und antworte mit einem Wort oder einer Zahl.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u1-stichwort.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "emma",
+      "name": "Emma",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "lucas",
+      "name": "Lucas",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "lucas",
+      "text": "Salut ! Je m’appelle Lucas. Et toi, tu t’appelles comment ?",
+      "von": 0.6,
+      "bis": 5.52
+    },
+    {
+      "audio": 0,
+      "sprecher": "emma",
+      "text": "Moi, c’est Emma. J’ai onze ans. Et toi ?",
+      "von": 5.97,
+      "bis": 9.06
+    },
+    {
+      "audio": 0,
+      "sprecher": "lucas",
+      "text": "J’ai douze ans. Et le garçon, là, c’est qui ?",
+      "von": 9.51,
+      "bis": 12.99
+    },
+    {
+      "audio": 0,
+      "sprecher": "emma",
+      "text": "C’est Léo. Il a treize ans. Il est sympa.",
+      "von": 13.44,
+      "bis": 16.45
+    },
+    {
+      "audio": 0,
+      "sprecher": "lucas",
+      "text": "Et la fille, c’est qui ?",
+      "von": 16.9,
+      "bis": 18.86
+    },
+    {
+      "audio": 0,
+      "sprecher": "emma",
+      "text": "C’est Sarah, une amie. Elle a douze ans. Elle est de Cologne, en Allemagne.",
+      "von": 19.31,
+      "bis": 24.11
+    },
+    {
+      "audio": 0,
+      "sprecher": "lucas",
+      "text": "De Cologne ? Cool ! Et ça, c’est quoi ? Un chat ?",
+      "von": 24.56,
+      "bis": 29.0
+    },
+    {
+      "audio": 0,
+      "sprecher": "emma",
+      "text": "Oui, c’est Filou, le chat de Sarah. Il a sept ans.",
+      "von": 29.45,
+      "bis": 32.62
+    }
+  ],
+  "items": [
+    {
+      "id": "s1",
+      "frage": "Wie alt ist Emma?",
+      "art": "zahl",
+      "loesungen": [
+        "11",
+        "elf",
+        "onze"
+      ],
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        5.97,
+        9.06
+      ]
+    },
+    {
+      "id": "s2",
+      "frage": "Wie alt ist Léo?",
+      "art": "zahl",
+      "loesungen": [
+        "13",
+        "dreizehn",
+        "treize"
+      ],
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        13.44,
+        16.45
+      ]
+    },
+    {
+      "id": "s3",
+      "frage": "Wie alt ist Sarah?",
+      "art": "zahl",
+      "loesungen": [
+        "12",
+        "zwölf",
+        "douze"
+      ],
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        19.31,
+        24.11
+      ]
+    },
+    {
+      "id": "s4",
+      "frage": "Aus welcher Stadt kommt Sarah?",
+      "art": "ort",
+      "loesungen": [
+        "Köln",
+        "Koeln",
+        "Cologne",
+        "aus Köln"
+      ],
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        19.31,
+        24.11
+      ]
+    },
+    {
+      "id": "s5",
+      "frage": "Wie heißt die Katze?",
+      "art": "name",
+      "loesungen": [
+        "Filou"
+      ],
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        29.45,
+        32.62
+      ]
+    },
+    {
+      "id": "s6",
+      "frage": "Wie alt ist die Katze?",
+      "art": "zahl",
+      "loesungen": [
+        "7",
+        "sieben",
+        "sept"
+      ],
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        29.45,
+        32.62
+      ]
+    }
+  ]
+}

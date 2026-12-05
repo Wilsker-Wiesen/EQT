@@ -1,0 +1,204 @@
+{
+  "id": "b1-u2-qcm",
+  "lernjahr": 1,
+  "einheit": "u2",
+  "niveau": "A1",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "qcm",
+  "titel": "Le sport, c’est super !",
+  "situation": "Au parc, Nora parle avec Tim et Hugo. Ils parlent de sport.",
+  "consigne": "Hör zu. Kreuze das richtige Bild an.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u2-qcm.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "nora",
+      "name": "Nora",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "tim",
+      "name": "Tim",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "hugo",
+      "name": "Hugo",
+      "stimme": "pocket:cml4937"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "nora",
+      "text": "Salut, Tim ! Salut, Hugo ! Vous aimez quoi, comme sport ?",
+      "von": 0.6,
+      "bis": 5.34
+    },
+    {
+      "audio": 0,
+      "sprecher": "tim",
+      "text": "Moi, j’adore le basket. Le basket, c’est super !",
+      "von": 5.79,
+      "bis": 10.23
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Et moi, j’aime le judo. Je travaille le judo avec papa.",
+      "von": 10.68,
+      "bis": 14.96
+    },
+    {
+      "audio": 0,
+      "sprecher": "tim",
+      "text": "Et toi, Nora ?",
+      "von": 15.41,
+      "bis": 17.29
+    },
+    {
+      "audio": 0,
+      "sprecher": "nora",
+      "text": "Moi, j’aime la natation. Mais l’escalade… je déteste l’escalade ! C’est nul.",
+      "von": 17.74,
+      "bis": 22.8
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Ah bon ? Moi, j’adore l’escalade !",
+      "von": 23.25,
+      "bis": 26.17
+    },
+    {
+      "audio": 0,
+      "sprecher": "tim",
+      "text": "Et le ping-pong ? Regardez, il y a une table, là-bas. On joue ensemble ?",
+      "von": 26.62,
+      "bis": 31.46
+    },
+    {
+      "audio": 0,
+      "sprecher": "nora",
+      "text": "D’accord ! Allez, on joue !",
+      "von": 31.91,
+      "bis": 34.24
+    }
+  ],
+  "items": [
+    {
+      "id": "q1",
+      "frage": "Was mag Tim?",
+      "optionen": [
+        "le foot",
+        "le basket",
+        "le vélo"
+      ],
+      "bilder": [
+        "bilder/twemoji/foot.svg",
+        "bilder/twemoji/basket.svg",
+        "bilder/twemoji/velo.svg"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        5.79,
+        10.23
+      ]
+    },
+    {
+      "id": "q2",
+      "frage": "Was mag Hugo?",
+      "optionen": [
+        "la danse",
+        "la natation",
+        "le judo"
+      ],
+      "bilder": [
+        "bilder/twemoji/danse.svg",
+        "bilder/twemoji/natation.svg",
+        "bilder/twemoji/judo.svg"
+      ],
+      "loesung": 2,
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        10.68,
+        14.96
+      ]
+    },
+    {
+      "id": "q3",
+      "frage": "Was mag Nora?",
+      "optionen": [
+        "la natation",
+        "le basket",
+        "le judo"
+      ],
+      "bilder": [
+        "bilder/twemoji/natation.svg",
+        "bilder/twemoji/basket.svg",
+        "bilder/twemoji/judo.svg"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        17.74,
+        22.8
+      ]
+    },
+    {
+      "id": "q4",
+      "frage": "Was findet Nora blöd?",
+      "optionen": [
+        "la danse",
+        "l’escalade",
+        "le ping-pong"
+      ],
+      "bilder": [
+        "bilder/twemoji/danse.svg",
+        "bilder/twemoji/escalade.svg",
+        "bilder/twemoji/pingpong.svg"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        17.74,
+        22.8
+      ]
+    },
+    {
+      "id": "q5",
+      "frage": "Was spielen die drei zusammen?",
+      "optionen": [
+        "le foot",
+        "le basket",
+        "le ping-pong"
+      ],
+      "bilder": [
+        "bilder/twemoji/foot.svg",
+        "bilder/twemoji/basket.svg",
+        "bilder/twemoji/pingpong.svg"
+      ],
+      "loesung": 2,
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        26.62,
+        31.46
+      ]
+    }
+  ]
+}

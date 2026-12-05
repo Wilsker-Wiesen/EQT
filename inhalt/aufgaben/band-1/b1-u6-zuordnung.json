@@ -1,0 +1,149 @@
+{
+  "id": "b1-u6-zuordnung",
+  "lernjahr": 1,
+  "einheit": "u6",
+  "niveau": "A1+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "zuordnung",
+  "titel": "Une visite de Nice",
+  "situation": "Julie et Marc montrent la ville de Nice à des touristes.",
+  "consigne": "Écoute. De quel endroit est-ce qu’ils parlent ? Attention : il y a une réponse de trop.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u6-zuordnung-1.mp3",
+      "titel": "Endroit 1"
+    },
+    {
+      "pfad": "audio/band-1/b1-u6-zuordnung-2.mp3",
+      "titel": "Endroit 2"
+    },
+    {
+      "pfad": "audio/band-1/b1-u6-zuordnung-3.mp3",
+      "titel": "Endroit 3"
+    },
+    {
+      "pfad": "audio/band-1/b1-u6-zuordnung-4.mp3",
+      "titel": "Endroit 4"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "julie",
+      "name": "Julie",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "marc",
+      "name": "Marc",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "ziele": [
+    {
+      "id": "cathedrale",
+      "text": "la cathédrale",
+      "bild": "bilder/twemoji/eglise.svg"
+    },
+    {
+      "id": "place",
+      "text": "la place Masséna",
+      "bild": "bilder/twemoji/ville.svg"
+    },
+    {
+      "id": "promenade",
+      "text": "la promenade des Anglais",
+      "bild": "bilder/twemoji/plage.svg"
+    },
+    {
+      "id": "marche",
+      "text": "le marché",
+      "bild": "bilder/twemoji/fleurs.svg"
+    },
+    {
+      "id": "colline",
+      "text": "la colline du Château",
+      "bild": "bilder/twemoji/chateau.svg"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "julie",
+      "text": "Voilà la promenade des Anglais. Elle est très longue. Ici, les gens font du vélo ou du roller devant la mer.",
+      "von": 0.6,
+      "bis": 6.88
+    },
+    {
+      "audio": 1,
+      "sprecher": "marc",
+      "text": "Pour monter ici, il y a un escalier ou un ascenseur. En haut, on a une très belle vue sur la ville et sur la mer. Mais attention : sur la colline du Château, il n’y a pas de château !",
+      "von": 0.6,
+      "bis": 10.88
+    },
+    {
+      "audio": 2,
+      "sprecher": "julie",
+      "text": "Ici, c’est le marché, dans la vieille ville. Le matin, les vendeurs proposent des fleurs et des fruits. Et mangez la socca, c’est la spécialité de Nice !",
+      "von": 0.6,
+      "bis": 8.97
+    },
+    {
+      "audio": 3,
+      "sprecher": "marc",
+      "text": "Voilà la place Masséna. Elle est grande et très jolie, avec ses bâtiments rouges. Le soir, il y a parfois des concerts.",
+      "von": 0.6,
+      "bis": 8.48
+    }
+  ],
+  "items": [
+    {
+      "id": "a1",
+      "frage": "Endroit 1",
+      "loesung": "promenade",
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        6.88
+      ]
+    },
+    {
+      "id": "a2",
+      "frage": "Endroit 2",
+      "loesung": "colline",
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        0.6,
+        10.88
+      ]
+    },
+    {
+      "id": "a3",
+      "frage": "Endroit 3",
+      "loesung": "marche",
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        0.6,
+        8.97
+      ]
+    },
+    {
+      "id": "a4",
+      "frage": "Endroit 4",
+      "loesung": "place",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        0.6,
+        8.48
+      ]
+    }
+  ]
+}

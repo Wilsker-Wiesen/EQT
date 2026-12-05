@@ -1,0 +1,183 @@
+{
+  "id": "b1-u2-stichwort",
+  "lernjahr": 1,
+  "einheit": "u2",
+  "niveau": "A1",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "stichwort",
+  "titel": "Je cherche un partenaire",
+  "situation": "Sur Internet, Camille et Yanis cherchent un ou une partenaire pour parler français.",
+  "consigne": "Hör die zwei Nachrichten an. Antworte auf Deutsch, mit einem Namen oder einer Zahl.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u2-stichwort.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "camille",
+      "name": "Camille",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "yanis",
+      "name": "Yanis",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "camille",
+      "text": "Salut ! Je m’appelle Camille et j’ai douze ans.",
+      "von": 0.6,
+      "bis": 3.27
+    },
+    {
+      "audio": 0,
+      "sprecher": "camille",
+      "text": "Je suis de Lyon. J’adore la musique : je chante, et j’aime le piano.",
+      "von": 3.57,
+      "bis": 8.16
+    },
+    {
+      "audio": 0,
+      "sprecher": "camille",
+      "text": "Et j’adore le cheval ! Je cherche une amie ou un ami pour parler de musique. À bientôt !",
+      "von": 8.46,
+      "bis": 14.01
+    },
+    {
+      "audio": 0,
+      "sprecher": "yanis",
+      "text": "Bonjour ! Moi, c’est Yanis. J’ai treize ans, et je suis de Marseille.",
+      "von": 14.46,
+      "bis": 20.66
+    },
+    {
+      "audio": 0,
+      "sprecher": "yanis",
+      "text": "J’aime le foot et le basket. Et le rap ? J’adore le rap !",
+      "von": 20.96,
+      "bis": 26.44
+    },
+    {
+      "audio": 0,
+      "sprecher": "yanis",
+      "text": "Voilà Hector, le chien. Il adore le foot, comme moi !",
+      "von": 26.74,
+      "bis": 31.1
+    },
+    {
+      "audio": 0,
+      "sprecher": "yanis",
+      "text": "Je cherche quelqu’un pour parler foot, rap… et jeux vidéo. Salut !",
+      "von": 31.4,
+      "bis": 36.96
+    }
+  ],
+  "items": [
+    {
+      "id": "s1",
+      "frage": "Wie alt ist Camille?",
+      "art": "zahl",
+      "loesungen": [
+        "12",
+        "zwölf",
+        "douze"
+      ],
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        3.27
+      ]
+    },
+    {
+      "id": "s2",
+      "frage": "Aus welcher Stadt kommt Camille?",
+      "art": "ort",
+      "loesungen": [
+        "Lyon",
+        "aus Lyon"
+      ],
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        3.57,
+        8.16
+      ]
+    },
+    {
+      "id": "s3",
+      "frage": "Welches Tier mag Camille sehr?",
+      "loesungen": [
+        "Pferde",
+        "Pferd",
+        "die Pferde",
+        "das Pferd",
+        "Reiten",
+        "cheval",
+        "le cheval"
+      ],
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        8.46,
+        14.01
+      ]
+    },
+    {
+      "id": "s4",
+      "frage": "Aus welcher Stadt kommt Yanis?",
+      "art": "ort",
+      "loesungen": [
+        "Marseille",
+        "aus Marseille"
+      ],
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        14.46,
+        20.66
+      ]
+    },
+    {
+      "id": "s5",
+      "frage": "Welche Musik hört Yanis?",
+      "loesungen": [
+        "Rap",
+        "le rap",
+        "Rapmusik",
+        "Hip-Hop"
+      ],
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        20.96,
+        26.44
+      ]
+    },
+    {
+      "id": "s6",
+      "frage": "Wie heißt der Hund von Yanis?",
+      "art": "name",
+      "loesungen": [
+        "Hector"
+      ],
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        26.74,
+        31.1
+      ]
+    }
+  ]
+}

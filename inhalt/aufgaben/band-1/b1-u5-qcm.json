@@ -1,0 +1,233 @@
+{
+  "id": "b1-u5-qcm",
+  "lernjahr": 1,
+  "einheit": "u5",
+  "niveau": "A1+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "qcm",
+  "titel": "Un problème avant le spectacle",
+  "situation": "Ce soir, la classe de Yanis joue une pièce de théâtre au collège. À quatre heures, madame Lambert, la professeure, appelle Yanis.",
+  "consigne": "Écoute et trouve la bonne réponse.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u5-qcm.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "yanis",
+      "name": "Yanis",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "lambert",
+      "name": "Madame Lambert",
+      "stimme": "fr_FR-siwis-medium"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "yanis",
+      "text": "Allô ?",
+      "von": 0.6,
+      "bis": 2.08
+    },
+    {
+      "audio": 0,
+      "sprecher": "lambert",
+      "text": "Bonjour Yanis, c’est madame Lambert. Tu as le temps ?",
+      "von": 2.53,
+      "bis": 5.7
+    },
+    {
+      "audio": 0,
+      "sprecher": "yanis",
+      "text": "Oui, bien sûr. Qu’est-ce qu’il y a ?",
+      "von": 6.15,
+      "bis": 8.59
+    },
+    {
+      "audio": 0,
+      "sprecher": "lambert",
+      "text": "J’ai un problème. Nadia est malade. Elle ne peut pas jouer ce soir.",
+      "von": 9.04,
+      "bis": 13.17
+    },
+    {
+      "audio": 0,
+      "sprecher": "yanis",
+      "text": "Oh non ! Et le spectacle ?",
+      "von": 13.62,
+      "bis": 15.26
+    },
+    {
+      "audio": 0,
+      "sprecher": "lambert",
+      "text": "Écoute, Yanis. Tu es toujours là aux répétitions. Alors, est-ce que tu prends le rôle de Nadia ce soir ?",
+      "von": 15.71,
+      "bis": 21.8
+    },
+    {
+      "audio": 0,
+      "sprecher": "yanis",
+      "text": "Moi ? Mais Nadia joue une fille !",
+      "von": 22.25,
+      "bis": 25.33
+    },
+    {
+      "audio": 0,
+      "sprecher": "lambert",
+      "text": "Ce n’est pas un problème. Avec une casquette, ça va aller !",
+      "von": 25.78,
+      "bis": 29.22
+    },
+    {
+      "audio": 0,
+      "sprecher": "yanis",
+      "text": "D’accord. Mais j’ai peur. Le stress, c’est l’horreur !",
+      "von": 29.67,
+      "bis": 35.07
+    },
+    {
+      "audio": 0,
+      "sprecher": "lambert",
+      "text": "C’est normal. Prends ton cahier et viens au collège à cinq heures. On va faire une répétition avec Malik.",
+      "von": 35.52,
+      "bis": 41.26
+    },
+    {
+      "audio": 0,
+      "sprecher": "yanis",
+      "text": "À cinq heures ? D’accord. Et le spectacle commence à quelle heure ?",
+      "von": 41.71,
+      "bis": 46.55
+    },
+    {
+      "audio": 0,
+      "sprecher": "lambert",
+      "text": "À sept heures et demie. Tes parents sont là ce soir ?",
+      "von": 47.0,
+      "bis": 49.68
+    },
+    {
+      "audio": 0,
+      "sprecher": "yanis",
+      "text": "Oui, avec ma sœur. Elle va filmer le spectacle avec son portable.",
+      "von": 50.13,
+      "bis": 55.21
+    },
+    {
+      "audio": 0,
+      "sprecher": "lambert",
+      "text": "Super ! Merci, Yanis. À plus tard !",
+      "von": 55.66,
+      "bis": 59.1
+    }
+  ],
+  "items": [
+    {
+      "id": "q1",
+      "frage": "Qui est malade ?",
+      "optionen": [
+        "Malik",
+        "Nadia",
+        "madame Lambert"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        9.04,
+        13.17
+      ]
+    },
+    {
+      "id": "q2",
+      "frage": "Qu’est-ce que Yanis va faire ce soir ?",
+      "optionen": [
+        "regarder le spectacle",
+        "filmer le spectacle",
+        "prendre le rôle de Nadia"
+      ],
+      "loesung": 2,
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        15.71,
+        21.8
+      ]
+    },
+    {
+      "id": "q3",
+      "frage": "Comment va Yanis ?",
+      "optionen": [
+        "Il a peur.",
+        "Il est malade.",
+        "Il a faim."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        29.67,
+        35.07
+      ]
+    },
+    {
+      "id": "q4",
+      "frage": "La répétition est à quelle heure ?",
+      "optionen": [
+        "à quatre heures",
+        "à cinq heures",
+        "à sept heures et demie"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        35.52,
+        41.26
+      ]
+    },
+    {
+      "id": "q5",
+      "frage": "Le spectacle commence à quelle heure ?",
+      "optionen": [
+        "à cinq heures",
+        "à sept heures",
+        "à sept heures et demie"
+      ],
+      "loesung": 2,
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        47.0,
+        49.68
+      ]
+    },
+    {
+      "id": "q6",
+      "frage": "Qui va filmer le spectacle ?",
+      "optionen": [
+        "Malik",
+        "la sœur de Yanis",
+        "le père de Yanis"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        12
+      ],
+      "stelle": [
+        50.13,
+        55.21
+      ]
+    }
+  ]
+}

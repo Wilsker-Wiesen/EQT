@@ -1,0 +1,198 @@
+{
+  "id": "b1-u5-vrai-faux",
+  "lernjahr": 1,
+  "einheit": "u5",
+  "niveau": "A1+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "vrai_faux",
+  "titel": "Interview avec une star",
+  "situation": "La radio du collège fait une interview avec Léna. Elle a quatorze ans et elle joue dans un film.",
+  "consigne": "Écoute l’interview. Vrai, faux ou on ne sait pas ?",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u5-vrai-faux.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "lena",
+      "name": "Léna",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "ethan",
+      "name": "Ethan",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "mit_on_ne_sait_pas": true,
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "ethan",
+      "text": "Bonjour Léna ! Merci pour l’interview.",
+      "von": 0.6,
+      "bis": 4.08
+    },
+    {
+      "audio": 0,
+      "sprecher": "lena",
+      "text": "Bonjour Ethan !",
+      "von": 4.53,
+      "bis": 5.87
+    },
+    {
+      "audio": 0,
+      "sprecher": "ethan",
+      "text": "Tu as quatorze ans et tu es déjà une star !",
+      "von": 6.32,
+      "bis": 9.4
+    },
+    {
+      "audio": 0,
+      "sprecher": "lena",
+      "text": "Non, je ne suis pas une star ! Je joue dans un film, mais je suis une élève, comme toi.",
+      "von": 9.85,
+      "bis": 15.02
+    },
+    {
+      "audio": 0,
+      "sprecher": "ethan",
+      "text": "Le film, c’est quoi ?",
+      "von": 15.47,
+      "bis": 17.35
+    },
+    {
+      "audio": 0,
+      "sprecher": "lena",
+      "text": "C’est l’histoire d’une fille. Elle habite à Marseille avec son père. Elle cherche sa mère.",
+      "von": 17.8,
+      "bis": 22.77
+    },
+    {
+      "audio": 0,
+      "sprecher": "ethan",
+      "text": "Et toi, tu joues la fille ?",
+      "von": 23.22,
+      "bis": 25.42
+    },
+    {
+      "audio": 0,
+      "sprecher": "lena",
+      "text": "Oui, c’est mon rôle.",
+      "von": 25.87,
+      "bis": 27.52
+    },
+    {
+      "audio": 0,
+      "sprecher": "ethan",
+      "text": "Et le collège ? Tu as le temps ?",
+      "von": 27.97,
+      "bis": 31.21
+    },
+    {
+      "audio": 0,
+      "sprecher": "lena",
+      "text": "C’est le stress ! Le matin, je suis au collège. L’après-midi, je travaille sur le film. Et le soir, je fais mes exercices.",
+      "von": 31.66,
+      "bis": 39.97
+    },
+    {
+      "audio": 0,
+      "sprecher": "ethan",
+      "text": "Est-ce que ta famille aime le film ?",
+      "von": 40.42,
+      "bis": 42.94
+    },
+    {
+      "audio": 0,
+      "sprecher": "lena",
+      "text": "Mes parents adorent l’histoire. Mais mon frère trouve le film nul !",
+      "von": 43.39,
+      "bis": 47.03
+    },
+    {
+      "audio": 0,
+      "sprecher": "ethan",
+      "text": "Et on peut regarder le film quand ?",
+      "von": 47.48,
+      "bis": 49.76
+    },
+    {
+      "audio": 0,
+      "sprecher": "lena",
+      "text": "En décembre. Le vingt décembre, au cinéma !",
+      "von": 50.21,
+      "bis": 53.47
+    }
+  ],
+  "items": [
+    {
+      "id": "v1",
+      "aussage": "Dans le film, Léna joue une fille de Marseille.",
+      "loesung": "vrai",
+      "zeilen": [
+        5,
+        7
+      ],
+      "stelle": [
+        17.8,
+        27.52
+      ]
+    },
+    {
+      "id": "v2",
+      "aussage": "Dans le film, la fille cherche son père.",
+      "loesung": "faux",
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        17.8,
+        22.77
+      ]
+    },
+    {
+      "id": "v3",
+      "aussage": "L’après-midi, Léna travaille sur le film.",
+      "loesung": "vrai",
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        31.66,
+        39.97
+      ]
+    },
+    {
+      "id": "v4",
+      "aussage": "Le frère de Léna adore le film.",
+      "loesung": "faux",
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        43.39,
+        47.03
+      ]
+    },
+    {
+      "id": "v5",
+      "aussage": "Léna joue aussi du piano.",
+      "loesung": "on_ne_sait_pas"
+    },
+    {
+      "id": "v6",
+      "aussage": "On peut regarder le film au cinéma en décembre.",
+      "loesung": "vrai",
+      "zeilen": [
+        13
+      ],
+      "stelle": [
+        50.21,
+        53.47
+      ]
+    }
+  ]
+}

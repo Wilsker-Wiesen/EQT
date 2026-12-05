@@ -1,0 +1,186 @@
+{
+  "id": "b1-u1-zuordnung",
+  "lernjahr": 1,
+  "einheit": "u1",
+  "niveau": "A1",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "zuordnung",
+  "titel": "Salut !",
+  "situation": "Im Viertel treffen sich Leute. Du hörst vier kurze Gespräche.",
+  "consigne": "Hör zu. Welche Situation passt zu welchem Gespräch? Eine Situation bleibt übrig.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u1-zuordnung-1.mp3",
+      "titel": "Dialogue 1"
+    },
+    {
+      "pfad": "audio/band-1/b1-u1-zuordnung-2.mp3",
+      "titel": "Dialogue 2"
+    },
+    {
+      "pfad": "audio/band-1/b1-u1-zuordnung-3.mp3",
+      "titel": "Dialogue 3"
+    },
+    {
+      "pfad": "audio/band-1/b1-u1-zuordnung-4.mp3",
+      "titel": "Dialogue 4"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "ines",
+      "name": "Inès",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "hugo",
+      "name": "Hugo",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "ziele": [
+    {
+      "id": "gruss",
+      "text": "Zwei Freunde begrüßen sich."
+    },
+    {
+      "id": "vorstellen",
+      "text": "Ein Junge stellt sich einer Nachbarin vor."
+    },
+    {
+      "id": "metro",
+      "text": "Jemand sucht die Metrostation."
+    },
+    {
+      "id": "katze",
+      "text": "Ein Mädchen sucht eine Katze."
+    },
+    {
+      "id": "abschied",
+      "text": "Zwei Freunde verabschieden sich."
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Salut, Hugo ! Ça va ?",
+      "von": 0.6,
+      "bis": 2.85
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Salut, Inès ! Oui, ça va bien, merci. Et toi ?",
+      "von": 3.3,
+      "bis": 8.3
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Ça va, ça va !",
+      "von": 8.75,
+      "bis": 10.32
+    },
+    {
+      "audio": 1,
+      "sprecher": "hugo",
+      "text": "Bonjour, madame. Pardon… Je m’appelle Hugo. Je suis le voisin. Là, ici.",
+      "von": 0.6,
+      "bis": 8.0
+    },
+    {
+      "audio": 1,
+      "sprecher": "ines",
+      "text": "Ah, bonjour, Hugo ! Bienvenue !",
+      "von": 8.45,
+      "bis": 10.85
+    },
+    {
+      "audio": 2,
+      "sprecher": "ines",
+      "text": "Pardon, monsieur. Où est Minou ? C’est le chat de mamie.",
+      "von": 0.6,
+      "bis": 3.89
+    },
+    {
+      "audio": 2,
+      "sprecher": "hugo",
+      "text": "Le chat ? Regarde, il est là, dans le parc !",
+      "von": 4.34,
+      "bis": 8.14
+    },
+    {
+      "audio": 2,
+      "sprecher": "ines",
+      "text": "Ah, oui ! Merci, monsieur !",
+      "von": 8.59,
+      "bis": 10.56
+    },
+    {
+      "audio": 3,
+      "sprecher": "hugo",
+      "text": "Allez, Inès, à plus !",
+      "von": 0.6,
+      "bis": 2.56
+    },
+    {
+      "audio": 3,
+      "sprecher": "ines",
+      "text": "Salut, Hugo ! À bientôt ! Et un bisou à mamie !",
+      "von": 3.01,
+      "bis": 6.69
+    }
+  ],
+  "items": [
+    {
+      "id": "z1",
+      "frage": "Dialogue 1",
+      "loesung": "gruss",
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        2.85
+      ]
+    },
+    {
+      "id": "z2",
+      "frage": "Dialogue 2",
+      "loesung": "vorstellen",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        0.6,
+        8.0
+      ]
+    },
+    {
+      "id": "z3",
+      "frage": "Dialogue 3",
+      "loesung": "katze",
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        0.6,
+        3.89
+      ]
+    },
+    {
+      "id": "z4",
+      "frage": "Dialogue 4",
+      "loesung": "abschied",
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        0.6,
+        2.56
+      ]
+    }
+  ]
+}

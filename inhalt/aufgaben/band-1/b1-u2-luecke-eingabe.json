@@ -1,0 +1,174 @@
+{
+  "id": "b1-u2-luecke-eingabe",
+  "lernjahr": 1,
+  "einheit": "u2",
+  "niveau": "A1",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "luecke_eingabe",
+  "titel": "Où est le stylo ?",
+  "situation": "Léo est dans la chambre. Il cherche quelque chose pour le collège.",
+  "consigne": "Hör zu und schreib das fehlende Wort in die Lücke.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u2-luecke-eingabe.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "maman",
+      "name": "La maman de Léo",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "leo",
+      "name": "Léo",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "leo",
+      "text": "Maman ! Maman ! Je cherche le stylo !",
+      "von": 0.6,
+      "bis": 4.72
+    },
+    {
+      "audio": 0,
+      "sprecher": "maman",
+      "text": "Le stylo ? Il est dans le sac ?",
+      "von": 5.17,
+      "bis": 7.2
+    },
+    {
+      "audio": 0,
+      "sprecher": "leo",
+      "text": "Non… Regarde : dans le sac, il y a un cahier, deux livres, une BD… et le portable. Mais le stylo…",
+      "von": 7.65,
+      "bis": 15.45
+    },
+    {
+      "audio": 0,
+      "sprecher": "maman",
+      "text": "Et dans la chambre ?",
+      "von": 15.9,
+      "bis": 17.16
+    },
+    {
+      "audio": 0,
+      "sprecher": "leo",
+      "text": "Je ne sais pas…",
+      "von": 17.61,
+      "bis": 19.25
+    },
+    {
+      "audio": 0,
+      "sprecher": "maman",
+      "text": "Ah, voilà le stylo ! Il est là, dans la chambre, avec Minou, le chat !",
+      "von": 19.7,
+      "bis": 24.41
+    },
+    {
+      "audio": 0,
+      "sprecher": "leo",
+      "text": "Merci, maman ! Oh là là, il est tard ! J’arrive trop tard au collège !",
+      "von": 24.86,
+      "bis": 29.94
+    },
+    {
+      "audio": 0,
+      "sprecher": "maman",
+      "text": "Allez, Léo ! À plus tard !",
+      "von": 30.39,
+      "bis": 32.66
+    }
+  ],
+  "items": [
+    {
+      "id": "l1",
+      "satz": "Léo cherche le ___.",
+      "loesungen": [
+        "stylo"
+      ],
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        4.72
+      ]
+    },
+    {
+      "id": "l2",
+      "satz": "Dans le sac, il y a un ___.",
+      "loesungen": [
+        "cahier"
+      ],
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        7.65,
+        15.45
+      ]
+    },
+    {
+      "id": "l3",
+      "satz": "Dans le sac, il y a deux ___.",
+      "loesungen": [
+        "livres",
+        "livre"
+      ],
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        7.65,
+        15.45
+      ]
+    },
+    {
+      "id": "l4",
+      "satz": "Le stylo est dans la ___.",
+      "loesungen": [
+        "chambre"
+      ],
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        19.7,
+        24.41
+      ]
+    },
+    {
+      "id": "l5",
+      "satz": "Minou, c’est le ___.",
+      "loesungen": [
+        "chat"
+      ],
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        19.7,
+        24.41
+      ]
+    },
+    {
+      "id": "l6",
+      "satz": "Léo arrive trop ___ au collège.",
+      "loesungen": [
+        "tard"
+      ],
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        24.86,
+        29.94
+      ]
+    }
+  ]
+}

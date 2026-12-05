@@ -1,0 +1,174 @@
+{
+  "id": "b1-u1-vrai-faux",
+  "lernjahr": 1,
+  "einheit": "u1",
+  "niveau": "A1",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "vrai_faux",
+  "titel": "Un tour dans le quartier",
+  "situation": "Clara zeigt Malik ihr Viertel in Paris, Montmartre.",
+  "consigne": "Hör zu. Richtig, falsch oder steht nicht im Text?",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u1-vrai-faux.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "clara",
+      "name": "Clara",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "malik",
+      "name": "Malik",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "mit_on_ne_sait_pas": true,
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "Viens, Malik ! On fait un tour ?",
+      "von": 0.6,
+      "bis": 2.78
+    },
+    {
+      "audio": 0,
+      "sprecher": "malik",
+      "text": "D’accord, Clara !",
+      "von": 3.23,
+      "bis": 5.19
+    },
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "Regarde, là, c’est la place. Et ici, c’est le café de papa.",
+      "von": 5.64,
+      "bis": 10.23
+    },
+    {
+      "audio": 0,
+      "sprecher": "malik",
+      "text": "Le café de papa ? Cool !",
+      "von": 10.68,
+      "bis": 12.88
+    },
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "Et voilà madame Lopez. C’est la voisine. Elle est sympa.",
+      "von": 13.33,
+      "bis": 17.01
+    },
+    {
+      "audio": 0,
+      "sprecher": "malik",
+      "text": "Et là, c’est quoi ? Un parc ?",
+      "von": 17.46,
+      "bis": 19.74
+    },
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "Oui, c’est le parc. Et le métro, c’est là, sur la place : la station Abbesses.",
+      "von": 20.19,
+      "bis": 25.22
+    },
+    {
+      "audio": 0,
+      "sprecher": "malik",
+      "text": "Super ! Et la tour Eiffel ? Elle est où ? Ici ?",
+      "von": 25.67,
+      "bis": 31.31
+    },
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "Ici ? Non, Malik ! On est à Montmartre !",
+      "von": 31.76,
+      "bis": 34.86
+    }
+  ],
+  "items": [
+    {
+      "id": "v1",
+      "aussage": "Clara und Malik machen eine Runde durch das Viertel.",
+      "loesung": "vrai",
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        2.78
+      ]
+    },
+    {
+      "id": "v2",
+      "aussage": "Das Café gehört Claras Mama.",
+      "loesung": "faux",
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        5.64,
+        10.23
+      ]
+    },
+    {
+      "id": "v3",
+      "aussage": "Madame Lopez ist eine Nachbarin.",
+      "loesung": "vrai",
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        13.33,
+        17.01
+      ]
+    },
+    {
+      "id": "v4",
+      "aussage": "Clara findet Madame Lopez nett.",
+      "loesung": "vrai",
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        13.33,
+        17.01
+      ]
+    },
+    {
+      "id": "v5",
+      "aussage": "Malik ist zwölf Jahre alt.",
+      "loesung": "on_ne_sait_pas"
+    },
+    {
+      "id": "v6",
+      "aussage": "Die Metrostation ist im Park.",
+      "loesung": "faux",
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        20.19,
+        25.22
+      ]
+    },
+    {
+      "id": "v7",
+      "aussage": "Der Eiffelturm ist in Montmartre.",
+      "loesung": "faux",
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        25.67,
+        31.31
+      ]
+    }
+  ]
+}

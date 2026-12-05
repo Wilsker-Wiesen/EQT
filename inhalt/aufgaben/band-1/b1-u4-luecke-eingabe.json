@@ -1,0 +1,182 @@
+{
+  "id": "b1-u4-luecke-eingabe",
+  "lernjahr": 1,
+  "einheit": "u4",
+  "niveau": "A1",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "luecke_eingabe",
+  "titel": "Samedi au cinéma",
+  "situation": "Clara parle avec Hugo au téléphone.",
+  "consigne": "Écoutez le dialogue et complétez les phrases.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u4-luecke-eingabe.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "clara",
+      "name": "Clara",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "hugo",
+      "name": "Hugo",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Allô ?",
+      "von": 0.6,
+      "bis": 2.08
+    },
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "Salut Hugo, c’est Clara ! Tu es libre samedi ?",
+      "von": 2.53,
+      "bis": 5.61
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Samedi ? Oui. Pourquoi ?",
+      "von": 6.06,
+      "bis": 9.14
+    },
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "Je vais au cinéma avec Inès. Tu viens ?",
+      "von": 9.59,
+      "bis": 12.67
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Trop bien ! Le film commence à quelle heure ?",
+      "von": 13.12,
+      "bis": 16.76
+    },
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "À cinq heures et quart.",
+      "von": 17.21,
+      "bis": 18.5
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Et on a rendez-vous où ?",
+      "von": 18.95,
+      "bis": 21.07
+    },
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "À cinq heures, à l’arrêt de bus, rue Victor Hugo.",
+      "von": 21.52,
+      "bis": 24.77
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "D’accord. Euh, Clara, ton numéro, c’est quoi ?",
+      "von": 25.22,
+      "bis": 29.9
+    },
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "C’est le zéro six, douze, trente-quatre, dix-huit, vingt.",
+      "von": 30.35,
+      "bis": 34.29
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Super, merci ! À samedi !",
+      "von": 34.74,
+      "bis": 38.38
+    }
+  ],
+  "items": [
+    {
+      "id": "l1",
+      "satz": "Le rendez-vous, c’est ___.",
+      "loesungen": [
+        "samedi"
+      ],
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        2.53,
+        5.61
+      ]
+    },
+    {
+      "id": "l2",
+      "satz": "Clara va au ___ avec Inès.",
+      "loesungen": [
+        "cinéma",
+        "ciné"
+      ],
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        9.59,
+        12.67
+      ]
+    },
+    {
+      "id": "l3",
+      "satz": "Le film commence à cinq heures et ___.",
+      "loesungen": [
+        "quart"
+      ],
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        17.21,
+        18.5
+      ]
+    },
+    {
+      "id": "l4",
+      "satz": "Rendez-vous à l’___ de bus, rue Victor Hugo.",
+      "loesungen": [
+        "arrêt"
+      ],
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        21.52,
+        24.77
+      ]
+    },
+    {
+      "id": "l5",
+      "satz": "Le numéro de Clara : 06 12 34 ___ 20.",
+      "loesungen": [
+        "18",
+        "dix-huit"
+      ],
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        30.35,
+        34.29
+      ]
+    }
+  ]
+}

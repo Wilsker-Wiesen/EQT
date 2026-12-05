@@ -1,0 +1,159 @@
+{
+  "id": "b1-u4-zuordnung",
+  "lernjahr": 1,
+  "einheit": "u4",
+  "niveau": "A1",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "zuordnung",
+  "titel": "Tu es où ?",
+  "situation": "Sarah cherche ses copains. Voilà leurs messages.",
+  "consigne": "Écoutez les messages. Ils sont où ? Attention : il y a une réponse de trop.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u4-zuordnung-1.mp3",
+      "titel": "Message 1"
+    },
+    {
+      "pfad": "audio/band-1/b1-u4-zuordnung-2.mp3",
+      "titel": "Message 2"
+    },
+    {
+      "pfad": "audio/band-1/b1-u4-zuordnung-3.mp3",
+      "titel": "Message 3"
+    },
+    {
+      "pfad": "audio/band-1/b1-u4-zuordnung-4.mp3",
+      "titel": "Message 4"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "malik",
+      "name": "Malik",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "lea",
+      "name": "Léa",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "hugo",
+      "name": "Hugo",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "emma",
+      "name": "Emma",
+      "stimme": "fr_FR-siwis-medium"
+    }
+  ],
+  "ziele": [
+    {
+      "id": "cinema",
+      "text": "au cinéma",
+      "bild": "bilder/twemoji/cinema.svg"
+    },
+    {
+      "id": "piscine",
+      "text": "à la piscine",
+      "bild": "bilder/twemoji/natation.svg"
+    },
+    {
+      "id": "boulangerie",
+      "text": "à la boulangerie",
+      "bild": "bilder/twemoji/baguette.svg"
+    },
+    {
+      "id": "magasin",
+      "text": "dans un magasin",
+      "bild": "bilder/twemoji/shopping.svg"
+    },
+    {
+      "id": "parc",
+      "text": "au parc",
+      "bild": "bilder/twemoji/arbre.svg"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "malik",
+      "text": "Salut Sarah, c’est Malik ! Tu es où ? Moi, je suis là avec Yanis. On regarde un film. Il commence à quatre heures. Vite, Sarah !",
+      "von": 0.6,
+      "bis": 10.32
+    },
+    {
+      "audio": 1,
+      "sprecher": "lea",
+      "text": "Coucou Sarah ! C’est Léa. Je suis là avec maman. Il y a des croissants et des baguettes… Mmm, j’ai faim ! Je voudrais trois croissants, s’il vous plaît !",
+      "von": 0.6,
+      "bis": 9.6
+    },
+    {
+      "audio": 2,
+      "sprecher": "hugo",
+      "text": "Salut, c’est Hugo. Je suis aux Halles avec Noah. On fait du shopping. Je cherche un t-shirt et une casquette.",
+      "von": 0.6,
+      "bis": 8.72
+    },
+    {
+      "audio": 3,
+      "sprecher": "emma",
+      "text": "C’est Emma ! Je suis avec mon chien, Rocky. Il y a des arbres, et des enfants jouent au foot. Rocky adore le ballon !",
+      "von": 0.6,
+      "bis": 7.86
+    }
+  ],
+  "items": [
+    {
+      "id": "a1",
+      "frage": "Message 1",
+      "loesung": "cinema",
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        10.32
+      ]
+    },
+    {
+      "id": "a2",
+      "frage": "Message 2",
+      "loesung": "boulangerie",
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        0.6,
+        9.6
+      ]
+    },
+    {
+      "id": "a3",
+      "frage": "Message 3",
+      "loesung": "magasin",
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        0.6,
+        8.72
+      ]
+    },
+    {
+      "id": "a4",
+      "frage": "Message 4",
+      "loesung": "parc",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        0.6,
+        7.86
+      ]
+    }
+  ]
+}

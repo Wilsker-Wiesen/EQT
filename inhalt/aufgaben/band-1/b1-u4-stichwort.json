@@ -1,0 +1,228 @@
+{
+  "id": "b1-u4-stichwort",
+  "lernjahr": 1,
+  "einheit": "u4",
+  "niveau": "A1+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "stichwort",
+  "titel": "Rendez-vous à quelle heure ?",
+  "situation": "Sarah téléphone à Malik. Mercredi, il y a un concert aux Halles.",
+  "consigne": "Écoutez le dialogue. Notez les heures.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u4-stichwort.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "sarah",
+      "name": "Sarah",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "malik",
+      "name": "Malik",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "sarah",
+      "text": "Allô, Malik ? C’est Sarah. Tu es libre mercredi après-midi ?",
+      "von": 0.6,
+      "bis": 4.93
+    },
+    {
+      "audio": 0,
+      "sprecher": "malik",
+      "text": "Mercredi ? Oui, pourquoi ?",
+      "von": 5.38,
+      "bis": 8.06
+    },
+    {
+      "audio": 0,
+      "sprecher": "sarah",
+      "text": "Il y a un concert de rap aux Halles. Et c’est gratuit !",
+      "von": 8.51,
+      "bis": 11.42
+    },
+    {
+      "audio": 0,
+      "sprecher": "malik",
+      "text": "Trop bien ! Le concert commence à quelle heure ?",
+      "von": 11.87,
+      "bis": 15.91
+    },
+    {
+      "audio": 0,
+      "sprecher": "sarah",
+      "text": "À trois heures.",
+      "von": 16.36,
+      "bis": 17.51
+    },
+    {
+      "audio": 0,
+      "sprecher": "malik",
+      "text": "Et on a rendez-vous à quelle heure ?",
+      "von": 17.96,
+      "bis": 20.4
+    },
+    {
+      "audio": 0,
+      "sprecher": "sarah",
+      "text": "À deux heures et quart, à l’arrêt de bus.",
+      "von": 20.85,
+      "bis": 23.36
+    },
+    {
+      "audio": 0,
+      "sprecher": "malik",
+      "text": "Deux heures et quart ? Oh non. J’ai cours de piano de une heure à deux heures et demie.",
+      "von": 23.81,
+      "bis": 29.61
+    },
+    {
+      "audio": 0,
+      "sprecher": "sarah",
+      "text": "Bon, alors rendez-vous à trois heures moins le quart, à la station de métro Les Halles.",
+      "von": 30.06,
+      "bis": 34.38
+    },
+    {
+      "audio": 0,
+      "sprecher": "malik",
+      "text": "D’accord. Et le concert, c’est de trois heures à quelle heure ?",
+      "von": 34.83,
+      "bis": 39.11
+    },
+    {
+      "audio": 0,
+      "sprecher": "sarah",
+      "text": "De trois heures à cinq heures.",
+      "von": 39.56,
+      "bis": 41.06
+    },
+    {
+      "audio": 0,
+      "sprecher": "malik",
+      "text": "Super ! Je rentre à six heures, alors. À mercredi !",
+      "von": 41.51,
+      "bis": 46.59
+    }
+  ],
+  "items": [
+    {
+      "id": "s1",
+      "frage": "Le concert commence à quelle heure ?",
+      "art": "uhrzeit",
+      "loesungen": [
+        "15h",
+        "3h",
+        "trois heures",
+        "15:00"
+      ],
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        16.36,
+        17.51
+      ]
+    },
+    {
+      "id": "s2",
+      "frage": "Le cours de piano de Malik : de 13 h à … ?",
+      "art": "uhrzeit",
+      "loesungen": [
+        "14h30",
+        "2h30",
+        "deux heures et demie",
+        "14:30"
+      ],
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        23.81,
+        29.61
+      ]
+    },
+    {
+      "id": "s3",
+      "frage": "Sarah et Malik ont rendez-vous à quelle heure ?",
+      "art": "uhrzeit",
+      "loesungen": [
+        "14h45",
+        "2h45",
+        "trois heures moins le quart",
+        "14:45"
+      ],
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        30.06,
+        34.38
+      ]
+    },
+    {
+      "id": "s4",
+      "frage": "Le rendez-vous, c’est où ?",
+      "art": "ort",
+      "loesungen": [
+        "à la station de métro Les Halles",
+        "station de métro Les Halles",
+        "la station Les Halles",
+        "station Les Halles",
+        "métro Les Halles",
+        "Les Halles",
+        "aux Halles"
+      ],
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        30.06,
+        34.38
+      ]
+    },
+    {
+      "id": "s5",
+      "frage": "Le concert : de 15 h à … ?",
+      "art": "uhrzeit",
+      "loesungen": [
+        "17h",
+        "5h",
+        "cinq heures",
+        "17:00"
+      ],
+      "zeilen": [
+        10
+      ],
+      "stelle": [
+        39.56,
+        41.06
+      ]
+    },
+    {
+      "id": "s6",
+      "frage": "Malik rentre à quelle heure ?",
+      "art": "uhrzeit",
+      "loesungen": [
+        "18h",
+        "6h",
+        "six heures",
+        "18:00"
+      ],
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        41.51,
+        46.59
+      ]
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "id": "b1-u4-mercredi-a-paris",
+  "lernjahr": 1,
+  "einheit": "u4",
+  "niveau": "A2",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Mercredi à Paris",
+  "situation": "Nina et Sami sont au collège. Ils parlent de l’après-midi. Puis, ils ont rendez-vous à l’arrêt de bus.",
+  "consigne": "Écoutez les deux documents et répondez aux questions.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u4-mercredi-a-paris-1.mp3",
+      "titel": "Document 1 : Au collège"
+    },
+    {
+      "pfad": "audio/band-1/b1-u4-mercredi-a-paris-2.mp3",
+      "titel": "Document 2 : À l’arrêt de bus"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "nina",
+      "name": "Nina",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "sami",
+      "name": "Sami",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "monsieur",
+      "name": "Le monsieur",
+      "stimme": "pocket:cml4937"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "nina",
+      "text": "Sami, tu es libre aujourd’hui ?",
+      "von": 0.6,
+      "bis": 2.62
+    },
+    {
+      "audio": 0,
+      "sprecher": "sami",
+      "text": "Oui, le mercredi après-midi, je n’ai pas cours. Pourquoi ?",
+      "von": 3.07,
+      "bis": 7.99
+    },
+    {
+      "audio": 0,
+      "sprecher": "nina",
+      "text": "On va à la piscine ?",
+      "von": 8.44,
+      "bis": 10.0
+    },
+    {
+      "audio": 0,
+      "sprecher": "sami",
+      "text": "Bof, la piscine… J’ai envie d’aller aux Halles. Il y a des magasins de BD.",
+      "von": 10.45,
+      "bis": 16.09
+    },
+    {
+      "audio": 0,
+      "sprecher": "nina",
+      "text": "D’accord ! Et après, on va au cinéma ?",
+      "von": 16.54,
+      "bis": 19.53
+    },
+    {
+      "audio": 0,
+      "sprecher": "sami",
+      "text": "Non, je n’ai pas le temps. Je rentre à cinq heures. J’ai cours de judo.",
+      "von": 19.98,
+      "bis": 24.18
+    },
+    {
+      "audio": 0,
+      "sprecher": "nina",
+      "text": "Bon, alors rendez-vous à deux heures, à l’arrêt de bus, rue Lepic.",
+      "von": 24.63,
+      "bis": 28.47
+    },
+    {
+      "audio": 0,
+      "sprecher": "sami",
+      "text": "D’accord. À plus, Nina !",
+      "von": 28.92,
+      "bis": 31.76
+    },
+    {
+      "audio": 1,
+      "sprecher": "nina",
+      "text": "Allô, Sami ? Il est deux heures et quart ! Tu es où ?",
+      "von": 0.6,
+      "bis": 4.11
+    },
+    {
+      "audio": 1,
+      "sprecher": "sami",
+      "text": "Désolé, Nina ! Le bus n’arrive pas ! J’arrive vite.",
+      "von": 4.56,
+      "bis": 9.88
+    },
+    {
+      "audio": 1,
+      "sprecher": "nina",
+      "text": "Enfin, Sami ! Tiens, regarde : il y a un chien, là. Il est sans famille !",
+      "von": 10.33,
+      "bis": 15.86
+    },
+    {
+      "audio": 1,
+      "sprecher": "sami",
+      "text": "Oh, il est sympa ! Et regarde : il y a un numéro de téléphone sur le chien.",
+      "von": 16.31,
+      "bis": 21.71
+    },
+    {
+      "audio": 1,
+      "sprecher": "sami",
+      "text": "Allô ? Bonjour, monsieur. On a votre chien !",
+      "von": 22.01,
+      "bis": 25.97
+    },
+    {
+      "audio": 1,
+      "sprecher": "monsieur",
+      "text": "Mon chien, Pépito ! Merci ! Vous êtes où ?",
+      "von": 26.42,
+      "bis": 30.86
+    },
+    {
+      "audio": 1,
+      "sprecher": "sami",
+      "text": "À l’arrêt de bus, rue Lepic.",
+      "von": 31.31,
+      "bis": 34.07
+    },
+    {
+      "audio": 1,
+      "sprecher": "monsieur",
+      "text": "J’arrive !",
+      "von": 34.52,
+      "bis": 36.16
+    },
+    {
+      "audio": 1,
+      "sprecher": "monsieur",
+      "text": "Pépito ! Merci, les enfants ! Je suis musicien. Ce soir, je chante aux Halles, à sept heures. Vous êtes invités ! Pour vous, c’est gratuit.",
+      "von": 36.46,
+      "bis": 46.74
+    },
+    {
+      "audio": 1,
+      "sprecher": "nina",
+      "text": "Trop bien ! Sami, tu viens ?",
+      "von": 47.19,
+      "bis": 49.42
+    },
+    {
+      "audio": 1,
+      "sprecher": "sami",
+      "text": "Euh… et mon cours de judo ? Bof, le judo ! On y va !",
+      "von": 49.87,
+      "bis": 55.43
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : Au collège",
+      "frage": "Le mercredi après-midi, Sami …",
+      "optionen": [
+        "a cours.",
+        "n’a pas cours.",
+        "fait du sport au collège."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        3.07,
+        7.99
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "qcm_multi",
+      "frage": "Nina a quelles idées ? (Plusieurs réponses)",
+      "optionen": [
+        "la piscine",
+        "le cinéma",
+        "le shopping",
+        "le foot"
+      ],
+      "bilder": [
+        "bilder/twemoji/natation.svg",
+        "bilder/twemoji/cinema.svg",
+        "bilder/twemoji/shopping.svg",
+        "bilder/twemoji/foot.svg"
+      ],
+      "loesung": [
+        0,
+        1
+      ],
+      "zeilen": [
+        2,
+        4
+      ],
+      "stelle": [
+        8.44,
+        19.53
+      ]
+    },
+    {
+      "id": "i3",
+      "typ": "qcm",
+      "frage": "Sami a envie d’aller …",
+      "optionen": [
+        "aux Halles.",
+        "à la piscine.",
+        "au parc."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        10.45,
+        16.09
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "vrai_faux",
+      "aussage": "Sami rentre à cinq heures.",
+      "loesung": "vrai",
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        19.98,
+        24.18
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "stichwort",
+      "frage": "Nina et Sami ont rendez-vous où ?",
+      "art": "ort",
+      "loesungen": [
+        "à l’arrêt de bus, rue Lepic",
+        "à l’arrêt de bus",
+        "arrêt de bus",
+        "l’arrêt de bus",
+        "arrêt de bus rue Lepic",
+        "rue Lepic"
+      ],
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        24.63,
+        28.47
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "qcm",
+      "abschnitt": "Document 2 : À l’arrêt de bus",
+      "frage": "Pourquoi Sami arrive tard ?",
+      "optionen": [
+        "Le bus n’arrive pas.",
+        "Il cherche son portable.",
+        "Il a cours."
+      ],
+      "loesung": 0,
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        4.56,
+        9.88
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "qcm",
+      "frage": "Nina et Sami trouvent …",
+      "optionen": [
+        "un chien.",
+        "un chat.",
+        "un lapin."
+      ],
+      "bilder": [
+        "bilder/twemoji/chien.svg",
+        "bilder/twemoji/chat.svg",
+        "bilder/twemoji/lapin.svg"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        10
+      ],
+      "stelle": [
+        10.33,
+        15.86
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "qcm",
+      "frage": "Sur le chien, il y a …",
+      "optionen": [
+        "une adresse.",
+        "un numéro de téléphone.",
+        "une photo."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        16.31,
+        21.71
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "vrai_faux",
+      "aussage": "Le monsieur est musicien.",
+      "loesung": "vrai",
+      "zeilen": [
+        16
+      ],
+      "stelle": [
+        36.46,
+        46.74
+      ]
+    },
+    {
+      "id": "i10",
+      "typ": "luecke_eingabe",
+      "satz": "Le concert est à ___ heures.",
+      "loesungen": [
+        "7",
+        "sept",
+        "19"
+      ],
+      "zeilen": [
+        16
+      ],
+      "stelle": [
+        36.46,
+        46.74
+      ]
+    }
+  ]
+}

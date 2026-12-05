@@ -1,0 +1,190 @@
+{
+  "id": "b1-u3-vrai-faux",
+  "lernjahr": 1,
+  "einheit": "u3",
+  "niveau": "A1+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "vrai_faux",
+  "titel": "Allô ? C’est Clara !",
+  "situation": "Clara a une question pour Théo.",
+  "consigne": "Écoutez le dialogue. Vrai ou faux ?",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u3-vrai-faux.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "clara",
+      "name": "Clara",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "theo",
+      "name": "Théo",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "mit_on_ne_sait_pas": true,
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Allô ?",
+      "von": 0.6,
+      "bis": 2.08
+    },
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "Salut Théo, c’est Clara ! Ça va ?",
+      "von": 2.53,
+      "bis": 5.24
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Oui, ça va bien. Et toi ?",
+      "von": 5.69,
+      "bis": 8.61
+    },
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "Super ! Dimanche, c’est mon anniversaire. J’ai treize ans !",
+      "von": 9.06,
+      "bis": 13.61
+    },
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "Je fête mon anniversaire chez moi. Tu es invité !",
+      "von": 13.91,
+      "bis": 16.88
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Génial ! Merci ! Et il y a qui ?",
+      "von": 17.33,
+      "bis": 21.05
+    },
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "Il y a Yanis, Hugo et mes copines de la classe. Et ma grand-mère prépare une quiche et des crêpes.",
+      "von": 21.5,
+      "bis": 27.14
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Mmm, j’adore les crêpes ! Et il y a un gâteau ?",
+      "von": 27.59,
+      "bis": 31.31
+    },
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "Bien sûr ! Et sur le gâteau, il y a treize bougies.",
+      "von": 31.76,
+      "bis": 35.1
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Et on danse ?",
+      "von": 35.55,
+      "bis": 37.35
+    },
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "Oui, on danse dans le jardin ! Et il y a une tombola.",
+      "von": 37.8,
+      "bis": 41.08
+    },
+    {
+      "audio": 0,
+      "sprecher": "theo",
+      "text": "Cool ! Tu habites où, déjà ?",
+      "von": 41.53,
+      "bis": 45.33
+    },
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "Douze, rue Molière. À dimanche, Théo !",
+      "von": 45.78,
+      "bis": 49.41
+    }
+  ],
+  "items": [
+    {
+      "id": "v1",
+      "aussage": "Clara a douze ans dimanche.",
+      "loesung": "faux",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        9.06,
+        13.61
+      ]
+    },
+    {
+      "id": "v2",
+      "aussage": "Clara fête son anniversaire chez sa grand-mère.",
+      "loesung": "faux",
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        13.91,
+        16.88
+      ]
+    },
+    {
+      "id": "v3",
+      "aussage": "Pour la fête, il y a des crêpes.",
+      "loesung": "vrai",
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        21.5,
+        27.14
+      ]
+    },
+    {
+      "id": "v4",
+      "aussage": "Sur le gâteau, il y a treize bougies.",
+      "loesung": "vrai",
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        31.76,
+        35.1
+      ]
+    },
+    {
+      "id": "v5",
+      "aussage": "Théo a déjà un cadeau pour Clara.",
+      "loesung": "on_ne_sait_pas"
+    },
+    {
+      "id": "v6",
+      "aussage": "On danse dans le jardin.",
+      "loesung": "vrai",
+      "zeilen": [
+        10
+      ],
+      "stelle": [
+        37.8,
+        41.08
+      ]
+    }
+  ]
+}

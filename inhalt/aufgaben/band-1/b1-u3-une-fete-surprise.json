@@ -1,0 +1,391 @@
+{
+  "id": "b1-u3-une-fete-surprise",
+  "lernjahr": 1,
+  "einheit": "u3",
+  "niveau": "A1+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Une fête surprise",
+  "situation": "Dimanche, c’est l’anniversaire de Nadia, la mère d’Inès. Inès et son père préparent une fête surprise.",
+  "consigne": "Écoutez les deux documents et répondez aux questions.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u3-une-fete-surprise-1.mp3",
+      "titel": "Document 1 : On prépare la fête"
+    },
+    {
+      "pfad": "audio/band-1/b1-u3-une-fete-surprise-2.mp3",
+      "titel": "Document 2 : La fête"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "ines",
+      "name": "Inès",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "papa",
+      "name": "Le père",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "maman",
+      "name": "La mère",
+      "stimme": "fr_FR-siwis-medium"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "papa",
+      "text": "Inès, aujourd’hui, on prépare la fête surprise pour maman. Elle est chez mamie maintenant.",
+      "von": 0.6,
+      "bis": 7.28
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Super ! La fête, c’est quand ? Dimanche ?",
+      "von": 7.73,
+      "bis": 10.88
+    },
+    {
+      "audio": 0,
+      "sprecher": "papa",
+      "text": "Oui, dimanche, dans le jardin.",
+      "von": 11.33,
+      "bis": 14.01
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Et qui est invité ?",
+      "von": 14.46,
+      "bis": 15.7
+    },
+    {
+      "audio": 0,
+      "sprecher": "papa",
+      "text": "Papi et mamie, les voisins et les copines de maman. Il y a quinze invités.",
+      "von": 16.15,
+      "bis": 21.79
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Quinze ! Alors, pour le buffet, je prépare des crêpes. Maman adore les crêpes !",
+      "von": 22.24,
+      "bis": 27.22
+    },
+    {
+      "audio": 0,
+      "sprecher": "papa",
+      "text": "Et moi, je prépare une quiche. Il y a aussi des chips et des petits gâteaux.",
+      "von": 27.67,
+      "bis": 32.67
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Et le gâteau d’anniversaire ?",
+      "von": 33.12,
+      "bis": 34.74
+    },
+    {
+      "audio": 0,
+      "sprecher": "papa",
+      "text": "Mamie prépare le gâteau. Ses gâteaux sont super !",
+      "von": 35.19,
+      "bis": 39.47
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Et pour la décoration, je cherche des photos de maman. C’est pour une affiche !",
+      "von": 39.92,
+      "bis": 44.41
+    },
+    {
+      "audio": 0,
+      "sprecher": "papa",
+      "text": "Génial ! Mais attention, Inès : c’est une surprise, hein ?",
+      "von": 44.86,
+      "bis": 49.78
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "D’accord, papa !",
+      "von": 50.23,
+      "bis": 51.72
+    },
+    {
+      "audio": 1,
+      "sprecher": "papa",
+      "text": "Surprise ! Joyeux anniversaire, Nadia !",
+      "von": 0.6,
+      "bis": 4.88
+    },
+    {
+      "audio": 1,
+      "sprecher": "maman",
+      "text": "Oh ! Une fête pour moi ? Merci ! Et voilà papi et mamie, et mes copines… C’est génial !",
+      "von": 5.33,
+      "bis": 11.12
+    },
+    {
+      "audio": 1,
+      "sprecher": "papa",
+      "text": "Et voilà ton gâteau. Il y a quarante bougies !",
+      "von": 11.57,
+      "bis": 15.21
+    },
+    {
+      "audio": 1,
+      "sprecher": "maman",
+      "text": "Quarante bougies ? C’est l’horreur !",
+      "von": 15.66,
+      "bis": 17.81
+    },
+    {
+      "audio": 1,
+      "sprecher": "maman",
+      "text": "Mmm, et les crêpes… Elles sont super ! Qui prépare les crêpes ?",
+      "von": 18.11,
+      "bis": 22.08
+    },
+    {
+      "audio": 1,
+      "sprecher": "papa",
+      "text": "C’est Inès !",
+      "von": 22.53,
+      "bis": 24.41
+    },
+    {
+      "audio": 1,
+      "sprecher": "papa",
+      "text": "Et maintenant, les cadeaux ! Voilà mon cadeau.",
+      "von": 24.71,
+      "bis": 28.27
+    },
+    {
+      "audio": 1,
+      "sprecher": "maman",
+      "text": "Oh, un portable ! Merci, Marc !",
+      "von": 28.72,
+      "bis": 31.57
+    },
+    {
+      "audio": 1,
+      "sprecher": "maman",
+      "text": "Et ça, c’est quoi ?",
+      "von": 31.87,
+      "bis": 33.43
+    },
+    {
+      "audio": 1,
+      "sprecher": "papa",
+      "text": "C’est le cadeau d’Inès. C’est un livre avec des photos de famille.",
+      "von": 33.88,
+      "bis": 38.48
+    },
+    {
+      "audio": 1,
+      "sprecher": "maman",
+      "text": "Oh, Inès ! J’adore ! Et maintenant, on mange et on danse !",
+      "von": 38.93,
+      "bis": 43.82
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : On prépare la fête",
+      "frage": "La fête, c’est quand ?",
+      "optionen": [
+        "dimanche",
+        "aujourd’hui",
+        "en novembre"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        11.33,
+        14.01
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "qcm",
+      "frage": "La fête, c’est où ?",
+      "optionen": [
+        "dans la maison",
+        "dans le jardin",
+        "chez mamie"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        11.33,
+        14.01
+      ]
+    },
+    {
+      "id": "i3",
+      "typ": "luecke_eingabe",
+      "satz": "Il y a ___ invités.",
+      "loesungen": [
+        "15",
+        "quinze"
+      ],
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        16.15,
+        21.79
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "qcm_multi",
+      "frage": "Sur le buffet, il y a … (Plusieurs réponses)",
+      "optionen": [
+        "des crêpes",
+        "une pizza",
+        "une quiche",
+        "des petits gâteaux",
+        "des sandwichs"
+      ],
+      "bilder": [
+        "bilder/twemoji/crepe.svg",
+        "bilder/twemoji/pizza.svg",
+        "bilder/twemoji/quiche.svg",
+        "bilder/twemoji/biscuits.svg",
+        "bilder/twemoji/sandwich.svg"
+      ],
+      "loesung": [
+        0,
+        2,
+        3
+      ],
+      "zeilen": [
+        5,
+        6
+      ],
+      "stelle": [
+        22.24,
+        32.67
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "qcm",
+      "frage": "Qui prépare le gâteau d’anniversaire ?",
+      "optionen": [
+        "Inès",
+        "le père d’Inès",
+        "mamie"
+      ],
+      "loesung": 2,
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        35.19,
+        39.47
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "vrai_faux",
+      "aussage": "Inès cherche des photos de sa mère.",
+      "loesung": "vrai",
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        39.92,
+        44.41
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "luecke_eingabe",
+      "abschnitt": "Document 2 : La fête",
+      "satz": "Sur le gâteau, il y a ___ bougies.",
+      "loesungen": [
+        "40",
+        "quarante"
+      ],
+      "zeilen": [
+        14
+      ],
+      "stelle": [
+        11.57,
+        15.21
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "vrai_faux",
+      "aussage": "Nadia trouve les crêpes super.",
+      "loesung": "vrai",
+      "zeilen": [
+        16
+      ],
+      "stelle": [
+        18.11,
+        22.08
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "qcm",
+      "frage": "Le cadeau de papa, c’est …",
+      "optionen": [
+        "un portable",
+        "un casque",
+        "un livre"
+      ],
+      "bilder": [
+        "bilder/twemoji/portable.svg",
+        "bilder/twemoji/casque.svg",
+        "bilder/twemoji/livre.svg"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        19
+      ],
+      "stelle": [
+        28.72,
+        31.57
+      ]
+    },
+    {
+      "id": "i10",
+      "typ": "qcm",
+      "frage": "Le cadeau d’Inès, c’est …",
+      "optionen": [
+        "une affiche",
+        "un livre avec des photos",
+        "un t-shirt"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        21
+      ],
+      "stelle": [
+        33.88,
+        38.48
+      ]
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "id": "b1-u4-delf",
+  "lernjahr": 1,
+  "einheit": "u4",
+  "niveau": "A1+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "qcm",
+  "titel": "Entraînement DELF : quatre documents",
+  "situation": "Il y a quatre documents. Pour chaque document, il y a deux questions.",
+  "consigne": "Lisez d’abord les questions. Puis écoutez et choisissez la bonne réponse.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u4-delf-1.mp3",
+      "titel": "Document 1"
+    },
+    {
+      "pfad": "audio/band-1/b1-u4-delf-2.mp3",
+      "titel": "Document 2"
+    },
+    {
+      "pfad": "audio/band-1/b1-u4-delf-3.mp3",
+      "titel": "Document 3"
+    },
+    {
+      "pfad": "audio/band-1/b1-u4-delf-4.mp3",
+      "titel": "Document 4"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "annonce",
+      "name": "L’annonce",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "papa",
+      "name": "Le père",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "lisa",
+      "name": "Lisa",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "theo",
+      "name": "Théo",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "annonce",
+      "text": "Attention, s’il vous plaît ! Le cours de théâtre de mercredi est dans la salle douze. Il commence à deux heures et demie. Merci !",
+      "von": 0.6,
+      "bis": 8.19
+    },
+    {
+      "audio": 1,
+      "sprecher": "papa",
+      "text": "Coucou Inès, c’est papa. Ce soir, je rentre tard, à huit heures. Pour manger, il y a une quiche. Bisous !",
+      "von": 0.6,
+      "bis": 8.64
+    },
+    {
+      "audio": 2,
+      "sprecher": "annonce",
+      "text": "Samedi, à la piscine Molière, c’est la journée des familles ! De dix heures à six heures, c’est gratuit pour les enfants.",
+      "von": 0.6,
+      "bis": 7.23
+    },
+    {
+      "audio": 3,
+      "sprecher": "lisa",
+      "text": "Théo, on va au cinéma ce soir ?",
+      "von": 0.6,
+      "bis": 3.0
+    },
+    {
+      "audio": 3,
+      "sprecher": "theo",
+      "text": "Ce soir ? Non, je reste à la maison. J’ai une interrogation écrite jeudi.",
+      "von": 3.45,
+      "bis": 9.65
+    },
+    {
+      "audio": 3,
+      "sprecher": "lisa",
+      "text": "Alors, on va au cinéma samedi ?",
+      "von": 10.1,
+      "bis": 12.39
+    },
+    {
+      "audio": 3,
+      "sprecher": "theo",
+      "text": "D’accord ! Samedi après-midi.",
+      "von": 12.84,
+      "bis": 15.76
+    }
+  ],
+  "items": [
+    {
+      "id": "q1",
+      "abschnitt": "Document 1",
+      "frage": "Le cours de théâtre, c’est quand ?",
+      "optionen": [
+        "mardi",
+        "mercredi",
+        "jeudi"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        8.19
+      ]
+    },
+    {
+      "id": "q2",
+      "frage": "Le cours de théâtre est dans quelle salle ?",
+      "optionen": [
+        "salle 2",
+        "salle 12",
+        "salle 20"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        8.19
+      ]
+    },
+    {
+      "id": "q3",
+      "abschnitt": "Document 2",
+      "frage": "Le père rentre à quelle heure ?",
+      "optionen": [
+        "à sept heures",
+        "à huit heures",
+        "à neuf heures"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        0.6,
+        8.64
+      ]
+    },
+    {
+      "id": "q4",
+      "frage": "Pour manger, il y a …",
+      "optionen": [
+        "une quiche.",
+        "des crêpes.",
+        "une pizza."
+      ],
+      "bilder": [
+        "bilder/twemoji/quiche.svg",
+        "bilder/twemoji/crepe.svg",
+        "bilder/twemoji/pizza.svg"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        0.6,
+        8.64
+      ]
+    },
+    {
+      "id": "q5",
+      "abschnitt": "Document 3",
+      "frage": "La journée des familles, c’est quand ?",
+      "optionen": [
+        "vendredi",
+        "samedi",
+        "dimanche"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        0.6,
+        7.23
+      ]
+    },
+    {
+      "id": "q6",
+      "frage": "C’est gratuit pour qui ?",
+      "optionen": [
+        "pour les enfants",
+        "pour les parents",
+        "pour les grands-parents"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        0.6,
+        7.23
+      ]
+    },
+    {
+      "id": "q7",
+      "abschnitt": "Document 4",
+      "frage": "Ce soir, Théo reste où ?",
+      "optionen": [
+        "à la maison",
+        "au cinéma",
+        "chez Lisa"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        3.45,
+        9.65
+      ]
+    },
+    {
+      "id": "q8",
+      "frage": "Lisa et Théo vont au cinéma quand ?",
+      "optionen": [
+        "ce soir",
+        "jeudi",
+        "samedi après-midi"
+      ],
+      "loesung": 2,
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        12.84,
+        15.76
+      ]
+    }
+  ]
+}

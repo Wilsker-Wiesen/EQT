@@ -1,0 +1,327 @@
+{
+  "id": "b1-u6-un-week-end-a-nice",
+  "lernjahr": 1,
+  "einheit": "u6",
+  "niveau": "A2",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Un week-end à Nice",
+  "situation": "Lina est à Nice avec sa famille. D’abord, écoute le message de Lina pour son amie Emma, à Paris. Puis, Lina et son frère Adam font un tour en bateau.",
+  "consigne": "Écoute les deux textes et trouve les bonnes réponses.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u6-un-week-end-a-nice-1.mp3",
+      "titel": "Document 1 : Le message de Lina"
+    },
+    {
+      "pfad": "audio/band-1/b1-u6-un-week-end-a-nice-2.mp3",
+      "titel": "Document 2 : Sur le bateau"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "lina",
+      "name": "Lina",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "adam",
+      "name": "Adam",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "guide",
+      "name": "Le guide",
+      "stimme": "pocket:cml4937"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "lina",
+      "text": "Salut Emma ! C’est Lina. Je suis à Nice avec ma famille pour trois jours. Il fait beau et très chaud !",
+      "von": 0.6,
+      "bis": 6.66
+    },
+    {
+      "audio": 0,
+      "sprecher": "lina",
+      "text": "Ce matin, on visite la vieille ville. Les rues sont petites et très jolies. Il y a un marché avec des fleurs et des fruits.",
+      "von": 6.96,
+      "bis": 13.79
+    },
+    {
+      "audio": 0,
+      "sprecher": "lina",
+      "text": "Mon père achète de la socca. C’est une spécialité de Nice. J’adore !",
+      "von": 14.09,
+      "bis": 18.5
+    },
+    {
+      "audio": 0,
+      "sprecher": "lina",
+      "text": "L’après-midi, on va à la plage. Adam va nager, et moi, je vais lire sous un palmier.",
+      "von": 18.8,
+      "bis": 24.3
+    },
+    {
+      "audio": 0,
+      "sprecher": "lina",
+      "text": "Demain, on va faire un tour à vélo sur la promenade des Anglais. Et dimanche, on va prendre un bateau pour voir les dauphins ! Je vais faire des photos pour toi. Bisous, à lundi !",
+      "von": 24.6,
+      "bis": 34.27
+    },
+    {
+      "audio": 1,
+      "sprecher": "guide",
+      "text": "Bonjour à tous et bienvenue sur le bateau ! Notre tour en mer, c’est deux heures.",
+      "von": 0.6,
+      "bis": 5.76
+    },
+    {
+      "audio": 1,
+      "sprecher": "guide",
+      "text": "Attention : il est interdit de sauter dans l’eau ! Et ne bougez pas trop, s’il vous plaît.",
+      "von": 6.06,
+      "bis": 11.54
+    },
+    {
+      "audio": 1,
+      "sprecher": "lina",
+      "text": "Monsieur, est-ce qu’on va voir des dauphins ?",
+      "von": 11.99,
+      "bis": 14.2
+    },
+    {
+      "audio": 1,
+      "sprecher": "guide",
+      "text": "Peut-être ! Les dauphins sont parfois là le matin. Regardez à gauche : c’est la colline du Château.",
+      "von": 14.65,
+      "bis": 21.09
+    },
+    {
+      "audio": 1,
+      "sprecher": "adam",
+      "text": "Il fait froid sur la mer !",
+      "von": 21.54,
+      "bis": 23.66
+    },
+    {
+      "audio": 1,
+      "sprecher": "guide",
+      "text": "Oui, sur la mer, il y a toujours du vent.",
+      "von": 24.11,
+      "bis": 27.27
+    },
+    {
+      "audio": 1,
+      "sprecher": "lina",
+      "text": "Regardez ! Là, devant le bateau ! Un dauphin !",
+      "von": 27.72,
+      "bis": 31.33
+    },
+    {
+      "audio": 1,
+      "sprecher": "guide",
+      "text": "Oh, il y a trois dauphins ! Vous avez de la chance !",
+      "von": 31.78,
+      "bis": 35.82
+    },
+    {
+      "audio": 1,
+      "sprecher": "adam",
+      "text": "C’est génial ! Je vais faire une vidéo pour mes copains.",
+      "von": 36.27,
+      "bis": 40.39
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : Le message de Lina",
+      "frage": "Lina est à Nice pour combien de jours ?",
+      "optionen": [
+        "deux jours",
+        "trois jours",
+        "sept jours"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        6.66
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "qcm_multi",
+      "frage": "Il y a quoi au marché ? Trouve les deux bonnes réponses.",
+      "optionen": [
+        "des fleurs",
+        "des livres",
+        "des fruits",
+        "des chaussures"
+      ],
+      "bilder": [
+        "bilder/twemoji/fleurs.svg",
+        "bilder/twemoji/livre.svg",
+        "bilder/twemoji/fruits.svg",
+        "bilder/twemoji/chaussures.svg"
+      ],
+      "loesung": [
+        0,
+        2
+      ],
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        6.96,
+        13.79
+      ]
+    },
+    {
+      "id": "i3",
+      "typ": "vrai_faux",
+      "aussage": "Lina aime la socca.",
+      "loesung": "vrai",
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        14.09,
+        18.5
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "qcm",
+      "frage": "Qu’est-ce que Lina va faire l’après-midi ?",
+      "optionen": [
+        "nager",
+        "faire du vélo",
+        "lire sous un palmier"
+      ],
+      "loesung": 2,
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        18.8,
+        24.3
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "qcm",
+      "frage": "Demain, qu’est-ce que la famille va faire ?",
+      "optionen": [
+        "un tour en bateau",
+        "un tour à vélo",
+        "une visite du musée"
+      ],
+      "bilder": [
+        "bilder/twemoji/bateau.svg",
+        "bilder/twemoji/velo.svg",
+        "bilder/twemoji/musee.svg"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        24.6,
+        34.27
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "stichwort",
+      "abschnitt": "Document 2 : Sur le bateau",
+      "frage": "Le tour en bateau, c’est combien d’heures ?",
+      "art": "zahl",
+      "loesungen": [
+        "2",
+        "deux",
+        "2 heures",
+        "deux heures",
+        "2h",
+        "2 h"
+      ],
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        0.6,
+        5.76
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "vrai_faux",
+      "aussage": "Sur le bateau, on peut sauter dans l’eau.",
+      "loesung": "faux",
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        6.06,
+        11.54
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "vrai_faux",
+      "aussage": "Sur la mer, Adam a froid.",
+      "loesung": "vrai",
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        21.54,
+        23.66
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "stichwort",
+      "frage": "Il y a combien de dauphins ?",
+      "art": "zahl",
+      "loesungen": [
+        "3",
+        "trois",
+        "3 dauphins",
+        "trois dauphins"
+      ],
+      "zeilen": [
+        12
+      ],
+      "stelle": [
+        31.78,
+        35.82
+      ]
+    },
+    {
+      "id": "i10",
+      "typ": "qcm",
+      "frage": "Qu’est-ce qu’Adam va faire pour ses copains ?",
+      "optionen": [
+        "un dessin",
+        "une vidéo",
+        "un message"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        13
+      ],
+      "stelle": [
+        36.27,
+        40.39
+      ]
+    }
+  ]
+}

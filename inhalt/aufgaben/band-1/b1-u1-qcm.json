@@ -1,0 +1,252 @@
+{
+  "id": "b1-u1-qcm",
+  "lernjahr": 1,
+  "einheit": "u1",
+  "niveau": "A1",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "qcm",
+  "titel": "Il est sympa !",
+  "situation": "Inès ruft ihren Freund Louis an. Sie erzählt von einem Jungen.",
+  "consigne": "Hör zu und kreuze die richtige Antwort an.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u1-qcm.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "ines",
+      "name": "Inès",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "louis",
+      "name": "Louis",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "louis",
+      "text": "Salut, Inès ! Ça va ?",
+      "von": 0.6,
+      "bis": 3.76
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Salut, Louis ! Oui, ça va super !",
+      "von": 4.21,
+      "bis": 7.41
+    },
+    {
+      "audio": 0,
+      "sprecher": "louis",
+      "text": "Tu es où ?",
+      "von": 7.86,
+      "bis": 9.5
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Je suis au parc, avec un garçon.",
+      "von": 9.95,
+      "bis": 12.21
+    },
+    {
+      "audio": 0,
+      "sprecher": "louis",
+      "text": "Un garçon ? C’est qui ?",
+      "von": 12.66,
+      "bis": 14.54
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Il s’appelle Noah. N, O, A, H. Noah.",
+      "von": 14.99,
+      "bis": 18.9
+    },
+    {
+      "audio": 0,
+      "sprecher": "louis",
+      "text": "Et il est d’où, Noah ?",
+      "von": 19.35,
+      "bis": 21.63
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Il est de Berlin, en Allemagne.",
+      "von": 22.08,
+      "bis": 24.01
+    },
+    {
+      "audio": 0,
+      "sprecher": "louis",
+      "text": "Et Noah, il a onze ans ? Douze ans ?",
+      "von": 24.46,
+      "bis": 28.02
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Il a douze ans. Et moi aussi, j’ai douze ans.",
+      "von": 28.47,
+      "bis": 31.45
+    },
+    {
+      "audio": 0,
+      "sprecher": "louis",
+      "text": "Et il est comment ?",
+      "von": 31.9,
+      "bis": 33.54
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Il est sympa, et il est cool. C’est le voisin de mamie.",
+      "von": 33.99,
+      "bis": 37.33
+    },
+    {
+      "audio": 0,
+      "sprecher": "louis",
+      "text": "Et là, c’est quoi ? Un chat ?",
+      "von": 37.78,
+      "bis": 40.06
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "Non ! C’est Pacha, le perroquet de Noah. Il est super !",
+      "von": 40.51,
+      "bis": 44.5
+    },
+    {
+      "audio": 0,
+      "sprecher": "louis",
+      "text": "Un perroquet ? Cool ! Alors, à plus, Inès !",
+      "von": 44.95,
+      "bis": 48.99
+    },
+    {
+      "audio": 0,
+      "sprecher": "ines",
+      "text": "À plus, Louis ! Et viens au parc !",
+      "von": 49.44,
+      "bis": 52.16
+    }
+  ],
+  "items": [
+    {
+      "id": "q1",
+      "frage": "Wo ist Inès?",
+      "optionen": [
+        "im Café",
+        "im Park",
+        "in der Metro"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        9.95,
+        12.21
+      ]
+    },
+    {
+      "id": "q2",
+      "frage": "Woher kommt Noah?",
+      "optionen": [
+        "aus Köln",
+        "aus Paris",
+        "aus Berlin"
+      ],
+      "loesung": 2,
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        22.08,
+        24.01
+      ]
+    },
+    {
+      "id": "q3",
+      "frage": "Wie alt ist Noah?",
+      "optionen": [
+        "11 Jahre",
+        "12 Jahre",
+        "13 Jahre"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        28.47,
+        31.45
+      ]
+    },
+    {
+      "id": "q4",
+      "frage": "Wer ist Noah?",
+      "optionen": [
+        "der Nachbar von Inès’ Oma",
+        "der Bruder von Inès",
+        "ein Freund von Louis"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        33.99,
+        37.33
+      ]
+    },
+    {
+      "id": "q5",
+      "frage": "Wie findet Inès Noah?",
+      "optionen": [
+        "blöd",
+        "nett und cool",
+        "langweilig"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        33.99,
+        37.33
+      ]
+    },
+    {
+      "id": "q6",
+      "frage": "Wer ist Pacha?",
+      "optionen": [
+        "eine Katze",
+        "ein Papagei",
+        "ein Freund"
+      ],
+      "bilder": [
+        "bilder/twemoji/chat.svg",
+        "bilder/twemoji/perroquet.svg",
+        "bilder/twemoji/garcon.svg"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        13
+      ],
+      "stelle": [
+        40.51,
+        44.5
+      ]
+    }
+  ]
+}

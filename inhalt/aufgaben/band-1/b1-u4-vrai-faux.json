@@ -1,0 +1,183 @@
+{
+  "id": "b1-u4-vrai-faux",
+  "lernjahr": 1,
+  "einheit": "u4",
+  "niveau": "A1+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "vrai_faux",
+  "titel": "Mon mercredi",
+  "situation": "Pour Radio Collège, Yanis parle avec Jade.",
+  "consigne": "Écoutez le dialogue. Vrai ou faux ?",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u4-vrai-faux.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "jade",
+      "name": "Jade",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "yanis",
+      "name": "Yanis",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "mit_on_ne_sait_pas": true,
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "yanis",
+      "text": "Bonjour, ici Radio Collège ! Avec moi, il y a Jade. Jade, tu aimes le mercredi ?",
+      "von": 0.6,
+      "bis": 7.2
+    },
+    {
+      "audio": 0,
+      "sprecher": "jade",
+      "text": "Oui ! J’ai douze ans, et moi, j’adore le mercredi !",
+      "von": 7.65,
+      "bis": 11.31
+    },
+    {
+      "audio": 0,
+      "sprecher": "yanis",
+      "text": "Pourquoi ?",
+      "von": 11.76,
+      "bis": 13.24
+    },
+    {
+      "audio": 0,
+      "sprecher": "jade",
+      "text": "Le matin, j’ai cours de huit heures à midi. J’ai mathématiques, anglais et français.",
+      "von": 13.69,
+      "bis": 18.46
+    },
+    {
+      "audio": 0,
+      "sprecher": "jade",
+      "text": "Les mathématiques, c’est l’horreur ! Mais l’anglais, c’est super.",
+      "von": 18.76,
+      "bis": 22.8
+    },
+    {
+      "audio": 0,
+      "sprecher": "yanis",
+      "text": "Et à midi ?",
+      "von": 23.25,
+      "bis": 24.97
+    },
+    {
+      "audio": 0,
+      "sprecher": "jade",
+      "text": "À midi, je ne mange pas à la cantine. Je rentre à la maison et je mange avec ma grand-mère.",
+      "von": 25.42,
+      "bis": 30.5
+    },
+    {
+      "audio": 0,
+      "sprecher": "yanis",
+      "text": "Et l’après-midi ?",
+      "von": 30.95,
+      "bis": 32.67
+    },
+    {
+      "audio": 0,
+      "sprecher": "jade",
+      "text": "L’après-midi, je suis libre ! À deux heures, je vais à la piscine avec ma copine Inès.",
+      "von": 33.12,
+      "bis": 38.51
+    },
+    {
+      "audio": 0,
+      "sprecher": "jade",
+      "text": "Puis, à quatre heures, on va à la boulangerie. Après la piscine, on a toujours faim !",
+      "von": 38.81,
+      "bis": 43.76
+    },
+    {
+      "audio": 0,
+      "sprecher": "yanis",
+      "text": "Et le soir ?",
+      "von": 44.21,
+      "bis": 45.93
+    },
+    {
+      "audio": 0,
+      "sprecher": "jade",
+      "text": "Le soir, je reste à la maison. Je regarde la télé. Et à dix heures, au lit !",
+      "von": 46.38,
+      "bis": 51.66
+    }
+  ],
+  "items": [
+    {
+      "id": "v1",
+      "aussage": "Le mercredi matin, Jade a cours.",
+      "loesung": "vrai",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        13.69,
+        18.46
+      ]
+    },
+    {
+      "id": "v2",
+      "aussage": "Jade adore les mathématiques.",
+      "loesung": "faux",
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        18.76,
+        22.8
+      ]
+    },
+    {
+      "id": "v3",
+      "aussage": "Jade mange à la cantine.",
+      "loesung": "faux",
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        25.42,
+        30.5
+      ]
+    },
+    {
+      "id": "v4",
+      "aussage": "Inès a douze ans.",
+      "loesung": "on_ne_sait_pas"
+    },
+    {
+      "id": "v5",
+      "aussage": "Après la piscine, Jade et Inès vont à la boulangerie.",
+      "loesung": "vrai",
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        38.81,
+        43.76
+      ]
+    },
+    {
+      "id": "v6",
+      "aussage": "Le soir, Jade fait du shopping.",
+      "loesung": "faux",
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        46.38,
+        51.66
+      ]
+    }
+  ]
+}

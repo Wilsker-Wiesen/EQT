@@ -1,0 +1,361 @@
+{
+  "id": "b1-u4-le-sondage",
+  "lernjahr": 1,
+  "einheit": "u4",
+  "niveau": "A1+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Le samedi, vous faites quoi ?",
+  "situation": "Document 1 : En classe, la professeure parle d’un sondage. Document 2 : À Radio Collège, il y a une interview avec Lou, une graffeuse.",
+  "consigne": "Écoutez les deux documents et répondez aux questions.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u4-le-sondage-1.mp3",
+      "titel": "Document 1 : Le sondage"
+    },
+    {
+      "pfad": "audio/band-1/b1-u4-le-sondage-2.mp3",
+      "titel": "Document 2 : Radio Collège"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "prof",
+      "name": "La professeure",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "eleve",
+      "name": "Un élève",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "anim",
+      "name": "Yanis",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "lou",
+      "name": "Lou",
+      "stimme": "fr_FR-siwis-medium"
+    }
+  ],
+  "ziele": [
+    {
+      "id": "sport",
+      "text": "font du sport.",
+      "bild": "bilder/twemoji/foot.svg"
+    },
+    {
+      "id": "series",
+      "text": "regardent des séries.",
+      "bild": "bilder/twemoji/television.svg"
+    },
+    {
+      "id": "shopping",
+      "text": "font du shopping.",
+      "bild": "bilder/twemoji/shopping.svg"
+    },
+    {
+      "id": "lit",
+      "text": "restent au lit.",
+      "bild": "bilder/twemoji/lit.svg"
+    },
+    {
+      "id": "jeux",
+      "text": "jouent à des jeux vidéo.",
+      "bild": "bilder/twemoji/jeu-video.svg"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "prof",
+      "text": "Bonjour à tous ! Aujourd’hui, on parle de notre sondage : le samedi, vous faites quoi ?",
+      "von": 0.6,
+      "bis": 6.43
+    },
+    {
+      "audio": 0,
+      "sprecher": "prof",
+      "text": "Dans notre classe, il y a vingt-huit élèves.",
+      "von": 6.73,
+      "bis": 9.39
+    },
+    {
+      "audio": 0,
+      "sprecher": "prof",
+      "text": "Douze élèves font du sport : du foot, du basket ou du tennis.",
+      "von": 9.69,
+      "bis": 13.68
+    },
+    {
+      "audio": 0,
+      "sprecher": "prof",
+      "text": "Huit élèves regardent des séries à la télé ou sur l’ordinateur.",
+      "von": 13.98,
+      "bis": 17.7
+    },
+    {
+      "audio": 0,
+      "sprecher": "prof",
+      "text": "Cinq élèves font du shopping avec les copains.",
+      "von": 18.0,
+      "bis": 20.72
+    },
+    {
+      "audio": 0,
+      "sprecher": "prof",
+      "text": "Et trois élèves… restent au lit le matin !",
+      "von": 21.02,
+      "bis": 23.04
+    },
+    {
+      "audio": 0,
+      "sprecher": "eleve",
+      "text": "Madame, et vous ? Le samedi, vous faites quoi ?",
+      "von": 23.49,
+      "bis": 26.89
+    },
+    {
+      "audio": 0,
+      "sprecher": "prof",
+      "text": "Moi ? Le samedi matin, je fais du tennis avec mon fils. Et l’après-midi, je travaille… sur vos interrogations écrites !",
+      "von": 27.34,
+      "bis": 34.77
+    },
+    {
+      "audio": 1,
+      "sprecher": "anim",
+      "text": "Bonjour, ici Radio Collège ! Aujourd’hui, avec moi, il y a Lou. Lou, tu es graffeuse ?",
+      "von": 0.6,
+      "bis": 7.84
+    },
+    {
+      "audio": 1,
+      "sprecher": "lou",
+      "text": "Oui ! J’ai vingt-trois ans et je suis graffeuse à Paris.",
+      "von": 8.29,
+      "bis": 11.65
+    },
+    {
+      "audio": 1,
+      "sprecher": "anim",
+      "text": "Le graff, c’est interdit, non ?",
+      "von": 12.1,
+      "bis": 14.62
+    },
+    {
+      "audio": 1,
+      "sprecher": "lou",
+      "text": "Dans la rue, oui, c’est interdit. Mais je travaille pour la ville de Paris. Je fais des graffs dans les collèges et les piscines.",
+      "von": 15.07,
+      "bis": 22.11
+    },
+    {
+      "audio": 1,
+      "sprecher": "anim",
+      "text": "Et ton style, c’est quoi ?",
+      "von": 22.56,
+      "bis": 24.68
+    },
+    {
+      "audio": 1,
+      "sprecher": "lou",
+      "text": "Mon style ? Des chats, des chevaux et des perroquets ! J’ai un perroquet. Il s’appelle Coco.",
+      "von": 25.13,
+      "bis": 30.89
+    },
+    {
+      "audio": 1,
+      "sprecher": "anim",
+      "text": "Tu as toujours un carnet avec toi ?",
+      "von": 31.34,
+      "bis": 33.86
+    },
+    {
+      "audio": 1,
+      "sprecher": "lou",
+      "text": "Oui ! Je fais des dessins dans le métro et dans le bus.",
+      "von": 34.31,
+      "bis": 37.5
+    },
+    {
+      "audio": 1,
+      "sprecher": "anim",
+      "text": "Et tu travailles aussi avec des élèves ?",
+      "von": 37.95,
+      "bis": 40.63
+    },
+    {
+      "audio": 1,
+      "sprecher": "lou",
+      "text": "Oui, le mercredi après-midi, je travaille avec des élèves du quartier, au parc. Et c’est gratuit !",
+      "von": 41.08,
+      "bis": 46.98
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "luecke_eingabe",
+      "abschnitt": "Document 1 : Le sondage",
+      "satz": "Dans la classe, il y a ___ élèves.",
+      "loesungen": [
+        "28",
+        "vingt-huit"
+      ],
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        6.73,
+        9.39
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "zuordnung",
+      "frage": "12 élèves",
+      "loesung": "sport",
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        9.69,
+        13.68
+      ]
+    },
+    {
+      "id": "i3",
+      "typ": "zuordnung",
+      "frage": "8 élèves",
+      "loesung": "series",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        13.98,
+        17.7
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "zuordnung",
+      "frage": "5 élèves",
+      "loesung": "shopping",
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        18.0,
+        20.72
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "zuordnung",
+      "frage": "3 élèves",
+      "loesung": "lit",
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        21.02,
+        23.04
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "qcm",
+      "frage": "Le samedi matin, la professeure …",
+      "optionen": [
+        "fait du ski.",
+        "fait du tennis.",
+        "fait du shopping."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        27.34,
+        34.77
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "stichwort",
+      "abschnitt": "Document 2 : Radio Collège",
+      "frage": "Lou a quel âge ?",
+      "art": "zahl",
+      "loesungen": [
+        "23",
+        "vingt-trois"
+      ],
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        8.29,
+        11.65
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "vrai_faux",
+      "aussage": "Dans la rue, le graff est interdit.",
+      "loesung": "vrai",
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        15.07,
+        22.11
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "qcm_multi",
+      "frage": "Le style de Lou, c’est … (Plusieurs réponses)",
+      "optionen": [
+        "des chats",
+        "des chevaux",
+        "des perroquets",
+        "des chiens"
+      ],
+      "bilder": [
+        "bilder/twemoji/chat.svg",
+        "bilder/twemoji/cheval.svg",
+        "bilder/twemoji/perroquet.svg",
+        "bilder/twemoji/chien.svg"
+      ],
+      "loesung": [
+        0,
+        1,
+        2
+      ],
+      "zeilen": [
+        13
+      ],
+      "stelle": [
+        25.13,
+        30.89
+      ]
+    },
+    {
+      "id": "i10",
+      "typ": "vrai_faux",
+      "aussage": "Le mercredi, Lou travaille avec des élèves au parc.",
+      "loesung": "vrai",
+      "zeilen": [
+        17
+      ],
+      "stelle": [
+        41.08,
+        46.98
+      ]
+    }
+  ]
+}

@@ -1,0 +1,398 @@
+{
+  "id": "b1-u5-on-va-au-cinema",
+  "lernjahr": 1,
+  "einheit": "u5",
+  "niveau": "A2",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "On va au cinéma ?",
+  "situation": "Chloé appelle son ami Ethan. Elle a envie d’aller au cinéma. Samedi, ils sont au cinéma.",
+  "consigne": "Écoute les deux textes et trouve les bonnes réponses.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u5-on-va-au-cinema-1.mp3",
+      "titel": "Document 1 : Au téléphone"
+    },
+    {
+      "pfad": "audio/band-1/b1-u5-on-va-au-cinema-2.mp3",
+      "titel": "Document 2 : Au cinéma"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "chloe",
+      "name": "Chloé",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "ethan",
+      "name": "Ethan",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "vendeur",
+      "name": "Le vendeur",
+      "stimme": "pocket:cml4937"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "ethan",
+      "text": "Allô ?",
+      "von": 0.6,
+      "bis": 2.08
+    },
+    {
+      "audio": 0,
+      "sprecher": "chloe",
+      "text": "Salut Ethan, c’est Chloé. Tu es libre demain ?",
+      "von": 2.53,
+      "bis": 5.86
+    },
+    {
+      "audio": 0,
+      "sprecher": "ethan",
+      "text": "Demain ? Samedi ? Oui, pourquoi ?",
+      "von": 6.31,
+      "bis": 10.19
+    },
+    {
+      "audio": 0,
+      "sprecher": "chloe",
+      "text": "Je voudrais aller au cinéma. Il y a un film génial avec Léna Martin.",
+      "von": 10.64,
+      "bis": 14.94
+    },
+    {
+      "audio": 0,
+      "sprecher": "ethan",
+      "text": "Ah oui, bonne idée ! C’est à quelle heure ?",
+      "von": 15.39,
+      "bis": 17.99
+    },
+    {
+      "audio": 0,
+      "sprecher": "chloe",
+      "text": "Le film est à deux heures ou à six heures moins le quart.",
+      "von": 18.44,
+      "bis": 21.61
+    },
+    {
+      "audio": 0,
+      "sprecher": "ethan",
+      "text": "À deux heures, je ne suis pas libre. J’ai un match de basket.",
+      "von": 22.06,
+      "bis": 26.26
+    },
+    {
+      "audio": 0,
+      "sprecher": "chloe",
+      "text": "Alors, à six heures moins le quart. On a rendez-vous devant le cinéma, à cinq heures et demie.",
+      "von": 26.71,
+      "bis": 31.85
+    },
+    {
+      "audio": 0,
+      "sprecher": "ethan",
+      "text": "D’accord. Et le cinéma, il est où ?",
+      "von": 32.3,
+      "bis": 35.54
+    },
+    {
+      "audio": 0,
+      "sprecher": "chloe",
+      "text": "Dans la rue Lepic, au numéro douze.",
+      "von": 35.99,
+      "bis": 38.5
+    },
+    {
+      "audio": 0,
+      "sprecher": "ethan",
+      "text": "Rue Lepic, numéro douze. Super ! Est-ce que j’invite Yanis aussi ?",
+      "von": 38.95,
+      "bis": 44.75
+    },
+    {
+      "audio": 0,
+      "sprecher": "chloe",
+      "text": "Oui, bonne idée ! À demain !",
+      "von": 45.2,
+      "bis": 47.46
+    },
+    {
+      "audio": 1,
+      "sprecher": "vendeur",
+      "text": "Bonjour ! C’est pour quel film ?",
+      "von": 0.6,
+      "bis": 2.96
+    },
+    {
+      "audio": 1,
+      "sprecher": "ethan",
+      "text": "Pour le film avec Léna Martin, s’il vous plaît. Trois billets.",
+      "von": 3.41,
+      "bis": 7.77
+    },
+    {
+      "audio": 1,
+      "sprecher": "vendeur",
+      "text": "Vous avez quel âge ?",
+      "von": 8.22,
+      "bis": 10.02
+    },
+    {
+      "audio": 1,
+      "sprecher": "chloe",
+      "text": "Moi, j’ai treize ans, et mes amis ont quatorze ans.",
+      "von": 10.47,
+      "bis": 13.56
+    },
+    {
+      "audio": 1,
+      "sprecher": "vendeur",
+      "text": "Alors, c’est sept euros le billet. Ça fait vingt et un euros.",
+      "von": 14.01,
+      "bis": 17.97
+    },
+    {
+      "audio": 1,
+      "sprecher": "ethan",
+      "text": "Voilà. Et on peut manger une glace dans la salle ?",
+      "von": 18.42,
+      "bis": 22.46
+    },
+    {
+      "audio": 1,
+      "sprecher": "vendeur",
+      "text": "Non, les glaces, c’est interdit dans la salle. Mais les boissons, c’est d’accord.",
+      "von": 22.91,
+      "bis": 28.15
+    },
+    {
+      "audio": 1,
+      "sprecher": "ethan",
+      "text": "Alors, trois cocas, s’il vous plaît.",
+      "von": 28.6,
+      "bis": 31.12
+    },
+    {
+      "audio": 1,
+      "sprecher": "vendeur",
+      "text": "Trois cocas, ça fait six euros.",
+      "von": 31.57,
+      "bis": 34.01
+    },
+    {
+      "audio": 1,
+      "sprecher": "chloe",
+      "text": "Euh… Ethan, où est Yanis ?",
+      "von": 34.46,
+      "bis": 36.26
+    },
+    {
+      "audio": 1,
+      "sprecher": "ethan",
+      "text": "Je ne sais pas. Il arrive toujours trop tard !",
+      "von": 36.71,
+      "bis": 40.03
+    },
+    {
+      "audio": 1,
+      "sprecher": "chloe",
+      "text": "Regarde, là-bas ! C’est Yanis !",
+      "von": 40.48,
+      "bis": 43.07
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : Au téléphone",
+      "frage": "Quel jour est-ce qu’ils vont au cinéma ?",
+      "optionen": [
+        "vendredi",
+        "samedi",
+        "dimanche"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        6.31,
+        10.19
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "qcm",
+      "frage": "Pourquoi est-ce qu’Ethan n’est pas libre à deux heures ?",
+      "optionen": [
+        "Il a cours.",
+        "Il va chez sa grand-mère.",
+        "Il a un match de basket."
+      ],
+      "loesung": 2,
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        22.06,
+        26.26
+      ]
+    },
+    {
+      "id": "i3",
+      "typ": "stichwort",
+      "frage": "Le film commence à quelle heure ?",
+      "art": "uhrzeit",
+      "loesungen": [
+        "17h45",
+        "17 h 45",
+        "17:45",
+        "17h45",
+        "six heures moins le quart"
+      ],
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        18.44,
+        21.61
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "stichwort",
+      "frage": "Ils ont rendez-vous à quelle heure ?",
+      "art": "uhrzeit",
+      "loesungen": [
+        "17h30",
+        "17 h 30",
+        "17:30",
+        "17h30",
+        "cinq heures et demie"
+      ],
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        26.71,
+        31.85
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "stichwort",
+      "frage": "Le cinéma est dans la rue Lepic. À quel numéro ?",
+      "art": "zahl",
+      "loesungen": [
+        "12",
+        "douze",
+        "numéro 12",
+        "numéro douze"
+      ],
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        35.99,
+        38.5
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "vrai_faux",
+      "aussage": "Ethan va inviter Yanis.",
+      "loesung": "vrai",
+      "zeilen": [
+        10
+      ],
+      "stelle": [
+        38.95,
+        44.75
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "stichwort",
+      "abschnitt": "Document 2 : Au cinéma",
+      "frage": "Un billet coûte combien ?",
+      "art": "zahl",
+      "loesungen": [
+        "7",
+        "7 €",
+        "7€",
+        "7 euros",
+        "7 euro",
+        "7,00",
+        "7,00 €",
+        "sept euros"
+      ],
+      "zeilen": [
+        16
+      ],
+      "stelle": [
+        14.01,
+        17.97
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "stichwort",
+      "frage": "Les trois billets coûtent combien ?",
+      "art": "zahl",
+      "loesungen": [
+        "21",
+        "21 €",
+        "21€",
+        "21 euros",
+        "21 euro",
+        "21,00",
+        "21,00 €",
+        "vingt et un euros"
+      ],
+      "zeilen": [
+        16
+      ],
+      "stelle": [
+        14.01,
+        17.97
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "vrai_faux",
+      "aussage": "Dans la salle, on peut manger une glace.",
+      "loesung": "faux",
+      "zeilen": [
+        18
+      ],
+      "stelle": [
+        22.91,
+        28.15
+      ]
+    },
+    {
+      "id": "i10",
+      "typ": "qcm",
+      "frage": "Qui arrive trop tard ?",
+      "optionen": [
+        "Chloé",
+        "Ethan",
+        "Yanis"
+      ],
+      "loesung": 2,
+      "zeilen": [
+        22
+      ],
+      "stelle": [
+        36.71,
+        40.03
+      ]
+    }
+  ]
+}

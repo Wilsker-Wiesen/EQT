@@ -1,0 +1,212 @@
+{
+  "id": "b1-u6-qcm",
+  "lernjahr": 1,
+  "einheit": "u6",
+  "niveau": "A1+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "qcm",
+  "titel": "Vous êtes où ?",
+  "situation": "Lina arrive à la plage. Elle cherche son frère Adam et leurs amis. Elle appelle Adam.",
+  "consigne": "Écoute et trouve la bonne réponse.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u6-qcm.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "lina",
+      "name": "Lina",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "adam",
+      "name": "Adam",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "adam",
+      "text": "Allô ?",
+      "von": 0.6,
+      "bis": 2.08
+    },
+    {
+      "audio": 0,
+      "sprecher": "lina",
+      "text": "Allô, Adam ? Je suis à la plage, devant le restaurant bleu. Vous êtes où ?",
+      "von": 2.53,
+      "bis": 7.12
+    },
+    {
+      "audio": 0,
+      "sprecher": "adam",
+      "text": "Nous sommes près de l’eau, sous un grand palmier. Tu vois le palmier ?",
+      "von": 7.57,
+      "bis": 11.77
+    },
+    {
+      "audio": 0,
+      "sprecher": "lina",
+      "text": "Il y a beaucoup de palmiers ici !",
+      "von": 12.22,
+      "bis": 13.97
+    },
+    {
+      "audio": 0,
+      "sprecher": "adam",
+      "text": "Regarde à droite du restaurant. Il y a un bateau blanc. Nous sommes entre le bateau et le palmier.",
+      "von": 14.42,
+      "bis": 20.78
+    },
+    {
+      "audio": 0,
+      "sprecher": "lina",
+      "text": "Ah oui, je vois le bateau. Et toi, tu as ta casquette jaune ?",
+      "von": 21.23,
+      "bis": 25.34
+    },
+    {
+      "audio": 0,
+      "sprecher": "adam",
+      "text": "Non, aujourd’hui, j’ai une casquette verte et un t-shirt noir.",
+      "von": 25.79,
+      "bis": 29.43
+    },
+    {
+      "audio": 0,
+      "sprecher": "adam",
+      "text": "Et Sami est avec moi. Il a un t-shirt rouge.",
+      "von": 29.73,
+      "bis": 33.85
+    },
+    {
+      "audio": 0,
+      "sprecher": "lina",
+      "text": "Et Jade ? Elle est où ?",
+      "von": 34.3,
+      "bis": 36.12
+    },
+    {
+      "audio": 0,
+      "sprecher": "adam",
+      "text": "Jade ? Elle est dans l’eau. Elle nage avec les dauphins ! Non, je rigole. Elle nage, c’est tout.",
+      "von": 36.57,
+      "bis": 44.29
+    },
+    {
+      "audio": 0,
+      "sprecher": "lina",
+      "text": "D’accord. J’arrive !",
+      "von": 44.74,
+      "bis": 46.75
+    }
+  ],
+  "items": [
+    {
+      "id": "q1",
+      "frage": "Où est Lina ?",
+      "optionen": [
+        "sous un palmier",
+        "devant le restaurant",
+        "dans l’eau"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        2.53,
+        7.12
+      ]
+    },
+    {
+      "id": "q2",
+      "frage": "Où sont Adam et ses amis ?",
+      "optionen": [
+        "derrière le restaurant",
+        "sur le bateau",
+        "entre le bateau et le palmier"
+      ],
+      "loesung": 2,
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        14.42,
+        20.78
+      ]
+    },
+    {
+      "id": "q3",
+      "frage": "Le bateau est de quelle couleur ?",
+      "optionen": [
+        "blanc",
+        "bleu",
+        "rouge"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        14.42,
+        20.78
+      ]
+    },
+    {
+      "id": "q4",
+      "frage": "Aujourd’hui, Adam a une casquette…",
+      "optionen": [
+        "jaune.",
+        "noire.",
+        "verte."
+      ],
+      "loesung": 2,
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        25.79,
+        29.43
+      ]
+    },
+    {
+      "id": "q5",
+      "frage": "Qui a un t-shirt rouge ?",
+      "optionen": [
+        "Adam",
+        "Sami",
+        "Jade"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        29.73,
+        33.85
+      ]
+    },
+    {
+      "id": "q6",
+      "frage": "Que fait Jade ?",
+      "optionen": [
+        "Elle mange une glace.",
+        "Elle nage.",
+        "Elle regarde les dauphins."
+      ],
+      "loesung": 1,
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        36.57,
+        44.29
+      ]
+    }
+  ]
+}

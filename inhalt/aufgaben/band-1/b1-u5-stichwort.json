@@ -1,0 +1,243 @@
+{
+  "id": "b1-u5-stichwort",
+  "lernjahr": 1,
+  "einheit": "u5",
+  "niveau": "A1+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "stichwort",
+  "titel": "À la buvette",
+  "situation": "C’est la pause pendant le spectacle. Chloé est à la buvette du collège. Monsieur Roux, le père d’un élève, travaille à la buvette.",
+  "consigne": "Écoute. Ça coûte combien ?",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u5-stichwort.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "chloe",
+      "name": "Chloé",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "roux",
+      "name": "Monsieur Roux",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "roux",
+      "text": "Bonsoir ! Qu’est-ce que tu prends ?",
+      "von": 0.6,
+      "bis": 3.2
+    },
+    {
+      "audio": 0,
+      "sprecher": "chloe",
+      "text": "Bonsoir, monsieur. Une crêpe, ça coûte combien ?",
+      "von": 3.65,
+      "bis": 7.14
+    },
+    {
+      "audio": 0,
+      "sprecher": "roux",
+      "text": "Une crêpe, ça fait deux euros. Et avec du chocolat, deux euros vingt.",
+      "von": 7.59,
+      "bis": 12.43
+    },
+    {
+      "audio": 0,
+      "sprecher": "chloe",
+      "text": "Et les gaufres ?",
+      "von": 12.88,
+      "bis": 13.95
+    },
+    {
+      "audio": 0,
+      "sprecher": "roux",
+      "text": "Les gaufres coûtent trois euros.",
+      "von": 14.4,
+      "bis": 16.92
+    },
+    {
+      "audio": 0,
+      "sprecher": "chloe",
+      "text": "Alors, une crêpe avec du chocolat, s’il vous plaît. Et les boissons ? Il y a quoi ?",
+      "von": 17.37,
+      "bis": 22.09
+    },
+    {
+      "audio": 0,
+      "sprecher": "roux",
+      "text": "Il y a de l’eau minérale, du coca et du jus de fruits. L’eau, c’est un euro. Le coca et le jus de fruits, un euro dix.",
+      "von": 22.54,
+      "bis": 31.46
+    },
+    {
+      "audio": 0,
+      "sprecher": "chloe",
+      "text": "Alors, un jus de fruits, s’il vous plaît. Ça fait combien ?",
+      "von": 31.91,
+      "bis": 35.19
+    },
+    {
+      "audio": 0,
+      "sprecher": "roux",
+      "text": "Deux euros vingt et un euro dix… ça fait trois euros trente.",
+      "von": 35.64,
+      "bis": 39.6
+    },
+    {
+      "audio": 0,
+      "sprecher": "chloe",
+      "text": "Voilà trois euros trente.",
+      "von": 40.05,
+      "bis": 41.64
+    },
+    {
+      "audio": 0,
+      "sprecher": "roux",
+      "text": "Merci ! Et attention : le spectacle, c’est dans cinq minutes !",
+      "von": 42.09,
+      "bis": 46.53
+    }
+  ],
+  "items": [
+    {
+      "id": "s1",
+      "frage": "Une crêpe coûte combien ?",
+      "art": "zahl",
+      "loesungen": [
+        "2",
+        "2 €",
+        "2€",
+        "2 euros",
+        "2 euro",
+        "2,00",
+        "2,00 €",
+        "deux euros"
+      ],
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        7.59,
+        12.43
+      ]
+    },
+    {
+      "id": "s2",
+      "frage": "Une crêpe avec du chocolat coûte combien ?",
+      "art": "zahl",
+      "loesungen": [
+        "2,20",
+        "2,20 €",
+        "2,20€",
+        "2.20",
+        "2 € 20",
+        "2€20",
+        "2 euros 20",
+        "2 euro 20",
+        "2,20 euros",
+        "deux euros vingt"
+      ],
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        7.59,
+        12.43
+      ]
+    },
+    {
+      "id": "s3",
+      "frage": "Une gaufre coûte combien ?",
+      "art": "zahl",
+      "loesungen": [
+        "3",
+        "3 €",
+        "3€",
+        "3 euros",
+        "3 euro",
+        "3,00",
+        "3,00 €",
+        "trois euros"
+      ],
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        14.4,
+        16.92
+      ]
+    },
+    {
+      "id": "s4",
+      "frage": "L’eau minérale coûte combien ?",
+      "art": "zahl",
+      "loesungen": [
+        "1",
+        "1 €",
+        "1€",
+        "1 euros",
+        "1 euro",
+        "1,00",
+        "1,00 €",
+        "un euro"
+      ],
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        22.54,
+        31.46
+      ]
+    },
+    {
+      "id": "s5",
+      "frage": "Qu’est-ce que Chloé prend comme boisson ?",
+      "art": "text",
+      "loesungen": [
+        "un jus de fruits",
+        "jus de fruits",
+        "un jus",
+        "jus",
+        "jus de fruit"
+      ],
+      "zeilen": [
+        7
+      ],
+      "stelle": [
+        31.91,
+        35.19
+      ]
+    },
+    {
+      "id": "s6",
+      "frage": "Ça fait combien pour Chloé ?",
+      "art": "zahl",
+      "loesungen": [
+        "3,30",
+        "3,30 €",
+        "3,30€",
+        "3.30",
+        "3 € 30",
+        "3€30",
+        "3 euros 30",
+        "3 euro 30",
+        "3,30 euros",
+        "trois euros trente"
+      ],
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        35.64,
+        39.6
+      ]
+    }
+  ]
+}

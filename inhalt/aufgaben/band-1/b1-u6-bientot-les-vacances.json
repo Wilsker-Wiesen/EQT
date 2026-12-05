@@ -1,0 +1,329 @@
+{
+  "id": "b1-u6-bientot-les-vacances",
+  "lernjahr": 1,
+  "einheit": "u6",
+  "niveau": "A2",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Bientôt les vacances !",
+  "situation": "D’abord, Sarah fait un sondage pour la radio du collège. Puis, Paul est en vacances à Nice. Il est au marché.",
+  "consigne": "Écoute les deux textes et trouve les bonnes réponses.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u6-bientot-les-vacances-1.mp3",
+      "titel": "Document 1 : Le sondage"
+    },
+    {
+      "pfad": "audio/band-1/b1-u6-bientot-les-vacances-2.mp3",
+      "titel": "Document 2 : Au marché"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "sarah",
+      "name": "Sarah",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "malik",
+      "name": "Malik",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "hugo",
+      "name": "Hugo",
+      "stimme": "pocket:cml4937"
+    },
+    {
+      "id": "vendeuse",
+      "name": "La vendeuse",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "paul",
+      "name": "Paul",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "sarah",
+      "text": "Bonjour ! Ici la radio du collège. Les vacances commencent dans une semaine ! Ma question : qu’est-ce que vous allez faire en vacances ?",
+      "von": 0.6,
+      "bis": 8.51
+    },
+    {
+      "audio": 0,
+      "sprecher": "malik",
+      "text": "Moi, je vais aller chez ma grand-mère, en Bretagne. Elle habite près de la mer. On va faire du bateau et manger des crêpes !",
+      "von": 8.96,
+      "bis": 16.2
+    },
+    {
+      "audio": 0,
+      "sprecher": "sarah",
+      "text": "Super ! Et toi ?",
+      "von": 16.65,
+      "bis": 18.4
+    },
+    {
+      "audio": 0,
+      "sprecher": "hugo",
+      "text": "Moi, je reste à Paris. Mes parents travaillent. Mais je vais faire un stage de foot. Et je vais regarder beaucoup de séries !",
+      "von": 18.85,
+      "bis": 26.01
+    },
+    {
+      "audio": 0,
+      "sprecher": "sarah",
+      "text": "Et moi ? Je vais visiter Berlin avec mon père. Et je vais parler allemand !",
+      "von": 26.46,
+      "bis": 31.23
+    },
+    {
+      "audio": 1,
+      "sprecher": "vendeuse",
+      "text": "Bonjour, monsieur ! Vous désirez ?",
+      "von": 0.6,
+      "bis": 3.07
+    },
+    {
+      "audio": 1,
+      "sprecher": "paul",
+      "text": "Bonjour, madame. Je voudrais de la socca, s’il vous plaît. Pour trois.",
+      "von": 3.52,
+      "bis": 8.6
+    },
+    {
+      "audio": 1,
+      "sprecher": "vendeuse",
+      "text": "Voilà. Et avec ça ?",
+      "von": 9.05,
+      "bis": 10.79
+    },
+    {
+      "audio": 1,
+      "sprecher": "paul",
+      "text": "Deux eaux minérales et un gâteau, s’il vous plaît.",
+      "von": 11.24,
+      "bis": 14.32
+    },
+    {
+      "audio": 1,
+      "sprecher": "vendeuse",
+      "text": "Ça fait onze euros.",
+      "von": 14.77,
+      "bis": 16.16
+    },
+    {
+      "audio": 1,
+      "sprecher": "paul",
+      "text": "Voilà vingt euros.",
+      "von": 16.61,
+      "bis": 18.57
+    },
+    {
+      "audio": 1,
+      "sprecher": "vendeuse",
+      "text": "Merci. Et voilà neuf euros.",
+      "von": 19.02,
+      "bis": 21.21
+    },
+    {
+      "audio": 1,
+      "sprecher": "paul",
+      "text": "Merci. Il fait quel temps demain ?",
+      "von": 21.66,
+      "bis": 24.5
+    },
+    {
+      "audio": 1,
+      "sprecher": "vendeuse",
+      "text": "Demain ? Il fait beau, comme aujourd’hui ! Bonnes vacances !",
+      "von": 24.95,
+      "bis": 28.86
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : Le sondage",
+      "frage": "Les vacances commencent quand ?",
+      "optionen": [
+        "demain",
+        "dans une semaine",
+        "dans un mois"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        8.51
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "qcm_multi",
+      "frage": "Qu’est-ce que Malik va faire en vacances ? Trouve les deux bonnes réponses.",
+      "optionen": [
+        "faire du vélo",
+        "faire du bateau",
+        "nager",
+        "manger des crêpes"
+      ],
+      "bilder": [
+        "bilder/twemoji/velo.svg",
+        "bilder/twemoji/bateau.svg",
+        "bilder/twemoji/nager.svg",
+        "bilder/twemoji/crepe.svg"
+      ],
+      "loesung": [
+        1,
+        3
+      ],
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        8.96,
+        16.2
+      ]
+    },
+    {
+      "id": "i3",
+      "typ": "vrai_faux",
+      "aussage": "Hugo va rester à Paris.",
+      "loesung": "vrai",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        18.85,
+        26.01
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "qcm",
+      "frage": "Hugo va faire un stage de…",
+      "optionen": [
+        "tennis.",
+        "judo.",
+        "foot."
+      ],
+      "loesung": 2,
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        18.85,
+        26.01
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "stichwort",
+      "frage": "Sarah va visiter quelle ville ?",
+      "art": "name",
+      "loesungen": [
+        "Berlin"
+      ],
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        26.46,
+        31.23
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "qcm_multi",
+      "abschnitt": "Document 2 : Au marché",
+      "frage": "Qu’est-ce que Paul achète ?",
+      "optionen": [
+        "de la socca",
+        "des chips",
+        "deux eaux minérales",
+        "un gâteau"
+      ],
+      "loesung": [
+        0,
+        2,
+        3
+      ],
+      "zeilen": [
+        6,
+        8
+      ],
+      "stelle": [
+        3.52,
+        14.32
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "stichwort",
+      "frage": "Ça fait combien ?",
+      "art": "zahl",
+      "loesungen": [
+        "11",
+        "11 €",
+        "11€",
+        "11 euros",
+        "11 euro",
+        "11,00",
+        "11,00 €",
+        "onze euros"
+      ],
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        14.77,
+        16.16
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "stichwort",
+      "frage": "Paul donne combien d’euros à la vendeuse ?",
+      "art": "zahl",
+      "loesungen": [
+        "20",
+        "20 €",
+        "20€",
+        "20 euros",
+        "20 euro",
+        "20,00",
+        "20,00 €",
+        "vingt euros"
+      ],
+      "zeilen": [
+        10
+      ],
+      "stelle": [
+        16.61,
+        18.57
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "vrai_faux",
+      "aussage": "Demain, il pleut.",
+      "loesung": "faux",
+      "zeilen": [
+        13
+      ],
+      "stelle": [
+        24.95,
+        28.86
+      ]
+    }
+  ]
+}

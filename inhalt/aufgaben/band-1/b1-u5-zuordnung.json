@@ -1,0 +1,159 @@
+{
+  "id": "b1-u5-zuordnung",
+  "lernjahr": 1,
+  "einheit": "u5",
+  "niveau": "A1",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "zuordnung",
+  "titel": "Qu’est-ce que tu fais ce soir ?",
+  "situation": "C’est vendredi. Quatre amis de Sarah racontent : qu’est-ce qu’ils vont faire ce soir ?",
+  "consigne": "Écoute. Où est-ce qu’ils vont ? Attention : il y a une réponse de trop.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u5-zuordnung-1.mp3",
+      "titel": "Personne 1 : Léa"
+    },
+    {
+      "pfad": "audio/band-1/b1-u5-zuordnung-2.mp3",
+      "titel": "Personne 2 : Malik"
+    },
+    {
+      "pfad": "audio/band-1/b1-u5-zuordnung-3.mp3",
+      "titel": "Personne 3 : Nina"
+    },
+    {
+      "pfad": "audio/band-1/b1-u5-zuordnung-4.mp3",
+      "titel": "Personne 4 : Hugo"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "lea",
+      "name": "Léa",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "malik",
+      "name": "Malik",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "nina",
+      "name": "Nina",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "hugo",
+      "name": "Hugo",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "ziele": [
+    {
+      "id": "concert",
+      "text": "un concert",
+      "bild": "bilder/twemoji/guitare.svg"
+    },
+    {
+      "id": "shopping",
+      "text": "faire du shopping",
+      "bild": "bilder/twemoji/chaussures.svg"
+    },
+    {
+      "id": "librairie",
+      "text": "une librairie",
+      "bild": "bilder/twemoji/livre.svg"
+    },
+    {
+      "id": "cinema",
+      "text": "un cinéma",
+      "bild": "bilder/twemoji/cinema.svg"
+    },
+    {
+      "id": "foot",
+      "text": "un match de foot",
+      "bild": "bilder/twemoji/foot.svg"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "lea",
+      "text": "Ce soir, je vais au cinéma avec ma sœur. On va regarder un film génial. Le film commence à huit heures.",
+      "von": 0.6,
+      "bis": 7.46
+    },
+    {
+      "audio": 1,
+      "sprecher": "malik",
+      "text": "Moi, je vais à un concert de rap avec mon frère. Les billets coûtent vingt euros. Mais c’est mon anniversaire, alors c’est un cadeau de mon père !",
+      "von": 0.6,
+      "bis": 8.96
+    },
+    {
+      "audio": 2,
+      "sprecher": "nina",
+      "text": "Ce soir ? Je reste à la maison. Je vais regarder un match de foot à la télé avec mon père. Allez le PSG !",
+      "von": 0.6,
+      "bis": 6.85
+    },
+    {
+      "audio": 3,
+      "sprecher": "hugo",
+      "text": "Je vais à la librairie avec ma mère. Je voudrais acheter une BD pour mon ami Yanis. C’est son anniversaire demain.",
+      "von": 0.6,
+      "bis": 7.36
+    }
+  ],
+  "items": [
+    {
+      "id": "a1",
+      "frage": "Léa",
+      "loesung": "cinema",
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        7.46
+      ]
+    },
+    {
+      "id": "a2",
+      "frage": "Malik",
+      "loesung": "concert",
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        0.6,
+        8.96
+      ]
+    },
+    {
+      "id": "a3",
+      "frage": "Nina",
+      "loesung": "foot",
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        0.6,
+        6.85
+      ]
+    },
+    {
+      "id": "a4",
+      "frage": "Hugo",
+      "loesung": "librairie",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        0.6,
+        7.36
+      ]
+    }
+  ]
+}

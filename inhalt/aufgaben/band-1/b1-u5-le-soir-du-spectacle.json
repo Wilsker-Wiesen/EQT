@@ -1,0 +1,407 @@
+{
+  "id": "b1-u5-le-soir-du-spectacle",
+  "lernjahr": 1,
+  "einheit": "u5",
+  "niveau": "A2",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Le soir du spectacle",
+  "situation": "Ce soir, la classe de Yanis joue une pièce de théâtre au collège. D’abord, madame Lambert parle avec les élèves. Puis, pendant la pause, Sarah, de la radio du collège, fait une interview avec les spectateurs.",
+  "consigne": "Écoute les deux textes et trouve les bonnes réponses.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u5-le-soir-du-spectacle-1.mp3",
+      "titel": "Document 1 : Une heure avant le spectacle"
+    },
+    {
+      "pfad": "audio/band-1/b1-u5-le-soir-du-spectacle-2.mp3",
+      "titel": "Document 2 : La pause"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "lambert",
+      "name": "Madame Lambert",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "yanis",
+      "name": "Yanis",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "malik",
+      "name": "Malik",
+      "stimme": "pocket:cml4937"
+    },
+    {
+      "id": "sarah",
+      "name": "Sarah",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "roux",
+      "name": "Monsieur Roux",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "hugo",
+      "name": "Hugo",
+      "stimme": "pocket:cml4937"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "lambert",
+      "text": "Alors, tout le monde est là ? Yanis ? Malik ?",
+      "von": 0.6,
+      "bis": 3.76
+    },
+    {
+      "audio": 0,
+      "sprecher": "yanis",
+      "text": "Oui, madame, je suis là. Mais Malik n’est pas là.",
+      "von": 4.21,
+      "bis": 7.77
+    },
+    {
+      "audio": 0,
+      "sprecher": "lambert",
+      "text": "Quoi ? Mais le spectacle commence dans une heure !",
+      "von": 8.22,
+      "bis": 11.2
+    },
+    {
+      "audio": 0,
+      "sprecher": "malik",
+      "text": "Pardon, madame ! Je suis là ! J’ai un problème avec le bus. C’est l’horreur !",
+      "von": 11.65,
+      "bis": 17.05
+    },
+    {
+      "audio": 0,
+      "sprecher": "lambert",
+      "text": "Bon, Malik. Tu as ta casquette pour ton rôle ?",
+      "von": 17.5,
+      "bis": 20.5
+    },
+    {
+      "audio": 0,
+      "sprecher": "malik",
+      "text": "Ma casquette ? Oh non ! Elle est à la maison !",
+      "von": 20.95,
+      "bis": 24.59
+    },
+    {
+      "audio": 0,
+      "sprecher": "lambert",
+      "text": "Ce n’est pas un problème. Prends la casquette de Yanis.",
+      "von": 25.04,
+      "bis": 27.87
+    },
+    {
+      "audio": 0,
+      "sprecher": "yanis",
+      "text": "Et moi ? Je joue sans casquette ?",
+      "von": 28.32,
+      "bis": 31.4
+    },
+    {
+      "audio": 0,
+      "sprecher": "lambert",
+      "text": "Oui. Toi, ton rôle, c’est un professeur. Écoutez tout le monde ! Après la scène trois, il y a une pause de vingt minutes.",
+      "von": 31.85,
+      "bis": 38.94
+    },
+    {
+      "audio": 0,
+      "sprecher": "lambert",
+      "text": "Inès va filmer le spectacle avec la caméra du collège. Et les portables, c’est interdit sur scène !",
+      "von": 39.24,
+      "bis": 45.47
+    },
+    {
+      "audio": 0,
+      "sprecher": "yanis",
+      "text": "D’accord, madame. Mais j’ai peur…",
+      "von": 45.92,
+      "bis": 49.48
+    },
+    {
+      "audio": 0,
+      "sprecher": "lambert",
+      "text": "C’est normal, Yanis. Tout le monde a peur avant un spectacle. Allez, on fait encore une répétition !",
+      "von": 49.93,
+      "bis": 55.93
+    },
+    {
+      "audio": 1,
+      "sprecher": "sarah",
+      "text": "Bonsoir, c’est Sarah, de la radio du collège. C’est la pause. Monsieur, vous aimez le spectacle ?",
+      "von": 0.6,
+      "bis": 6.73
+    },
+    {
+      "audio": 1,
+      "sprecher": "roux",
+      "text": "Oui, j’adore ! Les élèves sont super. Et l’histoire est vraiment cool.",
+      "von": 7.18,
+      "bis": 12.9
+    },
+    {
+      "audio": 1,
+      "sprecher": "sarah",
+      "text": "Votre fille joue dans la pièce ?",
+      "von": 13.35,
+      "bis": 15.2
+    },
+    {
+      "audio": 1,
+      "sprecher": "roux",
+      "text": "Non, mon fils. C’est Malik, le garçon avec la casquette.",
+      "von": 15.65,
+      "bis": 20.25
+    },
+    {
+      "audio": 1,
+      "sprecher": "sarah",
+      "text": "Et toi ? Tu t’appelles comment ?",
+      "von": 20.7,
+      "bis": 22.75
+    },
+    {
+      "audio": 1,
+      "sprecher": "hugo",
+      "text": "Hugo. J’ai onze ans. Ma sœur est dans la classe de Yanis.",
+      "von": 23.2,
+      "bis": 28.2
+    },
+    {
+      "audio": 1,
+      "sprecher": "sarah",
+      "text": "Tu aimes le spectacle ?",
+      "von": 28.65,
+      "bis": 30.09
+    },
+    {
+      "audio": 1,
+      "sprecher": "hugo",
+      "text": "Bof… Moi, j’adore le foot. Le théâtre, c’est nul.",
+      "von": 30.54,
+      "bis": 35.54
+    },
+    {
+      "audio": 1,
+      "sprecher": "sarah",
+      "text": "Et qu’est-ce que tu prends à la buvette ?",
+      "von": 35.99,
+      "bis": 37.94
+    },
+    {
+      "audio": 1,
+      "sprecher": "hugo",
+      "text": "Une gaufre et un coca. Ça fait quatre euros.",
+      "von": 38.39,
+      "bis": 42.11
+    },
+    {
+      "audio": 1,
+      "sprecher": "sarah",
+      "text": "Merci ! Attention, tout le monde : la pièce, c’est dans cinq minutes ! Allez dans la salle, s’il vous plaît !",
+      "von": 42.56,
+      "bis": 49.03
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "qcm",
+      "abschnitt": "Document 1 : Une heure avant le spectacle",
+      "frage": "Le spectacle commence quand ?",
+      "optionen": [
+        "dans cinq minutes",
+        "dans vingt minutes",
+        "dans une heure"
+      ],
+      "loesung": 2,
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        8.22,
+        11.2
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "vrai_faux",
+      "aussage": "Malik a un problème avec le bus.",
+      "loesung": "vrai",
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        11.65,
+        17.05
+      ]
+    },
+    {
+      "id": "i3",
+      "typ": "qcm",
+      "frage": "Qu’est-ce que Malik n’a pas ?",
+      "optionen": [
+        "son livre",
+        "sa casquette",
+        "son portable"
+      ],
+      "bilder": [
+        "bilder/twemoji/livre.svg",
+        "bilder/twemoji/casquette.svg",
+        "bilder/twemoji/portable.svg"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        20.95,
+        24.59
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "stichwort",
+      "frage": "Il y a une pause de combien de minutes ?",
+      "art": "zahl",
+      "loesungen": [
+        "20",
+        "vingt",
+        "20 minutes",
+        "vingt minutes"
+      ],
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        31.85,
+        38.94
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "qcm",
+      "frage": "Qui va filmer le spectacle ?",
+      "optionen": [
+        "madame Lambert",
+        "Inès",
+        "Yanis"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        39.24,
+        45.47
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "vrai_faux",
+      "aussage": "Sur scène, les portables, c’est d’accord.",
+      "loesung": "faux",
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        39.24,
+        45.47
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "qcm",
+      "abschnitt": "Document 2 : La pause",
+      "frage": "Le fils de monsieur Roux, c’est qui ?",
+      "optionen": [
+        "Hugo",
+        "Yanis",
+        "Malik"
+      ],
+      "loesung": 2,
+      "zeilen": [
+        15
+      ],
+      "stelle": [
+        15.65,
+        20.25
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "vrai_faux",
+      "aussage": "Hugo adore le théâtre.",
+      "loesung": "faux",
+      "zeilen": [
+        19
+      ],
+      "stelle": [
+        30.54,
+        35.54
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "qcm_multi",
+      "frage": "Qu’est-ce que Hugo prend à la buvette ? Trouve les deux bonnes réponses.",
+      "optionen": [
+        "une glace",
+        "une gaufre",
+        "une crêpe",
+        "un coca"
+      ],
+      "bilder": [
+        "bilder/twemoji/glace.svg",
+        "bilder/twemoji/gaufre.svg",
+        "bilder/twemoji/crepe.svg",
+        "bilder/twemoji/coca.svg"
+      ],
+      "loesung": [
+        1,
+        3
+      ],
+      "zeilen": [
+        21
+      ],
+      "stelle": [
+        38.39,
+        42.11
+      ]
+    },
+    {
+      "id": "i10",
+      "typ": "stichwort",
+      "frage": "Ça fait combien pour Hugo ?",
+      "art": "zahl",
+      "loesungen": [
+        "4",
+        "4 €",
+        "4€",
+        "4 euros",
+        "4 euro",
+        "4,00",
+        "4,00 €",
+        "quatre euros"
+      ],
+      "zeilen": [
+        21
+      ],
+      "stelle": [
+        38.39,
+        42.11
+      ]
+    }
+  ]
+}

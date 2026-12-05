@@ -1,0 +1,383 @@
+{
+  "id": "b1-u2-chez-sami",
+  "lernjahr": 1,
+  "einheit": "u2",
+  "niveau": "A1+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Chez Sami",
+  "situation": "Julie est chez Sami, dans la chambre de Sami. Après, Sami parle avec Adam, le frère de Sami.",
+  "consigne": "Hör die zwei Dokumente an und beantworte die Fragen.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u2-chez-sami-1.mp3",
+      "titel": "Document 1 : Dans la chambre"
+    },
+    {
+      "pfad": "audio/band-1/b1-u2-chez-sami-2.mp3",
+      "titel": "Document 2 : Adam"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "sami",
+      "name": "Sami",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "julie",
+      "name": "Julie",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "adam",
+      "name": "Adam",
+      "stimme": "pocket:cml4937"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "julie",
+      "text": "Oh, c’est cool, ici ! Il y a un ordinateur, une télé… et une guitare !",
+      "von": 0.6,
+      "bis": 4.9
+    },
+    {
+      "audio": 0,
+      "sprecher": "sami",
+      "text": "Oui, et voilà Caramel, le lapin.",
+      "von": 5.35,
+      "bis": 8.75
+    },
+    {
+      "audio": 0,
+      "sprecher": "julie",
+      "text": "Il est super ! Et là, avec le casque, tu écoutes quoi ?",
+      "von": 9.2,
+      "bis": 13.18
+    },
+    {
+      "audio": 0,
+      "sprecher": "sami",
+      "text": "Le rap ! J’adore le rap ! Et toi, tu aimes le rap ?",
+      "von": 13.63,
+      "bis": 18.47
+    },
+    {
+      "audio": 0,
+      "sprecher": "julie",
+      "text": "Le rap ? Euh… Moi, j’écoute la musique classique. Et la pop, aussi.",
+      "von": 18.92,
+      "bis": 23.49
+    },
+    {
+      "audio": 0,
+      "sprecher": "sami",
+      "text": "La musique classique ? Ah bon ? Alors… on joue ensemble ? Un jeu vidéo ?",
+      "von": 23.94,
+      "bis": 29.82
+    },
+    {
+      "audio": 0,
+      "sprecher": "julie",
+      "text": "Les jeux vidéo ? Je déteste ça ! Moi, j’aime les livres et les BD.",
+      "von": 30.27,
+      "bis": 35.5
+    },
+    {
+      "audio": 0,
+      "sprecher": "sami",
+      "text": "D’accord, d’accord… Alors, on regarde la télé ?",
+      "von": 35.95,
+      "bis": 39.99
+    },
+    {
+      "audio": 0,
+      "sprecher": "julie",
+      "text": "La télé ? Pourquoi pas… Mais regarde, Caramel cherche quelque chose !",
+      "von": 40.44,
+      "bis": 44.45
+    },
+    {
+      "audio": 0,
+      "sprecher": "sami",
+      "text": "Ah, Caramel ! Il cherche, il cherche… là, dans le sac !",
+      "von": 44.9,
+      "bis": 49.9
+    },
+    {
+      "audio": 1,
+      "sprecher": "adam",
+      "text": "Coucou, Sami ! C’est Adam.",
+      "von": 0.6,
+      "bis": 3.2
+    },
+    {
+      "audio": 1,
+      "sprecher": "sami",
+      "text": "Salut, Adam ! Ça va ?",
+      "von": 3.65,
+      "bis": 6.01
+    },
+    {
+      "audio": 1,
+      "sprecher": "adam",
+      "text": "Oui, ça va. Écoute : il y a un match de foot dans le parc, avec les copains. Tu arrives ?",
+      "von": 6.46,
+      "bis": 13.38
+    },
+    {
+      "audio": 1,
+      "sprecher": "sami",
+      "text": "Euh… Je suis avec Julie. Julie, tu aimes le foot ?",
+      "von": 13.83,
+      "bis": 19.07
+    },
+    {
+      "audio": 1,
+      "sprecher": "julie",
+      "text": "Le foot ? Oui, j’adore le foot ! Allez, on arrive !",
+      "von": 19.52,
+      "bis": 23.78
+    },
+    {
+      "audio": 1,
+      "sprecher": "adam",
+      "text": "Super ! Et Sami, le ballon, s’il te plaît ! Il est dans la chambre.",
+      "von": 24.23,
+      "bis": 29.63
+    },
+    {
+      "audio": 1,
+      "sprecher": "sami",
+      "text": "D’accord ! Euh… Julie, on arrive comment ? En vélo ?",
+      "von": 30.08,
+      "bis": 35.16
+    },
+    {
+      "audio": 1,
+      "sprecher": "julie",
+      "text": "Non ! Regarde, il y a les rollers, là ! Allez, on arrive en roller !",
+      "von": 35.61,
+      "bis": 40.67
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "qcm_multi",
+      "abschnitt": "Document 1 : Dans la chambre",
+      "frage": "Was gibt es in Samis Zimmer? Kreuze alle richtigen Bilder an.",
+      "optionen": [
+        "un ordinateur",
+        "une télé",
+        "un piano",
+        "une guitare"
+      ],
+      "bilder": [
+        "bilder/twemoji/ordinateur.svg",
+        "bilder/twemoji/television.svg",
+        "bilder/twemoji/piano.svg",
+        "bilder/twemoji/guitare.svg"
+      ],
+      "loesung": [
+        0,
+        1,
+        3
+      ],
+      "zeilen": [
+        0
+      ],
+      "stelle": [
+        0.6,
+        4.9
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "qcm",
+      "frage": "Welches Tier hat Sami?",
+      "optionen": [
+        "un chat",
+        "un lapin",
+        "un chien"
+      ],
+      "bilder": [
+        "bilder/twemoji/chat.svg",
+        "bilder/twemoji/lapin.svg",
+        "bilder/twemoji/chien.svg"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        5.35,
+        8.75
+      ]
+    },
+    {
+      "id": "i3",
+      "typ": "stichwort",
+      "frage": "Wie heißt das Tier?",
+      "art": "name",
+      "loesungen": [
+        "Caramel"
+      ],
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        5.35,
+        8.75
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "qcm",
+      "frage": "Welche Musik hört Sami gern?",
+      "optionen": [
+        "Rock",
+        "Rap",
+        "Elektro"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        13.63,
+        18.47
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "qcm_multi",
+      "frage": "Welche Musik hört Julie?",
+      "optionen": [
+        "Rap",
+        "klassische Musik",
+        "Pop",
+        "Rock"
+      ],
+      "loesung": [
+        1,
+        2
+      ],
+      "zeilen": [
+        4
+      ],
+      "stelle": [
+        18.92,
+        23.49
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "vrai_faux",
+      "aussage": "Julie adore les jeux vidéo.",
+      "loesung": "faux",
+      "zeilen": [
+        6
+      ],
+      "stelle": [
+        30.27,
+        35.5
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "qcm",
+      "abschnitt": "Document 2 : Adam",
+      "frage": "Wer ist Adam?",
+      "optionen": [
+        "ein Freund von Julie",
+        "der Bruder von Sami",
+        "ein Lehrer"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        10
+      ],
+      "stelle": [
+        0.6,
+        3.2
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "qcm",
+      "frage": "Wo ist das Fußballspiel?",
+      "optionen": [
+        "im Hof des Collège",
+        "im Park",
+        "in der Straße"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        12
+      ],
+      "stelle": [
+        6.46,
+        13.38
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "vrai_faux",
+      "aussage": "Julie aime le foot.",
+      "loesung": "vrai",
+      "zeilen": [
+        14
+      ],
+      "stelle": [
+        19.52,
+        23.78
+      ]
+    },
+    {
+      "id": "i10",
+      "typ": "stichwort",
+      "frage": "Was soll Sami mitbringen?",
+      "loesungen": [
+        "den Ball",
+        "Ball",
+        "einen Ball",
+        "le ballon",
+        "ballon"
+      ],
+      "zeilen": [
+        15
+      ],
+      "stelle": [
+        24.23,
+        29.63
+      ]
+    },
+    {
+      "id": "i11",
+      "typ": "qcm",
+      "frage": "Wie kommen Sami und Julie zum Park?",
+      "optionen": [
+        "en vélo",
+        "en roller",
+        "en métro"
+      ],
+      "bilder": [
+        "bilder/twemoji/velo.svg",
+        "bilder/twemoji/roller.svg",
+        "bilder/twemoji/metro.svg"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        17
+      ],
+      "stelle": [
+        35.61,
+        40.67
+      ]
+    }
+  ]
+}

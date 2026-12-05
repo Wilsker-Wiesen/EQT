@@ -1,0 +1,202 @@
+{
+  "id": "b1-u2-qcm-multi",
+  "lernjahr": 1,
+  "einheit": "u2",
+  "niveau": "A1",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "qcm_multi",
+  "titel": "Les clubs du collège",
+  "situation": "Au collège Jean-Moulin, il y a des clubs. Madame Moreau parle avec les élèves.",
+  "consigne": "Hör zu. Kreuze alle richtigen Antworten an.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u2-qcm-multi.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "moreau",
+      "name": "Madame Moreau",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "ilyes",
+      "name": "Ilyes",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "moreau",
+      "text": "Bonjour, les élèves ! Bienvenue au collège ! Au collège, il y a des clubs. Écoutez !",
+      "von": 0.6,
+      "bis": 6.96
+    },
+    {
+      "audio": 0,
+      "sprecher": "moreau",
+      "text": "Il y a un club théâtre. Dans le club théâtre, les élèves préparent une pièce. Et après, ils jouent la pièce sur une scène.",
+      "von": 7.26,
+      "bis": 14.72
+    },
+    {
+      "audio": 0,
+      "sprecher": "moreau",
+      "text": "Il y a aussi un club musique. Les élèves chantent des chansons de rap, de pop et de rock. Et il y a une guitare, une batterie et un piano.",
+      "von": 15.02,
+      "bis": 23.07
+    },
+    {
+      "audio": 0,
+      "sprecher": "moreau",
+      "text": "Et voilà le club technique : les élèves travaillent avec des ordinateurs et des drones.",
+      "von": 23.37,
+      "bis": 28.33
+    },
+    {
+      "audio": 0,
+      "sprecher": "ilyes",
+      "text": "Pardon, madame. Et le foot ? Il y a un club de foot ?",
+      "von": 28.78,
+      "bis": 33.7
+    },
+    {
+      "audio": 0,
+      "sprecher": "moreau",
+      "text": "Le foot ? Désolée, je ne sais pas. Mais il y a un club de basket, avec monsieur Petit.",
+      "von": 34.15,
+      "bis": 39.56
+    },
+    {
+      "audio": 0,
+      "sprecher": "ilyes",
+      "text": "Le basket ? Hmm… Mais le club technique, c’est cool !",
+      "von": 40.01,
+      "bis": 44.13
+    }
+  ],
+  "items": [
+    {
+      "id": "m1",
+      "frage": "Welche Clubs gibt es am Collège sicher?",
+      "optionen": [
+        "Theater",
+        "Musik",
+        "Fußball",
+        "Technik",
+        "Basketball"
+      ],
+      "loesung": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "zeilen": [
+        1,
+        2,
+        3,
+        5
+      ],
+      "stelle": [
+        7.26,
+        39.56
+      ]
+    },
+    {
+      "id": "m2",
+      "frage": "Was machen die Schüler im Theaterclub?",
+      "optionen": [
+        "ein Stück vorbereiten",
+        "Lieder singen",
+        "das Stück auf einer Bühne spielen",
+        "Filme ansehen"
+      ],
+      "loesung": [
+        0,
+        2
+      ],
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        7.26,
+        14.72
+      ]
+    },
+    {
+      "id": "m3",
+      "frage": "Welche Musik singen die Schüler im Musikclub?",
+      "optionen": [
+        "Rap",
+        "Klassik",
+        "Pop",
+        "Rock",
+        "Elektro"
+      ],
+      "loesung": [
+        0,
+        2,
+        3
+      ],
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        15.02,
+        23.07
+      ]
+    },
+    {
+      "id": "m4",
+      "frage": "Welche Instrumente gibt es im Musikclub?",
+      "optionen": [
+        "la guitare",
+        "l’accordéon",
+        "la batterie",
+        "le piano"
+      ],
+      "bilder": [
+        "bilder/twemoji/guitare.svg",
+        "bilder/twemoji/accordeon.svg",
+        "bilder/twemoji/batterie.svg",
+        "bilder/twemoji/piano.svg"
+      ],
+      "loesung": [
+        0,
+        2,
+        3
+      ],
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        15.02,
+        23.07
+      ]
+    },
+    {
+      "id": "m5",
+      "frage": "Womit arbeiten die Schüler im Technikclub?",
+      "optionen": [
+        "mit Computern",
+        "mit Drohnen",
+        "mit Autos",
+        "mit Handys"
+      ],
+      "loesung": [
+        0,
+        1
+      ],
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        23.37,
+        28.33
+      ]
+    }
+  ]
+}

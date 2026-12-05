@@ -1,0 +1,318 @@
+{
+  "id": "b1-u1-salut-de-paris",
+  "lernjahr": 1,
+  "einheit": "u1",
+  "niveau": "A1+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "gemischt",
+  "titel": "Salut de Paris !",
+  "situation": "Chloé aus Paris und Ben aus Dresden sind neue Brieffreunde. Sie schicken sich Sprachnachrichten.",
+  "consigne": "Hör die zwei Nachrichten an und beantworte die Fragen.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u1-salut-de-paris-1.mp3",
+      "titel": "Document 1 : Chloé"
+    },
+    {
+      "pfad": "audio/band-1/b1-u1-salut-de-paris-2.mp3",
+      "titel": "Document 2 : Ben"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "chloe",
+      "name": "Chloé",
+      "stimme": "fr_FR-siwis-medium"
+    },
+    {
+      "id": "ben",
+      "name": "Ben",
+      "stimme": "pocket:cml2114"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "chloe",
+      "text": "Coucou, Ben ! C’est Chloé, de Paris. Ça va ?",
+      "von": 0.6,
+      "bis": 4.28
+    },
+    {
+      "audio": 0,
+      "sprecher": "chloe",
+      "text": "Alors, voilà : je m’appelle Chloé, et j’ai douze ans.",
+      "von": 4.58,
+      "bis": 8.23
+    },
+    {
+      "audio": 0,
+      "sprecher": "chloe",
+      "text": "Je suis à Paris, dans le quartier des Batignolles. C’est un quartier super !",
+      "von": 8.53,
+      "bis": 12.75
+    },
+    {
+      "audio": 0,
+      "sprecher": "chloe",
+      "text": "Ici, c’est le parc des Batignolles. Il est cool, le parc !",
+      "von": 13.05,
+      "bis": 16.83
+    },
+    {
+      "audio": 0,
+      "sprecher": "chloe",
+      "text": "Et là, c’est le café de madame Martin. Elle est super sympa.",
+      "von": 17.13,
+      "bis": 21.11
+    },
+    {
+      "audio": 0,
+      "sprecher": "chloe",
+      "text": "Et voilà Sami. C’est un copain. Il est sympa. Et voilà Lucie : c’est une amie. Elle a onze ans.",
+      "von": 21.41,
+      "bis": 27.87
+    },
+    {
+      "audio": 0,
+      "sprecher": "chloe",
+      "text": "Et toi, Ben ? Tu es comment ? Et Dresde, c’est comment ? À bientôt ! Bisou !",
+      "von": 28.17,
+      "bis": 33.99
+    },
+    {
+      "audio": 1,
+      "sprecher": "ben",
+      "text": "Salut, Chloé ! C’est Ben, de Dresde. Merci, Chloé ! Ça va super, ici.",
+      "von": 0.6,
+      "bis": 6.64
+    },
+    {
+      "audio": 1,
+      "sprecher": "ben",
+      "text": "Alors, moi, j’ai treize ans.",
+      "von": 6.94,
+      "bis": 8.98
+    },
+    {
+      "audio": 1,
+      "sprecher": "ben",
+      "text": "Voilà Paula. C’est une sœur. Elle a sept ans. Elle est sympa.",
+      "von": 9.28,
+      "bis": 14.36
+    },
+    {
+      "audio": 1,
+      "sprecher": "ben",
+      "text": "Et voilà Kalle. C’est un ami. Il est de Cologne, mais il est là, à Dresde, avec papa et maman.",
+      "von": 14.66,
+      "bis": 21.9
+    },
+    {
+      "audio": 1,
+      "sprecher": "ben",
+      "text": "Et voilà Pepe, le perroquet de mamie. Attention, Pepe ! Pardon, Chloé… Pepe est là, sur le portable !",
+      "von": 22.2,
+      "bis": 30.96
+    },
+    {
+      "audio": 1,
+      "sprecher": "ben",
+      "text": "Et Dresde ? Dresde, c’est cool. Mais Paris… Paris, c’est super ! La tour Eiffel, le métro…",
+      "von": 31.26,
+      "bis": 40.42
+    },
+    {
+      "audio": 1,
+      "sprecher": "ben",
+      "text": "Allez, Chloé, à bientôt, à Paris ou à Dresde ! Salut !",
+      "von": 40.72,
+      "bis": 45.88
+    }
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "typ": "stichwort",
+      "abschnitt": "Document 1 : Chloé",
+      "frage": "Wie alt ist Chloé?",
+      "art": "zahl",
+      "loesungen": [
+        "12",
+        "zwölf",
+        "douze"
+      ],
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        4.58,
+        8.23
+      ]
+    },
+    {
+      "id": "i2",
+      "typ": "stichwort",
+      "frage": "Wie heißt Chloés Viertel?",
+      "art": "name",
+      "loesungen": [
+        "Batignolles",
+        "les Batignolles",
+        "des Batignolles"
+      ],
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        8.53,
+        12.75
+      ]
+    },
+    {
+      "id": "i3",
+      "typ": "qcm",
+      "frage": "Was zeigt Chloé zuerst?",
+      "optionen": [
+        "den Park",
+        "die Metro",
+        "das Café"
+      ],
+      "bilder": [
+        "bilder/twemoji/arbre.svg",
+        "bilder/twemoji/metro.svg",
+        "bilder/twemoji/cafe.svg"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        13.05,
+        16.83
+      ]
+    },
+    {
+      "id": "i4",
+      "typ": "qcm",
+      "frage": "Wer ist Sami?",
+      "optionen": [
+        "ein Bruder",
+        "ein Freund",
+        "ein Nachbar"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        21.41,
+        27.87
+      ]
+    },
+    {
+      "id": "i5",
+      "typ": "vrai_faux",
+      "aussage": "Lucie ist zwölf Jahre alt.",
+      "loesung": "faux",
+      "zeilen": [
+        5
+      ],
+      "stelle": [
+        21.41,
+        27.87
+      ]
+    },
+    {
+      "id": "i6",
+      "typ": "stichwort",
+      "abschnitt": "Document 2 : Ben",
+      "frage": "Wie alt ist Ben?",
+      "art": "zahl",
+      "loesungen": [
+        "13",
+        "dreizehn",
+        "treize"
+      ],
+      "zeilen": [
+        8
+      ],
+      "stelle": [
+        6.94,
+        8.98
+      ]
+    },
+    {
+      "id": "i7",
+      "typ": "qcm",
+      "frage": "Wer ist Paula?",
+      "optionen": [
+        "eine Freundin",
+        "eine Schwester",
+        "eine Nachbarin"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        9
+      ],
+      "stelle": [
+        9.28,
+        14.36
+      ]
+    },
+    {
+      "id": "i10",
+      "typ": "qcm",
+      "frage": "Woher kommt Kalle?",
+      "optionen": [
+        "aus Köln",
+        "aus Kassel",
+        "aus Dresden"
+      ],
+      "loesung": 0,
+      "zeilen": [
+        10
+      ],
+      "stelle": [
+        14.66,
+        21.9
+      ]
+    },
+    {
+      "id": "i8",
+      "typ": "qcm",
+      "frage": "Wer ist Pepe?",
+      "optionen": [
+        "eine Katze",
+        "ein Papagei",
+        "ein Freund"
+      ],
+      "bilder": [
+        "bilder/twemoji/chat.svg",
+        "bilder/twemoji/perroquet.svg",
+        "bilder/twemoji/garcon.svg"
+      ],
+      "loesung": 1,
+      "zeilen": [
+        11
+      ],
+      "stelle": [
+        22.2,
+        30.96
+      ]
+    },
+    {
+      "id": "i9",
+      "typ": "vrai_faux",
+      "aussage": "Ben findet Paris super.",
+      "loesung": "vrai",
+      "zeilen": [
+        12
+      ],
+      "stelle": [
+        31.26,
+        40.42
+      ]
+    }
+  ]
+}

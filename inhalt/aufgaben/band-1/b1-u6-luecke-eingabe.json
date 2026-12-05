@@ -1,0 +1,154 @@
+{
+  "id": "b1-u6-luecke-eingabe",
+  "lernjahr": 1,
+  "einheit": "u6",
+  "niveau": "A1+",
+  "status": "entwurf",
+  "audioquelle": "eigen",
+  "format": "luecke_eingabe",
+  "titel": "La météo du week-end",
+  "situation": "Lina et sa famille sont à Nice pour le week-end. À la radio, il y a la météo.",
+  "consigne": "Écoute et trouve le bon mot.",
+  "audio": [
+    {
+      "pfad": "audio/band-1/b1-u6-luecke-eingabe.mp3"
+    }
+  ],
+  "sprecher": [
+    {
+      "id": "paul",
+      "name": "Paul",
+      "stimme": "pocket:cml2114"
+    },
+    {
+      "id": "clara",
+      "name": "Clara",
+      "stimme": "fr_FR-siwis-medium"
+    }
+  ],
+  "transkript": [
+    {
+      "audio": 0,
+      "sprecher": "paul",
+      "text": "Et maintenant, la météo du week-end, avec Clara.",
+      "von": 0.6,
+      "bis": 4.64
+    },
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "Merci, Paul ! Alors, vendredi, à Nice, il fait beau. Il y a du soleil et il fait chaud : vingt-huit degrés.",
+      "von": 5.09,
+      "bis": 12.15
+    },
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "Samedi matin, il y a du vent sur la mer. Attention si vous faites du bateau ! L’après-midi, il pleut. Et le soir, il y a un orage.",
+      "von": 12.45,
+      "bis": 20.72
+    },
+    {
+      "audio": 0,
+      "sprecher": "clara",
+      "text": "Dimanche matin, il fait encore mauvais. Mais l’après-midi, le soleil est là, et il fait vingt-cinq degrés. Alors, allez à la plage !",
+      "von": 21.02,
+      "bis": 29.04
+    },
+    {
+      "audio": 0,
+      "sprecher": "paul",
+      "text": "Merci, Clara ! Bon week-end à tous !",
+      "von": 29.49,
+      "bis": 33.21
+    }
+  ],
+  "items": [
+    {
+      "id": "l1",
+      "satz": "Vendredi, à Nice, il fait ___ .",
+      "loesungen": [
+        "beau"
+      ],
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        5.09,
+        12.15
+      ]
+    },
+    {
+      "id": "l2",
+      "satz": "Vendredi, il fait ___ degrés.",
+      "loesungen": [
+        "28",
+        "vingt-huit",
+        "vingt huit"
+      ],
+      "zeilen": [
+        1
+      ],
+      "stelle": [
+        5.09,
+        12.15
+      ]
+    },
+    {
+      "id": "l3",
+      "satz": "Samedi matin, il y a du ___ sur la mer.",
+      "loesungen": [
+        "vent"
+      ],
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        12.45,
+        20.72
+      ]
+    },
+    {
+      "id": "l4",
+      "satz": "Samedi soir, il y a un ___ .",
+      "loesungen": [
+        "orage"
+      ],
+      "zeilen": [
+        2
+      ],
+      "stelle": [
+        12.45,
+        20.72
+      ]
+    },
+    {
+      "id": "l5",
+      "satz": "Dimanche matin, il fait ___ .",
+      "loesungen": [
+        "mauvais"
+      ],
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        21.02,
+        29.04
+      ]
+    },
+    {
+      "id": "l6",
+      "satz": "Dimanche après-midi, on peut aller à la ___ .",
+      "loesungen": [
+        "plage"
+      ],
+      "zeilen": [
+        3
+      ],
+      "stelle": [
+        21.02,
+        29.04
+      ]
+    }
+  ]
+}
