@@ -23,7 +23,7 @@
     {
       "id": "lina",
       "name": "Lina",
-      "stimme": "fr_FR-siwis-medium"
+      "stimme": "pocket:cml577"
     },
     {
       "id": "adam",
@@ -52,35 +52,35 @@
       "sprecher": "lina",
       "text": "Salut Emma ! C’est Lina. Je suis à Nice avec ma famille pour trois jours. Il fait beau et très chaud ! Et toi, à Paris ? Il pleut, non ?",
       "von": 0.6,
-      "bis": 9.45
+      "bis": 10.16
     },
     {
       "audio": 0,
       "sprecher": "lina",
       "text": "Ce matin, on visite la vieille ville. Les rues sont petites et très jolies, et les maisons sont jaunes et rouges. Il y a un marché avec des fleurs et des fruits.",
-      "von": 9.9,
-      "bis": 18.58
+      "von": 10.61,
+      "bis": 21.21
     },
     {
       "audio": 0,
       "sprecher": "lina",
       "text": "Mon père achète de la socca. C’est une spécialité de Nice. C’est chaud, et j’adore ! Adam trouve ça nul. Il adore les glaces.",
-      "von": 19.03,
-      "bis": 27.23
+      "von": 21.66,
+      "bis": 31.38
     },
     {
       "audio": 0,
       "sprecher": "lina",
       "text": "L’après-midi, on va à la plage. Adam va nager, et moi, je vais lire sous un palmier. J’ai ma bande dessinée de Paris avec moi.",
-      "von": 27.68,
-      "bis": 35.7
+      "von": 31.83,
+      "bis": 40.35
     },
     {
       "audio": 0,
       "sprecher": "lina",
       "text": "Demain, on va faire un tour à vélo sur la promenade des Anglais. Ma mère adore le vélo. Et dimanche, on va prendre un bateau pour voir les dauphins ! Je vais faire des photos pour toi. Bisous, à lundi !",
-      "von": 36.15,
-      "bis": 47.32
+      "von": 40.8,
+      "bis": 53.72
     },
     {
       "audio": 1,
@@ -101,77 +101,77 @@
       "sprecher": "lina",
       "text": "Monsieur, est-ce qu’on va voir des dauphins ?",
       "von": 13.43,
-      "bis": 15.55
+      "bis": 16.27
     },
     {
       "audio": 1,
       "sprecher": "guide",
       "text": "Peut-être ! Les dauphins sont parfois là le matin. Mais ils sont libres, ce n’est pas un spectacle ! Regardez à gauche : c’est la colline du Château.",
-      "von": 16.25,
-      "bis": 25.49
+      "von": 16.97,
+      "bis": 26.21
     },
     {
       "audio": 1,
       "sprecher": "adam",
       "text": "Il fait froid sur la mer !",
-      "von": 26.19,
-      "bis": 28.31
+      "von": 26.91,
+      "bis": 29.03
     },
     {
       "audio": 1,
       "sprecher": "guide",
       "text": "Oui, sur la mer, il y a toujours du vent. Vous avez une veste ?",
-      "von": 29.01,
-      "bis": 33.77
+      "von": 29.73,
+      "bis": 34.49
     },
     {
       "audio": 1,
       "sprecher": "adam",
       "text": "Non… Lina, tu as un pull dans ton sac ?",
-      "von": 34.47,
-      "bis": 38.51
+      "von": 35.19,
+      "bis": 39.23
     },
     {
       "audio": 1,
       "sprecher": "lina",
       "text": "Oui, voilà. Mais c’est mon pull rose !",
-      "von": 39.21,
-      "bis": 41.93
+      "von": 39.93,
+      "bis": 43.65
     },
     {
       "audio": 1,
       "sprecher": "adam",
       "text": "Ce n’est pas un problème ! J’ai froid !",
-      "von": 42.63,
-      "bis": 46.11
+      "von": 44.35,
+      "bis": 47.83
     },
     {
       "audio": 1,
       "sprecher": "lina",
       "text": "Regardez ! Là, devant le bateau ! Un dauphin !",
-      "von": 46.81,
-      "bis": 50.4
+      "von": 48.53,
+      "bis": 52.89
     },
     {
       "audio": 1,
       "sprecher": "guide",
       "text": "Oh, il y a trois dauphins ! Vous avez de la chance ! Ne parlez pas trop fort, s’il vous plaît.",
-      "von": 51.1,
-      "bis": 57.22
+      "von": 53.59,
+      "bis": 59.71
     },
     {
       "audio": 1,
       "sprecher": "adam",
       "text": "C’est génial ! Je vais faire une vidéo pour mes copains. Ils vont adorer !",
-      "von": 57.92,
-      "bis": 62.68
+      "von": 60.41,
+      "bis": 65.17
     },
     {
       "audio": 1,
       "sprecher": "lina",
       "text": "Et moi, je vais faire des photos pour Emma !",
-      "von": 63.38,
-      "bis": 65.71
+      "von": 65.87,
+      "bis": 68.47
     }
   ],
   "items": [
@@ -191,7 +191,7 @@
       ],
       "stelle": [
         0.6,
-        9.45
+        10.16
       ]
     },
     {
@@ -218,8 +218,8 @@
         1
       ],
       "stelle": [
-        9.9,
-        18.58
+        10.61,
+        21.21
       ]
     },
     {
@@ -231,8 +231,8 @@
         2
       ],
       "stelle": [
-        19.03,
-        27.23
+        21.66,
+        31.38
       ]
     },
     {
@@ -249,8 +249,8 @@
         3
       ],
       "stelle": [
-        27.68,
-        35.7
+        31.83,
+        40.35
       ]
     },
     {
@@ -272,8 +272,8 @@
         4
       ],
       "stelle": [
-        36.15,
-        47.32
+        40.8,
+        53.72
       ]
     },
     {
@@ -326,8 +326,8 @@
         12
       ],
       "stelle": [
-        34.47,
-        41.93
+        35.19,
+        43.65
       ]
     },
     {
@@ -343,8 +343,8 @@
         15
       ],
       "stelle": [
-        51.1,
-        57.22
+        53.59,
+        59.71
       ]
     },
     {
@@ -361,8 +361,8 @@
         16
       ],
       "stelle": [
-        57.92,
-        62.68
+        60.41,
+        65.17
       ]
     }
   ]

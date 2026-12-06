@@ -23,7 +23,7 @@
     {
       "id": "lucie",
       "name": "Lucie",
-      "stimme": "fr_FR-siwis-medium"
+      "stimme": "pocket:cml577"
     },
     {
       "id": "romain",
@@ -47,70 +47,70 @@
       "sprecher": "anim",
       "text": "Bonjour et bienvenue dans « Martinique nature » ! Aujourd’hui, nous parlons de la randonnée la plus célèbre de l’île : la montagne Pelée. Avec moi, il y a Patrick, guide de montagne depuis vingt ans. Patrick, la montagne Pelée, c’est quoi ?",
       "von": 0.6,
-      "bis": 14.14
+      "bis": 14.01
     },
     {
       "audio": 0,
       "sprecher": "guide",
       "text": "C’est un volcan, dans le nord de l’île. Il fait presque mille quatre cents mètres. C’est le point le plus haut de la Martinique. Et il est toujours en activité : en mille neuf cent deux, il y a eu une grande catastrophe : le volcan a détruit la ville de Saint-Pierre.",
-      "von": 14.84,
-      "bis": 30.56
+      "von": 14.71,
+      "bis": 30.43
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Combien de temps est-ce qu’il faut pour monter ?",
-      "von": 31.26,
-      "bis": 33.21
+      "von": 31.13,
+      "bis": 33.09
     },
     {
       "audio": 0,
       "sprecher": "guide",
       "text": "Environ deux heures pour monter, et une heure et demie pour descendre. C’est une randonnée assez difficile. Elle n’est pas pour les enfants de moins de dix ans.",
-      "von": 33.91,
-      "bis": 43.07
+      "von": 33.79,
+      "bis": 42.95
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Quand est-ce qu’il faut partir ?",
-      "von": 43.77,
-      "bis": 45.3
+      "von": 43.65,
+      "bis": 45.13
     },
     {
       "audio": 0,
       "sprecher": "guide",
       "text": "Très tôt le matin, à six heures ou sept heures. Après, il fait trop chaud. Et souvent, à midi, les nuages arrivent, et on ne voit plus rien.",
-      "von": 46.0,
-      "bis": 54.76
+      "von": 45.83,
+      "bis": 54.59
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Qu’est-ce qu’il faut prendre dans son sac ?",
-      "von": 55.46,
-      "bis": 57.35
+      "von": 55.29,
+      "bis": 57.14
     },
     {
       "audio": 0,
       "sprecher": "guide",
       "text": "Beaucoup d’eau : au moins un litre et demi par personne. Une casquette pour le soleil. Et une veste, parce qu’en haut, il fait souvent froid et il pleut. Et surtout de bonnes chaussures ! Le chemin est très glissant quand il pleut.",
-      "von": 58.05,
-      "bis": 72.49
+      "von": 57.84,
+      "bis": 72.28
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Et pour finir ?",
-      "von": 73.19,
-      "bis": 74.35
+      "von": 72.98,
+      "bis": 74.14
     },
     {
       "audio": 0,
       "sprecher": "guide",
       "text": "Ne quittez jamais le chemin. Et regardez la météo avant de partir. S’il y a un danger, on ne monte pas !",
-      "von": 75.05,
-      "bis": 82.45
+      "von": 74.84,
+      "bis": 82.24
     },
     {
       "audio": 1,
@@ -124,77 +124,77 @@
       "sprecher": "lucie",
       "text": "Depuis une heure seulement ! Allez, courage, Romain ! On est presque à la moitié.",
       "von": 7.18,
-      "bis": 12.15
+      "bis": 13.54
     },
     {
       "audio": 1,
       "sprecher": "romain",
       "text": "Seulement la moitié ? J’ai déjà bu presque toute mon eau !",
-      "von": 12.85,
-      "bis": 17.05
+      "von": 14.24,
+      "bis": 18.44
     },
     {
       "audio": 1,
       "sprecher": "lucie",
       "text": "Je t’ai dit de prendre deux bouteilles ! Tiens, je te donne un peu de mon eau.",
-      "von": 17.75,
-      "bis": 21.86
+      "von": 19.14,
+      "bis": 23.42
     },
     {
       "audio": 1,
       "sprecher": "romain",
       "text": "Merci. Oh, regarde, là, dans l’arbre ! Un petit oiseau vert. Il est très rapide !",
-      "von": 22.56,
-      "bis": 29.0
+      "von": 24.12,
+      "bis": 30.56
     },
     {
       "audio": 1,
       "sprecher": "lucie",
       "text": "C’est un colibri ! Il y en a beaucoup ici. Tu as de la chance, ils sont difficiles à photographier.",
-      "von": 29.7,
-      "bis": 35.53
+      "von": 31.26,
+      "bis": 38.1
     },
     {
       "audio": 1,
       "sprecher": "romain",
       "text": "Trop tard, il est parti… Et le temps change. Il commence à faire froid.",
-      "von": 36.23,
-      "bis": 41.95
+      "von": 38.8,
+      "bis": 44.52
     },
     {
       "audio": 1,
       "sprecher": "lucie",
       "text": "Normal, on monte. Mets ta veste. Tu vois ? Le guide du podcast avait raison !",
-      "von": 42.65,
-      "bis": 48.46
+      "von": 45.22,
+      "bis": 52.14
     },
     {
       "audio": 1,
       "sprecher": "romain",
       "text": "Lucie… Ce sont des nuages, là-haut ? On ne verra rien !",
-      "von": 49.16,
-      "bis": 53.76
+      "von": 52.84,
+      "bis": 57.44
     },
     {
       "audio": 1,
       "sprecher": "lucie",
       "text": "Peut-être que les nuages vont partir avec le vent. On monte encore trente minutes, et on regarde. Si le temps est trop mauvais, on rentre.",
-      "von": 54.46,
-      "bis": 61.98
+      "von": 58.14,
+      "bis": 66.9
     },
     {
       "audio": 1,
       "sprecher": "romain",
       "text": "D’accord. Mais à la maison, je mange tout le colombo de ta mamie !",
-      "von": 62.68,
-      "bis": 67.52
+      "von": 67.6,
+      "bis": 72.44
     },
     {
       "audio": 1,
       "sprecher": "lucie",
       "text": "Ha ! Si tu arrives en haut, je te donne ma part !",
-      "von": 68.22,
-      "bis": 71.33
+      "von": 73.14,
+      "bis": 77.1
     }
   ],
   "items": [
@@ -220,8 +220,8 @@
         1
       ],
       "stelle": [
-        14.84,
-        30.56
+        14.71,
+        30.43
       ]
     },
     {
@@ -233,8 +233,8 @@
         1
       ],
       "stelle": [
-        14.84,
-        30.56
+        14.71,
+        30.43
       ]
     },
     {
@@ -251,8 +251,8 @@
         1
       ],
       "stelle": [
-        14.84,
-        30.56
+        14.71,
+        30.43
       ]
     },
     {
@@ -269,8 +269,8 @@
         3
       ],
       "stelle": [
-        33.91,
-        43.07
+        33.79,
+        42.95
       ]
     },
     {
@@ -287,8 +287,8 @@
         5
       ],
       "stelle": [
-        46.0,
-        54.76
+        45.83,
+        54.59
       ]
     },
     {
@@ -318,8 +318,8 @@
         7
       ],
       "stelle": [
-        58.05,
-        72.49
+        57.84,
+        72.28
       ]
     },
     {
@@ -333,8 +333,8 @@
         9
       ],
       "stelle": [
-        75.05,
-        82.45
+        74.84,
+        82.24
       ]
     },
     {
@@ -354,7 +354,7 @@
       ],
       "stelle": [
         7.18,
-        12.15
+        13.54
       ]
     },
     {
@@ -371,8 +371,8 @@
         12
       ],
       "stelle": [
-        12.85,
-        17.05
+        14.24,
+        18.44
       ]
     },
     {
@@ -396,8 +396,8 @@
         14
       ],
       "stelle": [
-        22.56,
-        29.0
+        24.12,
+        30.56
       ]
     },
     {
@@ -409,8 +409,8 @@
         16
       ],
       "stelle": [
-        36.23,
-        41.95
+        38.8,
+        44.52
       ]
     },
     {
@@ -427,8 +427,8 @@
         19
       ],
       "stelle": [
-        54.46,
-        61.98
+        58.14,
+        66.9
       ]
     }
   ]

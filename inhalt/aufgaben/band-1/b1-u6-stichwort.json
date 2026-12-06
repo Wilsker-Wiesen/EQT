@@ -23,7 +23,7 @@
     {
       "id": "dame",
       "name": "La dame",
-      "stimme": "fr_FR-siwis-medium"
+      "stimme": "pocket:cml7400"
     }
   ],
   "transkript": [
@@ -39,98 +39,98 @@
       "sprecher": "dame",
       "text": "Non, ce n’est pas loin. À pied, c’est dix minutes.",
       "von": 5.58,
-      "bis": 9.1
+      "bis": 10.02
     },
     {
       "audio": 0,
       "sprecher": "dame",
       "text": "Allez tout droit, puis tournez à gauche, dans la rue de France. Traversez la promenade des Anglais, et voilà la mer !",
-      "von": 9.55,
-      "bis": 16.44
+      "von": 10.47,
+      "bis": 18.75
     },
     {
       "audio": 0,
       "sprecher": "paul",
       "text": "Tout droit, puis à gauche, rue de France… Merci ! Et pour la colline du Château, il y a un bus ?",
-      "von": 17.14,
-      "bis": 23.58
+      "von": 19.45,
+      "bis": 25.89
     },
     {
       "audio": 0,
       "sprecher": "dame",
       "text": "Oui, c’est le bus numéro trente-trois. Il va au port, à côté de la colline. L’arrêt est à côté de la boulangerie, là-bas.",
-      "von": 24.28,
-      "bis": 31.68
+      "von": 26.59,
+      "bis": 36.31
     },
     {
       "audio": 0,
       "sprecher": "paul",
       "text": "Et le bus passe à quelle heure ?",
-      "von": 32.38,
-      "bis": 34.58
+      "von": 37.01,
+      "bis": 39.21
     },
     {
       "audio": 0,
       "sprecher": "dame",
       "text": "Il y a un bus à onze heures et quart. Mais avec le bus, ce n’est pas très drôle. Prenez l’escalier ! En haut, la vue est très belle.",
-      "von": 35.28,
-      "bis": 43.21
+      "von": 39.91,
+      "bis": 50.19
     },
     {
       "audio": 0,
       "sprecher": "paul",
       "text": "Ah, l’escalier ? Ma sœur a mal au pied… Alors, on va prendre le bus. Et le billet, c’est combien ?",
-      "von": 43.91,
-      "bis": 51.47
+      "von": 50.89,
+      "bis": 58.45
     },
     {
       "audio": 0,
       "sprecher": "dame",
       "text": "Deux euros. Vous êtes d’où ? Vous êtes anglais ?",
-      "von": 52.17,
-      "bis": 55.23
+      "von": 59.15,
+      "bis": 63.99
     },
     {
       "audio": 0,
       "sprecher": "paul",
       "text": "Non, je suis allemand. J’habite à Francfort. Je suis à Nice avec ma sœur pour une semaine.",
-      "von": 55.93,
-      "bis": 62.61
+      "von": 64.69,
+      "bis": 71.37
     },
     {
       "audio": 0,
       "sprecher": "dame",
       "text": "Ah, Francfort ! Ma fille habite à Francfort ! Alors, une question pour vous : est-ce que vous connaissez la socca ?",
-      "von": 63.31,
-      "bis": 69.97
+      "von": 72.07,
+      "bis": 80.75
     },
     {
       "audio": 0,
       "sprecher": "paul",
       "text": "La socca ? Non. C’est quoi ?",
-      "von": 70.67,
-      "bis": 73.51
+      "von": 81.45,
+      "bis": 84.29
     },
     {
       "audio": 0,
       "sprecher": "dame",
       "text": "C’est la spécialité de Nice ! Allez au marché, dans la vieille ville. Là, la socca est très bonne.",
-      "von": 74.21,
-      "bis": 80.41
+      "von": 84.99,
+      "bis": 92.23
     },
     {
       "audio": 0,
       "sprecher": "paul",
       "text": "Merci beaucoup, madame !",
-      "von": 81.11,
-      "bis": 83.39
+      "von": 92.93,
+      "bis": 95.21
     },
     {
       "audio": 0,
       "sprecher": "dame",
       "text": "Bonne journée et bonnes vacances !",
-      "von": 84.09,
-      "bis": 86.32
+      "von": 95.91,
+      "bis": 98.35
     }
   ],
   "items": [
@@ -149,7 +149,7 @@
       ],
       "stelle": [
         5.58,
-        9.1
+        10.02
       ]
     },
     {
@@ -166,8 +166,8 @@
         2
       ],
       "stelle": [
-        9.55,
-        16.44
+        10.47,
+        18.75
       ]
     },
     {
@@ -183,8 +183,8 @@
         4
       ],
       "stelle": [
-        24.28,
-        31.68
+        26.59,
+        36.31
       ]
     },
     {
@@ -200,8 +200,8 @@
         4
       ],
       "stelle": [
-        24.28,
-        31.68
+        26.59,
+        36.31
       ]
     },
     {
@@ -216,8 +216,8 @@
         6
       ],
       "stelle": [
-        35.28,
-        43.21
+        39.91,
+        50.19
       ]
     },
     {
@@ -238,8 +238,8 @@
         8
       ],
       "stelle": [
-        52.17,
-        55.23
+        59.15,
+        63.99
       ]
     },
     {
@@ -254,8 +254,8 @@
         9
       ],
       "stelle": [
-        55.93,
-        62.61
+        64.69,
+        71.37
       ]
     },
     {
@@ -271,8 +271,8 @@
         12
       ],
       "stelle": [
-        74.21,
-        80.41
+        84.99,
+        92.23
       ]
     }
   ]

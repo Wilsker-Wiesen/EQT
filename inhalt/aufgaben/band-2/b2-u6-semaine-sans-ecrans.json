@@ -28,7 +28,7 @@
     {
       "id": "leonie",
       "name": "Léonie",
-      "stimme": "fr_FR-siwis-medium"
+      "stimme": "pocket:cml577"
     },
     {
       "id": "matheo",
@@ -60,98 +60,98 @@
       "sprecher": "cpe",
       "text": "Bonjour à tous ! Ici madame Diallo. Vous connaissez les résultats de notre sondage : en moyenne, vous passez trois heures par jour devant un écran. Alors, voilà notre défi : la semaine sans écrans ! Elle commence le lundi quatorze juin. Et elle finit le dimanche vingt juin.",
       "von": 0.6,
-      "bis": 16.67
+      "bis": 16.78
     },
     {
       "audio": 0,
       "sprecher": "cpe",
       "text": "C’est facile. Pendant sept jours, pas de télévision, pas de jeux vidéo, pas de réseaux sociaux. Votre portable, c’est seulement pour appeler vos parents.",
-      "von": 17.12,
-      "bis": 26.03
+      "von": 17.23,
+      "bis": 26.2
     },
     {
       "audio": 0,
       "sprecher": "cpe",
       "text": "Et l’ordinateur pour les devoirs ? Pas de problème : vous avez le droit de l’utiliser au CDI.",
-      "von": 26.48,
-      "bis": 31.54
+      "von": 26.65,
+      "bis": 31.65
     },
     {
       "audio": 0,
       "sprecher": "cpe",
       "text": "Pour vous aider, le collège propose des activités : du ping-pong à la récré, un club d’échecs le mardi, et le jeudi soir, une grande soirée jeux au gymnase. Vos parents peuvent venir aussi !",
-      "von": 31.99,
-      "bis": 42.81
+      "von": 32.1,
+      "bis": 42.94
     },
     {
       "audio": 0,
       "sprecher": "cpe",
       "text": "À la fin, chaque classe qui participe gagne un prix : une sortie à la piscine pour toute la classe. Donnez votre nom à votre professeur principal avant vendredi !",
-      "von": 43.26,
-      "bis": 52.31
+      "von": 43.39,
+      "bis": 52.58
     },
     {
       "audio": 1,
       "sprecher": "leonie",
       "text": "Alors, Mathéo, ta semaine sans écrans, ça a été ?",
       "von": 0.6,
-      "bis": 3.91
+      "bis": 3.92
     },
     {
       "audio": 1,
       "sprecher": "matheo",
       "text": "Oh là là, les deux premiers jours, ça a été horrible ! Le soir, je n’ai pas su quoi faire. Et j’ai eu peur de ne pas voir les messages de mes copains.",
-      "von": 4.61,
-      "bis": 12.97
+      "von": 4.62,
+      "bis": 12.98
     },
     {
       "audio": 1,
       "sprecher": "leonie",
       "text": "Et après ?",
-      "von": 13.67,
-      "bis": 14.55
+      "von": 13.68,
+      "bis": 15.32
     },
     {
       "audio": 1,
       "sprecher": "matheo",
       "text": "Après, ça a été super. Mercredi, j’ai fait du vélo avec mon père, et jeudi, j’ai gagné trois parties d’échecs à la soirée jeux ! Maintenant, j’adore les échecs !",
-      "von": 15.25,
-      "bis": 25.37
+      "von": 16.02,
+      "bis": 26.14
     },
     {
       "audio": 1,
       "sprecher": "leonie",
       "text": "Moi, mon grand problème, c’est la musique. D’habitude, j’écoute de la musique en streaming toute la journée. Alors, j’ai pris la radio de ma grand-mère !",
-      "von": 26.07,
-      "bis": 34.67
+      "von": 26.84,
+      "bis": 36.8
     },
     {
       "audio": 1,
       "sprecher": "matheo",
       "text": "Et tu as fait les sept jours ?",
-      "von": 35.37,
-      "bis": 37.49
+      "von": 37.5,
+      "bis": 39.62
     },
     {
       "audio": 1,
       "sprecher": "leonie",
       "text": "Oui ! J’ai lu deux romans, et j’ai très bien dormi. Le matin, je ne suis pas fatiguée.",
-      "von": 38.19,
-      "bis": 43.43
+      "von": 40.32,
+      "bis": 47.0
     },
     {
       "audio": 1,
       "sprecher": "matheo",
       "text": "Et notre classe a gagné la sortie à la piscine ! On va à la piscine la semaine prochaine !",
-      "von": 44.13,
-      "bis": 50.01
+      "von": 47.7,
+      "bis": 53.58
     },
     {
       "audio": 1,
       "sprecher": "leonie",
       "text": "Super ! Mais maintenant, je veux mon portable, hein. J’ai deux cents messages à lire !",
-      "von": 50.71,
-      "bis": 55.74
+      "von": 54.28,
+      "bis": 60.32
     }
   ],
   "items": [
@@ -171,7 +171,7 @@
       ],
       "stelle": [
         0.6,
-        16.67
+        16.78
       ]
     },
     {
@@ -193,8 +193,8 @@
         1
       ],
       "stelle": [
-        17.12,
-        26.03
+        17.23,
+        26.2
       ]
     },
     {
@@ -212,8 +212,8 @@
         2
       ],
       "stelle": [
-        26.48,
-        31.54
+        26.65,
+        31.65
       ]
     },
     {
@@ -230,8 +230,8 @@
         3
       ],
       "stelle": [
-        31.99,
-        42.81
+        32.1,
+        42.94
       ]
     },
     {
@@ -253,8 +253,8 @@
         4
       ],
       "stelle": [
-        43.26,
-        52.31
+        43.39,
+        52.58
       ]
     },
     {
@@ -267,8 +267,8 @@
         6
       ],
       "stelle": [
-        4.61,
-        12.97
+        4.62,
+        12.98
       ]
     },
     {
@@ -285,8 +285,8 @@
         8
       ],
       "stelle": [
-        15.25,
-        25.37
+        16.02,
+        26.14
       ]
     },
     {
@@ -302,8 +302,8 @@
         8
       ],
       "stelle": [
-        15.25,
-        25.37
+        16.02,
+        26.14
       ]
     },
     {
@@ -320,8 +320,8 @@
         9
       ],
       "stelle": [
-        26.07,
-        34.67
+        26.84,
+        36.8
       ]
     },
     {
@@ -342,8 +342,8 @@
         11
       ],
       "stelle": [
-        38.19,
-        43.43
+        40.32,
+        47.0
       ]
     },
     {
@@ -355,8 +355,8 @@
         12
       ],
       "stelle": [
-        44.13,
-        50.01
+        47.7,
+        53.58
       ]
     }
   ]

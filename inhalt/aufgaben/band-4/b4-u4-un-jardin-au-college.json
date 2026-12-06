@@ -38,7 +38,7 @@
     {
       "id": "principale",
       "name": "La principale",
-      "stimme": "fr_FR-siwis-medium"
+      "stimme": "pocket:cml7400"
     },
     {
       "id": "baptiste",
@@ -66,119 +66,119 @@
       "sprecher": "journaliste",
       "text": "Ce matin, nous sommes dans un collège de Tours. Derrière le gymnase, il y a un endroit un peu spécial : un jardin de deux cents mètres carrés, avec des légumes, des fleurs et même des abeilles. Noé, tu es en quatrième. C’est toi qui vas me faire la visite ?",
       "von": 0.6,
-      "bis": 14.89
+      "bis": 15.17
     },
     {
       "audio": 0,
       "sprecher": "noe",
       "text": "Oui ! Le jardin existe depuis trois ans. Au début, il n’y avait que de l’herbe ici. C’est une classe de sixième qui a eu l’idée, avec monsieur Arnaud, notre prof de SVT. Aujourd’hui, trente élèves viennent chaque semaine, pendant la pause de midi.",
-      "von": 15.59,
-      "bis": 32.27
+      "von": 15.87,
+      "bis": 32.55
     },
     {
       "audio": 0,
       "sprecher": "journaliste",
       "text": "Et qu’est-ce qu’il y a dans votre jardin ?",
-      "von": 32.97,
-      "bis": 34.74
+      "von": 33.25,
+      "bis": 35.04
     },
     {
       "audio": 0,
       "sprecher": "noe",
       "text": "Des tomates, des salades, des courgettes, des fraises… Les légumes vont directement à la cantine. Le mois dernier, le cuisinier a fait une soupe avec nos courgettes, et tout le monde en a mangé deux fois !",
-      "von": 35.44,
-      "bis": 48.36
+      "von": 35.74,
+      "bis": 48.66
     },
     {
       "audio": 0,
       "sprecher": "arnaud",
       "text": "Le jardin, c’est aussi un endroit pour apprendre. En SVT, on étudie les plantes et les insectes ici, et pas seulement dans les livres. Et avec les restes de la cantine, on fait du compost. Comme ça, on jette beaucoup moins.",
-      "von": 49.06,
-      "bis": 62.3
+      "von": 49.36,
+      "bis": 62.6
     },
     {
       "audio": 0,
       "sprecher": "journaliste",
       "text": "Et pendant les vacances d’été, qui s’occupe du jardin ?",
-      "von": 63.0,
-      "bis": 65.77
+      "von": 63.3,
+      "bis": 66.05
     },
     {
       "audio": 0,
       "sprecher": "noe",
       "text": "Les familles ! Chaque semaine, une autre famille a la clé et vient donner de l’eau aux plantes. L’été dernier, c’était mes parents. Mon petit frère était très content : il a mangé toutes les fraises !",
-      "von": 66.47,
-      "bis": 78.03
+      "von": 66.75,
+      "bis": 78.31
     },
     {
       "audio": 0,
       "sprecher": "journaliste",
       "text": "Mais on m’a dit qu’il y a un problème ?",
-      "von": 78.73,
-      "bis": 80.48
+      "von": 79.01,
+      "bis": 80.74
     },
     {
       "audio": 0,
       "sprecher": "arnaud",
       "text": "Oui. Le département veut construire un nouveau gymnase, et le seul terrain libre, c’est… le jardin. Le département va décider en juin. Avant, nous allons en discuter avec les délégués des élèves.",
-      "von": 81.18,
-      "bis": 95.46
+      "von": 81.44,
+      "bis": 95.72
     },
     {
       "audio": 1,
       "sprecher": "principale",
       "text": "Bon, nous avons une question difficile aujourd’hui. Le département propose de construire le nouveau gymnase à la place du jardin. Je voudrais que chaque délégué donne son avis. Baptiste ?",
       "von": 0.6,
-      "bis": 10.85
+      "bis": 13.6
     },
     {
       "audio": 1,
       "sprecher": "baptiste",
       "text": "Moi, je comprends que le jardin soit important pour beaucoup d’élèves. Mais notre gymnase est trop petit et très vieux. En hiver, il fait froid, et quand il pleut, il y a de l’eau partout. Il faut qu’on ait un vrai gymnase ! Et puis, il y a beaucoup plus d’élèves qui font du sport que d’élèves qui viennent au jardin.",
-      "von": 11.55,
-      "bis": 30.39
+      "von": 14.3,
+      "bis": 33.14
     },
     {
       "audio": 1,
       "sprecher": "noe",
       "text": "C’est vrai, le gymnase est vieux. Mais je ne veux pas qu’on choisisse entre le sport et la nature. Le jardin, c’est trois ans de travail ! Et on parle tout le temps de protéger l’environnement. Ce serait bizarre de perdre le seul endroit vert du collège.",
-      "von": 31.09,
-      "bis": 46.17
+      "von": 33.84,
+      "bis": 48.92
     },
     {
       "audio": 1,
       "sprecher": "baptiste",
       "text": "Alors, qu’est-ce que tu proposes ?",
-      "von": 46.87,
-      "bis": 49.23
+      "von": 49.62,
+      "bis": 51.98
     },
     {
       "audio": 1,
       "sprecher": "noe",
       "text": "J’ai regardé le plan du collège. Il y a le grand parking des professeurs, à côté de l’entrée. On pourrait construire le gymnase là, et mettre le parking derrière, sous les arbres.",
-      "von": 49.93,
-      "bis": 61.09
+      "von": 52.68,
+      "bis": 63.84
     },
     {
       "audio": 1,
       "sprecher": "principale",
       "text": "C’est une idée intéressante, Noé. Mais les professeurs ne seront peut-être pas contents ! Bon. Je propose qu’on écrive une lettre au département avec les deux solutions. Et il faut que tous les élèves puissent donner leur avis : on va organiser un vote dans toutes les classes la semaine prochaine.",
-      "von": 61.79,
-      "bis": 76.76
+      "von": 64.54,
+      "bis": 82.34
     },
     {
       "audio": 1,
       "sprecher": "baptiste",
       "text": "D’accord. Et si le jardin doit vraiment disparaître ?",
-      "von": 77.46,
-      "bis": 81.58
+      "von": 83.04,
+      "bis": 87.16
     },
     {
       "audio": 1,
       "sprecher": "principale",
       "text": "Alors on cherchera un autre endroit ensemble. Monsieur Arnaud m’a dit qu’on pourrait aussi faire un jardin sur le toit du nouveau bâtiment. Mais ça, c’est pour plus tard.",
-      "von": 82.28,
-      "bis": 90.53
+      "von": 87.86,
+      "bis": 97.9
     }
   ],
   "items": [
@@ -197,8 +197,8 @@
         1
       ],
       "stelle": [
-        15.59,
-        32.27
+        15.87,
+        32.55
       ]
     },
     {
@@ -215,8 +215,8 @@
         1
       ],
       "stelle": [
-        15.59,
-        32.27
+        15.87,
+        32.55
       ]
     },
     {
@@ -244,8 +244,8 @@
         3
       ],
       "stelle": [
-        35.44,
-        48.36
+        35.74,
+        48.66
       ]
     },
     {
@@ -257,8 +257,8 @@
         3
       ],
       "stelle": [
-        35.44,
-        48.36
+        35.74,
+        48.66
       ]
     },
     {
@@ -276,8 +276,8 @@
         4
       ],
       "stelle": [
-        49.06,
-        62.3
+        49.36,
+        62.6
       ]
     },
     {
@@ -294,8 +294,8 @@
         6
       ],
       "stelle": [
-        66.47,
-        78.03
+        66.75,
+        78.31
       ]
     },
     {
@@ -318,8 +318,8 @@
         10
       ],
       "stelle": [
-        11.55,
-        30.39
+        14.3,
+        33.14
       ]
     },
     {
@@ -331,8 +331,8 @@
         11
       ],
       "stelle": [
-        31.09,
-        46.17
+        33.84,
+        48.92
       ]
     },
     {
@@ -349,8 +349,8 @@
         13
       ],
       "stelle": [
-        49.93,
-        61.09
+        52.68,
+        63.84
       ]
     },
     {
@@ -368,8 +368,8 @@
         14
       ],
       "stelle": [
-        49.93,
-        76.76
+        52.68,
+        82.34
       ]
     },
     {
@@ -386,8 +386,8 @@
         14
       ],
       "stelle": [
-        61.79,
-        76.76
+        64.54,
+        82.34
       ]
     },
     {
@@ -404,8 +404,8 @@
         16
       ],
       "stelle": [
-        82.28,
-        90.53
+        87.86,
+        97.9
       ]
     }
   ]

@@ -18,7 +18,7 @@
     {
       "id": "lina",
       "name": "Lina",
-      "stimme": "fr_FR-siwis-medium"
+      "stimme": "pocket:cml577"
     },
     {
       "id": "adam",
@@ -39,98 +39,98 @@
       "sprecher": "lina",
       "text": "Allô, Adam ? Je suis à la plage, devant le restaurant bleu. Vous êtes où ?",
       "von": 2.78,
-      "bis": 7.35
+      "bis": 9.14
     },
     {
       "audio": 0,
       "sprecher": "adam",
       "text": "Nous sommes près de l’eau, sous un grand palmier. Tu vois le palmier ?",
-      "von": 8.05,
-      "bis": 12.25
+      "von": 9.84,
+      "bis": 14.04
     },
     {
       "audio": 0,
       "sprecher": "lina",
       "text": "Il y a beaucoup de palmiers ici !",
-      "von": 12.95,
-      "bis": 14.71
+      "von": 14.74,
+      "bis": 17.02
     },
     {
       "audio": 0,
       "sprecher": "adam",
       "text": "Regarde à droite du restaurant. Il y a un bateau blanc. Nous sommes entre le bateau et le palmier.",
-      "von": 15.41,
-      "bis": 21.77
+      "von": 17.72,
+      "bis": 24.08
     },
     {
       "audio": 0,
       "sprecher": "lina",
       "text": "Ah oui, je vois le bateau. Mais il y a beaucoup de gens… Et toi, tu as ta casquette jaune ?",
-      "von": 22.47,
-      "bis": 27.44
+      "von": 24.78,
+      "bis": 30.98
     },
     {
       "audio": 0,
       "sprecher": "adam",
       "text": "Non, aujourd’hui, j’ai une casquette verte et un t-shirt noir.",
-      "von": 28.14,
-      "bis": 31.78
+      "von": 31.68,
+      "bis": 35.32
     },
     {
       "audio": 0,
       "sprecher": "lina",
       "text": "Une casquette verte… Je ne vois pas. Il y a qui avec toi ?",
-      "von": 32.48,
-      "bis": 35.95
+      "von": 36.02,
+      "bis": 40.94
     },
     {
       "audio": 0,
       "sprecher": "adam",
       "text": "Sami est avec moi. Il a un t-shirt rouge. Il joue au ballon avec deux garçons.",
-      "von": 36.65,
-      "bis": 42.93
+      "von": 41.64,
+      "bis": 47.92
     },
     {
       "audio": 0,
       "sprecher": "lina",
       "text": "Et Jade ? Elle est où ?",
-      "von": 43.63,
-      "bis": 45.45
+      "von": 48.62,
+      "bis": 50.98
     },
     {
       "audio": 0,
       "sprecher": "adam",
       "text": "Jade ? Elle est dans l’eau. Elle nage avec les dauphins ! Non, je rigole. Elle nage, c’est tout. Elle a un maillot jaune.",
-      "von": 46.15,
-      "bis": 55.63
+      "von": 51.68,
+      "bis": 61.16
     },
     {
       "audio": 0,
       "sprecher": "lina",
       "text": "Ah, voilà ! Je vois un garçon avec un t-shirt rouge et un ballon. C’est Sami ?",
-      "von": 56.33,
-      "bis": 61.61
+      "von": 61.86,
+      "bis": 67.66
     },
     {
       "audio": 0,
       "sprecher": "adam",
       "text": "Oui ! Et maintenant, je te vois aussi ! Tu as ton sac bleu ! Viens, il y a encore de la place sous le palmier.",
-      "von": 62.31,
-      "bis": 69.63
+      "von": 68.36,
+      "bis": 75.68
     },
     {
       "audio": 0,
       "sprecher": "lina",
       "text": "J’arrive ! Et j’ai des glaces pour vous !",
-      "von": 70.33,
-      "bis": 72.81
+      "von": 76.38,
+      "bis": 79.86
     },
     {
       "audio": 0,
       "sprecher": "adam",
       "text": "Génial ! Merci, Lina !",
-      "von": 73.51,
-      "bis": 77.07
+      "von": 80.56,
+      "bis": 84.12
     }
   ],
   "items": [
@@ -148,7 +148,7 @@
       ],
       "stelle": [
         2.78,
-        7.35
+        9.14
       ]
     },
     {
@@ -164,8 +164,8 @@
         4
       ],
       "stelle": [
-        15.41,
-        21.77
+        17.72,
+        24.08
       ]
     },
     {
@@ -181,8 +181,8 @@
         4
       ],
       "stelle": [
-        15.41,
-        21.77
+        17.72,
+        24.08
       ]
     },
     {
@@ -198,8 +198,8 @@
         6
       ],
       "stelle": [
-        28.14,
-        31.78
+        31.68,
+        35.32
       ]
     },
     {
@@ -215,8 +215,8 @@
         8
       ],
       "stelle": [
-        36.65,
-        42.93
+        41.64,
+        47.92
       ]
     },
     {
@@ -232,8 +232,8 @@
         10
       ],
       "stelle": [
-        46.15,
-        55.63
+        51.68,
+        61.16
       ]
     },
     {
@@ -249,8 +249,8 @@
         12
       ],
       "stelle": [
-        62.31,
-        69.63
+        68.36,
+        75.68
       ]
     },
     {
@@ -271,8 +271,8 @@
         13
       ],
       "stelle": [
-        70.33,
-        72.81
+        76.38,
+        79.86
       ]
     }
   ]

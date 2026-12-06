@@ -28,7 +28,7 @@
     {
       "id": "romane",
       "name": "Romane",
-      "stimme": "fr_FR-siwis-medium"
+      "stimme": "pocket:cml577"
     },
     {
       "id": "mael",
@@ -68,63 +68,63 @@
       "sprecher": "romane",
       "text": "Un peu, oui ! Surtout moi, parce que je chante. Mais on a beaucoup répété, alors ça va aller.",
       "von": 18.38,
-      "bis": 24.66
+      "bis": 24.26
     },
     {
       "audio": 0,
       "sprecher": "elias",
       "text": "Présentez-nous votre groupe.",
-      "von": 25.36,
-      "bis": 27.72
+      "von": 24.96,
+      "bis": 27.32
     },
     {
       "audio": 0,
       "sprecher": "mael",
       "text": "On est quatre : Romane au chant, moi à la guitare, ma sœur Louise à la batterie et notre copain Sacha au piano. On a créé le groupe il y a un an, juste après la Fête de la musique. On répète deux fois par semaine dans le garage de mon grand-père. Heureusement, il n’entend plus très bien !",
-      "von": 28.42,
-      "bis": 45.82
+      "von": 28.02,
+      "bis": 45.42
     },
     {
       "audio": 0,
       "sprecher": "elias",
       "text": "Vous jouez quel genre de musique ?",
-      "von": 46.52,
-      "bis": 48.88
+      "von": 46.12,
+      "bis": 48.48
     },
     {
       "audio": 0,
       "sprecher": "romane",
       "text": "De la pop, avec un peu de rock. Toutes nos chansons sont en français, et c’est moi qui les écris. Ce soir, on va jouer « Demain », une chanson sur l’amitié… et sur la peur de grandir.",
-      "von": 49.58,
-      "bis": 59.39
+      "von": 49.18,
+      "bis": 62.66
     },
     {
       "audio": 0,
       "sprecher": "elias",
       "text": "Qu’est-ce que le gagnant va recevoir ?",
-      "von": 60.09,
-      "bis": 62.69
+      "von": 63.36,
+      "bis": 65.96
     },
     {
       "audio": 0,
       "sprecher": "mael",
       "text": "Le premier prix, c’est l’enregistrement d’une chanson dans un vrai studio, à Paris. Et le groupe gagnant va jouer au festival de la ville, en juillet. Ce serait notre rêve !",
-      "von": 63.39,
-      "bis": 73.59
+      "von": 66.66,
+      "bis": 76.86
     },
     {
       "audio": 0,
       "sprecher": "elias",
       "text": "Et si vous ne gagnez pas ?",
-      "von": 74.29,
-      "bis": 76.25
+      "von": 77.56,
+      "bis": 79.52
     },
     {
       "audio": 0,
       "sprecher": "romane",
       "text": "Ce n’est pas grave. On fait de la musique parce qu’on aime ça, pas pour gagner. Mais bon… on aimerait bien gagner quand même !",
-      "von": 76.95,
-      "bis": 83.64
+      "von": 80.22,
+      "bis": 88.1
     },
     {
       "audio": 1,
@@ -152,28 +152,28 @@
       "sprecher": "romane",
       "text": "Quoi ? C’est nous ? Je n’arrive pas à y croire !",
       "von": 34.48,
-      "bis": 37.59
+      "bis": 38.28
     },
     {
       "audio": 1,
       "sprecher": "president",
       "text": "Avec ce prix, votre chanson « Demain » passera pendant un mois sur la radio régionale. Et vous aussi, vous allez jouer au festival de la ville, en juillet !",
-      "von": 38.29,
-      "bis": 47.69
+      "von": 38.98,
+      "bis": 48.38
     },
     {
       "audio": 1,
       "sprecher": "mael",
       "text": "Merci, merci à tous ! On voudrait remercier le public, nos familles… et mon grand-père, pour son garage !",
-      "von": 48.39,
-      "bis": 55.39
+      "von": 49.08,
+      "bis": 56.08
     },
     {
       "audio": 1,
       "sprecher": "romane",
       "text": "Et bravo à « Électron libre » : vous étiez géniaux. On se retrouve au festival, et on jouera une chanson ensemble !",
-      "von": 56.09,
-      "bis": 62.42
+      "von": 56.78,
+      "bis": 63.7
     }
   ],
   "items": [
@@ -229,8 +229,8 @@
         3
       ],
       "stelle": [
-        28.42,
-        45.82
+        28.02,
+        45.42
       ]
     },
     {
@@ -247,8 +247,8 @@
         3
       ],
       "stelle": [
-        28.42,
-        45.82
+        28.02,
+        45.42
       ]
     },
     {
@@ -260,8 +260,8 @@
         5
       ],
       "stelle": [
-        49.58,
-        59.39
+        49.18,
+        62.66
       ]
     },
     {
@@ -282,8 +282,8 @@
         7
       ],
       "stelle": [
-        63.39,
-        73.59
+        66.66,
+        76.86
       ]
     },
     {
@@ -348,7 +348,7 @@
       ],
       "stelle": [
         34.48,
-        37.59
+        38.28
       ]
     },
     {
@@ -365,8 +365,8 @@
         14
       ],
       "stelle": [
-        38.29,
-        47.69
+        38.98,
+        48.38
       ]
     },
     {
@@ -383,8 +383,8 @@
         16
       ],
       "stelle": [
-        56.09,
-        62.42
+        56.78,
+        63.7
       ]
     }
   ]

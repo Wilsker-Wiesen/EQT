@@ -56,6 +56,8 @@ KLONSTIMMEN = {
     "cml2114": "cml-tts/fr/2114_1656_000053-0001_enhanced.wav",
     "cml4937": "cml-tts/fr/4937_3731_000004-0001_enhanced.wav",
     "cml1406": "cml-tts/fr/1406_1028_000009-0003_enhanced.wav",
+    "cml7400": "cml-tts/fr/7400_2928_000100-0001_enhanced.wav",  # Großmutter, ältere Frauen
+    "cml577": "cml-tts/fr/577_394_000070-0001_enhanced.wav",  # Mädchen
     "fabieng": "unmute-prod-website/fabieng-enhanced-v2.wav",
 }
 

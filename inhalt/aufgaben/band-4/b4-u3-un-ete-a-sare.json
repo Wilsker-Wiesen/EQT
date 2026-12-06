@@ -28,7 +28,7 @@
     {
       "id": "amatxi",
       "name": "La grand-mère",
-      "stimme": "fr_FR-siwis-medium"
+      "stimme": "pocket:cml7400"
     }
   ],
   "worthilfen": [
@@ -93,49 +93,49 @@
       "sprecher": "amatxi",
       "text": "Tu veux une histoire, Hugo ? Bon. Je vais te raconter celle des laminak. Mon grand-père me la racontait quand j’avais ton âge.",
       "von": 0.6,
-      "bis": 7.71
+      "bis": 8.96
     },
     {
       "audio": 1,
       "sprecher": "amatxi",
       "text": "Les laminak, ce sont des petits êtres qui vivaient il y a très longtemps dans les montagnes et dans les rivières. On ne les voyait presque jamais, parce qu’ils sortaient seulement la nuit. Mais ils étaient très forts, et ils savaient construire des maisons, des églises et des ponts.",
-      "von": 8.16,
-      "bis": 21.34
+      "von": 9.41,
+      "bis": 25.85
     },
     {
       "audio": 1,
       "sprecher": "amatxi",
       "text": "Il y a très longtemps, les habitants d’un village voulurent construire un pont sur la rivière. Mais le travail était trop difficile pour eux. Alors un jeune homme alla voir les laminak et leur demanda de l’aide. Les laminak acceptèrent, mais à une condition. Ils devaient finir le pont en une seule nuit, avant le premier chant du coq. Sinon, le jeune homme devrait partir avec eux pour toujours.",
-      "von": 21.79,
-      "bis": 42.05
+      "von": 26.3,
+      "bis": 53.06
     },
     {
       "audio": 1,
       "sprecher": "amatxi",
       "text": "La nuit arriva, et les laminak se mirent au travail. Ils portaient des pierres énormes et travaillaient très vite. Vers trois heures du matin, il ne manquait plus qu’une pierre. Le jeune homme eut très peur. Mais sa mère eut une idée. Elle prit une lampe et alla voir les poules. Quand le coq vit la lumière, il pensa que le jour se levait, et il se mit à chanter.",
-      "von": 42.5,
-      "bis": 61.82
+      "von": 53.51,
+      "bis": 79.55
     },
     {
       "audio": 1,
       "sprecher": "amatxi",
       "text": "Les laminak entendirent le coq. Ils laissèrent tout tomber et disparurent dans la montagne. Le jeune homme était sauvé ! Et on raconte que depuis ce jour, il manque toujours une pierre à ce pont. Personne n’a jamais réussi à la mettre.",
-      "von": 62.27,
-      "bis": 75.1
+      "von": 80.0,
+      "bis": 97.4
     },
     {
       "audio": 1,
       "sprecher": "hugo",
       "text": "Merci, amatxi ! Et toi, tu y crois, aux laminak ?",
-      "von": 75.8,
-      "bis": 80.4
+      "von": 98.1,
+      "bis": 102.7
     },
     {
       "audio": 1,
       "sprecher": "amatxi",
       "text": "Moi ? Je ne sais pas. Mais quand je passe sur un vieux pont, la nuit, je fais toujours attention !",
-      "von": 81.1,
-      "bis": 86.69
+      "von": 103.4,
+      "bis": 110.72
     }
   ],
   "items": [
@@ -279,8 +279,8 @@
         7
       ],
       "stelle": [
-        8.16,
-        21.34
+        9.41,
+        25.85
       ]
     },
     {
@@ -297,8 +297,8 @@
         8
       ],
       "stelle": [
-        21.79,
-        42.05
+        26.3,
+        53.06
       ]
     },
     {
@@ -310,8 +310,8 @@
         8
       ],
       "stelle": [
-        21.79,
-        42.05
+        26.3,
+        53.06
       ]
     },
     {
@@ -328,8 +328,8 @@
         9
       ],
       "stelle": [
-        42.5,
-        61.82
+        53.51,
+        79.55
       ]
     },
     {
@@ -348,8 +348,8 @@
         10
       ],
       "stelle": [
-        62.27,
-        75.1
+        80.0,
+        97.4
       ]
     }
   ]

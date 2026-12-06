@@ -23,7 +23,7 @@
     {
       "id": "clara",
       "name": "Clara",
-      "stimme": "fr_FR-siwis-medium"
+      "stimme": "pocket:cml577"
     },
     {
       "id": "sami",
@@ -57,140 +57,140 @@
       "sprecher": "clara",
       "text": "Bon, on commence ? D’abord, on cherche un nom pour notre podcast. Vous avez des idées ?",
       "von": 0.6,
-      "bis": 6.29
+      "bis": 7.36
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "« La voix du collège » ?",
-      "von": 6.99,
-      "bis": 8.95
+      "von": 8.06,
+      "bis": 10.02
     },
     {
       "audio": 0,
       "sprecher": "enzo",
       "text": "Bof… C’est un peu triste. Pourquoi pas « Les Oreilles de Jean-Moulin » ?",
-      "von": 9.65,
-      "bis": 14.01
+      "von": 10.72,
+      "bis": 15.08
     },
     {
       "audio": 0,
       "sprecher": "clara",
       "text": "C’est drôle ! J’aime bien. Qui est d’accord ? … Super, alors on choisit « Les Oreilles de Jean-Moulin ».",
-      "von": 14.71,
-      "bis": 20.57
+      "von": 15.78,
+      "bis": 22.94
     },
     {
       "audio": 0,
       "sprecher": "clara",
       "text": "Maintenant, les sujets. Moi, je propose trois parties : les nouvelles du collège, une interview, et à la fin, une chanson ou un poème d’un élève.",
-      "von": 21.02,
-      "bis": 29.88
+      "von": 23.39,
+      "bis": 33.27
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "Pour l’interview, on peut inviter madame Petit, de la cantine. Tout le monde lui pose toujours la même question : pourquoi il y a toujours du poisson le vendredi ?",
-      "von": 30.58,
-      "bis": 40.78
+      "von": 33.97,
+      "bis": 44.17
     },
     {
       "audio": 0,
       "sprecher": "enzo",
       "text": "Non, pour le premier épisode, il faut quelqu’un de connu. Pourquoi pas Yanis, de troisième ? Il a gagné la course de dix kilomètres de la ville !",
-      "von": 41.48,
-      "bis": 50.4
+      "von": 44.87,
+      "bis": 53.79
     },
     {
       "audio": 0,
       "sprecher": "clara",
       "text": "Bonne idée, Enzo. Tu lui écris ? Et qui fait quoi ? Sami, tu as un bon ordinateur. Tu fais le son et le montage ?",
-      "von": 51.1,
-      "bis": 59.25
+      "von": 54.49,
+      "bis": 62.69
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "D’accord. Et Clara, tu présentes. Tu as une super voix.",
-      "von": 59.95,
-      "bis": 65.59
+      "von": 63.39,
+      "bis": 69.03
     },
     {
       "audio": 0,
       "sprecher": "enzo",
       "text": "Et moi, je fais l’interview. On poste l’épisode sur le site du collège dans deux semaines, le vendredi ?",
-      "von": 66.29,
-      "bis": 73.37
+      "von": 69.73,
+      "bis": 76.81
     },
     {
       "audio": 0,
       "sprecher": "clara",
       "text": "Parfait !",
-      "von": 74.07,
-      "bis": 74.89
+      "von": 77.51,
+      "bis": 79.15
     },
     {
       "audio": 1,
       "sprecher": "clara",
       "text": "Bonjour à tous et bienvenue dans le premier épisode des « Oreilles de Jean-Moulin » ! D’abord, les nouvelles du collège. Le voyage à Londres pour les élèves de cinquième est en mai. Et bonne nouvelle : à la cantine, il y a maintenant un menu végétarien, chaque jeudi.",
       "von": 0.6,
-      "bis": 14.58
+      "bis": 16.16
     },
     {
       "audio": 1,
       "sprecher": "clara",
       "text": "Et maintenant, l’interview. Enzo, à toi !",
-      "von": 15.03,
-      "bis": 18.34
+      "von": 16.61,
+      "bis": 20.65
     },
     {
       "audio": 1,
       "sprecher": "enzo",
       "text": "Merci, Clara. Notre invité, c’est Yanis, quatorze ans, élève de troisième. Yanis, tu as gagné la course de la ville. Tu as couru les dix kilomètres en combien de temps ?",
-      "von": 19.04,
-      "bis": 31.08
+      "von": 21.35,
+      "bis": 33.39
     },
     {
       "audio": 1,
       "sprecher": "yanis",
       "text": "En quarante-deux minutes. J’ai été très content !",
-      "von": 31.78,
-      "bis": 35.66
+      "von": 34.09,
+      "bis": 37.97
     },
     {
       "audio": 1,
       "sprecher": "enzo",
       "text": "Tu fais beaucoup d’entraînement ?",
-      "von": 36.36,
-      "bis": 38.56
+      "von": 38.67,
+      "bis": 40.87
     },
     {
       "audio": 1,
       "sprecher": "yanis",
       "text": "Trois fois par semaine, avec un club d’athlétisme. Et le dimanche, je cours avec ma mère. Ma mère m’a donné la passion de la course.",
-      "von": 39.26,
-      "bis": 48.82
+      "von": 41.57,
+      "bis": 51.13
     },
     {
       "audio": 1,
       "sprecher": "enzo",
       "text": "Et après ?",
-      "von": 49.52,
-      "bis": 51.16
+      "von": 51.83,
+      "bis": 53.47
     },
     {
       "audio": 1,
       "sprecher": "yanis",
       "text": "La course de la région, en septembre. J’ai envie de gagner, bien sûr !",
-      "von": 51.86,
-      "bis": 57.26
+      "von": 54.17,
+      "bis": 59.57
     },
     {
       "audio": 1,
       "sprecher": "clara",
       "text": "Et pour finir, la chanson d’un élève : voici Lucas, de quatrième B, avec sa guitare !",
-      "von": 57.96,
-      "bis": 63.43
+      "von": 60.27,
+      "bis": 66.47
     }
   ],
   "items": [
@@ -209,8 +209,8 @@
         3
       ],
       "stelle": [
-        14.71,
-        20.57
+        15.78,
+        22.94
       ]
     },
     {
@@ -232,8 +232,8 @@
         4
       ],
       "stelle": [
-        21.02,
-        29.88
+        23.39,
+        33.27
       ]
     },
     {
@@ -246,8 +246,8 @@
         6
       ],
       "stelle": [
-        30.58,
-        50.4
+        33.97,
+        53.79
       ]
     },
     {
@@ -259,8 +259,8 @@
         7
       ],
       "stelle": [
-        51.1,
-        59.25
+        54.49,
+        62.69
       ]
     },
     {
@@ -272,8 +272,8 @@
         8
       ],
       "stelle": [
-        59.95,
-        65.59
+        63.39,
+        69.03
       ]
     },
     {
@@ -285,8 +285,8 @@
         9
       ],
       "stelle": [
-        66.29,
-        73.37
+        69.73,
+        76.81
       ]
     },
     {
@@ -305,8 +305,8 @@
         9
       ],
       "stelle": [
-        66.29,
-        73.37
+        69.73,
+        76.81
       ]
     },
     {
@@ -330,7 +330,7 @@
       ],
       "stelle": [
         0.6,
-        14.58
+        16.16
       ]
     },
     {
@@ -348,8 +348,8 @@
         14
       ],
       "stelle": [
-        31.78,
-        35.66
+        34.09,
+        37.97
       ]
     },
     {
@@ -366,8 +366,8 @@
         16
       ],
       "stelle": [
-        39.26,
-        48.82
+        41.57,
+        51.13
       ]
     },
     {
@@ -379,8 +379,8 @@
         18
       ],
       "stelle": [
-        51.86,
-        57.26
+        54.17,
+        59.57
       ]
     },
     {
@@ -402,8 +402,8 @@
         19
       ],
       "stelle": [
-        57.96,
-        63.43
+        60.27,
+        66.47
       ]
     }
   ],

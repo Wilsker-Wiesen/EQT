@@ -33,7 +33,7 @@
     {
       "id": "zoe",
       "name": "Zoé",
-      "stimme": "fr_FR-siwis-medium"
+      "stimme": "pocket:cml577"
     },
     {
       "id": "theo",
@@ -47,175 +47,175 @@
       "sprecher": "elodie",
       "text": "Bonjour à tous et bienvenue dans « Ados et argent » ! Beaucoup de jeunes veulent gagner un peu d’argent pendant les vacances. Mais à quel âge est-ce qu’on peut travailler ? Et qu’est-ce qu’on a le droit de faire ? Pour répondre, j’ai invité Thomas Lambert. Il aide les jeunes à trouver un petit boulot.",
       "von": 0.6,
-      "bis": 15.9
+      "bis": 16.02
     },
     {
       "audio": 0,
       "sprecher": "lambert",
       "text": "Bonjour !",
-      "von": 16.6,
-      "bis": 18.24
+      "von": 16.72,
+      "bis": 18.36
     },
     {
       "audio": 0,
       "sprecher": "elodie",
       "text": "Alors, Thomas, à partir de quel âge est-ce qu’on peut avoir un petit boulot en France ?",
-      "von": 18.94,
-      "bis": 23.35
+      "von": 19.06,
+      "bis": 23.63
     },
     {
       "audio": 0,
       "sprecher": "lambert",
       "text": "Pour beaucoup de boulots, il faut avoir seize ans. Mais à quatorze et à quinze ans, c’est possible aussi, seulement pendant les vacances scolaires.",
-      "von": 24.05,
-      "bis": 31.77
+      "von": 24.33,
+      "bis": 32.05
     },
     {
       "audio": 0,
       "sprecher": "elodie",
       "text": "Et pour les jeunes de quatorze et quinze ans, qu’est-ce qui est important ?",
-      "von": 32.47,
-      "bis": 35.91
+      "von": 32.75,
+      "bis": 36.0
     },
     {
       "audio": 0,
       "sprecher": "lambert",
       "text": "Plusieurs choses. D’abord, les parents doivent être d’accord : il faut leur autorisation. Ensuite, on ne peut pas travailler plus de sept heures par jour, et pas plus de trente-cinq heures par semaine.",
-      "von": 36.61,
-      "bis": 48.01
+      "von": 36.7,
+      "bis": 48.1
     },
     {
       "audio": 0,
       "sprecher": "lambert",
       "text": "Il est aussi interdit de travailler la nuit, entre huit heures du soir et six heures du matin. Et bien sûr, les boulots dangereux sont interdits.",
-      "von": 48.46,
-      "bis": 57.94
+      "von": 48.55,
+      "bis": 58.03
     },
     {
       "audio": 0,
       "sprecher": "elodie",
       "text": "Et on peut travailler pendant toutes les vacances ?",
-      "von": 58.64,
-      "bis": 60.96
+      "von": 58.73,
+      "bis": 61.04
     },
     {
       "audio": 0,
       "sprecher": "lambert",
       "text": "Non ! Seulement la moitié des vacances. Les jeunes ont aussi besoin de vacances !",
-      "von": 61.66,
-      "bis": 67.54
+      "von": 61.74,
+      "bis": 67.62
     },
     {
       "audio": 0,
       "sprecher": "elodie",
       "text": "Quels boulots est-ce que les jeunes font souvent ?",
-      "von": 68.24,
-      "bis": 70.25
+      "von": 68.32,
+      "bis": 70.38
     },
     {
       "audio": 0,
       "sprecher": "lambert",
       "text": "Beaucoup travaillent dans les campings au bord de la mer. Ils font aussi du babysitting, ou ils aident dans les fermes : en été, il y a beaucoup de travail avec les fruits.",
-      "von": 70.95,
-      "bis": 80.51
+      "von": 71.08,
+      "bis": 80.64
     },
     {
       "audio": 0,
       "sprecher": "elodie",
       "text": "Et pour finir, qu’est-ce que vous dites aux jeunes ?",
-      "von": 81.21,
-      "bis": 83.82
+      "von": 81.34,
+      "bis": 83.88
     },
     {
       "audio": 0,
       "sprecher": "lambert",
       "text": "Commencez tôt ! Pour un boulot en juillet, il faut chercher en mars ou en avril. Et n’oubliez pas : un premier boulot, c’est aussi une expérience importante.",
-      "von": 84.52,
-      "bis": 94.8
+      "von": 84.58,
+      "bis": 94.86
     },
     {
       "audio": 1,
       "sprecher": "zoe",
       "text": "Salut Théo ! Tu as l’air triste.",
       "von": 0.6,
-      "bis": 2.98
+      "bis": 3.36
     },
     {
       "audio": 1,
       "sprecher": "theo",
       "text": "Je viens de regarder les prix des batteries électroniques. La moins chère coûte quatre cents euros ! Et moi, j’ai seulement vingt euros d’argent de poche par mois.",
-      "von": 3.68,
-      "bis": 12.6
+      "von": 4.06,
+      "bis": 12.98
     },
     {
       "audio": 1,
       "sprecher": "zoe",
       "text": "Alors, cherche un petit boulot pour l’été !",
-      "von": 13.3,
-      "bis": 15.85
+      "von": 13.68,
+      "bis": 16.44
     },
     {
       "audio": 1,
       "sprecher": "theo",
       "text": "J’ai demandé à mon oncle. Il a un café au bord de la mer. Mais il prend seulement des serveurs à partir de seize ans. Et moi, j’ai quinze ans.",
-      "von": 16.55,
-      "bis": 25.39
+      "von": 17.14,
+      "bis": 25.98
     },
     {
       "audio": 1,
       "sprecher": "zoe",
       "text": "Et le babysitting ? Nos voisins ont deux petits enfants.",
-      "von": 26.09,
-      "bis": 29.48
+      "von": 26.68,
+      "bis": 31.36
     },
     {
       "audio": 1,
       "sprecher": "theo",
       "text": "Le babysitting ? Non, merci ! Après une heure avec mon petit cousin, je suis toujours super fatigué.",
-      "von": 30.18,
-      "bis": 36.7
+      "von": 32.06,
+      "bis": 38.58
     },
     {
       "audio": 1,
       "sprecher": "zoe",
       "text": "Bon. Tu joues bien de la batterie, non ? Tu peux donner des cours de batterie aux enfants ! Mon petit frère veut apprendre depuis longtemps.",
-      "von": 37.4,
-      "bis": 44.2
+      "von": 39.28,
+      "bis": 46.68
     },
     {
       "audio": 1,
       "sprecher": "theo",
       "text": "Des cours… Ce n’est pas bête ! Je peux demander quinze euros par heure ?",
-      "von": 44.9,
-      "bis": 49.9
+      "von": 47.38,
+      "bis": 52.38
     },
     {
       "audio": 1,
       "sprecher": "zoe",
       "text": "Pour commencer, dix euros, c’est bien. Et tu peux aussi promener les chiens des voisins le soir. Madame Lopez cherche quelqu’un, elle me l’a dit hier.",
-      "von": 50.6,
-      "bis": 58.49
+      "von": 53.08,
+      "bis": 62.88
     },
     {
       "audio": 1,
       "sprecher": "theo",
       "text": "D’accord ! Des cours deux fois par semaine, et les chiens tous les soirs… Comme ça, j’ai ma batterie à la fin de l’été !",
-      "von": 59.19,
-      "bis": 66.75
+      "von": 63.58,
+      "bis": 71.14
     },
     {
       "audio": 1,
       "sprecher": "zoe",
       "text": "Attention, tu dois aussi demander à tes parents !",
-      "von": 67.45,
-      "bis": 70.37
+      "von": 71.84,
+      "bis": 75.24
     },
     {
       "audio": 1,
       "sprecher": "theo",
       "text": "Bien sûr… Ils vont être d’accord, je crois. Surtout si je joue chez les autres et pas à la maison !",
-      "von": 71.07,
-      "bis": 77.19
+      "von": 75.94,
+      "bis": 82.06
     }
   ],
   "items": [
@@ -234,8 +234,8 @@
         3
       ],
       "stelle": [
-        24.05,
-        31.77
+        24.33,
+        32.05
       ]
     },
     {
@@ -247,8 +247,8 @@
         3
       ],
       "stelle": [
-        24.05,
-        31.77
+        24.33,
+        32.05
       ]
     },
     {
@@ -271,8 +271,8 @@
         5
       ],
       "stelle": [
-        36.61,
-        48.01
+        36.7,
+        48.1
       ]
     },
     {
@@ -290,8 +290,8 @@
         6
       ],
       "stelle": [
-        36.61,
-        57.94
+        36.7,
+        58.03
       ]
     },
     {
@@ -308,8 +308,8 @@
         8
       ],
       "stelle": [
-        61.66,
-        67.54
+        61.74,
+        67.62
       ]
     },
     {
@@ -332,8 +332,8 @@
         10
       ],
       "stelle": [
-        70.95,
-        80.51
+        71.08,
+        80.64
       ]
     },
     {
@@ -353,8 +353,8 @@
         12
       ],
       "stelle": [
-        84.52,
-        94.8
+        84.58,
+        94.86
       ]
     },
     {
@@ -374,8 +374,8 @@
         14
       ],
       "stelle": [
-        3.68,
-        12.6
+        4.06,
+        12.98
       ]
     },
     {
@@ -392,8 +392,8 @@
         16
       ],
       "stelle": [
-        16.55,
-        25.39
+        17.14,
+        25.98
       ]
     },
     {
@@ -405,8 +405,8 @@
         18
       ],
       "stelle": [
-        30.18,
-        36.7
+        32.06,
+        38.58
       ]
     },
     {
@@ -425,8 +425,8 @@
         21
       ],
       "stelle": [
-        50.6,
-        58.49
+        53.08,
+        62.88
       ]
     },
     {
@@ -449,8 +449,8 @@
         22
       ],
       "stelle": [
-        37.4,
-        66.75
+        39.28,
+        71.14
       ]
     }
   ]

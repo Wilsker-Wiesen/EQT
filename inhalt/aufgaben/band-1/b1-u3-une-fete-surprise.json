@@ -23,7 +23,7 @@
     {
       "id": "ines",
       "name": "Inès",
-      "stimme": "fr_FR-siwis-medium"
+      "stimme": "pocket:cml577"
     },
     {
       "id": "papa",
@@ -50,77 +50,77 @@
       "sprecher": "ines",
       "text": "Super ! La fête, c’est quand ? Dimanche ?",
       "von": 7.66,
-      "bis": 10.89
+      "bis": 11.7
     },
     {
       "audio": 0,
       "sprecher": "papa",
       "text": "Oui, dimanche, dans le jardin.",
-      "von": 11.59,
-      "bis": 14.03
+      "von": 12.4,
+      "bis": 14.84
     },
     {
       "audio": 0,
       "sprecher": "ines",
       "text": "Et qui est invité ?",
-      "von": 14.73,
-      "bis": 15.98
+      "von": 15.54,
+      "bis": 17.5
     },
     {
       "audio": 0,
       "sprecher": "papa",
       "text": "Papi et mamie, les voisins et les copines de maman. Il y a quinze invités.",
-      "von": 16.68,
-      "bis": 22.48
+      "von": 18.2,
+      "bis": 24.0
     },
     {
       "audio": 0,
       "sprecher": "ines",
       "text": "Quinze ! Alors, pour le buffet, je prépare des crêpes. Maman adore les crêpes !",
-      "von": 23.18,
-      "bis": 28.22
+      "von": 24.7,
+      "bis": 31.06
     },
     {
       "audio": 0,
       "sprecher": "papa",
       "text": "Et moi, je prépare une quiche. Il y a aussi des chips et des petits gâteaux.",
-      "von": 28.92,
-      "bis": 33.92
+      "von": 31.76,
+      "bis": 36.76
     },
     {
       "audio": 0,
       "sprecher": "ines",
       "text": "Et le gâteau d’anniversaire ?",
-      "von": 34.62,
-      "bis": 36.27
+      "von": 37.46,
+      "bis": 39.82
     },
     {
       "audio": 0,
       "sprecher": "papa",
       "text": "Mamie prépare le gâteau. Ses gâteaux sont super !",
-      "von": 36.97,
-      "bis": 41.01
+      "von": 40.52,
+      "bis": 44.56
     },
     {
       "audio": 0,
       "sprecher": "ines",
       "text": "Et pour la décoration, je cherche des photos de maman. C’est pour une affiche !",
-      "von": 41.71,
-      "bis": 46.2
+      "von": 45.26,
+      "bis": 50.1
     },
     {
       "audio": 0,
       "sprecher": "papa",
       "text": "Génial ! Mais attention, Inès : c’est une surprise, hein ?",
-      "von": 46.9,
-      "bis": 51.82
+      "von": 50.8,
+      "bis": 55.72
     },
     {
       "audio": 0,
       "sprecher": "ines",
       "text": "D’accord, papa !",
-      "von": 52.52,
-      "bis": 53.98
+      "von": 56.42,
+      "bis": 58.38
     },
     {
       "audio": 1,
@@ -134,70 +134,70 @@
       "sprecher": "maman",
       "text": "Oh ! Une fête pour moi ? Merci ! Et voilà papi et mamie, et mes copines… C’est génial !",
       "von": 5.58,
-      "bis": 11.23
+      "bis": 11.32
     },
     {
       "audio": 1,
       "sprecher": "papa",
       "text": "Et voilà ton gâteau. Il y a quarante bougies !",
-      "von": 11.93,
-      "bis": 14.93
+      "von": 12.02,
+      "bis": 15.02
     },
     {
       "audio": 1,
       "sprecher": "maman",
       "text": "Quarante bougies ? C’est l’horreur !",
-      "von": 15.63,
-      "bis": 17.83
+      "von": 15.72,
+      "bis": 17.84
     },
     {
       "audio": 1,
       "sprecher": "maman",
       "text": "Mmm, et les crêpes… Elles sont super ! Qui prépare les crêpes ?",
-      "von": 18.28,
-      "bis": 22.17
+      "von": 18.29,
+      "bis": 22.16
     },
     {
       "audio": 1,
       "sprecher": "papa",
       "text": "C’est Inès !",
-      "von": 22.87,
-      "bis": 24.59
+      "von": 22.86,
+      "bis": 24.58
     },
     {
       "audio": 1,
       "sprecher": "papa",
       "text": "Et maintenant, les cadeaux ! Voilà mon cadeau.",
-      "von": 25.04,
-      "bis": 29.0
+      "von": 25.03,
+      "bis": 28.99
     },
     {
       "audio": 1,
       "sprecher": "maman",
       "text": "Oh, un portable ! Merci, Marc !",
-      "von": 29.7,
-      "bis": 32.31
+      "von": 29.69,
+      "bis": 32.28
     },
     {
       "audio": 1,
       "sprecher": "maman",
       "text": "Et ça, c’est quoi ?",
-      "von": 32.76,
-      "bis": 34.39
+      "von": 32.73,
+      "bis": 34.29
     },
     {
       "audio": 1,
       "sprecher": "papa",
       "text": "C’est le cadeau d’Inès. C’est un livre avec des photos de famille.",
-      "von": 35.09,
-      "bis": 39.61
+      "von": 34.99,
+      "bis": 39.51
     },
     {
       "audio": 1,
       "sprecher": "maman",
       "text": "Oh, Inès ! J’adore ! Et maintenant, on mange et on danse !",
-      "von": 40.31,
-      "bis": 45.16
+      "von": 40.21,
+      "bis": 45.01
     }
   ],
   "items": [
@@ -216,8 +216,8 @@
         2
       ],
       "stelle": [
-        11.59,
-        14.03
+        12.4,
+        14.84
       ]
     },
     {
@@ -234,8 +234,8 @@
         2
       ],
       "stelle": [
-        11.59,
-        14.03
+        12.4,
+        14.84
       ]
     },
     {
@@ -250,8 +250,8 @@
         4
       ],
       "stelle": [
-        16.68,
-        22.48
+        18.2,
+        24.0
       ]
     },
     {
@@ -282,8 +282,8 @@
         6
       ],
       "stelle": [
-        23.18,
-        33.92
+        24.7,
+        36.76
       ]
     },
     {
@@ -300,8 +300,8 @@
         8
       ],
       "stelle": [
-        36.97,
-        41.01
+        40.52,
+        44.56
       ]
     },
     {
@@ -317,8 +317,8 @@
         14
       ],
       "stelle": [
-        11.93,
-        14.93
+        12.02,
+        15.02
       ]
     },
     {
@@ -340,8 +340,8 @@
         19
       ],
       "stelle": [
-        29.7,
-        32.31
+        29.69,
+        32.28
       ]
     },
     {
@@ -358,8 +358,8 @@
         21
       ],
       "stelle": [
-        35.09,
-        39.61
+        34.99,
+        39.51
       ]
     }
   ]

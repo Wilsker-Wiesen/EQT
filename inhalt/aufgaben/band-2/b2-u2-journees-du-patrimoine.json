@@ -33,7 +33,7 @@
     {
       "id": "louise",
       "name": "Louise",
-      "stimme": "fr_FR-siwis-medium"
+      "stimme": "pocket:cml577"
     },
     {
       "id": "samir",
@@ -57,126 +57,126 @@
       "sprecher": "anim",
       "text": "Bonjour ! Samedi et dimanche, ce sont les journées du patrimoine. Partout en France, on peut visiter des endroits qui sont souvent fermés. Et souvent, c’est gratuit ! Paul, qu’est-ce qu’il y a à Paris ?",
       "von": 0.6,
-      "bis": 12.49
+      "bis": 12.3
     },
     {
       "audio": 0,
       "sprecher": "paul",
       "text": "Beaucoup de choses ! Pour les fans d’histoire, il y a l’Assemblée nationale. Mais attention : là-bas, il y a toujours beaucoup de monde. Arrivez le matin !",
-      "von": 13.19,
-      "bis": 22.35
+      "von": 13.0,
+      "bis": 22.16
     },
     {
       "audio": 0,
       "sprecher": "paul",
       "text": "Pour les jeunes, il y a un super programme : on peut visiter un atelier du métro et regarder les rames de près.",
-      "von": 22.8,
-      "bis": 28.36
+      "von": 22.61,
+      "bis": 28.17
     },
     {
       "audio": 0,
       "sprecher": "paul",
       "text": "Et pour les courageux : les égouts de Paris ! Ce sont des tunnels sous la ville, avec beaucoup d’eau… et beaucoup de rats !",
-      "von": 28.81,
-      "bis": 36.13
+      "von": 28.62,
+      "bis": 35.94
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Et pour les fans de musique et de danse ?",
-      "von": 36.83,
-      "bis": 38.85
+      "von": 36.64,
+      "bis": 38.65
     },
     {
       "audio": 0,
       "sprecher": "paul",
       "text": "Il y a l’Opéra Garnier. On peut visiter la grande salle et regarder la scène de près. Et dimanche après-midi, il y a une visite avec un guide, de quatorze heures à seize heures.",
-      "von": 39.55,
-      "bis": 50.39
+      "von": 39.35,
+      "bis": 50.19
     },
     {
       "audio": 0,
       "sprecher": "paul",
       "text": "Mais attention : pour la visite, on doit réserver sur Internet. Il y a seulement trente places !",
-      "von": 50.84,
-      "bis": 57.52
+      "von": 50.64,
+      "bis": 57.32
     },
     {
       "audio": 1,
       "sprecher": "louise",
       "text": "Samir, tu as entendu la radio ? On fait quoi samedi ?",
       "von": 0.6,
-      "bis": 4.18
+      "bis": 4.72
     },
     {
       "audio": 1,
       "sprecher": "samir",
       "text": "Oui ! Moi, je veux visiter l’atelier du métro. J’adore les rames !",
-      "von": 4.88,
-      "bis": 10.52
+      "von": 5.42,
+      "bis": 11.06
     },
     {
       "audio": 1,
       "sprecher": "louise",
       "text": "Bof, les métros… Et les égouts ?",
-      "von": 11.22,
-      "bis": 13.25
+      "von": 11.76,
+      "bis": 15.48
     },
     {
       "audio": 1,
       "sprecher": "samir",
       "text": "Les égouts ? Beurk ! Il y a des rats partout !",
-      "von": 13.95,
-      "bis": 17.75
+      "von": 16.18,
+      "bis": 19.98
     },
     {
       "audio": 1,
       "sprecher": "louise",
       "text": "Ha ha, tu as peur des rats ! Bon, d’accord : samedi matin, l’atelier du métro. Mais dimanche, on fait la visite de l’Opéra. J’ai déjà réservé deux places !",
-      "von": 18.45,
-      "bis": 28.15
+      "von": 20.68,
+      "bis": 31.84
     },
     {
       "audio": 1,
       "sprecher": "samir",
       "text": "D’accord. Et l’Assemblée nationale ?",
-      "von": 28.85,
-      "bis": 32.01
+      "von": 32.54,
+      "bis": 35.7
     },
     {
       "audio": 1,
       "sprecher": "louise",
       "text": "Non. J’ai regardé en ligne : on attend deux heures !",
-      "von": 32.71,
-      "bis": 36.15
+      "von": 36.4,
+      "bis": 40.44
     },
     {
       "audio": 1,
       "sprecher": "samir",
       "text": "Bon. Samedi, rendez-vous à quelle heure ?",
-      "von": 36.85,
-      "bis": 39.85
+      "von": 41.14,
+      "bis": 44.14
     },
     {
       "audio": 1,
       "sprecher": "louise",
       "text": "À neuf heures et quart, devant chez moi, au douze, rue Daguerre. On prend la ligne quatre.",
-      "von": 40.55,
-      "bis": 45.95
+      "von": 44.84,
+      "bis": 50.8
     },
     {
       "audio": 1,
       "sprecher": "samir",
       "text": "Neuf heures et quart, un samedi ? Oh là là… Et je prends quoi ?",
-      "von": 46.65,
-      "bis": 51.97
+      "von": 51.5,
+      "bis": 56.82
     },
     {
       "audio": 1,
       "sprecher": "louise",
       "text": "Ton portable pour les photos, ta carte de métro et un sandwich.",
-      "von": 52.67,
-      "bis": 56.42
+      "von": 57.52,
+      "bis": 62.6
     }
   ],
   "items": [
@@ -196,7 +196,7 @@
       ],
       "stelle": [
         0.6,
-        12.49
+        12.3
       ]
     },
     {
@@ -213,8 +213,8 @@
         1
       ],
       "stelle": [
-        13.19,
-        22.35
+        13.0,
+        22.16
       ]
     },
     {
@@ -238,8 +238,8 @@
         2
       ],
       "stelle": [
-        22.8,
-        28.36
+        22.61,
+        28.17
       ]
     },
     {
@@ -251,8 +251,8 @@
         3
       ],
       "stelle": [
-        28.81,
-        36.13
+        28.62,
+        35.94
       ]
     },
     {
@@ -272,8 +272,8 @@
         5
       ],
       "stelle": [
-        39.55,
-        50.39
+        39.35,
+        50.19
       ]
     },
     {
@@ -289,8 +289,8 @@
         6
       ],
       "stelle": [
-        50.84,
-        57.52
+        50.64,
+        57.32
       ]
     },
     {
@@ -308,8 +308,8 @@
         10
       ],
       "stelle": [
-        13.95,
-        17.75
+        16.18,
+        19.98
       ]
     },
     {
@@ -321,8 +321,8 @@
         11
       ],
       "stelle": [
-        18.45,
-        28.15
+        20.68,
+        31.84
       ]
     },
     {
@@ -339,8 +339,8 @@
         13
       ],
       "stelle": [
-        32.71,
-        36.15
+        36.4,
+        40.44
       ]
     },
     {
@@ -359,8 +359,8 @@
         15
       ],
       "stelle": [
-        40.55,
-        45.95
+        44.84,
+        50.8
       ]
     },
     {
@@ -378,8 +378,8 @@
         15
       ],
       "stelle": [
-        40.55,
-        45.95
+        44.84,
+        50.8
       ]
     },
     {
@@ -401,8 +401,8 @@
         17
       ],
       "stelle": [
-        52.67,
-        56.42
+        57.52,
+        62.6
       ]
     }
   ]

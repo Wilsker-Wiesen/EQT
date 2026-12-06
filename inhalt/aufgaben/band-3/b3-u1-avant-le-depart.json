@@ -34,7 +34,7 @@
     {
       "id": "ines",
       "name": "Inès",
-      "stimme": "fr_FR-siwis-medium"
+      "stimme": "pocket:cml577"
     },
     {
       "id": "jonas",
@@ -48,154 +48,154 @@
       "sprecher": "roussel",
       "text": "Bonjour tout le monde ! Vous m’entendez bien ? … Parfait. Je m’appelle Claire Roussel. Je suis professeure d’allemand à Montpellier, et j’organise l’échange avec votre classe. Dans trois semaines, vous êtes chez nous ! Alors aujourd’hui, je vous présente le programme.",
       "von": 0.6,
-      "bis": 14.9
+      "bis": 15.01
     },
     {
       "audio": 0,
       "sprecher": "roussel",
       "text": "Vous arrivez le samedi à la gare Saint-Roch, vers dix-huit heures. Vos correspondants et leurs familles vous attendent à la gare. Le dimanche, vous restez en famille. C’est important pour bien connaître votre nouvelle famille.",
-      "von": 15.35,
-      "bis": 27.31
+      "von": 15.46,
+      "bis": 27.27
     },
     {
       "audio": 0,
       "sprecher": "roussel",
       "text": "Le lundi matin, rendez-vous à huit heures devant le lycée. Le matin, vous allez en cours avec vos correspondants. L’après-midi, on fait des activités ensemble : une visite du centre-ville, une journée à la mer et, le jeudi, une excursion au pont du Gard.",
-      "von": 27.76,
-      "bis": 42.33
+      "von": 27.72,
+      "bis": 42.26
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "Excusez-moi, madame, j’ai une question. Est-ce qu’on doit aussi faire des devoirs en France ?",
-      "von": 43.03,
-      "bis": 48.11
+      "von": 42.96,
+      "bis": 48.04
     },
     {
       "audio": 0,
       "sprecher": "roussel",
       "text": "Non, Jonas, pas de devoirs ! Mais vous allez écrire un petit journal de bord en français. Tous les soirs, vous notez trois choses de votre journée. À la fin du séjour, on fait une petite exposition.",
-      "von": 48.81,
-      "bis": 60.25
+      "von": 48.74,
+      "bis": 60.12
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "Et le soir, on peut sortir avec nos correspondants ?",
-      "von": 60.95,
-      "bis": 64.35
+      "von": 60.82,
+      "bis": 64.22
     },
     {
       "audio": 0,
       "sprecher": "roussel",
       "text": "Oui, mais seulement avec l’accord de la famille. Et attention : vous rentrez avant vingt-deux heures. Ah, encore une chose : les portables sont interdits pendant les cours. Vous les laissez dans votre sac.",
-      "von": 65.05,
-      "bis": 75.83
+      "von": 64.92,
+      "bis": 75.81
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "D’accord. Et si on a un problème avec la famille ?",
-      "von": 76.53,
-      "bis": 80.17
+      "von": 76.51,
+      "bis": 80.15
     },
     {
       "audio": 0,
       "sprecher": "roussel",
       "text": "Alors vous venez me voir, ou vous appelez votre professeur, monsieur Becker. Je vais vous donner nos deux numéros. Bon, c’est tout pour aujourd’hui. À bientôt à Montpellier !",
-      "von": 80.87,
-      "bis": 89.74
+      "von": 80.85,
+      "bis": 89.69
     },
     {
       "audio": 1,
       "sprecher": "ines",
       "text": "Salut Jonas ! Ça va ? Tu as l’air stressé.",
       "von": 0.6,
-      "bis": 3.91
+      "bis": 4.8
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "Salut Inès ! Oui, un peu. Je prépare déjà mes affaires pour le voyage, et je ne sais pas quoi prendre. Il fait quel temps à Montpellier en novembre ?",
-      "von": 4.61,
-      "bis": 13.69
+      "von": 5.5,
+      "bis": 14.58
     },
     {
       "audio": 1,
       "sprecher": "ines",
       "text": "Dans la journée, il fait souvent beau, quinze ou seize degrés. Mais le soir, il fait frais. Et parfois, il pleut très fort, pendant une heure ou deux.",
-      "von": 14.39,
-      "bis": 22.76
+      "von": 15.28,
+      "bis": 24.2
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "Alors je prends un parapluie ?",
-      "von": 23.46,
-      "bis": 25.5
+      "von": 24.9,
+      "bis": 26.94
     },
     {
       "audio": 1,
       "sprecher": "ines",
       "text": "Non, avec le vent, un parapluie, c’est nul ! Prends plutôt une veste de pluie.",
-      "von": 26.2,
-      "bis": 30.89
+      "von": 27.64,
+      "bis": 33.12
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "Et mon maillot de bain ? Madame Roussel a parlé d’une journée à la mer.",
-      "von": 31.59,
-      "bis": 36.35
+      "von": 33.82,
+      "bis": 38.58
     },
     {
       "audio": 1,
       "sprecher": "ines",
       "text": "Oui, mais on va à la plage pour se promener, pas pour nager. En novembre, l’eau est beaucoup trop froide ! Par contre, pour l’excursion au pont du Gard, prends de bonnes chaussures, on marche beaucoup. Et une casquette : là-bas, il y a encore beaucoup de soleil.",
-      "von": 37.05,
-      "bis": 52.11
+      "von": 39.28,
+      "bis": 54.52
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "D’accord. Ah, et ma mère veut savoir ce que tes parents aiment. Elle veut leur offrir un petit cadeau.",
-      "von": 52.81,
-      "bis": 59.65
+      "von": 55.22,
+      "bis": 62.06
     },
     {
       "audio": 1,
       "sprecher": "ines",
       "text": "Oh, c’est gentil ! Mon père adore le chocolat. Ma mère, elle aime les livres de cuisine. Mais vraiment, ce n’est pas obligatoire.",
-      "von": 60.35,
-      "bis": 68.17
+      "von": 62.76,
+      "bis": 71.84
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "Je pense que ma mère va acheter du bon chocolat de chez nous. Et chez toi, je dors où ?",
-      "von": 68.87,
-      "bis": 73.79
+      "von": 72.54,
+      "bis": 77.46
     },
     {
       "audio": 1,
       "sprecher": "ines",
       "text": "Dans la chambre de mon petit frère, Hugo. Lui, il dort dans le salon pendant deux semaines. Il est super content, parce que dans le salon, il y a la télé !",
-      "von": 74.49,
-      "bis": 83.1
+      "von": 78.16,
+      "bis": 86.52
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "Super pour Hugo ! Bon, merci, Inès. À bientôt !",
-      "von": 83.8,
-      "bis": 88.96
+      "von": 87.22,
+      "bis": 92.38
     },
     {
       "audio": 1,
       "sprecher": "ines",
       "text": "À bientôt, et bon voyage !",
-      "von": 89.66,
-      "bis": 91.83
+      "von": 93.08,
+      "bis": 95.68
     }
   ],
   "items": [
@@ -216,7 +216,7 @@
       ],
       "stelle": [
         0.6,
-        14.9
+        15.01
       ]
     },
     {
@@ -234,8 +234,8 @@
         1
       ],
       "stelle": [
-        15.35,
-        27.31
+        15.46,
+        27.27
       ]
     },
     {
@@ -265,8 +265,8 @@
         2
       ],
       "stelle": [
-        27.76,
-        42.33
+        27.72,
+        42.26
       ]
     },
     {
@@ -278,8 +278,8 @@
         4
       ],
       "stelle": [
-        48.81,
-        60.25
+        48.74,
+        60.12
       ]
     },
     {
@@ -294,8 +294,8 @@
         4
       ],
       "stelle": [
-        48.81,
-        60.25
+        48.74,
+        60.12
       ]
     },
     {
@@ -313,8 +313,8 @@
         6
       ],
       "stelle": [
-        65.05,
-        75.83
+        64.92,
+        75.81
       ]
     },
     {
@@ -326,8 +326,8 @@
         6
       ],
       "stelle": [
-        65.05,
-        75.83
+        64.92,
+        75.81
       ]
     },
     {
@@ -346,8 +346,8 @@
         11
       ],
       "stelle": [
-        14.39,
-        22.76
+        15.28,
+        24.2
       ]
     },
     {
@@ -380,8 +380,8 @@
         15
       ],
       "stelle": [
-        26.2,
-        52.11
+        27.64,
+        54.52
       ]
     },
     {
@@ -398,8 +398,8 @@
         15
       ],
       "stelle": [
-        37.05,
-        52.11
+        39.28,
+        54.52
       ]
     },
     {
@@ -424,8 +424,8 @@
         18
       ],
       "stelle": [
-        60.35,
-        73.79
+        62.76,
+        77.46
       ]
     },
     {
@@ -443,8 +443,8 @@
         19
       ],
       "stelle": [
-        74.49,
-        83.1
+        78.16,
+        86.52
       ]
     }
   ]

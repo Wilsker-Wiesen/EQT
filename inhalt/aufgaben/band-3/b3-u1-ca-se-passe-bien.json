@@ -29,7 +29,7 @@
     {
       "id": "ines",
       "name": "Inès",
-      "stimme": "fr_FR-siwis-medium"
+      "stimme": "pocket:cml577"
     },
     {
       "id": "roussel",
@@ -48,91 +48,91 @@
       "sprecher": "ines",
       "text": "Bonjour à tous et bienvenue sur Radio Lycée ! Aujourd’hui, j’ai un invité spécial : Jonas, mon correspondant allemand. Il est à Montpellier depuis dix jours. Salut Jonas !",
       "von": 0.6,
-      "bis": 10.92
+      "bis": 11.68
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "Salut Inès, salut tout le monde !",
-      "von": 11.62,
-      "bis": 14.38
+      "von": 12.38,
+      "bis": 15.14
     },
     {
       "audio": 0,
       "sprecher": "ines",
       "text": "Alors Jonas, ça se passe bien ?",
-      "von": 15.08,
-      "bis": 17.37
+      "von": 15.84,
+      "bis": 18.2
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "Oui, très bien ! Ta famille est super sympa. Et la ville est magnifique. J’adore le centre-ville avec ses petites rues. Et la mer, bien sûr ! Chez moi, elle est très loin.",
-      "von": 18.07,
-      "bis": 28.91
+      "von": 18.9,
+      "bis": 29.74
     },
     {
       "audio": 0,
       "sprecher": "ines",
       "text": "Qu’est-ce qui est différent en France ?",
-      "von": 29.61,
-      "bis": 31.47
+      "von": 30.44,
+      "bis": 32.88
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "D’abord, la bise ! Le premier soir, j’ai voulu dire bonjour avec la main à ta mère, comme chez nous. Mais elle m’a fait la bise ! Maintenant, ça va. Mais je ne sais toujours pas : c’est deux bises ou trois ?",
-      "von": 32.17,
-      "bis": 43.97
+      "von": 33.58,
+      "bis": 45.38
     },
     {
       "audio": 0,
       "sprecher": "ines",
       "text": "Ici, à Montpellier, c’est trois ! Mais à Paris, c’est deux.",
-      "von": 44.67,
-      "bis": 48.35
+      "von": 46.08,
+      "bis": 50.44
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "C’est compliqué ! Et au lycée, vous dites seulement « madame » ou « monsieur » aux profs, sans le nom. Chez nous, on dit « Frau Schmidt » ou « Herr Becker ».",
-      "von": 49.05,
-      "bis": 57.57
+      "von": 51.14,
+      "bis": 59.66
     },
     {
       "audio": 0,
       "sprecher": "ines",
       "text": "Et ton français ? Tu fais des progrès ?",
-      "von": 58.27,
-      "bis": 60.6
+      "von": 60.36,
+      "bis": 63.2
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "Je pense que oui. Je comprends beaucoup mieux qu’au début. Mais quand tes copains parlent vite, je suis perdu. Et ils utilisent des mots que je ne connais pas, comme « trop stylé ».",
-      "von": 61.3,
-      "bis": 71.82
+      "von": 63.9,
+      "bis": 74.42
     },
     {
       "audio": 0,
       "sprecher": "ines",
       "text": "Dernière question : qu’est-ce que tu veux encore faire avant de rentrer ?",
-      "von": 72.52,
-      "bis": 75.88
+      "von": 75.12,
+      "bis": 79.8
     },
     {
       "audio": 0,
       "sprecher": "jonas",
       "text": "Je veux voir un match de rugby ! En Allemagne, ce sport n’est pas très connu. Ici, tout le monde parle de ça.",
-      "von": 76.58,
-      "bis": 83.58
+      "von": 80.5,
+      "bis": 87.5
     },
     {
       "audio": 0,
       "sprecher": "ines",
       "text": "Merci, Jonas ! Vous avez écouté Radio Lycée. À demain !",
-      "von": 84.28,
-      "bis": 88.49
+      "von": 88.2,
+      "bis": 93.76
     },
     {
       "audio": 1,
@@ -146,76 +146,76 @@
       "sprecher": "roussel",
       "text": "Bonjour Jonas, c’est madame Roussel. Tu as deux minutes ?",
       "von": 2.7,
-      "bis": 6.32
+      "bis": 6.39
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "Oui, bien sûr, madame.",
-      "von": 7.02,
-      "bis": 9.38
+      "von": 7.09,
+      "bis": 9.45
     },
     {
       "audio": 1,
       "sprecher": "roussel",
       "text": "Madame Garnier m’a appelée ce matin. Elle m’a dit que samedi soir, tu es rentré très tard. Qu’est-ce qui s’est passé ?",
-      "von": 10.08,
-      "bis": 16.39
+      "von": 10.15,
+      "bis": 16.35
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "Oui, je suis désolé. Samedi, je suis allé au cinéma avec Inès et ses copains. Après le film, Inès est rentrée avec une copine. Moi, j’ai pris le tram, mais dans la mauvaise direction ! Et après, le dernier tram est parti sans moi.",
-      "von": 17.09,
-      "bis": 32.09
+      "von": 17.05,
+      "bis": 32.05
     },
     {
       "audio": 1,
       "sprecher": "roussel",
       "text": "Et tu n’as pas appelé la famille ?",
-      "von": 32.79,
-      "bis": 34.47
+      "von": 32.75,
+      "bis": 34.5
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "Non, la batterie de mon portable est tombée à zéro. Alors j’ai marché pendant presque une heure. Je suis rentré à onze heures et demie. Madame Garnier a eu très peur.",
-      "von": 35.17,
-      "bis": 45.85
+      "von": 35.2,
+      "bis": 45.88
     },
     {
       "audio": 1,
       "sprecher": "roussel",
       "text": "Je comprends. Bon, maintenant, tout va bien. Mais à partir d’aujourd’hui, tu fais attention à trois choses. Un : quand tu sors, ton portable a toujours de la batterie. Deux : tu as toujours l’adresse et le numéro de la famille sur un papier. Trois : tu ne rentres jamais seul le soir. D’accord ?",
-      "von": 46.55,
-      "bis": 63.79
+      "von": 46.58,
+      "bis": 63.65
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "D’accord, madame. Pas de problème.",
-      "von": 64.49,
-      "bis": 67.17
+      "von": 64.35,
+      "bis": 67.03
     },
     {
       "audio": 1,
       "sprecher": "roussel",
       "text": "Très bien. Et à part ça, tout va bien ?",
-      "von": 67.87,
-      "bis": 70.63
+      "von": 67.73,
+      "bis": 70.45
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "Oui, ça va beaucoup mieux. Au début, j’ai eu un peu le mal du pays. Mais maintenant, je ne veux plus rentrer en Allemagne !",
-      "von": 71.33,
-      "bis": 78.81
+      "von": 71.15,
+      "bis": 78.63
     },
     {
       "audio": 1,
       "sprecher": "roussel",
       "text": "Super, je suis contente ! Alors, autre chose : vendredi soir, on fait une grande fête au lycée pour la fin de l’échange, avec toutes les familles. Chaque élève allemand apporte une spécialité de chez lui. Tu as une idée ?",
-      "von": 79.51,
+      "von": 79.33,
       "bis": 92.09
     },
     {
@@ -230,14 +230,14 @@
       "sprecher": "roussel",
       "text": "Parfait ! Bon, je te laisse. Bonne journée, Jonas !",
       "von": 98.97,
-      "bis": 103.12
+      "bis": 102.96
     },
     {
       "audio": 1,
       "sprecher": "jonas",
       "text": "Merci, madame. Au revoir !",
-      "von": 103.82,
-      "bis": 106.18
+      "von": 103.66,
+      "bis": 106.02
     }
   ],
   "items": [
@@ -258,7 +258,7 @@
       ],
       "stelle": [
         0.6,
-        10.92
+        11.68
       ]
     },
     {
@@ -285,8 +285,8 @@
         3
       ],
       "stelle": [
-        18.07,
-        28.91
+        18.9,
+        29.74
       ]
     },
     {
@@ -298,8 +298,8 @@
         5
       ],
       "stelle": [
-        32.17,
-        43.97
+        33.58,
+        45.38
       ]
     },
     {
@@ -317,8 +317,8 @@
         6
       ],
       "stelle": [
-        44.67,
-        48.35
+        46.08,
+        50.44
       ]
     },
     {
@@ -332,8 +332,8 @@
         7
       ],
       "stelle": [
-        49.05,
-        57.57
+        51.14,
+        59.66
       ]
     },
     {
@@ -345,8 +345,8 @@
         9
       ],
       "stelle": [
-        61.3,
-        71.82
+        63.9,
+        74.42
       ]
     },
     {
@@ -363,8 +363,8 @@
         11
       ],
       "stelle": [
-        76.58,
-        83.58
+        80.5,
+        87.5
       ]
     },
     {
@@ -383,8 +383,8 @@
         16
       ],
       "stelle": [
-        10.08,
-        16.39
+        10.15,
+        16.35
       ]
     },
     {
@@ -408,8 +408,8 @@
         19
       ],
       "stelle": [
-        17.09,
-        45.85
+        17.05,
+        45.88
       ]
     },
     {
@@ -426,8 +426,8 @@
         19
       ],
       "stelle": [
-        35.17,
-        45.85
+        35.2,
+        45.88
       ]
     },
     {
@@ -457,8 +457,8 @@
         20
       ],
       "stelle": [
-        46.55,
-        63.79
+        46.58,
+        63.65
       ]
     },
     {

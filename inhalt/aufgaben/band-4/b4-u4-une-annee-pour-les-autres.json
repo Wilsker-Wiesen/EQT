@@ -28,7 +28,7 @@
     {
       "id": "margaux",
       "name": "Margaux",
-      "stimme": "fr_FR-siwis-medium"
+      "stimme": "pocket:cml577"
     },
     {
       "id": "gabriel",
@@ -69,49 +69,49 @@
       "sprecher": "margaux",
       "text": "C’est une mission pour aider les autres. Il faut avoir entre seize et vingt-cinq ans. On travaille entre six et douze mois dans une association, une école, un hôpital… On n’a pas besoin de diplôme : ce qui compte, c’est la motivation. Et on reçoit à peu près six cents euros par mois.",
       "von": 16.3,
-      "bis": 30.75
+      "bis": 34.18
     },
     {
       "audio": 0,
       "sprecher": "animateur",
       "text": "Et toi, qu’est-ce que tu fais ?",
-      "von": 31.45,
-      "bis": 33.57
+      "von": 34.88,
+      "bis": 37.0
     },
     {
       "audio": 0,
       "sprecher": "margaux",
       "text": "Je travaille depuis huit mois dans une association, à Marseille, qui aide les personnes âgées. Beaucoup d’entre elles vivent seules et ne voient presque personne. Je leur rends visite, je les accompagne chez le médecin, et le jeudi, j’organise un après-midi jeux. Il y a une dame de quatre-vingt-dix ans qui gagne toujours contre moi aux cartes !",
-      "von": 34.27,
-      "bis": 51.78
+      "von": 37.7,
+      "bis": 58.3
     },
     {
       "audio": 0,
       "sprecher": "animateur",
       "text": "Pourquoi est-ce que tu as choisi de faire ça ?",
-      "von": 52.48,
-      "bis": 54.84
+      "von": 59.0,
+      "bis": 61.36
     },
     {
       "audio": 0,
       "sprecher": "margaux",
       "text": "Après le bac, je ne savais pas du tout quoi faire. J’avais commencé des études à l’université, mais au bout de deux mois, j’ai arrêté : ce n’était pas pour moi. Mes parents avaient peur que je perde mon temps. Mais au contraire, cette année m’a beaucoup appris. Aujourd’hui, je sais ce que je veux faire : je vais devenir infirmière.",
-      "von": 55.54,
-      "bis": 72.7
+      "von": 62.06,
+      "bis": 80.5
     },
     {
       "audio": 0,
       "sprecher": "animateur",
       "text": "Un conseil pour les jeunes qui nous écoutent ?",
-      "von": 73.4,
-      "bis": 76.32
+      "von": 81.2,
+      "bis": 84.12
     },
     {
       "audio": 0,
       "sprecher": "margaux",
       "text": "Oui : n’ayez pas peur de prendre du temps pour vous. Mais il faut que vous choisissiez une mission qui vous intéresse vraiment. Sinon, dix mois, c’est long !",
-      "von": 77.02,
-      "bis": 85.44
+      "von": 84.82,
+      "bis": 93.1
     },
     {
       "audio": 1,
@@ -139,49 +139,49 @@
       "sprecher": "mere",
       "text": "Et qui paie tout ça ? Le voyage, le logement…",
       "von": 34.42,
-      "bis": 37.5
+      "bis": 37.52
     },
     {
       "audio": 1,
       "sprecher": "gabriel",
       "text": "C’est ça qui est génial : l’Europe paie le voyage, le logement et la nourriture. Et on reçoit même un peu d’argent de poche chaque mois.",
-      "von": 38.2,
-      "bis": 46.4
+      "von": 38.22,
+      "bis": 46.42
     },
     {
       "audio": 1,
       "sprecher": "pere",
       "text": "Euh… Je ne suis pas sûr que ce soit une bonne idée. Tu vas perdre une année ! Tes copains seront déjà en deuxième année d’études quand toi, tu commenceras.",
-      "von": 47.1,
-      "bis": 55.94
+      "von": 47.12,
+      "bis": 55.96
     },
     {
       "audio": 1,
       "sprecher": "gabriel",
       "text": "Je ne vais rien perdre, papa ! Je vais apprendre le portugais, je vais rencontrer des gens de toute l’Europe… Et puis, je ne sais pas encore quelles études je veux faire. Je préfère prendre un an pour réfléchir que commencer des études que je vais arrêter après trois mois.",
-      "von": 56.64,
-      "bis": 71.56
+      "von": 56.66,
+      "bis": 71.58
     },
     {
       "audio": 1,
       "sprecher": "mere",
       "text": "Il a raison, tu sais. Margaux, sa cousine, a fait un service civique, et maintenant, elle sait ce qu’elle veut. Mais Gabriel, j’ai deux conditions. D’abord, il faut que tu aies ton bac, bien sûr. Et ensuite, je veux que tu nous appelles au moins une fois par semaine. Pas seulement des messages : un vrai coup de téléphone !",
-      "von": 72.26,
-      "bis": 90.61
+      "von": 72.28,
+      "bis": 91.08
     },
     {
       "audio": 1,
       "sprecher": "gabriel",
       "text": "Promis ! Alors c’est oui ?",
-      "von": 91.31,
-      "bis": 93.67
+      "von": 91.78,
+      "bis": 94.14
     },
     {
       "audio": 1,
       "sprecher": "pere",
       "text": "Bon… C’est d’accord. Mais moi aussi, j’ai une condition : tu nous invites à Porto pendant les vacances !",
-      "von": 94.37,
-      "bis": 101.05
+      "von": 94.84,
+      "bis": 101.52
     }
   ],
   "items": [
@@ -201,7 +201,7 @@
       ],
       "stelle": [
         16.3,
-        30.75
+        34.18
       ]
     },
     {
@@ -219,7 +219,7 @@
       ],
       "stelle": [
         16.3,
-        30.75
+        34.18
       ]
     },
     {
@@ -240,7 +240,7 @@
       ],
       "stelle": [
         16.3,
-        30.75
+        34.18
       ]
     },
     {
@@ -262,8 +262,8 @@
         3
       ],
       "stelle": [
-        34.27,
-        51.78
+        37.7,
+        58.3
       ]
     },
     {
@@ -275,8 +275,8 @@
         5
       ],
       "stelle": [
-        55.54,
-        72.7
+        62.06,
+        80.5
       ]
     },
     {
@@ -293,8 +293,8 @@
         5
       ],
       "stelle": [
-        55.54,
-        72.7
+        62.06,
+        80.5
       ]
     },
     {
@@ -343,8 +343,8 @@
         12
       ],
       "stelle": [
-        38.2,
-        46.4
+        38.22,
+        46.42
       ]
     },
     {
@@ -361,8 +361,8 @@
         13
       ],
       "stelle": [
-        47.1,
-        55.94
+        47.12,
+        55.96
       ]
     },
     {
@@ -383,8 +383,8 @@
         15
       ],
       "stelle": [
-        72.26,
-        90.61
+        72.28,
+        91.08
       ]
     },
     {
@@ -401,8 +401,8 @@
         17
       ],
       "stelle": [
-        94.37,
-        101.05
+        94.84,
+        101.52
       ]
     }
   ]

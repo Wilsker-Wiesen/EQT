@@ -23,7 +23,7 @@
     {
       "id": "anim",
       "name": "Sophie",
-      "stimme": "fr_FR-siwis-medium"
+      "stimme": "pocket:cml577"
     },
     {
       "id": "yanis",
@@ -75,105 +75,105 @@
       "sprecher": "anim",
       "text": "Bonjour, c’est Sophie, de Radio Collège ! Aujourd’hui, on parle de vos fêtes. Yanis, tu aimes quelle fête ?",
       "von": 0.6,
-      "bis": 8.04
+      "bis": 7.68
     },
     {
       "audio": 0,
       "sprecher": "yanis",
       "text": "Moi, j’adore la Fête de la musique, le vingt et un juin. On chante et on danse dans la rue avec les copains. C’est génial !",
-      "von": 8.74,
-      "bis": 15.9
+      "von": 8.38,
+      "bis": 15.54
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Et toi, Léo ?",
-      "von": 16.6,
-      "bis": 18.1
+      "von": 16.24,
+      "bis": 18.04
     },
     {
       "audio": 0,
       "sprecher": "leo",
       "text": "Moi, j’adore Noël. On fête Noël en famille, chez mes grands-parents. Il y a un arbre de Noël et des cadeaux !",
-      "von": 18.8,
-      "bis": 25.72
+      "von": 18.74,
+      "bis": 25.66
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Et moi, j’aime la fête des rois, en janvier. On mange un gâteau, et dans le gâteau, il y a une surprise !",
-      "von": 26.42,
-      "bis": 32.56
+      "von": 26.36,
+      "bis": 33.2
     },
     {
       "audio": 1,
       "sprecher": "mere",
       "text": "Léo, on prépare un calendrier pour la famille. L’anniversaire de papi, c’est quand ?",
       "von": 0.6,
-      "bis": 5.58
+      "bis": 5.59
     },
     {
       "audio": 1,
       "sprecher": "leo",
       "text": "C’est le douze mars.",
-      "von": 6.28,
-      "bis": 8.4
+      "von": 6.29,
+      "bis": 8.41
     },
     {
       "audio": 1,
       "sprecher": "mere",
       "text": "Et mamie ?",
-      "von": 9.1,
-      "bis": 9.96
+      "von": 9.11,
+      "bis": 9.94
     },
     {
       "audio": 1,
       "sprecher": "leo",
       "text": "Mamie, c’est le premier mai… euh, non : le premier juin !",
-      "von": 10.66,
-      "bis": 15.26
+      "von": 10.64,
+      "bis": 15.24
     },
     {
       "audio": 1,
       "sprecher": "mere",
       "text": "Et ta sœur Emma ?",
-      "von": 15.96,
-      "bis": 17.16
+      "von": 15.94,
+      "bis": 17.13
     },
     {
       "audio": 1,
       "sprecher": "leo",
       "text": "Le trente et un octobre. Comme Halloween !",
-      "von": 17.86,
-      "bis": 21.9
+      "von": 17.83,
+      "bis": 21.87
     },
     {
       "audio": 1,
       "sprecher": "mere",
       "text": "Et toi, Léo, c’est quand ?",
-      "von": 22.6,
-      "bis": 24.86
+      "von": 22.57,
+      "bis": 24.89
     },
     {
       "audio": 1,
       "sprecher": "leo",
       "text": "Maman ! C’est le vingt-cinq décembre, comme Noël !",
-      "von": 25.56,
-      "bis": 29.76
+      "von": 25.59,
+      "bis": 29.79
     },
     {
       "audio": 1,
       "sprecher": "mere",
       "text": "Mais oui, bien sûr ! Et en août, il y a aussi le mariage de Sarah, la fille de nos voisins.",
-      "von": 30.46,
-      "bis": 35.95
+      "von": 30.49,
+      "bis": 36.0
     },
     {
       "audio": 1,
       "sprecher": "leo",
       "text": "Un mariage ? Génial ! On danse !",
-      "von": 36.65,
-      "bis": 41.57
+      "von": 36.7,
+      "bis": 41.62
     }
   ],
   "items": [
@@ -187,8 +187,8 @@
         1
       ],
       "stelle": [
-        8.74,
-        15.9
+        8.38,
+        15.54
       ]
     },
     {
@@ -200,8 +200,8 @@
         3
       ],
       "stelle": [
-        18.8,
-        25.72
+        18.74,
+        25.66
       ]
     },
     {
@@ -213,8 +213,8 @@
         4
       ],
       "stelle": [
-        26.42,
-        32.56
+        26.36,
+        33.2
       ]
     },
     {
@@ -231,8 +231,8 @@
         3
       ],
       "stelle": [
-        18.8,
-        25.72
+        18.74,
+        25.66
       ]
     },
     {
@@ -248,8 +248,8 @@
         6
       ],
       "stelle": [
-        6.28,
-        8.4
+        6.29,
+        8.41
       ]
     },
     {
@@ -266,8 +266,8 @@
         8
       ],
       "stelle": [
-        10.66,
-        15.26
+        10.64,
+        15.24
       ]
     },
     {
@@ -281,8 +281,8 @@
         12
       ],
       "stelle": [
-        25.56,
-        29.76
+        25.59,
+        29.79
       ]
     },
     {
@@ -299,8 +299,8 @@
         13
       ],
       "stelle": [
-        30.46,
-        35.95
+        30.49,
+        36.0
       ]
     }
   ]

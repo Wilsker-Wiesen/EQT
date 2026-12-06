@@ -33,7 +33,7 @@
     {
       "id": "aputi",
       "name": "Aputi",
-      "stimme": "fr_FR-siwis-medium"
+      "stimme": "pocket:cml577"
     },
     {
       "id": "anim",
@@ -57,70 +57,70 @@
       "sprecher": "journaliste",
       "text": "Je suis à Wendake, à vingt minutes du centre de Québec. Ici vit la nation huronne-wendat. Mon guide s’appelle Sébastien. Sébastien, combien de peuples autochtones y a-t-il au Québec ?",
       "von": 0.6,
-      "bis": 12.15
+      "bis": 11.93
     },
     {
       "audio": 0,
       "sprecher": "guide",
       "text": "Il y a onze nations : dix Premières Nations, comme les Wendat, les Innus ou les Mohawks, et les Inuit, qui vivent dans le Grand Nord. Chaque nation a son histoire, sa culture et, souvent, sa propre langue.",
-      "von": 12.85,
-      "bis": 26.49
+      "von": 12.63,
+      "bis": 26.27
     },
     {
       "audio": 0,
       "sprecher": "journaliste",
       "text": "Et votre langue à vous, le wendat, on la parle encore ?",
-      "von": 27.19,
-      "bis": 30.58
+      "von": 26.97,
+      "bis": 30.21
     },
     {
       "audio": 0,
       "sprecher": "guide",
       "text": "Pendant longtemps, presque plus personne ne la parlait. Mais depuis quelques années, des spécialistes et des personnes âgées travaillent ensemble pour la sauver. Aujourd’hui, nos enfants l’apprennent de nouveau à l’école de Wendake. Nous en sommes très fiers.",
-      "von": 31.28,
-      "bis": 47.56
+      "von": 30.91,
+      "bis": 47.19
     },
     {
       "audio": 0,
       "sprecher": "journaliste",
       "text": "Derrière nous, il y a un grand bâtiment en bois, très long. Qu’est-ce que c’est ?",
-      "von": 48.26,
-      "bis": 52.65
+      "von": 47.89,
+      "bis": 52.06
     },
     {
       "audio": 0,
       "sprecher": "guide",
       "text": "C’est une maison longue, comme les maisons de nos ancêtres. Avant, plusieurs familles vivaient ensemble dans une seule maison. Au milieu, il y avait des feux pour faire la cuisine et pour avoir chaud. Aujourd’hui, on y reçoit des groupes et on y raconte nos légendes.",
-      "von": 53.35,
-      "bis": 68.75
+      "von": 52.76,
+      "bis": 68.16
     },
     {
       "audio": 0,
       "sprecher": "journaliste",
       "text": "Pourquoi est-ce que tant de langues autochtones ne sont presque plus parlées ?",
-      "von": 69.45,
-      "bis": 72.42
+      "von": 68.86,
+      "bis": 72.0
     },
     {
       "audio": 0,
       "sprecher": "guide",
       "text": "À cause des pensionnats. Pendant plus de cent ans, l’État canadien, avec les Églises, a séparé les enfants autochtones de leurs familles. On les envoyait dans des écoles loin de chez eux. Ils n’avaient pas le droit de parler leur langue. On voulait les assimiler, effacer leur culture. Plus de cent cinquante mille enfants ont vécu ça, et le dernier pensionnat a fermé en mille neuf cent quatre-vingt-seize.",
-      "von": 73.12,
-      "bis": 97.64
+      "von": 72.7,
+      "bis": 97.22
     },
     {
       "audio": 0,
       "sprecher": "journaliste",
       "text": "mille neuf cent quatre-vingt-seize… c’est presque hier.",
-      "von": 98.34,
-      "bis": 100.78
+      "von": 97.92,
+      "bis": 100.39
     },
     {
       "audio": 0,
       "sprecher": "guide",
       "text": "Oui. Mes grands-parents y sont allés. C’est une injustice que beaucoup de familles portent encore aujourd’hui. Mais il y a aussi des choses positives : chaque été, nous organisons un grand powwow. Des nations de tout le continent viennent danser, chanter et jouer du tambour. Et tout le monde est invité.",
-      "von": 101.48,
-      "bis": 119.12
+      "von": 101.09,
+      "bis": 118.73
     },
     {
       "audio": 1,
@@ -134,77 +134,77 @@
       "sprecher": "aputi",
       "text": "Tout au nord du Québec. Le Nunavik, c’est un territoire immense, mais il y a seulement quatorze villages. Et il n’y a pas de route vers le sud. Pour venir à Montréal, j’ai pris l’avion : deux heures et demie d’avion !",
       "von": 6.94,
-      "bis": 19.1
+      "bis": 20.5
     },
     {
       "audio": 1,
       "sprecher": "anim",
       "text": "Comment est-ce que vous vous déplacez entre les villages ?",
-      "von": 19.8,
-      "bis": 22.96
+      "von": 21.2,
+      "bis": 24.36
     },
     {
       "audio": 1,
       "sprecher": "aputi",
       "text": "En avion, ou en hiver, en motoneige. Mon grand-père, lui, voyageait encore en traîneau à chiens. Il dit que les chiens connaissaient le chemin mieux que lui !",
-      "von": 23.66,
-      "bis": 32.34
+      "von": 25.06,
+      "bis": 35.42
     },
     {
       "audio": 1,
       "sprecher": "anim",
       "text": "Quelle langue parles-tu à la maison ?",
-      "von": 33.04,
-      "bis": 35.48
+      "von": 36.12,
+      "bis": 38.56
     },
     {
       "audio": 1,
       "sprecher": "aputi",
       "text": "L’inuktitut. Au Nunavik, presque tout le monde le parle. Les premières années à l’école, on apprend tout en inuktitut. Après, on choisit entre le français et l’anglais. Moi, j’ai choisi le français, c’est pour ça que je suis au cégep à Montréal.",
-      "von": 36.18,
-      "bis": 50.56
+      "von": 39.26,
+      "bis": 54.42
     },
     {
       "audio": 1,
       "sprecher": "anim",
       "text": "Et l’hiver, là-haut, c’est comment ?",
-      "von": 51.26,
-      "bis": 53.7
+      "von": 55.12,
+      "bis": 57.56
     },
     {
       "audio": 1,
       "sprecher": "aputi",
       "text": "Long ! Il fait souvent moins trente, et en décembre, le soleil se couche vers trois heures de l’après-midi. Mais on a les aurores boréales : le ciel devient vert, parfois violet. Même après dix-sept ans, je trouve ça toujours aussi beau.",
-      "von": 54.4,
-      "bis": 66.96
+      "von": 58.26,
+      "bis": 73.26
     },
     {
       "audio": 1,
       "sprecher": "anim",
       "text": "Qu’est-ce qui te manque le plus ici ?",
-      "von": 67.66,
-      "bis": 70.18
+      "von": 73.96,
+      "bis": 76.48
     },
     {
       "audio": 1,
       "sprecher": "aputi",
       "text": "La nourriture de chez moi : le caribou, le poisson du lac. Et le silence. Ici, il y a toujours du bruit ! Par contre, les fruits et les légumes sont beaucoup moins chers. Chez nous, tout arrive par avion ou par bateau, alors une petite bouteille de jus coûte parfois dix dollars.",
-      "von": 70.88,
-      "bis": 86.94
+      "von": 77.18,
+      "bis": 95.06
     },
     {
       "audio": 1,
       "sprecher": "anim",
       "text": "Et plus tard ?",
-      "von": 87.64,
-      "bis": 89.44
+      "von": 95.76,
+      "bis": 97.56
     },
     {
       "audio": 1,
       "sprecher": "aputi",
       "text": "Je veux devenir infirmière et travailler à l’hôpital de Kuujjuaq. Il n’y a pas assez d’infirmières là-bas. Et un jour, j’espère aussi enseigner l’inuktitut aux jeunes du sud. Notre langue est vivante, et je veux qu’elle le reste !",
-      "von": 90.14,
-      "bis": 102.67
+      "von": 98.26,
+      "bis": 112.78
     }
   ],
   "items": [
@@ -222,8 +222,8 @@
         3
       ],
       "stelle": [
-        31.28,
-        47.56
+        30.91,
+        47.19
       ],
       "abschnitt": "Document 1 : Visite à Wendake"
     },
@@ -241,8 +241,8 @@
         5
       ],
       "stelle": [
-        53.35,
-        68.75
+        52.76,
+        68.16
       ]
     },
     {
@@ -263,8 +263,8 @@
         7
       ],
       "stelle": [
-        73.12,
-        97.64
+        72.7,
+        97.22
       ]
     },
     {
@@ -279,8 +279,8 @@
         7
       ],
       "stelle": [
-        73.12,
-        97.64
+        72.7,
+        97.22
       ]
     },
     {
@@ -292,8 +292,8 @@
         9
       ],
       "stelle": [
-        101.48,
-        119.12
+        101.09,
+        118.73
       ]
     },
     {
@@ -310,7 +310,7 @@
       ],
       "stelle": [
         6.94,
-        19.1
+        20.5
       ]
     },
     {
@@ -323,7 +323,7 @@
       ],
       "stelle": [
         6.94,
-        19.1
+        20.5
       ]
     },
     {
@@ -340,8 +340,8 @@
         15
       ],
       "stelle": [
-        36.18,
-        50.56
+        39.26,
+        54.42
       ]
     },
     {
@@ -362,8 +362,8 @@
         17
       ],
       "stelle": [
-        54.4,
-        66.96
+        58.26,
+        73.26
       ]
     },
     {
@@ -375,8 +375,8 @@
         19
       ],
       "stelle": [
-        70.88,
-        86.94
+        77.18,
+        95.06
       ]
     },
     {
@@ -395,7 +395,7 @@
       ],
       "stelle": [
         6.94,
-        86.94
+        95.06
       ]
     },
     {
@@ -412,8 +412,8 @@
         21
       ],
       "stelle": [
-        90.14,
-        102.67
+        98.26,
+        112.78
       ]
     }
   ]

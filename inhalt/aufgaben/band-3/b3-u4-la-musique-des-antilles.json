@@ -33,7 +33,7 @@
     {
       "id": "lucie",
       "name": "Lucie",
-      "stimme": "fr_FR-siwis-medium"
+      "stimme": "pocket:cml577"
     },
     {
       "id": "romain",
@@ -47,147 +47,147 @@
       "sprecher": "anim",
       "text": "Bonsoir et bienvenue dans « Rythmes des îles » ! Ce soir, mon invité est Joël. Il joue du tambour depuis quarante ans et il donne des cours aux jeunes. Bonsoir, Joël !",
       "von": 0.6,
-      "bis": 10.72
+      "bis": 10.85
     },
     {
       "audio": 0,
       "sprecher": "musicien",
       "text": "Bonsoir !",
-      "von": 11.42,
-      "bis": 13.14
+      "von": 11.55,
+      "bis": 13.27
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Joël, quand on pense à la musique des Antilles, on pense tout de suite au zouk. Mais il y a d’autres styles, non ?",
-      "von": 13.84,
-      "bis": 20.11
+      "von": 13.97,
+      "bis": 20.18
     },
     {
       "audio": 0,
       "sprecher": "musicien",
       "text": "Bien sûr ! Le zouk est né dans les années quatre-vingt. C’est la musique la plus connue, on danse le zouk partout dans le monde. Mais la biguine est beaucoup plus vieille : elle a plus de cent ans. Et puis il y a le bèlè, ma passion.",
-      "von": 20.81,
-      "bis": 33.25
+      "von": 20.88,
+      "bis": 33.32
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Qu’est-ce que c’est, le bèlè ?",
-      "von": 33.95,
-      "bis": 35.72
+      "von": 34.02,
+      "bis": 35.79
     },
     {
       "audio": 0,
       "sprecher": "musicien",
       "text": "C’est une musique très ancienne. Il y a le tambour, des chanteurs, et des danseurs. Avant, les gens faisaient des soirées bèlè après le travail dans les champs. On chante en créole, et tout le monde répond au refrain.",
-      "von": 36.42,
-      "bis": 49.82
+      "von": 36.49,
+      "bis": 49.89
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Et aujourd’hui, est-ce que les jeunes aiment encore le bèlè ?",
-      "von": 50.52,
-      "bis": 53.17
+      "von": 50.59,
+      "bis": 53.21
     },
     {
       "audio": 0,
       "sprecher": "musicien",
       "text": "Oui, de plus en plus ! Dans mes cours, j’ai trente élèves, et la plus jeune a sept ans. Les jeunes écoutent du dancehall, bien sûr, mais ils veulent aussi connaître leur culture.",
-      "von": 53.87,
-      "bis": 64.95
+      "von": 53.91,
+      "bis": 64.99
     },
     {
       "audio": 0,
       "sprecher": "anim",
       "text": "Où est-ce qu’on peut écouter du bèlè ?",
-      "von": 65.65,
-      "bis": 67.33
+      "von": 65.69,
+      "bis": 67.32
     },
     {
       "audio": 0,
       "sprecher": "musicien",
       "text": "Chaque vendredi soir, il y a une soirée bèlè au centre culturel de mon quartier. C’est gratuit, et tout le monde peut danser, même les touristes !",
-      "von": 68.03,
-      "bis": 76.55
+      "von": 68.02,
+      "bis": 76.54
     },
     {
       "audio": 1,
       "sprecher": "lucie",
       "text": "Alors, Romain, comment tu trouves ?",
       "von": 0.6,
-      "bis": 3.13
+      "bis": 3.2
     },
     {
       "audio": 1,
       "sprecher": "romain",
       "text": "C’est incroyable ! Le son des tambours, on le sent dans le ventre ! Mais je ne comprends pas les paroles.",
-      "von": 3.83,
-      "bis": 10.91
+      "von": 3.9,
+      "bis": 10.98
     },
     {
       "audio": 1,
       "sprecher": "lucie",
       "text": "C’est normal, ils chantent en créole. C’est ma langue maternelle, avec le français. La chanson parle d’un pêcheur qui attend sa femme au bord de la mer.",
-      "von": 11.61,
-      "bis": 20.04
+      "von": 11.68,
+      "bis": 21.56
     },
     {
       "audio": 1,
       "sprecher": "romain",
       "text": "Tu parles créole ? Tu ne me l’as jamais dit !",
-      "von": 20.74,
-      "bis": 23.82
+      "von": 22.26,
+      "bis": 25.34
     },
     {
       "audio": 1,
       "sprecher": "lucie",
       "text": "Avec mes grands-parents, je parle toujours créole. Au collège, on parle français, mais on a aussi un cours de créole.",
-      "von": 24.52,
-      "bis": 31.59
+      "von": 26.04,
+      "bis": 33.04
     },
     {
       "audio": 1,
       "sprecher": "romain",
       "text": "Et ces gens qui dansent au milieu, ce sont des professionnels ?",
-      "von": 32.29,
-      "bis": 35.77
+      "von": 33.74,
+      "bis": 37.22
     },
     {
       "audio": 1,
       "sprecher": "lucie",
       "text": "Non, ce sont des gens du quartier. Regarde, la vieille dame en robe jaune, c’est ma voisine. Elle a quatre-vingts ans et elle danse mieux que tout le monde !",
-      "von": 36.47,
-      "bis": 45.32
+      "von": 37.92,
+      "bis": 47.64
     },
     {
       "audio": 1,
       "sprecher": "romain",
       "text": "Elle est impressionnante ! Et le monsieur au tambour, c’est Joël, de l’émission de radio ?",
-      "von": 46.02,
-      "bis": 51.82
+      "von": 48.34,
+      "bis": 54.14
     },
     {
       "audio": 1,
       "sprecher": "lucie",
       "text": "Oui ! Après la soirée, je te le présente. Peut-être qu’il te donnera un cours !",
-      "von": 52.52,
-      "bis": 57.38
+      "von": 54.84,
+      "bis": 60.16
     },
     {
       "audio": 1,
       "sprecher": "romain",
       "text": "Moi, au tambour ? Personne ne voudra m’écouter !",
-      "von": 58.08,
-      "bis": 62.2
+      "von": 60.86,
+      "bis": 64.98
     },
     {
       "audio": 1,
       "sprecher": "lucie",
       "text": "Mais si ! Allez, viens danser maintenant !",
-      "von": 62.9,
-      "bis": 65.73
+      "von": 65.68,
+      "bis": 68.68
     }
   ],
   "items": [
@@ -214,7 +214,7 @@
       ],
       "stelle": [
         0.6,
-        10.72
+        10.85
       ]
     },
     {
@@ -231,8 +231,8 @@
         3
       ],
       "stelle": [
-        20.81,
-        33.25
+        20.88,
+        33.32
       ]
     },
     {
@@ -244,8 +244,8 @@
         3
       ],
       "stelle": [
-        20.81,
-        33.25
+        20.88,
+        33.32
       ]
     },
     {
@@ -267,8 +267,8 @@
         5
       ],
       "stelle": [
-        36.42,
-        49.82
+        36.49,
+        49.89
       ]
     },
     {
@@ -284,8 +284,8 @@
         5
       ],
       "stelle": [
-        36.42,
-        49.82
+        36.49,
+        49.89
       ]
     },
     {
@@ -301,8 +301,8 @@
         7
       ],
       "stelle": [
-        53.87,
-        64.95
+        53.91,
+        64.99
       ]
     },
     {
@@ -319,8 +319,8 @@
         9
       ],
       "stelle": [
-        68.03,
-        76.55
+        68.02,
+        76.54
       ]
     },
     {
@@ -333,8 +333,8 @@
         11
       ],
       "stelle": [
-        3.83,
-        10.91
+        3.9,
+        10.98
       ]
     },
     {
@@ -351,8 +351,8 @@
         12
       ],
       "stelle": [
-        11.61,
-        20.04
+        11.68,
+        21.56
       ]
     },
     {
@@ -373,8 +373,8 @@
         14
       ],
       "stelle": [
-        24.52,
-        31.59
+        26.04,
+        33.04
       ]
     },
     {
@@ -392,8 +392,8 @@
         17
       ],
       "stelle": [
-        36.47,
-        51.82
+        37.92,
+        54.14
       ]
     },
     {
@@ -405,8 +405,8 @@
         18
       ],
       "stelle": [
-        52.52,
-        57.38
+        54.84,
+        60.16
       ]
     }
   ]

@@ -23,7 +23,7 @@
     {
       "id": "hannah",
       "name": "Hannah",
-      "stimme": "fr_FR-siwis-medium"
+      "stimme": "pocket:cml577"
     },
     {
       "id": "malo",
@@ -50,63 +50,63 @@
       "sprecher": "hannah",
       "text": "Salut ! Je m’appelle Hannah. Je suis de Hambourg, en Allemagne.",
       "von": 3.9,
-      "bis": 7.94
+      "bis": 9.14
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Moi, c’est Malo. Bienvenue au collège ! Tu parles bien français !",
-      "von": 8.64,
-      "bis": 13.4
+      "von": 9.84,
+      "bis": 14.6
     },
     {
       "audio": 0,
       "sprecher": "hannah",
       "text": "Merci ! Papa est français. Il est de Lyon.",
-      "von": 14.1,
-      "bis": 17.22
+      "von": 15.3,
+      "bis": 19.82
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Et tu aimes quoi, Hannah ?",
-      "von": 17.92,
-      "bis": 19.96
+      "von": 20.52,
+      "bis": 22.56
     },
     {
       "audio": 0,
       "sprecher": "hannah",
       "text": "J’adore le basket. Et la musique, aussi. Et toi ?",
-      "von": 20.66,
-      "bis": 24.19
+      "von": 23.26,
+      "bis": 28.26
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Moi, j’aime le foot et les jeux vidéo. Mais le basket, c’est cool aussi. Il y a un club de basket au collège, avec monsieur Ba.",
-      "von": 24.89,
-      "bis": 32.77
+      "von": 28.96,
+      "bis": 36.84
     },
     {
       "audio": 0,
       "sprecher": "hannah",
       "text": "Super ! Et toi, Malo ? Tu es dans un club ?",
-      "von": 33.47,
-      "bis": 37.2
+      "von": 37.54,
+      "bis": 41.82
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Oui, dans le club théâtre. On prépare une pièce. C’est cool !",
-      "von": 37.9,
-      "bis": 42.98
+      "von": 42.52,
+      "bis": 47.6
     },
     {
       "audio": 0,
       "sprecher": "malo",
       "text": "Allez, viens ! On cherche la salle de classe. C’est là-bas.",
-      "von": 43.43,
-      "bis": 47.79
+      "von": 48.05,
+      "bis": 52.41
     },
     {
       "audio": 1,
@@ -120,84 +120,84 @@
       "sprecher": "hannah",
       "text": "Merci, monsieur !",
       "von": 7.82,
-      "bis": 9.06
+      "bis": 9.94
     },
     {
       "audio": 1,
       "sprecher": "ba",
       "text": "Alors, les élèves, on prépare une pièce de théâtre ! Une idée, s’il vous plaît ?",
-      "von": 9.76,
-      "bis": 14.92
+      "von": 10.64,
+      "bis": 15.8
     },
     {
       "audio": 1,
       "sprecher": "malo",
       "text": "Une pièce avec un chien et un chat !",
-      "von": 15.62,
-      "bis": 18.62
+      "von": 16.5,
+      "bis": 19.5
     },
     {
       "audio": 1,
       "sprecher": "hannah",
       "text": "Et avec une chanson !",
-      "von": 19.32,
-      "bis": 20.6
+      "von": 20.2,
+      "bis": 22.24
     },
     {
       "audio": 1,
       "sprecher": "ba",
       "text": "Super ! Hannah, tu chantes ?",
-      "von": 21.3,
-      "bis": 23.9
+      "von": 22.94,
+      "bis": 25.54
     },
     {
       "audio": 1,
       "sprecher": "hannah",
       "text": "Oui, monsieur. J’adore chanter !",
-      "von": 24.6,
-      "bis": 27.0
+      "von": 26.24,
+      "bis": 29.08
     },
     {
       "audio": 1,
       "sprecher": "ba",
       "text": "Alors, Hannah chante. Et Malo… Malo joue le chien !",
-      "von": 27.7,
-      "bis": 31.98
+      "von": 29.78,
+      "bis": 34.06
     },
     {
       "audio": 1,
       "sprecher": "malo",
       "text": "Le chien ? Oh non… C’est nul !",
-      "von": 32.68,
-      "bis": 35.2
+      "von": 34.76,
+      "bis": 37.28
     },
     {
       "audio": 1,
       "sprecher": "ba",
       "text": "Malo ! Le chien, c’est super ! Et il chante, aussi.",
-      "von": 35.9,
-      "bis": 40.74
+      "von": 37.98,
+      "bis": 42.82
     },
     {
       "audio": 1,
       "sprecher": "hannah",
       "text": "Allez, Malo ! Pourquoi pas ?",
-      "von": 41.44,
-      "bis": 43.42
+      "von": 43.52,
+      "bis": 45.8
     },
     {
       "audio": 1,
       "sprecher": "malo",
       "text": "Bon… D’accord.",
-      "von": 44.12,
-      "bis": 46.56
+      "von": 46.5,
+      "bis": 48.94
     },
     {
       "audio": 1,
       "sprecher": "ba",
       "text": "Super ! Alors, on travaille ensemble. Hannah, Malo, sur la scène, s’il vous plaît !",
-      "von": 47.26,
-      "bis": 52.82
+      "von": 49.64,
+      "bis": 55.2
     }
   ],
   "items": [
@@ -217,7 +217,7 @@
       ],
       "stelle": [
         3.9,
-        7.94
+        9.14
       ]
     },
     {
@@ -229,8 +229,8 @@
         3
       ],
       "stelle": [
-        14.1,
-        17.22
+        15.3,
+        19.82
       ]
     },
     {
@@ -257,8 +257,8 @@
         5
       ],
       "stelle": [
-        20.66,
-        24.19
+        23.26,
+        28.26
       ]
     },
     {
@@ -276,8 +276,8 @@
         12
       ],
       "stelle": [
-        9.76,
-        14.92
+        10.64,
+        15.8
       ]
     },
     {
@@ -299,8 +299,8 @@
         14
       ],
       "stelle": [
-        15.62,
-        20.6
+        16.5,
+        22.24
       ]
     },
     {
@@ -322,8 +322,8 @@
         17
       ],
       "stelle": [
-        27.7,
-        31.98
+        29.78,
+        34.06
       ]
     },
     {
@@ -335,8 +335,8 @@
         18
       ],
       "stelle": [
-        32.68,
-        35.2
+        34.76,
+        37.28
       ]
     },
     {
@@ -348,8 +348,8 @@
         21
       ],
       "stelle": [
-        44.12,
-        46.56
+        46.5,
+        48.94
       ]
     }
   ]

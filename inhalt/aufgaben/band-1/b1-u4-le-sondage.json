@@ -38,7 +38,7 @@
     {
       "id": "lou",
       "name": "Lou",
-      "stimme": "fr_FR-siwis-medium"
+      "stimme": "pocket:cml577"
     }
   ],
   "ziele": [
@@ -75,56 +75,56 @@
       "sprecher": "prof",
       "text": "Bonjour à tous ! Aujourd’hui, on parle de notre sondage : le samedi, vous faites quoi ?",
       "von": 0.6,
-      "bis": 6.32
+      "bis": 6.51
     },
     {
       "audio": 0,
       "sprecher": "prof",
       "text": "Dans notre classe, il y a vingt-huit élèves.",
-      "von": 6.77,
-      "bis": 9.41
+      "von": 6.96,
+      "bis": 9.62
     },
     {
       "audio": 0,
       "sprecher": "prof",
       "text": "Douze élèves font du sport : du foot, du basket ou du tennis.",
-      "von": 9.86,
-      "bis": 13.62
+      "von": 10.07,
+      "bis": 14.02
     },
     {
       "audio": 0,
       "sprecher": "prof",
       "text": "Huit élèves regardent des séries à la télé ou sur l’ordinateur.",
-      "von": 14.07,
-      "bis": 17.98
+      "von": 14.47,
+      "bis": 18.34
     },
     {
       "audio": 0,
       "sprecher": "prof",
       "text": "Cinq élèves font du shopping avec les copains.",
-      "von": 18.43,
-      "bis": 21.16
+      "von": 18.79,
+      "bis": 21.5
     },
     {
       "audio": 0,
       "sprecher": "prof",
       "text": "Et trois élèves… restent au lit le matin !",
-      "von": 21.61,
-      "bis": 23.61
+      "von": 21.95,
+      "bis": 24.0
     },
     {
       "audio": 0,
       "sprecher": "eleve",
       "text": "Madame, et vous ? Le samedi, vous faites quoi ?",
-      "von": 24.31,
-      "bis": 27.71
+      "von": 24.7,
+      "bis": 28.1
     },
     {
       "audio": 0,
       "sprecher": "prof",
       "text": "Moi ? Le samedi matin, je fais du tennis avec mon fils. Et l’après-midi, je travaille… sur vos interrogations écrites !",
-      "von": 28.41,
-      "bis": 35.68
+      "von": 28.8,
+      "bis": 36.23
     },
     {
       "audio": 1,
@@ -138,63 +138,63 @@
       "sprecher": "lou",
       "text": "Oui ! J’ai vingt-trois ans et je suis graffeuse à Paris.",
       "von": 8.54,
-      "bis": 11.78
+      "bis": 12.74
     },
     {
       "audio": 1,
       "sprecher": "anim",
       "text": "Le graff, c’est interdit, non ?",
-      "von": 12.48,
-      "bis": 15.0
+      "von": 13.44,
+      "bis": 15.96
     },
     {
       "audio": 1,
       "sprecher": "lou",
       "text": "Dans la rue, oui, c’est interdit. Mais je travaille pour la ville de Paris. Je fais des graffs dans les collèges et les piscines.",
-      "von": 15.7,
-      "bis": 22.5
+      "von": 16.66,
+      "bis": 24.3
     },
     {
       "audio": 1,
       "sprecher": "anim",
       "text": "Et ton style, c’est quoi ?",
-      "von": 23.2,
-      "bis": 25.32
+      "von": 25.0,
+      "bis": 27.12
     },
     {
       "audio": 1,
       "sprecher": "lou",
       "text": "Mon style ? Des chats, des chevaux et des perroquets ! J’ai un perroquet. Il s’appelle Coco.",
-      "von": 26.02,
-      "bis": 31.8
+      "von": 27.82,
+      "bis": 35.14
     },
     {
       "audio": 1,
       "sprecher": "anim",
       "text": "Tu as toujours un carnet avec toi ?",
-      "von": 32.5,
-      "bis": 35.02
+      "von": 35.84,
+      "bis": 38.36
     },
     {
       "audio": 1,
       "sprecher": "lou",
       "text": "Oui ! Je fais des dessins dans le métro et dans le bus.",
-      "von": 35.72,
-      "bis": 38.99
+      "von": 39.06,
+      "bis": 43.42
     },
     {
       "audio": 1,
       "sprecher": "anim",
       "text": "Et tu travailles aussi avec des élèves ?",
-      "von": 39.69,
-      "bis": 42.37
+      "von": 44.12,
+      "bis": 46.8
     },
     {
       "audio": 1,
       "sprecher": "lou",
       "text": "Oui, le mercredi après-midi, je travaille avec des élèves du quartier, au parc. Et c’est gratuit !",
-      "von": 43.07,
-      "bis": 48.84
+      "von": 47.5,
+      "bis": 54.02
     }
   ],
   "items": [
@@ -211,8 +211,8 @@
         1
       ],
       "stelle": [
-        6.77,
-        9.41
+        6.96,
+        9.62
       ]
     },
     {
@@ -224,8 +224,8 @@
         2
       ],
       "stelle": [
-        9.86,
-        13.62
+        10.07,
+        14.02
       ]
     },
     {
@@ -237,8 +237,8 @@
         3
       ],
       "stelle": [
-        14.07,
-        17.98
+        14.47,
+        18.34
       ]
     },
     {
@@ -250,8 +250,8 @@
         4
       ],
       "stelle": [
-        18.43,
-        21.16
+        18.79,
+        21.5
       ]
     },
     {
@@ -263,8 +263,8 @@
         5
       ],
       "stelle": [
-        21.61,
-        23.61
+        21.95,
+        24.0
       ]
     },
     {
@@ -281,8 +281,8 @@
         7
       ],
       "stelle": [
-        28.41,
-        35.68
+        28.8,
+        36.23
       ]
     },
     {
@@ -300,7 +300,7 @@
       ],
       "stelle": [
         8.54,
-        11.78
+        12.74
       ]
     },
     {
@@ -312,8 +312,8 @@
         11
       ],
       "stelle": [
-        15.7,
-        22.5
+        16.66,
+        24.3
       ]
     },
     {
@@ -341,8 +341,8 @@
         13
       ],
       "stelle": [
-        26.02,
-        31.8
+        27.82,
+        35.14
       ]
     },
     {
@@ -354,8 +354,8 @@
         17
       ],
       "stelle": [
-        43.07,
-        48.84
+        47.5,
+        54.02
       ]
     }
   ]

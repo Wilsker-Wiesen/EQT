@@ -28,7 +28,7 @@
     {
       "id": "julie",
       "name": "Julie",
-      "stimme": "fr_FR-siwis-medium"
+      "stimme": "pocket:cml577"
     },
     {
       "id": "adam",
@@ -43,70 +43,70 @@
       "sprecher": "julie",
       "text": "Oh, c’est cool, ici ! Il y a un ordinateur, une télé… et une guitare !",
       "von": 0.6,
-      "bis": 4.92
+      "bis": 6.64
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "Oui, et voilà Noisette, le lapin.",
-      "von": 5.62,
-      "bis": 8.94
+      "von": 7.34,
+      "bis": 10.66
     },
     {
       "audio": 0,
       "sprecher": "julie",
       "text": "Il est super ! Et là, avec le casque, tu écoutes quoi ?",
-      "von": 9.64,
-      "bis": 13.52
+      "von": 11.36,
+      "bis": 15.96
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "Le rap ! J’adore le rap ! Et toi, tu aimes le rap ?",
-      "von": 14.22,
-      "bis": 18.82
+      "von": 16.66,
+      "bis": 21.26
     },
     {
       "audio": 0,
       "sprecher": "julie",
       "text": "Le rap ? Euh… Moi, j’écoute la musique classique. Et la pop, aussi.",
-      "von": 19.52,
-      "bis": 24.18
+      "von": 21.96,
+      "bis": 28.4
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "La musique classique ? Ah bon ? Alors… on joue ensemble ? Un jeu vidéo ?",
-      "von": 24.88,
-      "bis": 30.2
+      "von": 29.1,
+      "bis": 34.42
     },
     {
       "audio": 0,
       "sprecher": "julie",
       "text": "Les jeux vidéo ? Je déteste ça ! Moi, j’aime les livres et les BD.",
-      "von": 30.9,
-      "bis": 36.05
+      "von": 35.12,
+      "bis": 39.72
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "D’accord, d’accord… Alors, on regarde la télé ?",
-      "von": 36.75,
-      "bis": 41.03
+      "von": 40.42,
+      "bis": 44.7
     },
     {
       "audio": 0,
       "sprecher": "julie",
       "text": "La télé ? Pourquoi pas… Mais regarde, Noisette cherche quelque chose !",
-      "von": 41.73,
-      "bis": 45.69
+      "von": 45.4,
+      "bis": 50.8
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "Ah, Noisette ! Il cherche, il cherche… là, dans le sac !",
-      "von": 46.39,
-      "bis": 52.27
+      "von": 51.5,
+      "bis": 57.38
     },
     {
       "audio": 1,
@@ -141,42 +141,42 @@
       "sprecher": "julie",
       "text": "Le foot ? Oui, j’adore le foot ! Allez, on arrive !",
       "von": 18.76,
-      "bis": 23.08
+      "bis": 22.96
     },
     {
       "audio": 1,
       "sprecher": "adam",
       "text": "Super ! Et Sami, le ballon, s’il te plaît ! Il est dans la chambre.",
-      "von": 23.78,
-      "bis": 29.26
+      "von": 23.66,
+      "bis": 29.14
     },
     {
       "audio": 1,
       "sprecher": "sami",
       "text": "Le ballon… Il est où ? Ah, voilà ! D’accord, Adam !",
-      "von": 29.96,
-      "bis": 34.64
+      "von": 29.84,
+      "bis": 34.52
     },
     {
       "audio": 1,
       "sprecher": "sami",
       "text": "Euh… Julie, on arrive comment ? À vélo ?",
-      "von": 35.09,
-      "bis": 39.53
+      "von": 34.97,
+      "bis": 39.41
     },
     {
       "audio": 1,
       "sprecher": "julie",
       "text": "Non ! Regarde, il y a les rollers, là ! Allez, on arrive en roller !",
-      "von": 40.23,
-      "bis": 45.41
+      "von": 40.11,
+      "bis": 44.47
     },
     {
       "audio": 1,
       "sprecher": "adam",
       "text": "Cool ! Alors, à plus ! Et Sami… le ballon !",
-      "von": 46.11,
-      "bis": 51.19
+      "von": 45.17,
+      "bis": 50.25
     }
   ],
   "items": [
@@ -207,7 +207,7 @@
       ],
       "stelle": [
         0.6,
-        4.92
+        6.64
       ]
     },
     {
@@ -229,8 +229,8 @@
         1
       ],
       "stelle": [
-        5.62,
-        8.94
+        7.34,
+        10.66
       ]
     },
     {
@@ -244,8 +244,8 @@
         2
       ],
       "stelle": [
-        9.64,
-        13.52
+        11.36,
+        15.96
       ]
     },
     {
@@ -262,8 +262,8 @@
         3
       ],
       "stelle": [
-        14.22,
-        18.82
+        16.66,
+        21.26
       ]
     },
     {
@@ -284,8 +284,8 @@
         4
       ],
       "stelle": [
-        19.52,
-        24.18
+        21.96,
+        28.4
       ]
     },
     {
@@ -319,8 +319,8 @@
         16
       ],
       "stelle": [
-        23.78,
-        34.64
+        23.66,
+        34.52
       ]
     },
     {
@@ -342,8 +342,8 @@
         18
       ],
       "stelle": [
-        40.23,
-        45.41
+        40.11,
+        44.47
       ]
     }
   ]

@@ -23,7 +23,7 @@
     {
       "id": "nina",
       "name": "Nina",
-      "stimme": "fr_FR-siwis-medium"
+      "stimme": "pocket:cml577"
     },
     {
       "id": "sami",
@@ -42,133 +42,133 @@
       "sprecher": "nina",
       "text": "Sami, tu es libre aujourd’hui ?",
       "von": 0.6,
-      "bis": 2.62
+      "bis": 3.12
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "Oui, le mercredi après-midi, je n’ai pas cours. Pourquoi ?",
-      "von": 3.32,
-      "bis": 8.24
+      "von": 3.82,
+      "bis": 8.74
     },
     {
       "audio": 0,
       "sprecher": "nina",
       "text": "On va à la piscine ?",
-      "von": 8.94,
-      "bis": 10.3
+      "von": 9.44,
+      "bis": 11.32
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "Bof, la piscine… J’ai envie d’aller aux Halles. Il y a des magasins de BD.",
-      "von": 11.0,
-      "bis": 16.64
+      "von": 12.02,
+      "bis": 17.66
     },
     {
       "audio": 0,
       "sprecher": "nina",
       "text": "D’accord ! Et après, on va au cinéma ?",
-      "von": 17.34,
-      "bis": 20.31
+      "von": 18.36,
+      "bis": 21.92
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "Non, je n’ai pas le temps. Je rentre à cinq heures. J’ai cours de judo à sept heures.",
-      "von": 21.01,
-      "bis": 27.13
+      "von": 22.62,
+      "bis": 28.74
     },
     {
       "audio": 0,
       "sprecher": "nina",
       "text": "Bon, alors rendez-vous à deux heures, à l’arrêt de bus, rue Lepic.",
-      "von": 27.83,
-      "bis": 31.73
+      "von": 29.44,
+      "bis": 34.12
     },
     {
       "audio": 0,
       "sprecher": "sami",
       "text": "D’accord. À plus, Nina !",
-      "von": 32.43,
-      "bis": 35.27
+      "von": 34.82,
+      "bis": 37.66
     },
     {
       "audio": 1,
       "sprecher": "nina",
       "text": "Allô, Sami ? Il est deux heures et quart ! Tu es où ?",
       "von": 0.6,
-      "bis": 4.13
+      "bis": 4.96
     },
     {
       "audio": 1,
       "sprecher": "sami",
       "text": "Désolé, Nina ! Le bus n’arrive pas ! J’arrive vite.",
-      "von": 4.83,
-      "bis": 10.15
+      "von": 5.66,
+      "bis": 10.98
     },
     {
       "audio": 1,
       "sprecher": "nina",
       "text": "Enfin, Sami ! Tiens, regarde : il y a un chien, là. Il cherche sa famille !",
-      "von": 10.85,
-      "bis": 16.61
+      "von": 11.68,
+      "bis": 16.6
     },
     {
       "audio": 1,
       "sprecher": "sami",
       "text": "Oh, il est sympa ! Et regarde : il y a un numéro de téléphone sur le chien.",
-      "von": 17.31,
-      "bis": 22.71
+      "von": 17.3,
+      "bis": 22.7
     },
     {
       "audio": 1,
       "sprecher": "sami",
       "text": "Allô ? Bonjour, monsieur. On a votre chien !",
-      "von": 23.16,
-      "bis": 27.12
+      "von": 23.15,
+      "bis": 27.11
     },
     {
       "audio": 1,
       "sprecher": "monsieur",
       "text": "Mon chien, Pépito ! Merci ! Vous êtes où ?",
-      "von": 27.82,
-      "bis": 32.26
+      "von": 27.81,
+      "bis": 32.25
     },
     {
       "audio": 1,
       "sprecher": "sami",
       "text": "À l’arrêt de bus, rue Lepic.",
-      "von": 32.96,
-      "bis": 35.72
+      "von": 32.95,
+      "bis": 35.71
     },
     {
       "audio": 1,
       "sprecher": "monsieur",
       "text": "J’arrive !",
-      "von": 36.42,
-      "bis": 38.06
+      "von": 36.41,
+      "bis": 38.05
     },
     {
       "audio": 1,
       "sprecher": "monsieur",
       "text": "Pépito ! Merci, les enfants ! Je suis musicien. Ce soir, je chante aux Halles, à sept heures. Vous êtes invités ! Pour vous, c’est gratuit.",
-      "von": 38.51,
-      "bis": 48.79
+      "von": 38.5,
+      "bis": 48.78
     },
     {
       "audio": 1,
       "sprecher": "nina",
       "text": "Trop bien ! Sami, tu viens ?",
-      "von": 49.49,
-      "bis": 51.81
+      "von": 49.48,
+      "bis": 52.24
     },
     {
       "audio": 1,
       "sprecher": "sami",
       "text": "Euh… et mon cours de judo ? Bof, le judo ! On y va !",
-      "von": 52.51,
-      "bis": 58.07
+      "von": 52.94,
+      "bis": 58.5
     }
   ],
   "items": [
@@ -187,8 +187,8 @@
         1
       ],
       "stelle": [
-        3.32,
-        8.24
+        3.82,
+        8.74
       ]
     },
     {
@@ -216,8 +216,8 @@
         4
       ],
       "stelle": [
-        8.94,
-        20.31
+        9.44,
+        21.92
       ]
     },
     {
@@ -234,8 +234,8 @@
         3
       ],
       "stelle": [
-        11.0,
-        16.64
+        12.02,
+        17.66
       ]
     },
     {
@@ -247,8 +247,8 @@
         5
       ],
       "stelle": [
-        21.01,
-        27.13
+        22.62,
+        28.74
       ]
     },
     {
@@ -259,8 +259,8 @@
         6
       ],
       "stelle": [
-        27.83,
-        31.73
+        29.44,
+        34.12
       ],
       "optionen": [
         "rue Lepic.",
@@ -284,8 +284,8 @@
         9
       ],
       "stelle": [
-        4.83,
-        10.15
+        5.66,
+        10.98
       ]
     },
     {
@@ -307,8 +307,8 @@
         10
       ],
       "stelle": [
-        10.85,
-        16.61
+        11.68,
+        16.6
       ]
     },
     {
@@ -325,8 +325,8 @@
         11
       ],
       "stelle": [
-        17.31,
-        22.71
+        17.3,
+        22.7
       ]
     },
     {
@@ -338,8 +338,8 @@
         16
       ],
       "stelle": [
-        38.51,
-        48.79
+        38.5,
+        48.78
       ]
     },
     {
@@ -355,8 +355,8 @@
         16
       ],
       "stelle": [
-        38.51,
-        48.79
+        38.5,
+        48.78
       ]
     }
   ]

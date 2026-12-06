@@ -33,7 +33,7 @@
     {
       "id": "leonie",
       "name": "Léonie",
-      "stimme": "fr_FR-siwis-medium"
+      "stimme": "pocket:cml577"
     },
     {
       "id": "rayan",
@@ -132,70 +132,70 @@
       "sprecher": "leonie",
       "text": "Oui, j’ai adoré ! Mais j’ai fait trois fautes. Le pamplemousse, j’ai dit « sucré », mais il est amer !",
       "von": 3.98,
-      "bis": 9.9
+      "bis": 10.1
     },
     {
       "audio": 1,
       "sprecher": "journ",
       "text": "Et à la maison, tu fais la cuisine ?",
-      "von": 10.6,
-      "bis": 13.12
+      "von": 10.8,
+      "bis": 13.32
     },
     {
       "audio": 1,
       "sprecher": "leonie",
       "text": "Oui, le week-end, avec mon père. Le dimanche, on fait souvent une quiche ou des crêpes. Mais pendant la semaine, on n’a pas le temps.",
-      "von": 13.82,
-      "bis": 21.89
+      "von": 14.02,
+      "bis": 22.3
     },
     {
       "audio": 1,
       "sprecher": "journ",
       "text": "Rayan, et toi ?",
-      "von": 22.59,
-      "bis": 24.87
+      "von": 23.0,
+      "bis": 25.28
     },
     {
       "audio": 1,
       "sprecher": "rayan",
       "text": "Moi, je ne fais jamais la cuisine. Mais je suis végétarien depuis un an. Je ne mange pas de viande et pas de poisson.",
-      "von": 25.57,
-      "bis": 32.81
+      "von": 25.98,
+      "bis": 33.22
     },
     {
       "audio": 1,
       "sprecher": "journ",
       "text": "Pourquoi ?",
-      "von": 33.51,
-      "bis": 34.99
+      "von": 33.92,
+      "bis": 35.4
     },
     {
       "audio": 1,
       "sprecher": "rayan",
       "text": "Pour les animaux et pour l’environnement. À la cantine, il y a un menu végétarien une fois par semaine, le lundi. Les autres jours, je mange seulement les légumes et le fromage.",
-      "von": 35.69,
-      "bis": 47.41
+      "von": 36.1,
+      "bis": 47.82
     },
     {
       "audio": 1,
       "sprecher": "journ",
       "text": "Et le matin, qu’est-ce que vous mangez ?",
-      "von": 48.11,
-      "bis": 50.47
+      "von": 48.52,
+      "bis": 50.88
     },
     {
       "audio": 1,
       "sprecher": "rayan",
       "text": "Moi, un grand chocolat chaud et du pain avec du beurre.",
-      "von": 51.17,
-      "bis": 55.21
+      "von": 51.58,
+      "bis": 55.62
     },
     {
       "audio": 1,
       "sprecher": "leonie",
       "text": "Moi, le matin, je n’ai pas faim. Je mange seulement un yaourt.",
-      "von": 55.91,
-      "bis": 59.73
+      "von": 56.32,
+      "bis": 60.84
     }
   ],
   "items": [
@@ -322,7 +322,7 @@
       ],
       "stelle": [
         3.98,
-        9.9
+        10.1
       ]
     },
     {
@@ -339,8 +339,8 @@
         11
       ],
       "stelle": [
-        13.82,
-        21.89
+        14.02,
+        22.3
       ]
     },
     {
@@ -352,8 +352,8 @@
         13
       ],
       "stelle": [
-        25.57,
-        32.81
+        25.98,
+        33.22
       ]
     },
     {
@@ -367,8 +367,8 @@
         15
       ],
       "stelle": [
-        35.69,
-        47.41
+        36.1,
+        47.82
       ]
     },
     {
@@ -385,8 +385,8 @@
         18
       ],
       "stelle": [
-        55.91,
-        59.73
+        56.32,
+        60.84
       ]
     }
   ]
