@@ -154,6 +154,10 @@ input.stichwort { width: 100%; max-width: 420px; }
 .optionen.reihe { display: flex; flex-wrap: wrap; }
 .wahl { text-align: left; display: flex; gap: 10px; align-items: center; }
 .reihe .wahl { flex: 1 1 auto; justify-content: center; text-align: center; display: block; }
+/* Lernjahre: vier gleich große Felder, auf schmalen Bildschirmen 2 × 2 */
+.optionen.lernjahre { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.lernjahre .wahl { display: block; text-align: center; white-space: nowrap; }
+@media (max-width: 560px) { .optionen.lernjahre { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .marke { font-weight: 700; color: var(--leise); min-width: 1.2em; }
 .optionen.bilder { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
 .optionen.bilder .wahl { flex-direction: column; align-items: stretch; text-align: center; padding: 8px; position: relative; }

@@ -28,7 +28,7 @@ function EinstellungenAnsicht({ start, speichern, abbrechen }: {
       {!start && <p>Hörverstehen Französisch. Sag uns zuerst, in welchem Lernjahr du bist und wo du im Buch stehst.</p>}
       <fieldset>
         <legend>In welchem Lernjahr bist du?</legend>
-        <div className="optionen reihe">
+        <div className="optionen lernjahre">
           {[1, 2, 3, 4].map((n) => (
             <button key={n} type="button" aria-pressed={lj === n} className={lj === n ? 'wahl gewaehlt' : 'wahl'}
               onClick={() => setLj(n)}>
