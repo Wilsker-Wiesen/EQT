@@ -1,7 +1,7 @@
 # EQT
 
 Lernapp zum Hörverstehen Französisch (Gymnasium NRW, Klassen 7–10, angelehnt an die Themen von *Découvertes*).
-Alle Inhalte im Repository sind selbst geschrieben; Audio per Sprachsynthese. Kein Konto, kein Server, keine Datenerhebung.
+Alle Inhalte im Repository sind selbst geschrieben; Audio per Sprachsynthese. Kein Konto; nur eine anonyme Zählung der App-Starts (ohne Cookies, IP-Adresse oder Gerätekennung, Auswertung: https://nutzung.wilsker-wiesen.workers.dev/statistik).
 
 ## Aufgaben
 
