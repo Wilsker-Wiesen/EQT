@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Anonyme Nutzungszählung: jeder App-Start zählt einmal; keine Cookies, keine IP, keine Geräte-Kennung. Eigene Geräte ausnehmen: Adresse einmal mit ?nicht-zaehlen öffnen (rückgängig: ?wieder-zaehlen). Auswertung: https://nutzung.wilsker-wiesen.workers.dev/statistik -->
+        <script>(function(){try{var q=location.search,k="nutzung-aus";if(/[?&]nicht-zaehlen/.test(q))localStorage.setItem(k,"1");if(/[?&]wieder-zaehlen/.test(q))localStorage.removeItem(k);if(localStorage.getItem(k)||!/\.github\.io$/.test(location.hostname))return;navigator.sendBeacon("https://nutzung.wilsker-wiesen.workers.dev/z","eqt")}catch(e){}})();</script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EQT</title>
+    <link rel="icon" href="./icon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <meta name="theme-color" content="#ffc629" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <script type="module" crossorigin src="./assets/index-BzGTOqzN.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C4yEiC70.css">
+  <link rel="manifest" href="./manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
